@@ -92,24 +92,4 @@
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && !modal.hidden) close();
   });
-  // stage spotlight: beam from the top follows the hovered / focused card
-  var hero = document.getElementById('whyHero');
-  if (hero) {
-    var aim = function (btn) {
-      var st = btn.style;
-      var l = parseFloat(st.left), w = parseFloat(st.width);
-      hero.style.setProperty('--tl', st.left);
-      hero.style.setProperty('--tt', st.top);
-      hero.style.setProperty('--tw', st.width);
-      hero.style.setProperty('--th', st.height);
-      hero.style.setProperty('--sx', (50 + ((l + w / 2) - 50) * 0.3).toFixed(1) + '%');
-      hero.classList.add('spot-on');
-    };
-    Array.prototype.forEach.call(hero.querySelectorAll('.why-hotspot'), function (btn) {
-      btn.addEventListener('mouseenter', function () { aim(btn); });
-      btn.addEventListener('focus', function () { aim(btn); });
-      btn.addEventListener('blur', function () { hero.classList.remove('spot-on'); });
-    });
-    hero.addEventListener('mouseleave', function () { hero.classList.remove('spot-on'); });
-  }
 })();

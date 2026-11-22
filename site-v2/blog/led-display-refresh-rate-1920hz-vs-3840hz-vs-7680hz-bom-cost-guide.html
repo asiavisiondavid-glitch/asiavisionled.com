@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1,920 Hz vs. 3,840 Hz vs. 7,680 Hz LED Displays: Refresh-Rate Tiers, Driver IC BOM &amp; Pricing Guide (2026) | Asia Vision LED</title>
+  <meta name="description" content="Higher refresh rates do not automatically cost more per square meter—often, refresh rate reflects which driver IC and scan ratio a series pairs with its...">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/blog/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="1,920 Hz vs. 3,840 Hz vs. 7,680 Hz LED Displays: Refresh-Rate Tiers, Driver IC BOM &amp; Pricing Guide (2026)">
+  <meta property="og:description" content="Higher refresh rates do not automatically cost more per square meter—often, refresh rate reflects which driver IC and scan ratio a series pairs with its...">
+  <meta property="og:url" content="https://asiavisionled.com/blog/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide">
+  <meta property="og:image" content="https://asiavisionled.com/blog/images/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide-hero.jpg">
+  <meta property="og:site_name" content="Asia Vision Technology">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="1,920 Hz vs. 3,840 Hz vs. 7,680 Hz LED Displays: Refresh-Rate Tiers, Driver IC BOM &amp; Pricing Guide (2026)">
+  <meta name="twitter:description" content="Higher refresh rates do not automatically cost more per square meter—often, refresh rate reflects which driver IC and scan ratio a series pairs with its...">
+  <meta name="twitter:image" content="https://asiavisionled.com/blog/images/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide-hero.jpg">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "1,920 Hz vs. 3,840 Hz vs. 7,680 Hz LED Displays: Refresh-Rate Tiers, Driver IC BOM & Pricing Guide (2026)", "description": "Higher refresh rates do not automatically cost more per square meter—often, refresh rate reflects which driver IC and scan ratio a series pairs with its...", "image": "https://asiavisionled.com/blog/images/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide-hero.jpg", "author": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com/"}, "publisher": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com/", "logo": {"@type": "ImageObject", "url": "https://asiavisionled.com/favicon.ico"}}, "datePublished": "2026-11-20", "dateModified": "2026-11-20", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://asiavisionled.com/blog/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can DH4-PRO or DH5-PRO be upgraded from 1,920 Hz to 3,840 Hz or 7,680 Hz?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Because Asia Vision manufactures its own modules in Shenzhen, driver IC upgrades (e.g., specifying high-refresh ICN1065 / C8365 class ICs) can be quoted on custom OEM/ODM orders—simply flag the required ≥3,840 Hz or ≥7,680 Hz threshold before PI sign-off."}}, {"@type": "Question", "name": "Does 7,680 Hz increase power consumption?", "acceptedAnswer": {"@type": "Answer", "text": "Marginally at the driver-IC switching level, though total screen wattage is overwhelmingly governed by LED forward voltage (3.2V/4.2V common cathode vs. 5V), scan ratio, and peak nit output—not refresh rate alone."}}, {"@type": "Question", "name": "Which Asia Vision series should broadcast or XR buyers shortlist first?", "acceptedAnswer": {"@type": "Answer", "text": "Shortlist COB Z (≥7,680 Hz, 1/16S, COB Z Series), ZH / ZH-PRO (7,680 Hz), or E / S / EP (7,680 Hz), and always pair them with genlock-capable NovaStar controllers. ---"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://asiavisionled.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://asiavisionled.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "1,920 Hz vs. 3,840 Hz vs. 7,680 Hz LED Displays: Refresh-Rate Tiers, Driver IC BOM & Pricing Guide (2026)", "item": "https://asiavisionled.com/blog/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide"}]}</script>
+  <style>
+    :root {
+      --navy: #0A1F44;
+      --navy-light: #153166;
+      --orange: #FF6B35;
+      --orange-dark: #E55622;
+      --text: #1E293B;
+      --muted: #526074;
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --border: #E2E8F0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.72;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--navy-light); text-decoration: none; border-bottom: 1px solid rgba(21,49,102,0.28); transition: color 0.15s, border-color 0.15s; }
+    a:hover { color: var(--orange); border-bottom-color: var(--orange); }
+    .site-header {
+      background: var(--navy);
+      color: #fff;
+      padding: 14px 20px;
+      border-bottom: 3px solid var(--orange);
+    }
+    .site-header-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand { font-size: 18px; font-weight: 700; color: #fff; border: none; letter-spacing: 0.3px; }
+    .brand span { color: var(--orange); }
+    .nav-links { display: flex; gap: 18px; font-size: 14px; }
+    .nav-links a { color: #E2E8F0; border: none; }
+    .nav-links a:hover { color: var(--orange); }
+    .hero {
+      background: linear-gradient(135deg, #0A1F44 0%, #143266 100%);
+      color: #fff;
+      padding: 40px 20px 36px;
+    }
+    .hero-inner { max-width: 920px; margin: 0 auto; }
+    .breadcrumb {
+      font-size: 13px;
+      color: #CBD5E1;
+      margin-bottom: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .breadcrumb a { color: #E2E8F0; border: none; }
+    .breadcrumb a:hover { color: var(--orange); }
+    .category-badge {
+      display: inline-block;
+      background: rgba(255,107,53,0.18);
+      color: #FFB08E;
+      border: 1px solid rgba(255,107,53,0.45);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(26px, 3.6vw, 38px);
+      line-height: 1.24;
+      font-weight: 800;
+      margin-bottom: 14px;
+      color: #FFFFFF;
+    }
+    .hero-meta {
+      font-size: 14px;
+      color: #CBD5E1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .article {
+      max-width: 920px;
+      margin: -18px auto 56px;
+      background: var(--surface);
+      border-radius: 12px;
+      box-shadow: 0 8px 28px rgba(10,31,68,0.08);
+      padding: 36px 40px 44px;
+    }
+    @media (max-width: 680px) {
+      .article { padding: 24px 18px 32px; margin-top: 0; border-radius: 0; }
+    }
+    .article h2 {
+      font-size: 23px;
+      color: var(--navy);
+      margin: 34px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #EDF2F7;
+      line-height: 1.32;
+    }
+    .article h3 {
+      font-size: 18px;
+      color: var(--navy-light);
+      margin: 22px 0 10px;
+      line-height: 1.38;
+    }
+    .article p { margin-bottom: 16px; }
+    .article ul, .article ol { margin: 0 0 18px 22px; }
+    .article li { margin-bottom: 8px; }
+    .article code {
+      background: #F1F5F9;
+      color: #0F172A;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.92em;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .data-box {
+      background: #F0F5FF;
+      border-left: 4px solid var(--orange);
+      border-radius: 0 8px 8px 0;
+      padding: 18px 22px;
+      margin: 22px 0 26px;
+      color: #0F172A;
+    }
+    .data-box strong:first-child { color: var(--navy); }
+    .article-img {
+      margin: 26px 0;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .article-img img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .article-img figcaption {
+      font-size: 13.5px;
+      color: var(--muted);
+      padding: 10px 14px;
+      background: #F8FAFC;
+      border-top: 1px solid var(--border);
+      line-height: 1.5;
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 22px 0 26px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    .table-wrap table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14.5px;
+      min-width: 560px;
+    }
+    .table-wrap th {
+      background: var(--navy);
+      color: #FFFFFF;
+      text-align: left;
+      padding: 11px 13px;
+      font-weight: 600;
+    }
+    .table-wrap td {
+      padding: 10px 13px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    .table-wrap tr:nth-child(even) td { background: #F8FAFC; }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 14px;
+      overflow: hidden;
+    }
+    .faq-q {
+      background: #F1F5F9;
+      color: var(--navy);
+      font-weight: 700;
+      padding: 13px 18px;
+      font-size: 16px;
+    }
+    .faq-a {
+      padding: 14px 18px;
+      background: #FFFFFF;
+      color: var(--text);
+    }
+    .faq-a p:last-child { margin-bottom: 0; }
+    .sources {
+      margin-top: 30px;
+      padding: 18px 22px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 14px;
+    }
+    .sources h3 { margin-top: 0; font-size: 16px; color: var(--navy); }
+    .sources ul { margin: 8px 0 0 18px; }
+    .related-links {
+      margin-top: 28px;
+      padding: 20px 22px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    .related-links h3 { margin-top: 0; font-size: 17px; color: var(--navy); margin-bottom: 10px; }
+    .related-links ul { margin: 0 0 0 18px; }
+    .related-links li { margin-bottom: 6px; }
+    .author-bio {
+      margin-top: 28px;
+      padding: 20px 22px;
+      background: #F0F4FA;
+      border-left: 4px solid var(--navy);
+      border-radius: 0 8px 8px 0;
+      font-size: 14.5px;
+    }
+    .author-bio strong { color: var(--navy); font-size: 15.5px; display: block; margin-bottom: 4px; }
+    .cta-box {
+      margin-top: 32px;
+      background: linear-gradient(135deg, #0A1F44 0%, #173A73 100%);
+      color: #FFFFFF;
+      padding: 28px 30px;
+      border-radius: 10px;
+      border-top: 4px solid var(--orange);
+    }
+    .cta-box h2 {
+      color: #FFFFFF;
+      border: none;
+      margin: 0 0 10px;
+      padding: 0;
+      font-size: 22px;
+    }
+    .cta-box p { color: #E2E8F0; margin-bottom: 18px; }
+    .cta-box a.cta-link { color: #FFB08E; border-bottom-color: rgba(255,176,142,0.5); }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .cta-btn {
+      display: inline-block;
+      background: var(--orange);
+      color: #FFFFFF;
+      font-weight: 700;
+      padding: 11px 22px;
+      border-radius: 6px;
+      border: none;
+      font-size: 15px;
+    }
+    .cta-btn:hover { background: var(--orange-dark); color: #FFFFFF; }
+    .cta-btn-outline {
+      display: inline-block;
+      background: transparent;
+      color: #FFFFFF;
+      font-weight: 600;
+      padding: 10px 20px;
+      border-radius: 6px;
+      border: 1.5px solid rgba(255,255,255,0.65);
+      font-size: 15px;
+    }
+    .cta-btn-outline:hover { border-color: var(--orange); color: var(--orange); }
+    .site-footer {
+      background: var(--navy);
+      color: #CBD5E1;
+      text-align: center;
+      padding: 24px 20px;
+      font-size: 13.5px;
+    }
+    .site-footer a { color: #FFFFFF; border: none; }
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 999;
+      background: #25D366;
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.22);
+      border: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wa-float:hover { background: #1EBE5D; color: #FFFFFF; transform: translateY(-1px); }
+</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="brand" href="https://asiavisionled.com/">ASIA <span>VISION</span> LED</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="https://asiavisionled.com/">Home</a>
+        <a href="https://asiavisionled.com/products-v2">Products</a>
+        <a href="https://asiavisionled.com/factory">Factory</a>
+        <a href="https://asiavisionled.com/blog/">Blog</a>
+        <a href="https://asiavisionled.com/contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://asiavisionled.com/">Home</a>
+        <span>/</span>
+        <a href="https://asiavisionled.com/blog/">Blog</a>
+        <span>/</span>
+        <span>Display Engineering &amp; Specs</span>
+      </nav>
+      <div class="category-badge">Display Engineering &amp; Specs</div>
+      <h1>1,920 Hz vs. 3,840 Hz vs. 7,680 Hz LED Displays: Refresh-Rate Tiers, Driver IC BOM &amp; Pricing Guide (2026)</h1>
+      <div class="hero-meta">
+        <span>By Asia Vision Engineering Team</span>
+        <span>Updated: November 20, 2026</span>
+        <span>6 min read (1109 words)</span>
+      </div>
+    </div>
+  </section>
+
+  <main class="article">
+    <figure class="article-img"><picture><source srcset="./images/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide-hero.webp" type="image/webp"><img src="./images/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide-hero.jpg" alt="Broadcast television studio with high-refresh LED video wall backdrop filmed cleanly by studio cameras" width="1600" height="900" loading="lazy"></picture><figcaption>Commercial LED refresh-rate tiers (1,920 Hz, 3,840 Hz, and ≥7,680 Hz) depend on driver IC pairing and scan ratio (Asia Vision case photo)</figcaption></figure>
+<div class="data-box"><p style="margin:0;"><strong>Quick Answer:</strong> Higher refresh rates do <strong>not</strong> automatically cost more per square meter—often, refresh rate reflects <strong>which driver IC and scan ratio</strong> a series pairs with its pixel pitch. Across Asia Vision&#x27;s 2026 product lines, <strong><code>3,840 Hz</code> is the standard workhorse for indoor fine-pitch fixed walls</strong> (<code>M-PRO</code>, <code>CV-PRO</code>, <code>CV-PRO+</code>, <code>X1.25–1.56</code> at 1/40S–1/64S), while <strong><code>≥7,680 Hz</code> is standard across rental/touring and wider-pitch outdoor panels</strong> (<code>E</code>, <code>S</code>, <code>EP</code>, <code>COB Z</code>, <code>ZH</code>, <code>A-Series</code>). Meanwhile, <strong><code>1,920 Hz</code> still appears on select legacy driver builds</strong> (<code>DH4-PRO</code> / <code>DH5-PRO</code> with <code>ICN2049</code>)—a critical detail to catch before signing a tender PO.</p></div>
+<h2>Why Refresh Rate Separates into Three Commercial Tiers</h2>
+<p>The human eye cannot directly perceive flicker above roughly 100–200 Hz, so a <code>1,920 Hz</code> roadside billboard looks completely steady to passing drivers. Refresh rate only becomes a visible make-or-break specification when <strong>digital camera shutters</strong> or <strong>low-brightness dimming</strong> interact with the LED&#x27;s Pulse-Width Modulation (PWM) cycle:</p>
+<ul><li><strong>1,920 Hz (Entry / Legacy Driver Tier):</strong> Adequate for distant roadside viewing with zero broadcast or smartphone filming requirements, but prone to dark horizontal scan lines under modern 1/250s–1/1000s camera shutters.</li><li><strong>3,840 Hz (Commercial Fixed Standard):</strong> As stated on <a href="https://asiavisionled.com/">Asia Vision&#x27;s official homepage</a>, indoor fixed fine-pitch series run at <code>3,840 Hz</code>, matched to conference rooms, control centers, and retail lobbies—eliminating flicker for standard video calls and casual phone photos while accommodating ultra-high <code>1/40S–1/64S</code> scan ratios on P0.93–P1.87 panels.</li><li><strong>≥7,680 Hz (Broadcast, XR &amp; Touring Standard):</strong> Mandatory for live event stages, broadcast studios, XR virtual production, and street-level brand activations where cinema cameras or fast-shutter smartphones shoot the screen directly.</li></ul>
+<figure class="article-img"><picture><source srcset="./images/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide/led-display-refresh-rate-concert-stage-7680hz.webp" type="image/webp"><img src="./images/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide/led-display-refresh-rate-concert-stage-7680hz.jpg" alt="Live arena concert stage with large 7,680 Hz rental LED video screens under multi-camera filming" width="1200" height="675" loading="lazy"></picture><figcaption>Touring and live-event LED walls require ≥7,680 Hz refresh rates (1/13S–1/32S scan) to eliminate scan lines under fast broadcast and smartphone shutters (Asia Vision case photo)</figcaption></figure>
+<figure class="article-img"><picture><source srcset="./images/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide/led-display-refresh-rate-factory-72h-aging-qc.webp" type="image/webp"><img src="./images/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide/led-display-refresh-rate-factory-72h-aging-qc.jpg" alt="LED display cabinets running a 72-hour burn-in and uniformity quality inspection at Asia Vision&#x27;s Shenzhen factory" width="1200" height="675" loading="lazy"></picture><figcaption>Pre-shipment 72-hour aging and camera-shutter verification at 30% dimming level inside Asia Vision&#x27;s Shenzhen factory (Asia Vision factory photo)</figcaption></figure>
+<h2>Verified Refresh-Rate Mapping Across Asia Vision&#x27;s 2026 Price List</h2>
+<div class="table-wrap"><table><thead><tr><th>Refresh Tier</th><th>Asia Vision Series &amp; Models</th><th>Driver IC Listed</th><th>Scan Ratio</th><th>Factory Price Range (USD/m²)</th><th>Primary Application</th></tr></thead><tbody><tr><td><strong>1,920 Hz</strong></td><td><code>DH4-PRO</code>, <code>DH5-PRO</code> (P4 / P5 outdoor front-service)</td><td><code>ICN2049</code></td><td>1/10S, 1/8S</td><td>$847–$897</td><td>Highway / distant outdoor billboards (upgrade IC if filmed)</td></tr><tr><td><strong>3,840 Hz</strong></td><td><code>DEH3.91 / 4.81 / 6.25</code> (Outdoor front-service)</td><td><code>ICN1065L</code></td><td>1/16S, 1/13S, 1/5S</td><td>$534–$576</td><td>Cost-efficient outdoor commercial facades</td></tr><tr><td><strong>3,840 Hz</strong></td><td><code>M-PRO</code>, <code>R-PRO</code>, <code>X1.25 / X1.56</code> (Indoor SMD)</td><td><code>ICN1065S / C8365</code></td><td>1/40S–1/64S</td><td>$965–$1,541</td><td>Corporate conference rooms, lobbies, retail</td></tr><tr><td><strong>3,840 Hz</strong></td><td><code>CV</code>, <code>CV-PRO</code>, <code>CV-PRO+</code>, <code>ET1.56</code>, <code>EH1.98-PRO</code></td><td><code>ICN1065S / C8365 / 2159</code></td><td>1/21S–1/60S</td><td>$1,324–$2,725</td><td>Fine-pitch control rooms &amp; boardrooms</td></tr><tr><td><strong>≥7,680 Hz</strong></td><td><code>E</code>, <code>S</code>, <code>EP</code>, <code>EPH</code> (Indoor &amp; Outdoor Rental)</td><td><code>ICN1065S</code></td><td>1/13S–1/32S</td><td>$540–$1,321</td><td>Live concerts, touring stages, corporate AV rental</td></tr><tr><td><strong>≥7,680 Hz</strong></td><td><code>COB Z</code>, <code>ZH</code>, <code>ZH-PRO</code>, <code>EF</code>, <code>EH1.56/1.95-PRO</code></td><td><code>C8369 / ICN1069 / ICN1065S</code></td><td>1/8S–1/20S</td><td>$1,495–$5,140</td><td>Broadcast touring, XR stages, close-range outdoor COB</td></tr><tr><td><strong>≥7,680 Hz</strong></td><td><code>A-Series</code> (<code>AH4–AH10</code>), <code>B-Series</code> (<code>BH3/BH6</code>), <code>DH6.67–10-PRO</code></td><td><code>ICN1065L / C8365</code></td><td>1/2S–1/16S</td><td>$423–$761</td><td>High-spec DOOH billboards &amp; street furniture</td></tr></tbody></table></div>
+<figure class="article-img"><picture><source srcset="./images/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide-data-chart-1.webp" type="image/webp"><img src="./images/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide-data-chart-1.jpg" alt="Comparison chart mapping 1,920 Hz, 3,840 Hz, and 7,680 Hz LED refresh-rate tiers against camera shutter speeds and Asia Vision product series pricing" width="1200" height="675" loading="lazy"></picture><figcaption>Data Chart 1: Commercial LED refresh-rate tiers (1,920 Hz vs. 3,840 Hz vs. 7,680 Hz) mapped to camera shutter compatibility and 2026 factory price tiers.</figcaption></figure>
+<h2>Why Fine-Pitch <code>P0.93–P1.56</code> Walls Run <code>3,840 Hz</code> While <code>P2.6–P3.91</code> Rental Runs <code>7,680 Hz</code></h2>
+<p>Buyers often ask why a <code>$2,616/m²</code> <code>CV0.93-PRO</code> COB cabinet specifies <code>3,840 Hz</code> while a <code>$540/m²</code> <code>E3.91</code> rental cabinet specifies <code>7,680 Hz</code>. The constraint is <strong>scan-line timing physics</strong>:</p>
+<ul><li>A <code>P0.93</code> module packs <code>1,137,777 pixels/m²</code> and runs at <strong><code>1/60S</code> scan</strong> (60 sequential row groups per frame). Pushing 7,680 Hz across 60 multiplexed rows requires an extremely short PWM clock slice, which can compress low-gray stability unless lower-scan or specialized high-density ICs are used.</li><li>By contrast, a <code>P3.91</code> rental panel (<code>65,536 pixels/m²</code>) runs at <strong><code>1/16S</code> scan</strong>, giving the <code>ICN1065S</code> PWM driver nearly four times more time per row to hit <code>7,680 Hz</code> cleanly at <code>$540–$627/m²</code>.</li></ul>
+<figure class="article-img"><picture><source srcset="./images/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide-data-chart-2.webp" type="image/webp"><img src="./images/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide-data-chart-2.jpg" alt="Driver IC BOM and scan-ratio engineering chart comparing fine-pitch 3,840 Hz COB walls versus 7,680 Hz rental SMD LED displays" width="1200" height="675" loading="lazy"></picture><figcaption>Data Chart 2: Refresh rate, scan ratio, and driver IC BOM trade-offs between fine-pitch COB installations and 7,680 Hz rental touring panels.</figcaption></figure>
+<h2>Three Procurement Traps to Avoid on Refresh Rate</h2>
+<ol><li><strong>Do Not Assume All Models Within One Series Share the Same Refresh Rate:</strong> Within <code>D-PRO</code>, <code>DH6.67-PRO</code> through <code>DH10-PRO</code> run <code>7,680 Hz</code> (<code>ICN1065L</code>), whereas <code>DH4-PRO</code> and <code>DH5-PRO</code> list <code>1,920 Hz</code> (<code>ICN2049</code>) on the standard price sheet. Similarly, within <code>EH-PRO</code>, <code>EH1.56-PRO</code> and <code>EH1.95-PRO</code> run <code>7,680 Hz</code> (<code>C8369</code>), whereas <code>EH1.98-PRO</code> lists <code>3,840 Hz</code> (<code>2159</code> IC).</li><li><strong>Verify Refresh Rate at Your Target Dimming Level:</strong> Some entry-level drivers hit 3,840 Hz only at 100% brightness and drop effective PWM frequency when dimmed to 20% for indoor conference rooms. Ask for a camera-shutter video test at <strong>30% brightness</strong> during pre-shipment QC at <a href="https://asiavisionled.com/factory">Asia Vision&#x27;s Shenzhen factory</a>.</li><li><strong>Match Refresh Rate to Actual Camera Risk, Not Marketing Hype:</strong> For a boardroom <a href="https://asiavisionled.com/products/m-pro">M-PRO</a> wall used for PowerPoint and Teams calls, <code>3,840 Hz</code> is completely flicker-free; save your extra budget for finer pixel pitch or GOB/COB surface protection rather than over-specifying <code>7,680 Hz</code> where no cinema camera is present.</li></ol>
+<h2>Frequently Asked Questions (FAQ)</h2>
+<div class="faq-item"><div class="faq-q">Can DH4-PRO or DH5-PRO be upgraded from 1,920 Hz to 3,840 Hz or 7,680 Hz?</div><div class="faq-a"><p>Yes. Because Asia Vision manufactures its own modules in Shenzhen, driver IC upgrades (e.g., specifying high-refresh <code>ICN1065</code> / <code>C8365</code> class ICs) can be quoted on custom OEM/ODM orders—simply flag the required <code>≥3,840 Hz</code> or <code>≥7,680 Hz</code> threshold before PI sign-off.</p></div></div>
+<div class="faq-item"><div class="faq-q">Does 7,680 Hz increase power consumption?</div><div class="faq-a"><p>Marginally at the driver-IC switching level, though total screen wattage is overwhelmingly governed by LED forward voltage (<code>3.2V/4.2V</code> common cathode vs. <code>5V</code>), scan ratio, and peak nit output—not refresh rate alone.</p></div></div>
+<div class="faq-item"><div class="faq-q">Which Asia Vision series should broadcast or XR buyers shortlist first?</div><div class="faq-a"><p>Shortlist <code>COB Z</code> (<code>≥7,680 Hz</code>, <code>1/16S</code>, <a href="https://asiavisionled.com/products/cob-z">COB Z Series</a>), <code>ZH / ZH-PRO</code> (<code>7,680 Hz</code>), or <code>E / S / EP</code> (<code>7,680 Hz</code>), and always pair them with genlock-capable NovaStar controllers.</p></div></div>
+<div class="sources"><h3>Sources &amp; Technical References</h3><ul><li><a href="https://asiavisionled.com/" target="_blank" rel="noopener noreferrer">Asia Vision&#x27;s official homepage</a></li><li><a href="https://asiavisionled.com/factory" target="_blank" rel="noopener noreferrer">Asia Vision&#x27;s Shenzhen factory</a></li><li><a href="https://asiavisionled.com/products/m-pro" target="_blank" rel="noopener noreferrer">M-PRO</a></li><li><a href="https://asiavisionled.com/products/cob-z" target="_blank" rel="noopener noreferrer">COB Z Series</a></li></ul></div>
+<div class="related-links"><h3>Related Engineering &amp; Procurement Guides</h3><ul><li><a href="./led-display-die-cast-aluminum-vs-extrusion-vs-steel-cabinet-guide.html">Die-Cast Aluminum vs. Extruded Aluminum vs. Sheet Steel LED Cabinets: Structural &amp; Thermal Guide (2026)</a></li><li><a href="./led-display-curved-concave-convex-splicing-radius-arc-lock-guide.html">Curved LED Video Walls: Concave vs. Convex Radius Math, ±5° Arc Locks &amp; Gap Control (2026)</a></li><li><a href="./led-display-l70-lifetime-lumen-degradation-lm80-tm21-guide.html">What &quot;100,000-Hour LED Lifespan&quot; Really Means: L70 Lumen Maintenance, LM-80/TM-21 &amp; Thermal Derating (2026)</a></li></ul></div>
+<div class="author-bio"><strong>Asia Vision Engineering &amp; B2B Procurement Team</strong>Published by <a href="https://asiavisionled.com/">Asia Vision Technology</a> (Shenzhen, China) — direct manufacturer of commercial SMD, COB, rental, transparent, and outdoor LED display systems with 72-hour pre-shipment burn-in QC.</div>
+<p class="price-note" style="font-size:0.85rem;color:#475569;margin-top:12px;"><em>Note on Reference Figures:</em> All USD/m² pricing, packing configurations, and optical/power figures in this guide and its charts are indicative Shenzhen factory-direct FOB reference benchmarks based on sample 2026 configurations and do not constitute a binding commercial offer; final specifications, packing terms, and pricing are confirmed per project in a written Proforma Invoice.</p>
+<div class="cta-box"><h2>Lock Your Refresh-Rate &amp; Driver IC Spec Before Ordering</h2><p>Send your camera/broadcast requirements and target pitch to <a class="cta-link" href="https://asiavisionled.com/">Asia Vision Technology</a>. Our engineers will confirm exact driver IC model, scan ratio, and refresh rate in writing on your quotation within 24 hours.</p><div class="cta-actions"><a class="cta-btn" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer">Chat on WhatsApp (+86 172 7666 5558)</a><a class="cta-btn-outline" href="https://asiavisionled.com/contact">Request 24-Hour Factory Quote</a></div></div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 <a href="https://asiavisionled.com/">Asia Vision Technology</a> &middot; Shenzhen LED Display Manufacturer &middot; <a href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer">WhatsApp: +86 172 7666 5558</a></p>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer" aria-label="Chat with Asia Vision on WhatsApp">
+    <span>&#128172; WhatsApp Quote</span>
+  </a>
+</body>
+</html>

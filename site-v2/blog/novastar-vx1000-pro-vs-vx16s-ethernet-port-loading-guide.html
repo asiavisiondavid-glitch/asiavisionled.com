@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaStar VX1000 Pro vs. VX16s and Receiving Card Port Loading: 650,000-Pixel Ethernet Math and Cabling Guide for 2026 | Asia Vision</title>
+  <meta name="description" content="Engineering buying guide: NovaStar VX1000 Pro vs. VX16s and Receiving Card Port Loading: 650,000-Pixel Ethernet Math and Cabling Guide for 2026.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/blog/novastar-vx1000-pro-vs-vx16s-ethernet-port-loading-guide">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Asia Vision Technology">
+  <meta property="og:title" content="NovaStar VX1000 Pro vs. VX16s and Receiving Card Port Loading: 650,000-Pixel Ethernet Math and Cabling Guide for 2026 | Asia Vision">
+  <meta property="og:description" content="Engineering buying guide: NovaStar VX1000 Pro vs. VX16s and Receiving Card Port Loading: 650,000-Pixel Ethernet Math and Cabling Guide for 2026.">
+  <meta property="og:url" content="https://asiavisionled.com/blog/novastar-vx1000-pro-vs-vx16s-ethernet-port-loading-guide">
+  <meta property="og:image" content="https://asiavisionled.com/blog/images/novastar-vx1000-pro-vs-vx16s-ethernet-port-loading-guide/novastar-video-processor-and-led-wall-cabling-hero.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="NovaStar VX1000 Pro vs. VX16s and Receiving Card Port Loading: 650,000-Pixel Ethernet Math and Cabling Guide for 2026 | Asia Vision">
+  <meta name="twitter:description" content="Engineering buying guide: NovaStar VX1000 Pro vs. VX16s and Receiving Card Port Loading: 650,000-Pixel Ethernet Math and Cabling Guide for 2026.">
+  <meta name="twitter:image" content="https://asiavisionled.com/blog/images/novastar-vx1000-pro-vs-vx16s-ethernet-port-loading-guide/novastar-video-processor-and-led-wall-cabling-hero.jpg">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "NovaStar VX1000 Pro vs. VX16s and Receiving Card Port Loading: 650,000-Pixel Ethernet Math and Cabling Guide for 2026",
+  "description": "Engineering buying guide: NovaStar VX1000 Pro vs. VX16s and Receiving Card Port Loading: 650,000-Pixel Ethernet Math and Cabling Guide for 2026.",
+  "image": [
+    "https://asiavisionled.com/blog/images/novastar-vx1000-pro-vs-vx16s-ethernet-port-loading-guide/novastar-video-processor-and-led-wall-cabling-hero.jpg"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "David",
+    "jobTitle": "Export & Project Compliance Specialist",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Asia Vision Technology"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Asia Vision Technology",
+    "url": "https://asiavisionled.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://asiavisionled.com/images/logo.png"
+    }
+  },
+  "datePublished": "2026-11-21",
+  "dateModified": "2026-11-21",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://asiavisionled.com/blog/novastar-vx1000-pro-vs-vx16s-ethernet-port-loading-guide"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How many cabinets can I daisy-chain on a single NovaStar Ethernet port?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Divide 650,000 pixels (for 8-bit @ 60 Hz) by the pixel resolution of a single cabinet, and round down to the nearest whole number that forms a clean rectangular grid. For example, on a COB Z Series P1.95 cabinet ( 500 × 500 mm , $256 \\times 256 = 65,536\\text{ pixels/cabinet}$), one port can drive up to $650,000 \\div 65,536 = \\mathbf{9\\text{ cabinets}}$ ($589,824\\text{ pixels}$). At P2.6 ($192 \\times 192 = 36,864\\text{ pixels/cabinet}$), one port can drive up to 17 cabinets ."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does virtual pixel pitch (sub-pixel multiplexing) require more Ethernet ports?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If the video processor outputs the virtual addressable resolution (for example, driving a physical P1.95 cabinet at Virtual P0.97 resolution, which quadruples the addressable pixel grid per cabinet from $256 \\times 256$ to $512 \\times 512 = 262,144\\text{ pixels}$), the Ethernet link carries the full virtual pixel stream. At $262,144\\text{ pixels/cabinet}$, one 650,000-pixel Ethernet port carries 2 cabinets at 8-bit @ 60 Hz. Always confirm with our engineers whether sub-pixel scaling is executed inside the processor or on the receiving card."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the maximum Cat6 Ethernet cable distance from a VX1000 Pro or VX16s to the first LED cabinet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Standard shielded Cat6 / Cat6A copper Ethernet cables reliably transmit Gigabit LED data up to 100 meters (328 feet) (we recommend keeping touring runs under 80–90 meters to account for RJ45 bulkhead couplers). For runs between 100 meters and 10 kilometers, use the 10G OPT 1 / OPT 2 optical fiber ports on the VX1000 Pro or VX16s with single-mode or multi-mode fiber and a NovaStar CVT10 fiber converter at the screen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does Asia Vision install 2 receiving cards per cabinet on 1,000 × 1,000 mm outdoor screens?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A 1,000 × 1,000 mm cabinet (such as our Outdoor P10.4 or P15.625 Grille Screen) is physically wide; splitting the left and right halves across 2 NovaStar A-series receiving cards shortens internal HUB flat-ribbon/adapter PCB traces, preserves signal integrity for ≥3,840 Hz refresh, and isolates any card fault to a 0.5 m² half-frame."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are NovaStar controllers and receiving cards covered under Asia Vision's warranty?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. All complete LED display systems, receiving cards, and video processors supplied by Asia Vision Technology are backed by our 3-year standard warranty, pre-configured with the exact cabinet .rcfgx mapping file during our 72-hour factory burn-in test."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://asiavisionled.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://asiavisionled.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "NovaStar VX1000 Pro vs. VX16s and Receiving Card Port Loading: 650,000-Pixel Ethernet Math and Cabling Guide for 2026",
+      "item": "https://asiavisionled.com/blog/novastar-vx1000-pro-vs-vx16s-ethernet-port-loading-guide"
+    }
+  ]
+}
+  </script>
+  <style>
+    :root {
+      --navy: #0A1F44;
+      --navy-light: #143266;
+      --orange: #FF6B35;
+      --orange-dark: #E05520;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --text: #1E293B;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--navy-light); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--orange); }
+    .site-header {
+      background: var(--navy);
+      color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 3px solid var(--orange);
+    }
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.4px;
+      color: #fff;
+      text-decoration: none;
+    }
+    .brand span { color: var(--orange); }
+    .site-nav { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
+    .site-nav a {
+      color: #E2E8F0;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+    .site-nav a:hover { color: var(--orange); }
+    .nav-cta {
+      background: var(--orange);
+      color: #fff !important;
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-weight: 600 !important;
+    }
+    .nav-cta:hover { background: var(--orange-dark); }
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #102B5C 100%);
+      color: #fff;
+      padding: 44px 24px 52px;
+    }
+    .hero-inner {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .breadcrumb {
+      font-size: 0.86rem;
+      color: #CBD5E1;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .breadcrumb a { color: #CBD5E1; text-decoration: none; }
+    .breadcrumb a:hover { color: var(--orange); text-decoration: underline; }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 107, 53, 0.18);
+      color: #FFB090;
+      border: 1px solid rgba(255, 107, 53, 0.45);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(1.75rem, 3.2vw, 2.55rem);
+      line-height: 1.22;
+      font-weight: 800;
+      margin-bottom: 16px;
+      color: #fff;
+    }
+    .hero-meta {
+      font-size: 0.92rem;
+      color: #CBD5E1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 26px;
+    }
+    .hero-media {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.16);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+      background: #06142E;
+    }
+    .hero-media picture, .hero-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+    .article {
+      max-width: 920px;
+      margin: 36px auto 64px;
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 40px 44px;
+      box-shadow: 0 4px 24px rgba(10, 31, 68, 0.06);
+      border: 1px solid var(--border);
+    }
+    .article h2 {
+      color: var(--navy);
+      font-size: 1.55rem;
+      line-height: 1.3;
+      margin: 36px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #EEF2F7;
+    }
+    .article h3 {
+      color: var(--navy-light);
+      font-size: 1.2rem;
+      line-height: 1.35;
+      margin: 26px 0 10px;
+    }
+    .article p { margin-bottom: 16px; }
+    .article ul, .article ol {
+      margin: 0 0 18px 24px;
+    }
+    .article li { margin-bottom: 8px; }
+    .data-box {
+      background: #F1F5F9;
+      border-left: 4px solid var(--orange);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 18px 22px;
+      margin: 24px 0;
+    }
+    .data-box-title {
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+      font-size: 0.98rem;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 24px 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      min-width: 560px;
+    }
+    thead th {
+      background: var(--navy);
+      color: #fff;
+      text-align: left;
+      padding: 12px 14px;
+      font-weight: 600;
+    }
+    tbody td {
+      padding: 11px 14px;
+      border-top: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tbody tr:nth-child(even) { background: #F8FAFC; }
+    .article-img {
+      margin: 28px 0;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .article-img picture, .article-img img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .article-img figcaption {
+      padding: 12px 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: #fff;
+    }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+      background: #FAFBFD;
+    }
+    .faq-q {
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .faq-a {
+      color: var(--text);
+      margin-bottom: 0 !important;
+    }
+    .sources {
+      margin-top: 36px;
+      padding: 22px 24px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+    .sources h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .sources ul { margin-bottom: 0; font-size: 0.92rem; }
+    .related-links {
+      margin-top: 28px;
+      padding: 22px 24px;
+      background: #F1F5F9;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+    .related-links h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .related-links ul { margin-bottom: 0; }
+    .author-bio {
+      margin-top: 32px;
+      padding: 22px 24px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: var(--radius);
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+    }
+    .author-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 800;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .author-bio h3 { margin: 0 0 4px; font-size: 1.04rem; color: var(--navy); }
+    .author-bio p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    .cta-box {
+      margin-top: 32px;
+      background: linear-gradient(135deg, var(--navy) 0%, #17376E 100%);
+      color: #fff;
+      padding: 28px 30px;
+      border-radius: var(--radius);
+    }
+    .cta-box h2 {
+      color: #fff;
+      margin-top: 0;
+      border-bottom: none;
+      padding-bottom: 0;
+      font-size: 1.4rem;
+    }
+    .cta-box p { color: #E2E8F0; }
+    .cta-box a { color: #FFB090; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .cta-btn {
+      display: inline-block;
+      background: var(--orange);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.96rem;
+    }
+    .cta-btn:hover { background: var(--orange-dark); }
+    .cta-btn-sec {
+      display: inline-block;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.35);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.96rem;
+    }
+    .cta-btn-sec:hover { background: rgba(255,255,255,0.22); }
+    .site-footer {
+      background: var(--navy);
+      color: #94A3B8;
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 0.88rem;
+    }
+    .site-footer a { color: #E2E8F0; }
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 999;
+      background: #25D366;
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wa-float:hover { background: #1EBE5D; transform: translateY(-1px); }
+    @media (max-width: 720px) {
+      .article { padding: 24px 18px; margin: 20px 12px 48px; }
+      .hero { padding: 30px 18px 36px; }
+      .author-bio { flex-direction: column; }
+    }
+
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="https://asiavisionled.com/">ASIA <span>VISION</span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="https://asiavisionled.com/products-v2">Products</a>
+        <a href="https://asiavisionled.com/solutions">Solutions</a>
+        <a href="https://asiavisionled.com/cases">Cases</a>
+        <a href="https://asiavisionled.com/blog/">Blog</a>
+        <a class="nav-cta" href="https://asiavisionled.com/contact">Get Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://asiavisionled.com/">Home</a>
+        <span>/</span>
+        <a href="https://asiavisionled.com/blog/">Blog</a>
+        <span>/</span>
+        <span>Control Systems &amp; Processing</span>
+      </nav>
+      <div class="hero-badge">Control Systems &amp; Processing</div>
+      <h1>NovaStar VX1000 Pro vs. VX16s and Receiving Card Port Loading: 650,000-Pixel Ethernet Math and Cabling Guide for 2026</h1>
+      <div class="hero-meta">
+        <span>By David (Export &amp; Project Compliance Specialist, Asia Vision Technology)</span>
+        <span>Updated: 2026-11-21</span>
+        <span>2,467 words</span>
+      </div>
+      <div class="hero-media">
+        <picture>
+          <source srcset="./images/novastar-vx1000-pro-vs-vx16s-ethernet-port-loading-guide/novastar-video-processor-and-led-wall-cabling-hero.webp" type="image/webp">
+          <img src="./images/novastar-vx1000-pro-vs-vx16s-ethernet-port-loading-guide/novastar-video-processor-and-led-wall-cabling-hero.jpg" alt="Front and rear panel views of a NovaStar all-in-one LED video processor showing Gigabit Ethernet RJ45 output ports and video input interfaces" width="1200" height="675" fetchpriority="high">
+        </picture>
+      </div>
+    </div>
+  </section>
+
+  <main class="article">
+    <p>When an overseas AV integrator or live-event rental engineer designs a direct-view LED (dvLED) video wall, choosing the cabinet pixel pitch is only half of the system architecture. The second half is sizing the all-in-one video processor (sending controller) and mapping the Gigabit Ethernet port daisy chains across the receiving cards inside each cabinet.</p>
+<p>Why does a 240 m² outdoor P10.4 grille display run cleanly on a single<strong>1,500 NovaStar VX1000 Pro</strong>(10 Ethernet ports, 6.5 million pixels), whereas a 240 m² outdoor P3.91–7.82 transparent display of the exact same physical area requires upgrading to a 3,000 NovaStar VX16s (16 Ethernet ports, 10.4 million pixels)? And why can a 6.5-million-pixel controller sometimes run out of Ethernet ports on a 5.2-million-pixel wall?</p>
+<p>As noted in our<a href="https://asiavisionled.com/blog/top-10-led-display-manufacturers-china-2026">Top 10 Chinese LED Display Manufacturers comparison</a>,<a href="https://asiavisionled.com/">Asia Vision Technology</a>integrates genuine NovaStar control systems as standard across our indoor, outdoor, and touring product lines (with third-party controller specifications referenced from official manufacturer documentation). This engineering guide breaks down the 650,000-pixel Gigabit Ethernet port formula, 8-bit versus 10-bit color-depth derating, receiving-card-to-cabinet ratios, and three verified factory BOM case studies from our<a href="https://asiavisionled.com/factory">5,000 m² Shenzhen manufacturing facility</a>.</p>
+<div class="data-box">
+  <div class="data-box-title">Engineering Brief &amp; Scope</div>
+  <p style="margin-bottom:0;">Engineering buying guide: NovaStar VX1000 Pro vs. VX16s and Receiving Card Port Loading: 650,000-Pixel Ethernet Math and Cabling Guide for 2026.</p>
+</div>
+<h2 id="at-a-glance-novastar-v6-vs-vx1000-pro-vs-vx16s-in-asia-visio">At a Glance: NovaStar V6 vs. VX1000 Pro vs. VX16s in Asia Vision Project BOMs</h2>
+<div class="table-wrap">
+<table>
+<thead><tr><th><strong>Controller Parameter</strong></th><th><strong>NovaStar V6 (Entry/Mid Indoor)</strong></th><th><strong>NovaStar VX1000 Pro (10-Port Workhorse)</strong></th><th><strong>NovaStar VX16s (16-Port Large Canvas)</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Maximum Pixel Loading Capacity</strong></td><td><strong>3,900,000 pixels</strong>(3.9M)</td><td><strong>6,500,000 pixels</strong>(6.5M) (<a href="https://oss.novastar.tech/uploads/2025/10/VX1000-Pro-All-in-One-Controller-Specifications-V1.2.0.pdf" target="_blank" rel="noopener noreferrer">Official Spec PDF</a>)</td><td><strong>10,400,000 pixels</strong>(10.4M) (<a href="https://www.ledincloud.com/novastar-vx16s/" target="_blank" rel="noopener noreferrer">VX16s Technical Guide</a>)</td></tr>
+<tr><td><strong>Gigabit Ethernet Output Ports (RJ45)</strong></td><td><strong>6 ports</strong></td><td><strong>10 ports</strong></td><td><strong>16 ports</strong></td></tr>
+<tr><td><strong>Max Load per Ethernet Port (8-bit @ 60Hz)</strong></td><td><strong>650,000 pixels</strong></td><td><strong>650,000 pixels</strong></td><td><strong>650,000 pixels</strong></td></tr>
+<tr><td><strong>Max Output Width × Height</strong></td><td>Standard 2K+/4K scaling</td><td>Up to<strong>10,240 × 8,192 pixels</strong></td><td>Extreme ultra-wide and multi-4K walls</td></tr>
+<tr><td><strong>10G Optical Fiber Ports (OPT)</strong></td><td>None (RJ45 direct)</td><td><strong>2 × OPT ports</strong>(OPT 1 self-adaptive input/output; copy/loop backup)</td><td><strong>2 × OPT ports</strong>(long-haul fiber converter integration)</td></tr>
+<tr><td><strong>Video Inputs and Multi-Windowing</strong></td><td>Standard HDMI / DVI inputs</td><td>HDMI 2.0 ×1, HDMI 1.3 ×2, 3G-SDI ×1; supports<strong>6 × 2K windows</strong>and light sensor</td><td>Dual 4K inputs (HDMI 2.0, DP 1.2, Dual-Link DVI, 3G-SDI); multi-layer PIP</td></tr>
+<tr><td><strong>Typical Asia Vision Project Match</strong></td><td>10 m² P1.86 indoor wall or single 1080p boardroom (<a href="https://asiavisionled.com/products/m-pro">M-PRO</a>)</td><td>Up to 3.1 Full HD (1920×1080) canvases; 240 m² P10.4/P15.625 grille walls;<a href="https://asiavisionled.com/products/cob-z">COB Z</a>stages</td><td>True 4K UHD (3840×2160 = 8.29M px) walls; 240 m² P3.91–7.82 transparent facades;<a href="https://asiavisionled.com/products/e-pro">E-PRO</a>XR stages</td></tr>
+</tbody>
+</table>
+</div>
+<p><em>(Note: NovaStar is an independent third-party control system manufacturer partnered with Asia Vision Technology.)</em></p>
+<h2 id="the-fundamental-law-of-led-port-loading-where-does-650-000-p">The Fundamental Law of LED Port Loading: Where Does 650,000 Pixels per Port Come From?</h2>
+<p>Every RJ45 output port on a NovaStar V6, VX600 Pro,<a href="https://www.ledincloud.com/novastar-vx1000-pro/" target="_blank" rel="noopener noreferrer">VX1000 Pro</a>, or VX16s is a standard 1 Gbps (1,000 Mbps) Ethernet link transmitting uncompressed real-time RGB pixel frames along with receiving-card control headers.</p>
+<p>The physical bandwidth math is straightforward:</p>
+<ol>
+<li><strong>At 8-bit color depth (24 bits per RGB pixel) and 60 Hz frame rate</strong>: Each pixel requires 24 bits × 60 frames/s = 1,440 bits/s.</li><li><strong>Accounting for Ethernet framing overhead (~95% usable payload)</strong>: A 1 Gbps link provides roughly 950,000,000 bits/s div 1,440 bits/pixel/s ≈ 659,722 pixels.</li><li><strong>Standard Engineering Rating</strong>: NovaStar standardizes the documented maximum load of one Gigabit Ethernet port at<strong>650,000 pixels (at 8-bit @ 60 Hz)</strong>. Multiply 650,000 pixels by 10 ports and you get the<strong>6,500,000-pixel (6.5M)</strong>total rating of the VX1000 Pro; multiply by 16 ports and you get the<strong>10,400,000-pixel (10.4M)</strong>rating of the VX16s.</li>
+</ol>
+<h3>How Color Bit Depth (10-Bit / 12-Bit) and Frame Rate Cut Port Capacity in Half</h3>
+<p>When filming an XR virtual production wall (<a href="https://asiavisionled.com/products/e-pro">E-PRO Series</a>) or an HDR broadcast backdrop (Camera Flicker Guide), switching the video processor from 8-bit SDR to 10-bit or 12-bit HDR—or doubling the frame rate from 60 Hz to 120 Hz—increases the data bits transmitted per pixel per second:</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th><strong>Signal Format (Frame Rate and Color Depth)</strong></th><th><strong>Max Pixels per Ethernet Port</strong></th><th><strong>Max Total Pixels on VX1000 Pro (10 Ports)</strong></th><th><strong>Max Total Pixels on VX16s (16 Ports)</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>8-bit RGB @ 60 Hz (Standard Commercial/DOOH)</strong></td><td><strong>650,000 pixels</strong></td><td><strong>6,500,000 pixels</strong>(Covers 3.1 × 1080p)</td><td><strong>10,400,000 pixels</strong>(Covers full 4K UHD 8.29M)</td></tr>
+<tr><td><strong>10-bit RGB @ 60 Hz (HDR10 / HLG Broadcast)</strong></td><td><strong>≈325,000 pixels</strong> (standard 50% derating vs. 8-bit; exact HDR non-halving modes depend on receiving card &amp; firmware per NovaStar specs)</td><td><strong>≈3,250,000 pixels</strong></td><td><strong>≈5,200,000 pixels</strong></td></tr>
+<tr><td><strong>12-bit RGB @ 60 Hz (Studio Cinema Grading)</strong></td><td><strong>≈325,000 pixels</strong></td><td><strong>≈3,250,000 pixels</strong></td><td><strong>≈5,200,000 pixels</strong></td></tr>
+<tr><td><strong>8-bit RGB @ 120 Hz or Active 3D Mode</strong></td><td><strong>≈325,000 pixels</strong></td><td><strong>≈3,250,000 pixels</strong></td><td><strong>≈5,200,000 pixels</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>Crucial Procurement Takeaway</strong>: A native 4K UHD LED wall (3,840 × 2,160 = 8,294,400 pixels) driven at 8-bit @ 60 Hz requires at least 8,294,400 div 650,000 = 12.76 rightarrow mathbf{13 Ethernet ports}, which fits inside a single 16-port NovaStar VX16s with 3 ports to spare. However, if that same 4K wall must run at<strong>10-bit HDR @ 60 Hz</strong>, it requires<strong>26 Ethernet ports</strong>—meaning you must specify two synchronized controllers or upgrade to a flagship modular splicer.</p>
+<figure class="article-img data-chart">
+  <picture>
+    <source srcset="./images/novastar-vx1000-pro-vs-vx16s-ethernet-port-loading-guide/novastar-vx1000-pro-vs-vx16s-ethernet-port-loading-guide-data-chart-1-v1.webp" type="image/webp">
+    <img src="./images/novastar-vx1000-pro-vs-vx16s-ethernet-port-loading-guide/novastar-vx1000-pro-vs-vx16s-ethernet-port-loading-guide-data-chart-1-v1.jpg" alt="NovaStar V6, VX1000 Pro, and VX16s total pixel loading capacity and Gigabit Ethernet port count comparison at 8-bit vs 10-bit color depth." width="1200" height="675" loading="lazy">
+  </picture>
+  <figcaption>Figure: NovaStar V6 vs. VX1000 Pro vs. VX16s total pixel loading capacity at 8-bit and 10-bit/12-bit color depth.</figcaption>
+</figure>
+<figure class="article-img">
+  <picture>
+    <source srcset="./images/novastar-vx1000-pro-vs-vx16s-ethernet-port-loading-guide/die-cast-cabinet-rear-receiving-card-hub-board.webp" type="image/webp">
+    <img src="./images/novastar-vx1000-pro-vs-vx16s-ethernet-port-loading-guide/die-cast-cabinet-rear-receiving-card-hub-board.jpg" alt="Rear interior of an Asia Vision die-cast LED cabinet showing the green receiving card mounted on the central HUB board alongside the power supply" width="1200" height="675" loading="lazy">
+  </picture>
+  <figcaption>Inside an Asia Vision die-cast cabinet: the green receiving card decodes the Gigabit Ethernet stream and drives the LED modules via the central HUB board (Asia Vision product photo)</figcaption>
+</figure>
+<h2 id="the-rectangular-bounding-box-rule-why-you-cannot-load-every-">The &quot;Rectangular Bounding Box&quot; Rule: Why You Cannot Load Every Port to 100%</h2>
+<p>New integrators often divide total screen pixels by 650,000 and assume that is the exact number of Cat6 cables required. In NovaStar&#x27;s NovaLCT mapping software, each Ethernet port must map a rectangular bounding box of cabinets (unless advanced free-routing firmware is supported by the specific receiving card), and you cannot split a single cabinet across two Ethernet ports.</p>
+<p>Let us illustrate with a standard<strong>16:9 Full HD (1920 × 1080 = 2,073,600 pixels)</strong>boardroom wall built from<strong>8 × 8 = 64 cabinets</strong>of our<a href="https://asiavisionled.com/products/m-pro">M-PRO P1.56 (</a><a href="https://asiavisionled.com/products/m-pro">600 × 337.5 mm</a><a href="https://asiavisionled.com/products/m-pro">16:9 die-cast aluminum)</a>or<a href="https://asiavisionled.com/products/cob-cv-pro">COB CV-PRO P1.5625</a>:</p>
+<ul>
+<li><strong>Pixels per Cabinet</strong>: At P1.5625 on a 600 × 337.5 mm cabinet, each cabinet resolves<strong>384 × 216 = 82,944 pixels</strong>.</li><li><strong>Total Wall Resolution</strong>: 8 columns × 8 rows = 3,072 × 1,728 = mathbf{5,308,416 pixels} (5.31M pixels).</li><li><strong>Theoretical Port Minimum</strong>: 5,308,416 div 650,000 = 8.17 ports.</li><li><strong>Actual Cabinet Daisy-Chain Math</strong>: How many cabinets can one Ethernet port carry at 8-bit @ 60 Hz?<br>650,000 pixels/port div 82,944 pixels/cabinet = 7.83 rightarrow mathbf{7 cabinets maximum per port}</li><li><strong>Topology Alignment</strong>: Because each column (or row) of the 8 × 8 wall contains<strong>8 cabinets</strong>(8 × 82,944 = 663,552 pixels, which exceeds the 650,000-pixel port ceiling by 13,552 pixels!), a single Ethernet port<strong>cannot</strong>daisy-chain a full 8-cabinet row or column! Instead, the integrator maps<strong>10 Ethernet ports</strong>on a<strong>NovaStar VX1000 Pro</strong>(for example, 8 ports carrying 6 cabinets each in clean 2×3 or 1×6 blocks + 2 ports carrying 8 cabinets split into 6+2, or 10 ports carrying 6–7 cabinets each).</li>
+</ul>
+<figure class="article-img">
+  <picture>
+    <source srcset="./images/novastar-vx1000-pro-vs-vx16s-ethernet-port-loading-guide/rigged-led-wall-rear-cabinet-grid-topology.webp" type="image/webp">
+    <img src="./images/novastar-vx1000-pro-vs-vx16s-ethernet-port-loading-guide/rigged-led-wall-rear-cabinet-grid-topology.jpg" alt="Rear view of a multi-cabinet LED video wall mounted on a rigging truss structure showing the row-and-column cabinet grid" width="1206" height="679" loading="lazy">
+  </picture>
+  <figcaption>Rear of a multi-cabinet LED wall. Each Ethernet port maps a rectangular block of cabinets within its 650,000-pixel budget (Asia Vision factory photo)</figcaption>
+</figure>
+<h2 id="three-verified-factory-bom-case-studies-from-10-m-indoor-to-">Three Verified Factory BOM Case Studies (From 10 m² Indoor to 240 m² Outdoor)</h2>
+<p>To show how factory engineers pair controllers, receiving cards, and Ethernet runs in real export shipments, here are three verified configurations from Asia Vision&#x27;s quotation engineering files:</p>
+<h3>Case Study 1: 10.035 m² Indoor P1.86 Module-on-Frame Wall (NovaStar V6 + 24 × MRV412-N)</h3>
+<ul>
+<li><strong>Screen Build</strong>: 196 active<strong>320 × 160 mm P1.86 SMD1515 modules</strong>(14 columns × 14 rows = 4.48 m × 2.24 m = 10.0352 m², plus 8 spare modules = 204 modules total).</li><li><strong>Module Resolution</strong>: 172 × 86 = 14,792 pixels per module; total active screen load =<strong>2,899,232 pixels (2.90M pixels)</strong>.</li><li><strong>Receiving Card Selection</strong>:<strong>24 ×<a href="https://www.ledscreenparts.com/product/novastar-mrv412-n-led-receiving-card/" target="_blank" rel="noopener noreferrer">NovaStar MRV412-N receiving cards</a></strong>(12 onboard HUB75E connectors per card, up to 512 × 512 pixels capacity with PWM driver ICs), paired with 24 × 1.5 m inter-card Ethernet patch cables.</li><li><strong>Loading per Receiving Card</strong>: 196 modules div 24 cards = mathbf{8.17 modules/card} (average<strong>120,801 pixels per card</strong>—well below the MRV412-N ceiling, ensuring full ≥3,840 Hz refresh and 16-bit grayscale).</li><li><strong>Video Processor Selection</strong>:<strong>1 × NovaStar V6 (3.90 million pixels, 6 Ethernet ports)</strong>. Across 6 Ethernet ports, each port chains<strong>4 receiving cards</strong>carrying an average of<strong>483,205 pixels per port</strong>(74.3% of the 650,000-pixel port limit).</li>
+</ul>
+<h3>Case Study 2: 240 m² Outdoor P10.4 and P15.625 Grille Facades (NovaStar VX1000 Pro + 480 × Nova A-Series)</h3>
+<ul>
+<li><strong>Screen Build</strong>: 240 cabinets of<strong>1,000 × 1,000 mm aluminum-profile outdoor LED grille screens</strong>(240 m² total area, ≥7,000 cd/m², ≥IP67, ≥3,840 Hz).</li><li><strong>Receiving Card Architecture</strong>: Because each 1,000 × 1,000 mm grille frame spans a full meter in width and height, the factory installs<strong>2 × NovaStar A-series receiving cards per cabinet</strong>(<strong>480 receiving cards total</strong>across 240 cabinets), connected via in-cabinet waterproof aviation Ethernet cables.</li><li><strong>Total Pixel Count</strong>:</li>
+</ul>
+<ul>
+<li><strong>P10.4 Grille (≥9,216 dots/m², 96 × 96 px/cabinet)</strong>: 240 × 9,216 = mathbf{2,211,840 pixels} (2.21M pixels).</li><li><strong>P15.625 Grille (≥4,096 dots/m², 64 × 64 px/cabinet)</strong>: 240 × 4,096 = mathbf{983,040 pixels} (0.98M pixels).</li>
+</ul>
+<ul>
+<li><strong>Video Processor Selection</strong>:<strong>1 × NovaStar VX1000 Pro (6.5 million pixels, 10 Ethernet ports, 2 OPT fiber ports, light-sensor interface, FOB $1,500)</strong>.</li><li><strong>Port Loading Math</strong>: On the 240 m² P10.4 facade, each of the 10 Ethernet ports on the VX1000 Pro drives<strong>24 cabinets (48 receiving cards)</strong>totaling only<strong>221,184 pixels per port</strong>(34.0% of port capacity). Furthermore, if the control room sits more than 100 meters away from the building crown, the VX1000 Pro&#x27;s<strong>2 built-in 10G optical fiber ports (OPT 1 and OPT 2)</strong>transmit all 10 Ethernet channels over a single fiber pair to a rooftop fiber converter without needing a third-party media converter box.</li>
+</ul>
+<h3>Case Study 3: 240 m² Outdoor P3.91–7.82 Transparent Facade (NovaStar VX16s + 480 × Nova A-Series)</h3>
+<ul>
+<li><strong>Screen Build</strong>: 480 cabinets of<strong>1,000 × 500 mm (0.5 m² each) Outdoor P3.91–7.82 Die-Cast Aluminum Transparent LED Screens</strong>(240 m² total area, IP65, ≥7,000 nits, ≥7,680 Hz refresh with FM6373 / ICN2153 drivers).</li><li><strong>Receiving Card Architecture</strong>:<strong>1 × NovaStar A-series receiving card per 1,000 × 500 mm cabinet</strong>(<strong>480 receiving cards total</strong>for 240 m², or 2 cards per m²).</li><li><strong>Why VX1000 Pro Is Not Enough</strong>: At32,768 physical dots/m², each 0.5 m² cabinet contains 256 × 64 = 16,384 physical pixels (or 256 × 128 = 32,768 interlaced addressable pixels). Even at physical stretched resolution (480 × 16,384 = mathbf{7,864,320 pixels}, or 7.86M pixels), the 240 m² wall<strong>exceeds the 6.50-million-pixel ceiling of a single VX1000 Pro by 1.36 million pixels</strong>!</li><li><strong>Video Processor Selection</strong>: Upgrading to<strong>1 × NovaStar VX16s (10.4 million pixels, 16 Ethernet ports, FOB $3,000)</strong>solves the bottleneck in a single rack unit:</li>
+</ul>
+<ul>
+<li><strong>Cabinets per Port</strong>: 480 cabinets div 16 Ethernet ports = mathbf{30 cabinets (15 m²) per Ethernet port}.</li><li><strong>Pixels per Port</strong>: 30 cabinets × 16,384 pixels = mathbf{491,520 pixels per port} (75.6% of the 650,000-pixel limit, leaving a clean 24.4% safety margin).</li><li><em>(Procurement Inspection Note: In translated Chinese-to-English quotation templates, the Chinese shorthand &quot;1040万像素点&quot; [1,040 ten-thousands = 10,400,000 pixels] is occasionally mistranslated as &quot;load capacity 1,040 pixels.&quot; Always verify the model number</em><strong><em>VX16s</em></strong><em>and confirm</em><strong><em>10.4 million pixels</em></strong><em>on the commercial invoice.)</em></li>
+</ul>
+<figure class="article-img">
+  <picture>
+    <source srcset="./images/novastar-vx1000-pro-vs-vx16s-ethernet-port-loading-guide/concert-stage-led-wall-rear-signal-cabling.webp" type="image/webp">
+    <img src="./images/novastar-vx1000-pro-vs-vx16s-ethernet-port-loading-guide/concert-stage-led-wall-rear-signal-cabling.jpg" alt="Technician routing Ethernet data and power cables across the rear frame of a large stage LED wall" width="1200" height="675" loading="lazy">
+  </picture>
+  <figcaption>Signal and power daisy-chaining at the rear of a stage LED screen (Asia Vision case library)</figcaption>
+</figure>
+<h2 id="when-to-specify-primary-loop-backup-redundant-ethernet-ports">When to Specify Primary + Loop Backup (Redundant Ethernet Ports)</h2>
+<p>For mission-critical airport FIDS (<a href="https://asiavisionled.com/blog/led-display-airport-signage-buying-guide">Airport Signage Buying Guide</a>), live concert tours (COB Z Series), and broadcast studios, both the VX1000 Pro and VX16s support<strong>Ethernet port closed-loop backup</strong>:</p>
+<ul>
+<li><strong>How it works</strong>: Instead of running 10 independent open-ended daisy chains on a VX1000 Pro, you configure Ports 1–5 as<strong>Primary Outputs</strong>and Ports 6–10 as<strong>Return Loop Backups</strong>connected to the final cabinet of each chain.</li><li><strong>Capacity Impact</strong>: Enabling closed-loop port backup on a single controller<strong>halves the number of primary output ports</strong>(from 10 ports / 6.5M pixels down to<strong>5 primary loops / 3.25M pixels</strong>on a VX1000 Pro, or from 16 ports / 10.4M pixels down to<strong>8 primary loops / 5.2M pixels</strong>on a VX16s). Alternatively, if you need full 6.5M or 10.4M pixel capacity with 100% hardware redundancy, specify<strong>two identical controllers</strong>running in<strong>Device-Level Primary + Backup mode</strong>.</li>
+</ul>
+<figure class="article-img">
+  <picture>
+    <source srcset="./images/novastar-vx1000-pro-vs-vx16s-ethernet-port-loading-guide/eh-pro-cabinet-rear-waterproof-signal-ports.webp" type="image/webp">
+    <img src="./images/novastar-vx1000-pro-vs-vx16s-ethernet-port-loading-guide/eh-pro-cabinet-rear-waterproof-signal-ports.jpg" alt="Rear of an EH-PRO outdoor COB LED cabinet showing waterproof signal and power connectors for daisy-chain and loop-backup wiring" width="1200" height="675" loading="lazy">
+  </picture>
+  <figcaption>Rear of an EH-PRO 500x500x90 mm cabinet where primary and loop-backup Ethernet lines connect (Asia Vision product photo)</figcaption>
+</figure>
+<figure class="article-img data-chart">
+  <picture>
+    <source srcset="./images/novastar-vx1000-pro-vs-vx16s-ethernet-port-loading-guide/novastar-vx1000-pro-vs-vx16s-ethernet-port-loading-guide-data-chart-2-v1.webp" type="image/webp">
+    <img src="./images/novastar-vx1000-pro-vs-vx16s-ethernet-port-loading-guide/novastar-vx1000-pro-vs-vx16s-ethernet-port-loading-guide-data-chart-2-v1.jpg" alt="Gigabit Ethernet port loading capacity by bit depth and frame rate across real Asia Vision LED project BOM topologies." width="1200" height="675" loading="lazy">
+  </picture>
+  <figcaption>Figure: Per-port pixel loading reduction across bit depth/frame rate modes and real factory BOM cabling topologies.</figcaption>
+</figure>
+<h2 id="frequently-asked-questions-faq">Frequently Asked Questions (FAQ)</h2>
+<div class="faq-item">
+  <div class="faq-q">Q1: How many cabinets can I daisy-chain on a single NovaStar Ethernet port?</div>
+  <p class="faq-a">Divide<strong>650,000 pixels</strong>(for 8-bit @ 60 Hz) by the pixel resolution of a single cabinet, and round down to the nearest whole number that forms a clean rectangular grid. For example, on a<a href="https://asiavisionled.com/products/cob-z">COB Z Series</a>P1.95 cabinet (500 × 500 mm, 256 × 256 = 65,536 pixels/cabinet), one port can drive up to 650,000 div 65,536 = mathbf{9 cabinets} (589,824 pixels). At P2.6 (192 × 192 = 36,864 pixels/cabinet), one port can drive up to<strong>17 cabinets</strong>.</p>
+</div>
+<div class="faq-item">
+  <div class="faq-q">Q2: Does virtual pixel pitch (sub-pixel multiplexing) require more Ethernet ports?</div>
+  <p class="faq-a">If the video processor outputs the<strong>virtual addressable resolution</strong>(for example, driving a physical P1.95 cabinet at Virtual P0.97 resolution, which quadruples the addressable pixel grid per cabinet from 256 × 256 to 512 × 512 = 262,144 pixels), the Ethernet link carries the full virtual pixel stream. At 262,144 pixels/cabinet, one 650,000-pixel Ethernet port carries<strong>2 cabinets</strong>at 8-bit @ 60 Hz. Always confirm with our engineers whether sub-pixel scaling is executed inside the processor or on the receiving card.</p>
+</div>
+<div class="faq-item">
+  <div class="faq-q">Q3: What is the maximum Cat6 Ethernet cable distance from a VX1000 Pro or VX16s to the first LED cabinet?</div>
+  <p class="faq-a">Standard shielded Cat6 / Cat6A copper Ethernet cables reliably transmit Gigabit LED data up to<strong>100 meters (328 feet)</strong>(we recommend keeping touring runs under 80–90 meters to account for RJ45 bulkhead couplers). For runs between 100 meters and 10 kilometers, use the 10G OPT 1 / OPT 2 optical fiber ports on the VX1000 Pro or VX16s with single-mode or multi-mode fiber and a NovaStar CVT10 fiber converter at the screen.</p>
+</div>
+<div class="faq-item">
+  <div class="faq-q">Q4: Why does Asia Vision install 2 receiving cards per cabinet on 1,000 × 1,000 mm outdoor screens?</div>
+  <p class="faq-a">A 1,000 × 1,000 mm cabinet (such as our Outdoor P10.4 or P15.625 Grille Screen) is physically wide; splitting the left and right halves across<strong>2 NovaStar A-series receiving cards</strong>shortens internal HUB flat-ribbon/adapter PCB traces, preserves signal integrity for ≥3,840 Hz refresh, and isolates any card fault to a 0.5 m² half-frame.</p>
+</div>
+<div class="faq-item">
+  <div class="faq-q">Q5: Are NovaStar controllers and receiving cards covered under Asia Vision&#x27;s warranty?</div>
+  <p class="faq-a">Yes. All complete LED display systems, receiving cards, and video processors supplied by<a href="https://asiavisionled.com/">Asia Vision Technology</a>are backed by our 3-year standard warranty, pre-configured with the exact cabinet .rcfgx mapping file during our 72-hour factory burn-in test.</p>
+</div>
+<h2 id="get-a-free-port-topology-diagram-and-controller-bom-for-your">Get a Free Port-Topology Diagram and Controller BOM for Your Wall</h2>
+<p>Guessing controller capacity or under-counting Ethernet home-run cables leads to last-minute rack changes on site. Whether your project uses our<a href="https://asiavisionled.com/products/m-pro">M-PRO 16:9 Indoor Series</a>,<a href="https://asiavisionled.com/products/cob-eh-pro">COB EH-PRO Outdoor Series, COB Z Touring Series, o</a>r<a href="https://asiavisionled.com/products/d-pro">D-PRO Outdoor Billboards</a>,<strong><a href="https://asiavisionled.com/contact">contact Asia Vision&#x27;s engineering team</a></strong>with your target wall width, height, and pixel pitch to receive a complete NovaStar port-mapping diagram, receiving card count, and factory-direct quotation.</p>
+    <section class="sources">
+  <h2>Technical Standards &amp; Verified References</h2>
+  <ul><li><a href="https://oss.novastar.tech/uploads/2025/10/VX1000-Pro-All-in-One-Controller-Specifications-V1.2.0.pdf" target="_blank" rel="noopener noreferrer">Official Spec PDF</a></li><li><a href="https://www.ledincloud.com/novastar-vx16s/" target="_blank" rel="noopener noreferrer">VX16s Technical Guide</a></li><li><a href="https://www.ledincloud.com/novastar-vx1000-pro/" target="_blank" rel="noopener noreferrer">VX1000 Pro</a></li><li><a href="https://www.ledscreenparts.com/product/novastar-mrv412-n-led-receiving-card/" target="_blank" rel="noopener noreferrer">NovaStar MRV412-N receiving cards</a></li></ul>
+</section>
+    <section class="related-links">
+  <h2>Related Engineering Guides</h2>
+  <ul><li><a href="/blog/led-display-spare-parts-bom-ratio-batch-binning-guide">Led Display Spare Parts Bom Ratio Batch Binning Guide</a></li><li><a href="/blog/outdoor-led-grille-vs-transparent-vs-solid-facade-guide">Outdoor Led Grille Vs Transparent Vs Solid Facade Guide</a></li><li><a href="/blog/indoor-module-on-frame-vs-die-cast-cabinet-led-guide">Indoor Module On Frame Vs Die Cast Cabinet Led Guide</a></li></ul>
+</section>
+    <div class="author-bio">
+  <div class="author-avatar">AV</div>
+  <div>
+    <h3>David (Export &amp; Project Compliance Specialist, Asia Vision Technology)</h3>
+    <p>Engineering and export compliance guidance from Asia Vision Technology's 5,000 m² Shenzhen LED display manufacturing facility—covering COB, SMD, GOB, transparent facades, and global IEC/UL/CE project delivery.</p>
+  </div>
+</div>
+    <p class="price-note" style="font-size:0.85rem;color:#475569;margin-top:12px;"><em>Note on Reference Figures:</em> All USD/m² pricing, packing configurations, and optical/power figures in this guide and its charts are indicative Shenzhen factory-direct FOB reference benchmarks based on sample 2026 configurations and do not constitute a binding commercial offer; final specifications, packing terms, and pricing are confirmed per project in a written Proforma Invoice.</p>
+<div class="cta-box">
+  <h2>Request an Engineering BOM &amp; Factory Quote</h2>
+  <p>Share your project dimensions, viewing distance, and installation environment with our Shenzhen engineering team for a verified specification sheet and factory quotation.</p>
+  <div class="cta-actions">
+    <a class="cta-btn" href="https://asiavisionled.com/contact">Request Engineering Quote</a>
+    <a class="cta-btn-sec" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+  </div>
+</div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Asia Vision Technology Co., Ltd. Shenzhen, China. | <a href="https://asiavisionled.com/products-v2">Products</a> &middot; <a href="https://asiavisionled.com/blog/">Blog</a> &middot; <a href="https://asiavisionled.com/contact">Contact</a></p>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer" aria-label="Chat with Asia Vision on WhatsApp">
+    WhatsApp Engineering Support
+  </a>
+</body>
+</html>

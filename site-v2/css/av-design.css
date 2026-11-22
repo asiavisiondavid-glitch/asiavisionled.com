@@ -1586,25 +1586,9 @@ body.av-p2.av-home-led header.header:not(.scrolled) .hamburger span{background:#
   .why-modal.is-open .why-modal-body > *{animation:none}
 }
 
-/* ===== WHY stage spotlight: a beam from the top lands on the hovered card (David 2026-11-15) ===== */
-.why-hero{overflow:hidden;border-radius:16px;--sx:50%;--tl:4.2%;--tt:29.3%;--tw:44.9%;--th:28.3%}
-.why-spot{position:absolute;inset:0;z-index:1;pointer-events:none}
-.why-spot > span{position:absolute;display:block;opacity:0;transition:opacity .35s ease}
-.why-spot-dim{left:var(--tl);top:var(--tt);width:var(--tw);height:var(--th);border-radius:14px;box-shadow:0 0 0 2400px rgba(4,6,10,.42);transition:opacity .35s ease,left .45s cubic-bezier(.22,1,.36,1),top .45s cubic-bezier(.22,1,.36,1),width .45s cubic-bezier(.22,1,.36,1),height .45s cubic-bezier(.22,1,.36,1)!important}
-.why-spot-beam{inset:0;mix-blend-mode:screen;
-  background:linear-gradient(180deg,rgba(255,236,200,.55) 0%,rgba(255,200,140,.22) 45%,rgba(255,170,110,.10) 100%);
-  clip-path:polygon(calc(var(--sx) - .7%) 0%,calc(var(--sx) + .7%) 0%,calc(var(--tl) + var(--tw)) calc(var(--tt) + var(--th)),var(--tl) calc(var(--tt) + var(--th)));
-  filter:blur(6px);
-  transition:opacity .35s ease,clip-path .45s cubic-bezier(.22,1,.36,1)!important}
-.why-spot-lamp{top:-26px;left:var(--sx);width:120px;height:52px;margin-left:-60px;border-radius:50%;
-  background:radial-gradient(ellipse at 50% 60%,rgba(255,250,235,1) 0%,rgba(255,214,160,.85) 22%,rgba(255,150,90,.35) 50%,rgba(255,120,60,0) 72%);
-  transition:opacity .35s ease,left .45s cubic-bezier(.22,1,.36,1)!important}
-.why-hero.spot-on .why-spot > span{opacity:1}
-.why-hero.spot-on .why-spot-beam{animation:whyBeamFlicker 2.2s ease-in-out infinite}
-@keyframes whyBeamFlicker{0%,100%{opacity:.85}50%{opacity:1}}
+/* WHY banner radius kept; stage spotlight (beam, dim, lamp) removed in preview A. */
+.why-hero{overflow:hidden;border-radius:16px}
 .why-hotspot{z-index:2}
-@media (hover:none) and (pointer:coarse){.why-spot{display:none}}
-@media (prefers-reduced-motion:reduce){.why-spot > span{transition:opacity .2s ease!important}.why-hero.spot-on .why-spot-beam{animation:none}}
 
 /* ===== WHY popup 03 (COB slide image): wide layout, full 16:9 image, compact two-column body (David 2026-11-15) ===== */
 .why-modal-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}

@@ -2626,5 +2626,347 @@
     "u": "/blog/what-is-a-dvled-video-wall",
     "d": "A dvLED video wall is a direct-view LED display built from cabinets, with no LCD bezels. Definition, how it differs from LCD video walls, typical pixel pitches and main applications.",
     "c": "Guide"
+  },
+  {
+    "t": "Outdoor LED Grille vs. Transparent vs. Solid Cabinets: Facade Engineering & Buying Guide for 2026",
+    "u": "/blog/outdoor-led-grille-vs-transparent-vs-solid-facade-guide",
+    "d": "Engineering buying guide: Outdoor LED Grille vs. Transparent vs. Solid Cabinets: Facade Engineering & Buying Guide for 2026.",
+    "c": "Outdoor & Facade Engineering"
+  },
+  {
+    "t": "320×160 mm Module-on-Frame vs. Die-Cast LED Cabinets: Indoor Wall BOM, Flatness & Thermal Guide for 2026",
+    "u": "/blog/indoor-module-on-frame-vs-die-cast-cabinet-led-guide",
+    "d": "Engineering buying guide: 320×160 mm Module-on-Frame vs. Die-Cast LED Cabinets: Indoor Wall BOM, Flatness & Thermal Guide for 2026.",
+    "c": "Indoor Fine-Pitch Engineering"
+  },
+  {
+    "t": "Physical vs. Virtual (Sub-Pixel) Pitch in COB LED Displays: Optical Math, Controller Load & Procurement Guide for 2026",
+    "u": "/blog/virtual-pixel-vs-physical-pixel-cob-led-buying-guide",
+    "d": "Engineering buying guide: Physical vs. Virtual (Sub-Pixel) Pitch in COB LED Displays: Optical Math, Controller Load & Procurement Guide for 2026.",
+    "c": "COB & MicroLED Technology"
+  },
+  {
+    "t": "Multi-Platform Rental LED Fleet Standardization: Mixing 500×500 and 500×1000 Cabinets Across COB, SMD & GOB in 2026",
+    "u": "/blog/multi-platform-rental-led-fleet-standardization-guide",
+    "d": "Engineering buying guide: Multi-Platform Rental LED Fleet Standardization: Mixing 500×500 and 500×1000 Cabinets Across COB, SMD & GOB in 2026.",
+    "c": "Rental & Touring Production"
+  },
+  {
+    "t": "LED Display Pre-Shipment Verification: 72-Hour Burn-In, Batch Calibration, Spare Parts & Export Packing Guide for 2026",
+    "u": "/blog/led-display-factory-acceptance-test-72h-burn-in-packing-guide",
+    "d": "Engineering buying guide: LED Display Pre-Shipment Verification: 72-Hour Burn-In, Batch Calibration, Spare Parts & Export Packing Guide for 2026.",
+    "c": "Quality Assurance & Logistics"
+  },
+  {
+    "t": "DC 4.5V vs. 5.0V LED Display Power Supplies: PFC Efficiency, Derating, and Breaker Sizing Guide for 2026",
+    "u": "/blog/dc-4-5v-vs-5v-led-power-supply-pfc-sizing-guide",
+    "d": "Engineering buying guide: DC 4.5V vs. 5.0V LED Display Power Supplies: PFC Efficiency, Derating, and Breaker Sizing Guide for 2026.",
+    "c": "Power & Electrical Engineering"
+  },
+  {
+    "t": "NovaStar VX1000 Pro vs. VX16s and Receiving Card Port Loading: 650,000-Pixel Ethernet Math and Cabling Guide for 2026",
+    "u": "/blog/novastar-vx1000-pro-vs-vx16s-ethernet-port-loading-guide",
+    "d": "Engineering buying guide: NovaStar VX1000 Pro vs. VX16s and Receiving Card Port Loading: 650,000-Pixel Ethernet Math and Cabling Guide for 2026.",
+    "c": "Control Systems & Processing"
+  },
+  {
+    "t": "Asymmetric Pixel Pitch in Transparent LED Displays (P3.91–7.82): Interlaced vs. Stretched Resolution and Content Scaling Guide for 2026",
+    "u": "/blog/asymmetric-pixel-pitch-led-display-p3-91-7-82-resolution-guide",
+    "d": "Engineering buying guide: Asymmetric Pixel Pitch in Transparent LED Displays (P3.91–7.82): Interlaced vs. Stretched Resolution and Content Scaling Guide for 2026.",
+    "c": "Transparent & Architectural LED"
+  },
+  {
+    "t": "LED Display Spare Parts BOM Ratios and Same-Batch Binning: Why 3%–4% Spare Modules Must Ship with Your First Order in 2026",
+    "u": "/blog/led-display-spare-parts-bom-ratio-batch-binning-guide",
+    "d": "Engineering buying guide: LED Display Spare Parts BOM Ratios and Same-Batch Binning: Why 3%–4% Spare Modules Must Ship with Your First Order in 2026.",
+    "c": "Procurement & Lifecycle Maintenance"
+  },
+  {
+    "t": "SMD1921 vs. SMD3535 & Copper Wire Outdoor LED Guide (2026)",
+    "u": "/blog/smd1921-vs-smd3535-copper-wire-bracket-outdoor-led-guide",
+    "d": "Compare SMD1921 (140° viewing cone, P3.91–P10.4) vs. SMD3535 (120° long-throw cone, P10–P15.625) and copper-bracket vs. iron-bracket outdoor LED lamps.",
+    "c": "Outdoor LED Engineering"
+  },
+  {
+    "t": "600×337.5 mm (16:9) vs. 640×480 mm (4:3) Indoor LED Cabinets (2026)",
+    "u": "/blog/16-9-600x337-5mm-vs-4-3-640x480mm-indoor-led-cabinet-aspect-ratio-guide",
+    "d": "Compare 600×337.5 mm (16:9 M-PRO & COB CV-PRO) vs. 640×480 mm (4:3 R-PRO) die-cast indoor LED cabinets: native 1080p/4K grids, wall depth, and scaler math.",
+    "c": "Indoor Fine-Pitch LED"
+  },
+  {
+    "t": "Outdoor LED 16-Level Auto-Dimming & Curfew PWM Guide (2026)",
+    "u": "/blog/outdoor-led-16-level-auto-dimming-curfew-pwm-grayscale-guide",
+    "d": "Master 16-level lux-to-nit auto-dimming curves for 7,000-nit outdoor LED walls, nighttime curfew compliance, and FM6373/ICN2153 10–16 bit grayscale retention.",
+    "c": "Outdoor LED Control & Compliance"
+  },
+  {
+    "t": "LED Display Flight Cases vs. Plywood Crates & CBM Guide (2026)",
+    "u": "/blog/led-display-fob-packing-flight-case-vs-plywood-crate-cbm-guide",
+    "d": "Calculate LED video wall packing ratios (6-in-1 flight cases, 3-in-1 ISPM-15 plywood crates, 4+1 cartons), CBM volume, and 20GP/40HQ container loading for FOB imports.",
+    "c": "Logistics & Procurement"
+  },
+  {
+    "t": "Common-Cathode 4.2V/3.2V vs. 5V LED Displays Guide (2026)",
+    "u": "/blog/led-display-common-cathode-4-2v-vs-5v-power-consumption-guide",
+    "d": "Compare 4.2V/3.2V common-cathode vs. 5V common-anode LED displays across E-Series (680 W/m²), S-Series (460 W/m²), D-PRO (620 W/m²), and COB CV-PRO+ (200 W/m²).",
+    "c": "Power & Thermal Engineering"
+  },
+  {
+    "t": "NovaStar TB40 Async Player vs. VX1000 Pro Sync Guide (2026)",
+    "u": "/blog/novastar-tb40-async-media-player-vs-vx1000-pro-sync-controller-guide",
+    "d": "Compare asynchronous LED players (NovaStar TB40, 1.3M pixels) vs. synchronous controllers (Nova V6, VX1000 Pro, VX16S) for 6 m² retail signs to 240 m² walls.",
+    "c": "Control Systems & Processors"
+  },
+  {
+    "t": "LED Display Scan Modes: 1/16 vs. 1/32 vs. 1/64 Guide (2026)",
+    "u": "/blog/led-display-scan-mode-1-16-vs-1-32-vs-1-64-brightness-refresh-guide",
+    "d": "Understand LED display scan modes (1/2S to 1/64S) across Asia Vision's 2026 lineup: how multiplexing duty cycles govern brightness, 7,680 Hz refresh rate, and driver IC counts.",
+    "c": "LED Display Engineering"
+  },
+  {
+    "t": "Touring Stage LED: E-Series vs. S-Series vs. EP-Series (2026)",
+    "u": "/blog/touring-stage-led-rental-500x500-vs-500x1000-e-vs-s-vs-ep-series-guide",
+    "d": "Compare Asia Vision's E-Series, S-Series, and EP-Series stage rental LED walls: 500×500 vs. 500×1000 mm pricing, 90-degree corners, and GOB protection.",
+    "c": "Stage Rental LED"
+  },
+  {
+    "t": "Indoor Fine-Pitch LED Formats: 600×337.5 vs. 640×480 vs. 320×160 (2026)",
+    "u": "/blog/indoor-fine-pitch-led-cabinet-600x337-5-vs-640x480-vs-320x160-module-guide",
+    "d": "Compare Asia Vision's M-PRO (600×337.5 mm 16:9), R-PRO (640×480 mm), X-Series (500×500 mm), and 320×160 mm bare modules across P1.25–P2.5 pricing and 1080p scaling.",
+    "c": "Indoor Fine-Pitch LED"
+  },
+  {
+    "t": "LED Poster & Digital Signage Totems: 2026 Price & Spec Guide",
+    "u": "/blog/led-poster-digital-signage-totem-500x2000-vs-640x1920-vs-600x2025-guide",
+    "d": "Compare Asia Vision's 9 all-in-one LED poster totems (500×2000, 640×1920, 600×2025 mm) from $1,557 to $2,793/unit across pixel pitch, power, and cascading.",
+    "c": "Commercial LED Signage"
+  },
+  {
+    "t": "Outdoor LED Billboard Cabinets: 960×960 vs. 1000×1000 mm (2026)",
+    "u": "/blog/outdoor-fixed-led-billboard-960x960-vs-1000x1000-a-vs-d-pro-vs-deh-guide",
+    "d": "Compare Asia Vision's A-Series (960×960), D-PRO common-cathode front-service (960×960), and DEH Series (1000×1000) outdoor LED cabinets from $423 to $897/m².",
+    "c": "Outdoor Fixed LED"
+  },
+  {
+    "t": "Indoor COB vs. MiP LED Displays: CV-PRO+ & X-COB Guide (2026)",
+    "u": "/blog/indoor-cob-vs-mip-led-display-cv-pro-plus-vs-x-cob-2026-guide",
+    "d": "Compare Asia Vision's CV Series, CV-PRO, CV0.93-MIP ($3,271/m²), CV-PRO+ (200 W/m², 700/1500 nits), and X-COB (7,680 Hz) indoor fine-pitch LED displays.",
+    "c": "Indoor COB & MiP LED"
+  },
+  {
+    "t": "Outdoor Fine-Pitch COB LED Displays: ZH, ZH-PRO, EH-PRO & EF (2026)",
+    "u": "/blog/outdoor-cob-led-display-zh-vs-zh-pro-vs-eh-pro-ef-series-2026-guide",
+    "d": "Compare Asia Vision's outdoor fine-pitch COB LED series (ZH 3,000 nits, ZH-PRO 4,000 nits, EH-PRO, EF fixed, and ET semi-outdoor) from $1,869 to $5,140/m².",
+    "c": "Outdoor COB LED"
+  },
+  {
+    "t": "Outdoor LED Grille (P10.4/P15.625) vs. Transparent LED (2026)",
+    "u": "/blog/outdoor-led-grille-p10-4-vs-p15-625-vs-transparent-p3-91-7-82-facade-guide",
+    "d": "Compare 240 m² outdoor facade quotes: P15.625 grille ($640/m², IP67), P10.4 grille ($670/m², IP67), and P3.91–7.82 transparent LED ($805/m², 7,680 Hz).",
+    "c": "Architectural Media Facades"
+  },
+  {
+    "t": "NovaStar Receiving Cards (A5S Plus vs. A8S-PRO) & Driver ICs (2026)",
+    "u": "/blog/novastar-receiving-card-a5s-plus-vs-a8s-pro-and-driver-ic-selection-guide",
+    "d": "Understand NovaStar MRV412, A5S Plus, A7S Plus, A8S-N, and A8S-PRO receiving cards plus ICN1065S, C8365, and C8369 PWM driver ICs across Asia Vision's 2026 lineup.",
+    "c": "Control Systems & Driver ICs"
+  },
+  {
+    "t": "LED Display Export Packing & FOB Logistics Guide (2026)",
+    "u": "/blog/led-display-flight-case-vs-plywood-crate-vs-carton-packing-fob-guide",
+    "d": "Compare flight cases (6-in-1), ISPM-15 plywood crates (3-in-1), and module cartons plus spare-parts ratios and EXW/FOB/CIF/DDP Incoterms from verified Asia Vision quotes.",
+    "c": "Export Packing & Logistics"
+  },
+  {
+    "t": "90-Degree Seamless Corner LED Displays: 45° Beveled Cabinet Engineering, Cost Premium & Splicing Guide (2026)",
+    "u": "/blog/90-degree-corner-led-display-chamfered-cabinet-splicing-guide",
+    "d": "Building a true seamless 90-degree LED corner requires 45-degree chamfered (beveled) edge cabinets—not standard flat square-edge panels—so that two...",
+    "c": "Engineering & Installation"
+  },
+  {
+    "t": "GOB (Glue-on-Board) LED Displays for Rental & Commercial Walls: Cost Premium, TCO Payback & Series Guide (2026)",
+    "u": "/blog/gob-led-display-encapsulation-rental-s-series-vs-ep-vs-x-series-guide",
+    "d": "GOB (Glue-on-Board) seals a standard SMD LED module under a clear optical epoxy coating to prevent knocked-off diodes, moisture ingress, and accidental...",
+    "c": "Rental & Encapsulation"
+  },
+  {
+    "t": "Compact Outdoor LED Cabinets: 768×768 mm (B-Series) vs. 960×960 mm & 1000×1000 mm Sizing Guide (2026)",
+    "u": "/blog/outdoor-led-display-768x768-vs-960x960-vs-1000x1000-cabinet-sizing-guide",
+    "d": "When an outdoor installation sits inside a tight architectural opening—such as a 2.4 m × 1.6 m retail fascia, gas station canopy, or street-level DOOH...",
+    "c": "Outdoor LED Displays"
+  },
+  {
+    "t": "Front-Service vs. Rear-Service LED Video Walls: Structural Depth, Maintenance Envelopes & Cost Math (2026)",
+    "u": "/blog/led-display-front-service-vs-rear-service-maintenance-depth-guide",
+    "d": "Choosing between front-service and rear-service LED cabinets is fundamentally a structural-depth and total-installed-cost decision. Rear-service outdoor...",
+    "c": "Engineering & Installation"
+  },
+  {
+    "t": "Semi-Outdoor & High-Ambient-Light COB LED Displays (1,500–1,800 Nits): ET Series vs. X1.95-COB vs. CV-PRO+ (2026)",
+    "u": "/blog/semi-outdoor-high-brightness-cob-led-display-et-series-vs-x-cob-guide",
+    "d": "Glass-roofed shopping atriums, sunlit airport concourses, automotive showrooms, and covered stadium walkways sit in an awkward brightness gap: standard...",
+    "c": "Indoor & COB Displays"
+  },
+  {
+    "t": "LED Video Wall HVAC Heat Load & Cooling Guide: Calculating BTU/hr & AC Tonnage for Indoor Installs (2026)",
+    "u": "/blog/led-display-hvac-heat-load-btu-cooling-calculation-guide",
+    "d": "Virtually 100% of the electrical power drawn by an indoor direct-view LED video wall converts into sensible room heat at 3.412 BTU/hr per watt, and 12,000...",
+    "c": "MEP & Power Engineering"
+  },
+  {
+    "t": "Kinglight vs. NationStar LED Lamps in Commercial Displays: Package Sizes, Wire Bonding & BOM Audit Guide (2026)",
+    "u": "/blog/kinglight-vs-nationstar-led-encapsulation-wire-bonding-buying-guide",
+    "d": "Two quotes for an identical \"P3.91 Outdoor LED Screen\" can differ by 15%–25% solely because one specifies a bare package size (1921) while the other locks...",
+    "c": "LED Components & BOM"
+  },
+  {
+    "t": "LED Video Wall AC Electrical Distribution, Breaker Sizing & Sequential Startup Guide (2026)",
+    "u": "/blog/led-display-electrical-distribution-breaker-sizing-inrush-current-guide",
+    "d": "Even when an LED video wall's running wattage sits comfortably below a circuit breaker's amp rating, flipping a single main breaker can still trip the...",
+    "c": "MEP & Power Engineering"
+  },
+  {
+    "t": "LED Module Price vs. Complete Cabinet Price: Repair, Retrofit & DIY Assembly Economics (2026)",
+    "u": "/blog/led-display-module-to-cabinet-price-ratio-repair-vs-replace-guide",
+    "d": "Across commercial LED displays, the bare LED module accounts for anywhere from 46% to nearly 95% of the complete factory screen price—depending entirely on...",
+    "c": "Cost & Procurement Economics"
+  },
+  {
+    "t": "1,920 Hz vs. 3,840 Hz vs. 7,680 Hz LED Displays: Refresh-Rate Tiers, Driver IC BOM & Pricing Guide (2026)",
+    "u": "/blog/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide",
+    "d": "Higher refresh rates do not automatically cost more per square meter—often, refresh rate reflects which driver IC and scan ratio a series pairs with its...",
+    "c": "Display Engineering & Specs"
+  },
+  {
+    "t": "Die-Cast Aluminum vs. Extruded Aluminum vs. Sheet Steel LED Cabinets: Structural & Thermal Guide (2026)",
+    "u": "/blog/led-display-die-cast-aluminum-vs-extrusion-vs-steel-cabinet-guide",
+    "d": "Cabinet material determines seam flatness, passive heat dissipation, and multi-year corrosion survival. Die-cast aluminum (M-PRO, COB EH-PRO, E-PRO,...",
+    "c": "Cabinet & Structural Engineering"
+  },
+  {
+    "t": "Curved LED Video Walls: Concave vs. Convex Radius Math, ±5° Arc Locks & Gap Control (2026)",
+    "u": "/blog/led-display-curved-concave-convex-splicing-radius-arc-lock-guide",
+    "d": "Standard flat LED cabinets cannot bend cleanly around a studio curve or circular column without forcing the aluminum frames apart. Using 500 × 500 mm...",
+    "c": "Installation & Structural Design"
+  },
+  {
+    "t": "What \"100,000-Hour LED Lifespan\" Really Means: L70 Lumen Maintenance, LM-80/TM-21 & Thermal Derating (2026)",
+    "u": "/blog/led-display-l70-lifetime-lumen-degradation-lm80-tm21-guide",
+    "d": "When an LED display datasheet states a 75,000-to-100,000-hour LED lifetime (as listed on Asia Vision's P10.4 / P15.625 outdoor grille and P3.91–7.82 outdoor...",
+    "c": "Reliability & Lifecycle Engineering"
+  },
+  {
+    "t": "13-Bit vs. 14-Bit vs. 16-Bit LED Display Grayscale: Low-Brightness Banding & Gamma Guide (2026)",
+    "u": "/blog/led-display-grayscale-13bit-14bit-16bit-low-brightness-gamma-guide",
+    "d": "Stepping from 14-bit (16,384 digital levels per RGB channel) to 16-bit (65,536 levels per channel) gives an LED processor 4× more internal steps—not to...",
+    "c": "Display Engineering & Specs"
+  },
+  {
+    "t": "Outdoor LED Display Thermal Management: Fanless Natural Convection vs. Forced-Air Cooling (2026)",
+    "u": "/blog/outdoor-led-display-fanless-convection-vs-fan-cooling-thermal-guide",
+    "d": "Outdoor LED displays convert 60%–70% of their electrical input into heat—meaning a 50 m² billboard drawing 850 W/m² (42.5 kW peak) must reject roughly 25.5...",
+    "c": "Outdoor & Thermal Engineering"
+  },
+  {
+    "t": "LED Display B2B Warranty, DOA Pixel Thresholds & Payment-Milestone Checklist (2026)",
+    "u": "/blog/led-display-b2b-warranty-sla-doa-pixel-rate-contract-guide",
+    "d": "Most post-delivery disputes between overseas AV buyers and LED factories happen not over pixel pitch, but over unwritten warranty, DOA (Dead-on-Arrival)...",
+    "c": "B2B Procurement & Contracts"
+  },
+  {
+    "t": "Common Cathode vs. Common Anode LED Displays: Dual-Rail Voltage Physics, Peak Power & 5-Year Energy Math",
+    "u": "/blog/common-cathode-vs-common-anode-led-display-power-voltage-guide",
+    "d": "An engineering breakdown of common cathode (3.2V/4.2V) vs. common anode (5V) LED display power architectures, comparing peak W/m² across Asia Vision platforms and modeling 5-year electricity savings.",
+    "c": "Engineering & Power"
+  },
+  {
+    "t": "500×500 mm vs. 500×1000 mm Rental LED Cabinets: Factory Price Savings, Rigging Seams & Fleet Math",
+    "u": "/blog/500x500-vs-500x1000-rental-led-cabinet-cost-rigging-guide",
+    "d": "An engineering and procurement analysis of 500×500 mm vs. 500×1000 mm stage rental LED cabinets using verified Asia Vision EXW price pairs, rigging seam geometry, and 24 m² stage wall hardware counts.",
+    "c": "Rental & Staging"
+  },
+  {
+    "t": "LED Display Scan Mode Explained (1/2S to 1/64S): Multiplexing Duty Cycle, Brightness & Driver IC Trade-Offs",
+    "u": "/blog/led-display-scan-mode-multiplexing-1-8-1-16-1-32-1-64-guide",
+    "d": "An engineering guide to LED display scan ratios from 1/2S outdoor billboards to 1/64S fine-pitch walls, explaining duty cycle math, peak brightness limits, and driver IC density.",
+    "c": "Engineering & Optics"
+  },
+  {
+    "t": "16:9 (600×337.5 mm) vs. 4:3 (640×480 mm) vs. 1:1 (500×500 mm) LED Cabinets: Exact 4K Wall Sizing & Total Budget Math",
+    "u": "/blog/16-9-vs-4-3-vs-1-1-led-cabinet-aspect-ratio-4k-sizing-guide",
+    "d": "Why native 16:9 (600×337.5 mm) LED cabinets achieve pixel-exact 4K UHD (3840×2160) walls without scaling artifacts—and why a smaller P0.93 COB 4K wall actually costs less in total hardware than a P1.56 or P1.87 4K wall.",
+    "c": "Design & Sizing"
+  },
+  {
+    "t": "All-in-One LED Poster & Digital Signage Kiosks (500×2000 vs. 640×1920 vs. 600×2025 mm): Pricing, Power & Multi-Unit Cascading",
+    "u": "/blog/led-poster-digital-signage-kiosk-500x2000-vs-640x1920-vs-600x2025-guide",
+    "d": "A B2B procurement comparison of all 9 Asia Vision LED poster display models across 500×2000 mm, 640×1920 mm, and 600×2025 mm footprints, analyzing unit pricing, normalized $/m², and peak power.",
+    "c": "Retail & Signage"
+  },
+  {
+    "t": "LED Receiving Card Architecture & Pixel Loading Math: NovaStar MRV208-1, MRV412, A5s Plus, A7s Plus, A8s-N & A8s Pro",
+    "u": "/blog/led-receiving-card-pixel-loading-novastar-a5s-a7s-a8s-mrv-guide",
+    "d": "An integrator's guide to NovaStar receiving card pixel limits, cabinet utilization ratios across Asia Vision LED displays, and Gigabit Ethernet port budgeting for 8-bit vs. 10-bit HDR walls.",
+    "c": "Control Systems & Engineering"
+  },
+  {
+    "t": "Outdoor COB vs. Outdoor SMD LED Displays (P1.25–P3.91): Price Ladder, Pixel Density & Daylight Brightness Trade-Offs",
+    "u": "/blog/outdoor-cob-vs-outdoor-smd-led-display-p1-56-to-p3-91-guide",
+    "d": "An engineering comparison of outdoor COB (P1.25–P2.60) vs. outdoor SMD (P2.97–P3.91) LED displays across Asia Vision's quotation matrix, examining the 2.0×–5.1× price premium, 9.8× pixel density gain, and brightness trad",
+    "c": "Outdoor & COB"
+  },
+  {
+    "t": "LED Display Power Distribution & 3-Phase Load Planning: Breaker Sizing, NEC 80% Derating & Inrush Control",
+    "u": "/blog/led-display-power-distribution-3-phase-breaker-inrush-guide",
+    "d": "An electrical planning handbook for commercial LED video walls, calculating 400V 3-phase line current, NEC 210.20(A) 80% continuous-load 20A branch breaker counts (120V vs. 230V), and sequential startup to prevent inrush",
+    "c": "Engineering & Power"
+  },
+  {
+    "t": "GOB vs. Standard SMD vs. Flip-Chip COB at Identical Pixel Pitches (P1.25–P2.60): Exact Price Premiums & Durability Math",
+    "u": "/blog/gob-vs-smd-vs-cob-led-display-same-pitch-price-durability-guide",
+    "d": "An engineering price-and-durability audit comparing standard SMD, GOB-coated SMD, and flip-chip COB at matched pixel pitches (P2.60, P1.95, P1.56, and P1.25) using verified Asia Vision EXW pricing.",
+    "c": "Packaging & Procurement"
+  },
+  {
+    "t": "P0.93 Micro-Pitch COB vs. MIP (Micro LED in Package): Pricing, 200 W/m² Power Efficiency & 4K/8K Control-Room Scaling",
+    "u": "/blog/p0-93-cob-vs-mip-micro-pitch-led-display-control-room-guide",
+    "d": "An engineering comparison of four P0.93 micro-pitch LED platforms (CV0.93, CV0.93-PRO, CV0.93-PRO+, and CV0.93-MIP), analyzing unit pricing, 200 W/m² thermal savings, and exact 4K/8K wall budgets.",
+    "c": "Micro-Pitch & Control Rooms"
+  },
+  {
+    "t": "Outdoor LED Grille & Mesh Curtain Displays (P10.4 vs. P15.625) vs. Solid Cabinets: High-Rise Wind Load, IP67 & Facade Cost Math",
+    "u": "/blog/outdoor-led-grille-mesh-p10-4-vs-p15-625-vs-solid-cabinet-facade-guide",
+    "d": "An architectural engineering comparison of open-mesh IP67 LED grilles (P10.4 and P15.625) vs. solid outdoor LED cabinets (A-Series and D-PRO) for high-rise building facades, covering ASCE 7 wind porosity, ≥7,000-nit outp",
+    "c": "Architectural & Outdoor"
+  },
+  {
+    "t": "Outdoor LED Pixel Pitch Selection (P3.91 to P10): 20/20 Visual Acuity Math, Pixel Density & Cost-per-m² Optimization",
+    "u": "/blog/outdoor-led-pixel-pitch-p3-91-to-p10-viewing-distance-cost-guide",
+    "d": "Stop over-specifying outdoor LED billboards. Compare exact Asia Vision EXW pricing curves from P3.91 to P10 alongside 1-arcminute human visual acuity viewing distance math.",
+    "c": "Outdoor & Signage"
+  },
+  {
+    "t": "90° Right-Angle Corner LED Displays (EP1.95, EP2.6 & COB Z): 45° Bevel Pricing & Smart L-Shaped Wall Budgeting",
+    "u": "/blog/90-degree-right-angle-corner-led-display-bevel-cost-3d-guide",
+    "d": "How 45°-beveled 90° right-angle LED cabinets eliminate black corner mullions for naked-eye 3D and column wraps—and why hybrid corner-column sourcing adds only $202–$306 to a 30 m² L-shaped wall.",
+    "c": "Creative & 3D Displays"
+  },
+  {
+    "t": "Loose Ribbon-Cable Modules (R-Series) vs. Hard-Connection Die-Cast Cabinets (R-PRO): Price Delta, Power & Flatness ROI",
+    "u": "/blog/loose-led-modules-vs-hard-connection-cabinets-r-series-vs-r-pro-guide",
+    "d": "Comparing ribbon-cable R-Series indoor modules against cable-free die-cast R-PRO (640×480 mm) cabinets across P1.25 to P2.5: exact +$68–$288/m² price deltas, −25.3% P1.25 power reduction, and installation speed.",
+    "c": "Indoor Fixed & Installation"
+  },
+  {
+    "t": "Front-Service vs. Rear-Service Outdoor LED Cabinets (A-Series vs. DEH vs. D-PRO): Wall Depth, Power & Steel Savings",
+    "u": "/blog/front-service-vs-rear-service-outdoor-led-display-a-deh-d-pro-guide",
+    "d": "Why value-tier front-service outdoor LED cabinets (DEH at $534–$576/m²) cost only $17–$43/m² more than rear-service A-Series while eliminating the 600–800 mm rear service catwalk and cutting peak power by 25.9%.",
+    "c": "Outdoor & Structural"
+  },
+  {
+    "t": "Multi-Size Modular LED Splicing (X-Series 250 mm Grid): Eliminating Trim Gaps on Custom Architectural & Retail Walls",
+    "u": "/blog/multi-size-modular-led-cabinet-splicing-x-series-architectural-guide",
+    "d": "How Asia Vision's X-Series multi-size LED platform (500×500, 1000×500, 1000×250, 500×250, and 250×500 mm across SMD and COB) delivers 100% recess fill on custom retail fascias and architectural niches.",
+    "c": "Architectural & Design"
   }
 ]
