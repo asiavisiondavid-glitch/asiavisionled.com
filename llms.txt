@@ -23,7 +23,7 @@
 - [工厂参观](https://asiavisionled.com/zh/factory/): 深圳5000㎡制造基地 — SMT、COB、老化测试、质检、物流
 - [联系我们](https://asiavisionled.com/zh/contact.html): 询价表单、WhatsApp、邮箱
 
-## Product Lines (12 Series)
+## Product Lines (13 Series)
 
 - [CV-PRO — COB Fine-Pitch LED Display](https://asiavisionled.com/products/cob-cv-pro.html): COB chip-on-board fine pitch, high contrast — control rooms, broadcast, corporate interiors
 - [RH-PRO — Fine Pitch COB Flagship](https://asiavisionled.com/products/rh-pro-cob.html): full-redundancy fine pitch COB for 24/7 mission-critical walls
@@ -35,5 +35,6 @@
 - [M-PRO — Indoor Small Pitch LED Display](https://asiavisionled.com/products/m-pro.html): indoor small pitch for boardrooms, retail and corporate
 - [R-PRO — Indoor Fixed LED Display](https://asiavisionled.com/products/r-pro.html): indoor fixed installation range
 - [S Series — Rental LED Display](https://asiavisionled.com/products/s-series.html): indoor and outdoor rental cabinets for events and touring
+- [T-Pro — Transparent LED Rental Display](https://asiavisionled.com/products/t-pro.html): die-cast aluminium transparent rental LED, indoor and outdoor models, IP66
 - [E-PRO — XR Studio Rental LED Display](https://asiavisionled.com/products/e-pro.html): rental panels for XR studios and virtual production
 - [X Series — All-Platform LED Display](https://asiavisionled.com/products/x-series.html): one cabinet ecosystem across COB, SMD and GOB
