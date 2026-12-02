@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LED Video Wall Digital Handover Package Audit: RCFGx Receiving-Card Configs, Binning Maps &amp; As-Built Wiring Schematics | Asia Vision</title>
+  <meta name="description" content="Why physical sign-off without digital handover files creates costly vendor lock-in—a five-part audit checklist for NovaStar RCFGx receiving-card configs, calibration coefficients, LED binning maps, and as-built power/data schematics.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/blog/led-video-wall-digital-handover-package-rcfgx-binning-maps-guide">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Asia Vision Technology">
+  <meta property="og:title" content="LED Video Wall Digital Handover Package Audit: RCFGx Receiving-Card Configs, Binning Maps &amp; As-Built Wiring Schematics | Asia Vision">
+  <meta property="og:description" content="Why physical sign-off without digital handover files creates costly vendor lock-in—a five-part audit checklist for NovaStar RCFGx receiving-card configs, calibration coefficients, LED binning maps, and as-built power/data schematics.">
+  <meta property="og:url" content="https://asiavisionled.com/blog/led-video-wall-digital-handover-package-rcfgx-binning-maps-guide">
+  <meta property="og:image" content="https://asiavisionled.com/images/blog/led-video-wall-digital-handover-package-rcfgx-binning-maps-guide/b25_15_hero_v1.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LED Video Wall Digital Handover Package Audit: RCFGx Receiving-Card Configs, Binning Maps &amp; As-Built Wiring Schematics | Asia Vision">
+  <meta name="twitter:description" content="Why physical sign-off without digital handover files creates costly vendor lock-in—a five-part audit checklist for NovaStar RCFGx receiving-card configs, calibration coefficients, LED binning maps, and as-built power/data schematics.">
+  <meta name="twitter:image" content="https://asiavisionled.com/images/blog/led-video-wall-digital-handover-package-rcfgx-binning-maps-guide/b25_15_hero_v1.jpg">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "LED Video Wall Digital Handover Package Audit: RCFGx Receiving-Card Configs, Binning Maps & As-Built Wiring Schematics",
+  "description": "Why physical sign-off without digital handover files creates costly vendor lock-in—a five-part audit checklist for NovaStar RCFGx receiving-card configs, calibration coefficients, LED binning maps, and as-built power/data schematics.",
+  "image": [
+    "https://asiavisionled.com/images/blog/led-video-wall-digital-handover-package-rcfgx-binning-maps-guide/b25_15_hero_v1.jpg"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Asia Vision Technology",
+    "url": "https://asiavisionled.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Asia Vision Technology",
+    "url": "https://asiavisionled.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://asiavisionled.com/images/logo.png"
+    }
+  },
+  "datePublished": "2026-11-30",
+  "dateModified": "2026-11-30",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://asiavisionled.com/blog/led-video-wall-digital-handover-package-rcfgx-binning-maps-guide"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Q1: What is the difference between an .rcfgx file and a cabinet calibration coefficient file?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An .rcfgx file (used in NovaStar receiving cards) stores the hardware timing, scan mode, refresh rate, grayscale bit depth, and driver-IC register parameters that allow a card to drive the module cleanly. Calibration coefficients are separate per-module optical correction tables that equalize brightness and color coordinates across neighboring cabinets. You need both files archived to swap a card or module seamlessly."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Q2: What control system brand does Asia Vision use by default for digital handover packages?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Asia Vision uses NovaStar as our default control system brand across commercial indoor, outdoor, and COB deployments, delivering unlocked .rcfgx / .scr topology and calibration archives upon commissioning (with Colorlight or Brompton supported optionally when specified in the project PI)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Q3: How should enterprise IT and AV teams store the digital handover package after commissioning?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Store two redundant copies: one inside the facility's version-controlled IT/AV repository (alongside the media player image and VLAN documentation) and one offline copy on a labeled USB drive inside the local AV equipment rack so on-site technicians can recover a failed card even during a network outage."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://asiavisionled.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://asiavisionled.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "LED Video Wall Digital Handover Package Audit: RCFGx Receiving-Card Configs, Binning Maps & As-Built Wiring Schematics",
+      "item": "https://asiavisionled.com/blog/led-video-wall-digital-handover-package-rcfgx-binning-maps-guide"
+    }
+  ]
+}
+  </script>
+  <style>
+
+    :root {
+      --navy: #0A1F44;
+      --navy-light: #143266;
+      --orange: #FF6B35;
+      --orange-dark: #E05520;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --text: #1E293B;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--navy-light); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--orange); }
+    .site-header {
+      background: var(--navy);
+      color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 3px solid var(--orange);
+    }
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.4px;
+      color: #fff;
+      text-decoration: none;
+    }
+    .brand span { color: var(--orange); }
+    .site-nav { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
+    .site-nav a {
+      color: #E2E8F0;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+    .site-nav a:hover { color: var(--orange); }
+    .nav-cta {
+      background: var(--orange);
+      color: #fff !important;
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-weight: 600 !important;
+    }
+    .nav-cta:hover { background: var(--orange-dark); }
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #102B5C 100%);
+      color: #fff;
+      padding: 44px 24px 52px;
+    }
+    .hero-inner {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .breadcrumb {
+      font-size: 0.86rem;
+      color: #CBD5E1;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .breadcrumb a { color: #CBD5E1; text-decoration: none; }
+    .breadcrumb a:hover { color: var(--orange); text-decoration: underline; }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 107, 53, 0.18);
+      color: #FFB090;
+      border: 1px solid rgba(255, 107, 53, 0.45);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(1.75rem, 3.2vw, 2.55rem);
+      line-height: 1.22;
+      font-weight: 800;
+      margin-bottom: 16px;
+      color: #fff;
+    }
+    .hero-meta {
+      font-size: 0.92rem;
+      color: #CBD5E1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 26px;
+    }
+    .hero-media {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.16);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+      background: #06142E;
+    }
+    .hero-media picture, .hero-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+    .article {
+      max-width: 920px;
+      margin: 36px auto 64px;
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 40px 44px;
+      box-shadow: 0 4px 24px rgba(10, 31, 68, 0.06);
+      border: 1px solid var(--border);
+    }
+    .article h2 {
+      color: var(--navy);
+      font-size: 1.55rem;
+      line-height: 1.3;
+      margin: 36px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #EEF2F7;
+    }
+    .article h3 {
+      color: var(--navy-light);
+      font-size: 1.2rem;
+      line-height: 1.35;
+      margin: 26px 0 10px;
+    }
+    .article p { margin-bottom: 16px; }
+    .article ul, .article ol {
+      margin: 0 0 18px 24px;
+    }
+    .article li { margin-bottom: 8px; }
+    .data-box {
+      background: #F1F5F9;
+      border-left: 4px solid var(--orange);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 18px 22px;
+      margin: 24px 0;
+    }
+    .data-box-title {
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+      font-size: 0.98rem;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 24px 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      min-width: 560px;
+    }
+    thead th {
+      background: var(--navy);
+      color: #fff;
+      text-align: left;
+      padding: 12px 14px;
+      font-weight: 600;
+    }
+    tbody td {
+      padding: 11px 14px;
+      border-top: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tbody tr:nth-child(even) { background: #F8FAFC; }
+    .article-img {
+      margin: 28px 0;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .article-img picture, .article-img img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .article-img figcaption {
+      padding: 12px 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: #fff;
+    }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+      background: #FAFBFD;
+    }
+    .faq-q {
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .faq-a {
+      color: var(--text);
+      margin-bottom: 0 !important;
+    }
+    .sources {
+      margin-top: 36px;
+      padding: 22px 24px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+    .sources h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .sources ul { margin-bottom: 0; font-size: 0.92rem; }
+    .related-links {
+      margin-top: 28px;
+      padding: 22px 24px;
+      background: #F1F5F9;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+    .related-links h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .related-links ul { margin-bottom: 0; }
+    .author-bio {
+      margin-top: 32px;
+      padding: 22px 24px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: var(--radius);
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+    }
+    .author-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 800;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .author-bio h3 { margin: 0 0 4px; font-size: 1.04rem; color: var(--navy); }
+    .author-bio p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    .cta-box {
+      margin-top: 32px;
+      background: linear-gradient(135deg, var(--navy) 0%, #17376E 100%);
+      color: #fff;
+      padding: 28px 30px;
+      border-radius: var(--radius);
+    }
+    .cta-box h2 {
+      color: #fff;
+      margin-top: 0;
+      border-bottom: none;
+      padding-bottom: 0;
+      font-size: 1.4rem;
+    }
+    .cta-box p { color: #E2E8F0; }
+    .cta-box a { color: #FFB090; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .cta-btn {
+      display: inline-block;
+      background: var(--orange);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.96rem;
+    }
+    .cta-btn:hover { background: var(--orange-dark); }
+    .cta-btn-sec {
+      display: inline-block;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.35);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.96rem;
+    }
+    .cta-btn-sec:hover { background: rgba(255,255,255,0.22); }
+    .site-footer {
+      background: var(--navy);
+      color: #94A3B8;
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 0.88rem;
+    }
+    .site-footer a { color: #E2E8F0; }
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 999;
+      background: #25D366;
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wa-float:hover { background: #1EBE5D; transform: translateY(-1px); }
+    @media (max-width: 720px) {
+      .article { padding: 24px 18px; margin: 20px 12px 48px; }
+      .hero { padding: 30px 18px 36px; }
+      .author-bio { flex-direction: column; }
+    }
+
+  
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="https://asiavisionled.com/">ASIA <span>VISION</span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="https://asiavisionled.com/products-v2">Products</a>
+        <a href="https://asiavisionled.com/solutions">Solutions</a>
+        <a href="https://asiavisionled.com/cases">Cases</a>
+        <a href="https://asiavisionled.com/blog/">Blog</a>
+        <a class="nav-cta" href="https://asiavisionled.com/contact">Get Quote</a>
+      </nav>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="hero-inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://asiavisionled.com/">Home</a>
+        <span>/</span>
+        <a href="https://asiavisionled.com/blog/">Blog</a>
+        <span>/</span>
+        <span>Commissioning &amp; Handover</span>
+      </nav>
+      <div class="hero-badge">Commissioning &amp; Handover</div>
+      <h1>LED Video Wall Digital Handover Package Audit: RCFGx Receiving-Card Configs, Binning Maps &amp; As-Built Wiring Schematics</h1>
+      <div class="hero-meta">
+        <span>By Asia Vision Engineering Team</span>
+        <span>Updated: 2026-11-30</span>
+        <span>2,062 words</span>
+      </div>
+      <div class="hero-media">
+        <img src="https://asiavisionled.com/images/blog/led-video-wall-digital-handover-package-rcfgx-binning-maps-guide/b25_15_hero_v1.jpg" alt="Commissioning engineer auditing digital handover files and receiving-card configs on LED video wall" width="1200" height="675" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+  <main class="article">
+    <div class="data-box">
+      <div class="data-box-title">Engineering Brief &amp; Scope</div>
+      <p style="margin-bottom:0;">Why physical sign-off without digital handover files creates costly vendor lock-in—a five-part audit checklist for NovaStar RCFGx receiving-card configs, calibration coefficients, LED binning maps, and as-built power/data schematics.</p>
+    </div>
+<p><em>By Asia Vision Engineering Team | Updated: November 30, 2026</em></p>
+<p>When a commercial LED video wall passes its visual brightness and dead-pixel inspection on site, most project owners focus on physical paperwork—signed delivery notes, warranty certificates, and cleaning instructions—before releasing the final commissioning retention payment. Six months later, when a receiving card fails or a spare module needs swapping, the facility IT team discovers they have no unlocked digital configuration files, no calibration coefficient backup, and no as-built data riser diagram.</p>
+<p>Without those digital assets, even a routine 15-minute card replacement turns into hours of trial-and-error remapping or forces the buyer to pay the original integrator for an emergency call-out. While our LED Display Acceptance Criteria Guide and Project Timeline Guide cover physical installation milestones, this guide defines the exact five-part Digital Handover Package buyers must audit and test-restore before final sign-off.</p>
+<p>Control System Brand Neutrality: File extensions such as .rcfgx, .scfg, and .scr are common formats used across major third-party LED control ecosystems (such as NovaStar, Colorlight, or other project-specified controllers). Asia Vision integrates third-party control systems according to the exact controller brand and model confirmed in your project quotation/PI—Asia Vision's confirmed default control system brand is NovaStar (with Colorlight and Brompton supported per project specification/PI). Verify that your handover archive matches the actual controller hardware installed on your wall.</p>
+<h2 id="why-physical-sign-off-without-digital-assets-creates-vendor-lock-in">Why Physical Sign-Off Without Digital Assets Creates Vendor Lock-In</h2>
+<figure class="article-img"><img alt="LED controller software displaying cabinet topology mapping and RCFGx configuration" loading="lazy" src="https://asiavisionled.com/images/blog/led-video-wall-digital-handover-package-rcfgx-binning-maps-guide/b25_15_photo1_v1.jpg"/><figcaption>LED controller software displaying cabinet topology mapping and RCFGx configuration</figcaption></figure><p>
+During factory burn-in and on-site commissioning, engineers configure scan rates, gamma tables, module cascade directions, and pixel-by-pixel brightness/color coefficients inside the sending/receiving cards. If those files remain solely on the commissioning engineer's laptop—or are saved inside password-locked project archives—the building owner is effectively locked out of their own display hardware.</p>
+<p>The chart below scores the post-handover operational and vendor lock-in risk of missing each digital asset (illustrative risk rubric):</p>
+<h2 id="the-five-part-digital-handover-package-checklist">The Five-Part Digital Handover Package Checklist</h2>
+<figure class="article-img"><img alt="As-built power and Cat6/fiber data routing schematic on LED video wall backplane" loading="lazy" src="https://asiavisionled.com/images/blog/led-video-wall-digital-handover-package-rcfgx-binning-maps-guide/b25_15_photo2_v1.jpg"/><figcaption>As-built power and Cat6/fiber data routing schematic on LED video wall backplane</figcaption></figure><p>
+Require all five items below to be delivered in unlocked, readable formats on two redundant media (a labeled USB drive stored in the control rack plus a cloud/email archive to the buyer's IT/AV lead):
+Asset 1: Unlocked Receiving-Card Configuration Files (.rcfgx / .cfg / Brand Equivalent)</p>
+<ul>
+<li>What It Governs: Driver IC timing, scan ratio (for example, 1/30 or 1/60 on fine-pitch indoor series like M-PRO Series), refresh rate, grayscale bit depth, and module pin-mapping.</li>
+<li>Audit Gate: Confirm the file is not encrypted or password-locked, matches the exact receiving-card firmware version installed in the cabinets, and includes the exact file extension required by your confirmed control system brand.</li>
+</ul>
+<h2 id="asset-2-screen-topology-port-mapping-files-scr-scfg-layout-map">Asset 2: Screen Topology &amp; Port-Mapping Files (.scr / .scfg / Layout Map)</h2>
+<ul>
+<li>What It Governs: Which physical Ethernet port on the video processor drives which column/row of cabinets, cascade direction (left-to-right, top-to-bottom, snake routing), and exact canvas resolution.</li>
+<li>Audit Gate: Open the topology file in the controller software and verify that the port-load map matches the physical wall (as shown in the port-grid test screen above).</li>
+</ul>
+<h2 id="asset-3-pixel-by-pixel-calibration-coefficient-database">Asset 3: Pixel-by-Pixel Calibration Coefficient Database</h2>
+<ul>
+<li>What It Governs: Warm-state brightness and chromaticity correction tables captured during optical calibration and 72-hour factory burn-in.</li>
+<li>
+<p>Audit Gate: If a spare module is installed without uploading its matching calibration coefficients (or if a receiving card is replaced without re-syncing coefficients), the swapped panel will appear brighter or tinted compared to adjacent cabinets. Verify both the full-wall coefficient database and the coefficients for any optional paid same-batch spare modules ordered with the project.
+Asset 4: LED Bin-Lot &amp; Batch Traceability Map</p>
+</li>
+<li>
+<p>What It Governs: Records the exact LED wavelength/luminance bin codes, module production batch ID, and PCB revision used in the active wall versus the paid spare-parts boxes.</p>
+</li>
+<li>Audit Gate: Essential if you ever need to order future spare modules from Asia Vision's Shenzhen factory (standard production operates on an 18-day factory dispatch schedule from Shenzhen, excluding international freight) or verify warranty lot provenance.</li>
+</ul>
+<h2 id="asset-5-as-built-power-data-riser-schematics-pdf-editable-cad">Asset 5: As-Built Power &amp; Data Riser Schematics (PDF + Editable CAD)</h2>
+<ul>
+<li>What It Governs: Final as-built (not merely pre-construction design) single-line AC breaker schedules, primary/backup Ethernet port routing, fiber-transceiver locations, and cabinet serial-number maps.</li>
+<li>Audit Gate: Verify that any field changes made during installation—such as swapping two Ethernet trunks or relocating a power distribution box—are red-lined and updated in the final PDF/CAD riser diagram.
+3. Service Recovery Time: Complete Archive vs. Missing Digital Files</li>
+</ul>
+<p>To illustrate why IT/AV teams should tie retention release to a live file-recovery test, the chart below compares illustrative technician recovery time during common post-handover maintenance events (illustrative engineering model; excludes parts shipping):</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Maintenance Scenario</th>
+<th>With Complete Unlocked Archive</th>
+<th>Missing Config / Calibration / Riser Files</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Swap Faulty Receiving Card</td>
+<td>≈ 15 min (load .rcfgx/config + .scr map)</td>
+<td>≈ 180 min (reverse-engineer scan/IC timing)</td>
+</tr>
+<tr>
+<td>Restore Screen Topology</td>
+<td>≈ 10 min (reload .scr/topology file)</td>
+<td>≈ 120 min (manual cabinet-by-cabinet mapping)</td>
+</tr>
+<tr>
+<td>Match Swapped Spare Module</td>
+<td>≈ 15 min (upload stored calibration DB)</td>
+<td>≈ 240 min (manual color/gamma eye-matching)</td>
+</tr>
+<tr>
+<td>Trace Faulty Data/Power Drop</td>
+<td>≈ 20 min (read as-built riser schematic)</td>
+<td>≈ 150 min (open cabinets to trace trunks)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-15-minute-live-restore-drill-before-releasing-retention">The 15-Minute Live "Restore Drill" Before Releasing Retention</h2>
+<figure class="article-img"><img alt="Chart scoring operational lock-in risk across missing digital handover package components" loading="lazy" src="https://asiavisionled.com/images/blog/led-video-wall-digital-handover-package-rcfgx-binning-maps-guide/b25_15_chart1_digital_handover_risk_rubric_v1.jpg"/><figcaption>Chart scoring operational lock-in risk across missing digital handover package components</figcaption></figure>
+<p>Never accept a zipped folder on trust alone. Before signing the final commissioning certificate and releasing retention:</p>
+<ol>
+<li>Test-Load the Files on a Blank/Backup Laptop: Install the confirmed controller software on the buyer's maintenance laptop (not the integrator's laptop), open the delivered configuration and topology files, and verify there are no password prompts or missing calibration links.</li>
+<li>Read Back From One Cabinet &amp; Compare: Read the live configuration from one active receiving card and verify its firmware version and parameters match the archived .rcfgx / .cfg file.</li>
+<li>Verify Spare-Module Calibration Sync: Confirm that any optional paid same-batch spare modules delivered to site are labeled with matching batch IDs and included in the calibration archive.</li>
+<li>Sign Off the Handover Register: Log the exact file names, SHA/date stamps, software version numbers, and USB/cloud storage locations in the final acceptance register.</li>
+</ol>
+<p>Related Handover &amp; Commissioning Guide: For the broader administrative and physical project handover workflow, see our LED Display Project Handover Guide. This audit focuses strictly on verifying unlocked digital configuration files, calibration coefficient databases, LED bin maps, and editable as-built schematics before releasing final retention.
+Frequently Asked Questions (FAQ)
+Q1: What is the difference between an .rcfgx file and a .scr / .scfg file?
+In compatible third-party control systems, .rcfgx (or brand-equivalent configuration files) stores the low-level hardware parameters of a single receiving card (driver IC, scan rate, module resolution), whereas .scr / .scfg stores the screen-wide cabinet topology and Ethernet port mapping. You need both to recover a wall after a card or processor swap.
+Q2: What is Asia Vision's default control system, and are other brands supported?
+Asia Vision's confirmed default control system brand is NovaStar (using .rcfgx / .scr configuration files), while Colorlight and Brompton remain supported per project specification and written Proforma Invoice confirmation. Always verify that your digital handover files match the exact controller hardware supplied for your order.
+Q3: Why do I need the calibration coefficient database if the screen already looks uniform?
+Calibration coefficients are stored inside the receiving cards and/or modules. If a receiving card fails and is replaced with a blank card, you need the archived calibration database to restore uniform brightness and white balance across the replaced zone.
+Q4: Should the integrator deliver editable as-built wiring diagrams or just a PDF?
+Request both a searchable PDF and native editable CAD/source files showing actual field-verified AC circuit numbers, primary/redundant Ethernet port paths, and fiber links.
+Q5: When are digital configuration files created at Asia Vision?
+At Asia Vision's Shenzhen factory, receiving-card configurations and Chroma/LightSpace calibration files are generated and verified during our 72-hour burn-in and OQC workflow within our 18-day factory dispatch cycle for standard lines, then finalized on site if the integrator adjusts field cabling topology.</p>
+<p>Preparing a commissioning acceptance checklist for a new LED wall? Explore Asia Vision's 12 Product Series, review M-PRO Indoor Fine-Pitch Series, or coordinate factory calibration and handover documentation with Our Shenzhen Team.</p>
+<h2 id="next-steps-request-a-project-quote-or-engineering-review">Next Steps: Request a Project Quote or Engineering Review</h2>
+<p>Planning a commercial LED video wall deployment or finalizing your RFQ specifications? Explore our 12 LED Display Series or contact our Shenzhen engineering team to request cabinet CAD drawings, NovaStar (default) or Colorlight/Brompton control-system configurations, and factory-direct Proforma Invoice pricing with our standard 18-day factory dispatch.</p>
+<figure class="article-img"><img alt="Chart comparing field service recovery time with complete digital handover files versus missing files" loading="lazy" src="https://asiavisionled.com/images/blog/led-video-wall-digital-handover-package-rcfgx-binning-maps-guide/b25_15_chart2_recovery_time_with_vs_without_files_v1.jpg"/><figcaption>Chart comparing field service recovery time with complete digital handover files versus missing files</figcaption></figure>
+<h2 id="integrating-digital-handover-verification-into-final-retention-release">Integrating Digital Handover Verification Into Final Retention Release</h2>
+<p>Most commercial AV contracts tie final 5% or 10% retention release solely to physical visual inspection—checking that the screen powers on, displays test patterns cleanly, and shows no dead pixels. Yet without a verified digital handover package archived in the owner's IT/AV repository, that wall remains operationally fragile the moment a receiving card fails two years later or a new integrator takes over service maintenance.</p>
+<p>Making digital handover verification a formal, non-waivable line item on the commissioning punch list eliminates vendor lock-in permanently:</p>
+<ul>
+<li><strong>Live Blank-Laptop Restore Drill:</strong> Require the commissioning engineer to load the archived <code>.rcfgx</code> configuration, topology map, and optical calibration files onto a clean client-owned laptop and push a test restore to a spare receiving card before sign-off.</li>
+<li><strong>Checksum &amp; Version Registry:</strong> Record the exact <a href="https://asiavisionled.com/">NovaStar</a> software build number, receiver firmware version, and file date stamps in the project closeout binder alongside as-built power and Cat6/fiber schematics.</li>
+<li><strong>Wave-Matched Spares Sync:</strong> Confirm that any optional paid same-batch spares sitting in site storage match the archived calibration package.</li>
+</ul>
+<h2 id="frequently-asked-questions-faq">Frequently Asked Questions (FAQ)</h2><div class="faq-item"><div class="faq-q">Q1: What is the difference between an .rcfgx file and a cabinet calibration coefficient file?</div><p class="faq-a">An <code>.rcfgx</code> file (used in <a href="https://asiavisionled.com/">NovaStar</a> receiving cards) stores the hardware timing, scan mode, refresh rate, grayscale bit depth, and driver-IC register parameters that allow a card to drive the module cleanly. Calibration coefficients are separate per-module optical correction tables that equalize brightness and color coordinates across neighboring cabinets. You need <strong>both</strong> files archived to swap a card or module seamlessly.</p></div><div class="faq-item"><div class="faq-q">Q2: What control system brand does Asia Vision use by default for digital handover packages?</div><p class="faq-a">Asia Vision uses <strong>NovaStar</strong> as our default control system brand across commercial indoor, outdoor, and COB deployments, delivering unlocked <code>.rcfgx</code> / <code>.scr</code> topology and calibration archives upon commissioning (with Colorlight or Brompton supported optionally when specified in the project PI).</p></div><div class="faq-item"><div class="faq-q">Q3: How should enterprise IT and AV teams store the digital handover package after commissioning?</div><p class="faq-a">Store two redundant copies: one inside the facility's version-controlled IT/AV repository (alongside the media player image and VLAN documentation) and one offline copy on a labeled USB drive inside the local AV equipment rack so on-site technicians can recover a failed card even during a network outage.</p></div>
+
+
+
+
+
+
+<h2 id="related-articles">Related Articles</h2>
+<ul>
+<li><a href="https://asiavisionled.com/blog/auditing-led-manufacturer-optical-calibration-lab-aging-rack-logs">Auditing an LED Manufacturer's Optical Calibration Lab &amp; Aging Rack Logs</a></li>
+<li><a href="https://asiavisionled.com/blog/multi-phase-led-video-wall-expansion-binning-compatibility-risk-guide">Multi-Phase LED Video Wall Expansion &amp; Binning Compatibility Risk Guide</a></li>
+<li><a href="https://asiavisionled.com/blog/commercial-led-display-controller-cms-network-security-infosec-audit-guide">Enterprise IT &amp; InfoSec Network Audit for LED Video Wall Controllers</a></li>
+</ul>
+<h2 id="sources-and-further-reading">Sources and Further Reading</h2>
+<ul>
+<li><a href="https://asiavisionled.com/factory">Asia Vision Engineering &amp; Commissioning Documentation</a></li>
+<li><a href="https://asiavisionled.com/products-v2">Asia Vision Indoor &amp; COB Product Specifications</a></li>
+</ul>
+<h2 id="about-the-author">About the Author</h2>
+<p><strong>Asia Vision Engineering Team</strong> — Shenzhen Asia Vision Technology Co., Ltd. (established 2021) is an ISO 9001:2015-certified LED display manufacturer operating a 5,000 m² facility and Class 10,000 cleanroom in Shenzhen, China. Our engineering and international project-delivery teams build commercial indoor, outdoor, COB, and rental dvLED systems with a standard 18-day factory dispatch schedule and NovaStar control architecture (with Colorlight or Brompton supported per project PI).</p>
+<h2 id="next-steps-request-a-project-quote-or-engineering-review-2">Next Steps: Request a Project Quote or Engineering Review</h2>
+<p>Ready to lock down technical specifications, factory-direct pricing, or pre-shipment verification for your upcoming LED display deployment? Contact our Shenzhen engineering team at <a href="https://asiavisionled.com/contact">https://asiavisionled.com/contact</a> or explore our <a href="https://asiavisionled.com/products-v2">full LED display product lineup</a> and <a href="https://asiavisionled.com/factory">Shenzhen manufacturing facility</a>.</p>
+    <div class="cta-box">
+      <h2>Request a Factory Specification and Quote</h2>
+      <p>Send your wall size, pixel pitch, viewing distance, and installation environment to Asia Vision Technology. Standard production at the 5,000 m² Shenzhen factory includes a 72-hour burn-in and 18-day factory dispatch.</p>
+      <div class="cta-actions">
+        <a class="cta-btn" href="https://asiavisionled.com/contact">Request Engineering Quote</a>
+        <a class="cta-btn-sec" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 Asia Vision Technology Co., Ltd. Shenzhen, China. | <a href="https://asiavisionled.com/products-v2">Products</a> &middot; <a href="https://asiavisionled.com/blog/">Blog</a> &middot; <a href="https://asiavisionled.com/contact">Contact</a></p>
+  </footer>
+  <a class="wa-float" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer" aria-label="Chat with Asia Vision on WhatsApp">
+    WhatsApp Engineering Support
+  </a>
+</body>
+</html>
