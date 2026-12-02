@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GOB vs. Standard SMD vs. Flip-Chip COB at Identical Pixel Pitches (P1.25–P2.60): Exact Price Premiums &amp; Durability Math | Asia Vision LED</title>
+  <meta name="description" content="An engineering price-and-durability audit comparing standard SMD, GOB-coated SMD, and flip-chip COB at matched pixel pitches (P2.60, P1.95, P1.56, and P1.25) using verified Asia Vision EXW pricing.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/blog/gob-vs-smd-vs-cob-led-display-same-pitch-price-durability-guide">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Asia Vision Technology">
+  <meta property="og:title" content="GOB vs. Standard SMD vs. Flip-Chip COB at Identical Pixel Pitches (P1.25–P2.60): Exact Price Premiums &amp; Durability Math">
+  <meta property="og:description" content="An engineering price-and-durability audit comparing standard SMD, GOB-coated SMD, and flip-chip COB at matched pixel pitches (P2.60, P1.95, P1.56, and P1.25) using verified Asia Vision EXW pricing.">
+  <meta property="og:url" content="https://asiavisionled.com/blog/gob-vs-smd-vs-cob-led-display-same-pitch-price-durability-guide">
+  <meta property="og:image" content="https://asiavisionled.com/blog/images/gob-vs-smd-vs-cob-led-display-same-pitch-price-durability-guide/gob-vs-smd-vs-cob-led-display-same-pitch-price-durability-guide-hero.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GOB vs. Standard SMD vs. Flip-Chip COB at Identical Pixel Pitches (P1.25–P2.60): Exact Price Premiums &amp; Durability Math">
+  <meta name="twitter:description" content="An engineering price-and-durability audit comparing standard SMD, GOB-coated SMD, and flip-chip COB at matched pixel pitches (P2.60, P1.95, P1.56, and P1.25) using verified Asia Vision EXW pricing.">
+  <meta name="twitter:image" content="https://asiavisionled.com/blog/images/gob-vs-smd-vs-cob-led-display-same-pitch-price-durability-guide/gob-vs-smd-vs-cob-led-display-same-pitch-price-durability-guide-hero.jpg">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "GOB vs. Standard SMD vs. Flip-Chip COB at Identical Pixel Pitches (P1.25–P2.60): Exact Price Premiums & Durability Math", "description": "An engineering price-and-durability audit comparing standard SMD, GOB-coated SMD, and flip-chip COB at matched pixel pitches (P2.60, P1.95, P1.56, and P1.25) using verified Asia Vision EXW pricing.", "image": "https://asiavisionled.com/blog/images/gob-vs-smd-vs-cob-led-display-same-pitch-price-durability-guide/gob-vs-smd-vs-cob-led-display-same-pitch-price-durability-guide-hero.jpg", "datePublished": "2026-11-19", "dateModified": "2026-11-19", "author": {"@type": "Organization", "name": "Asia Vision Technology Engineering Team", "url": "https://asiavisionled.com/"}, "publisher": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com/", "logo": {"@type": "ImageObject", "url": "https://asiavisionled.com/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://asiavisionled.com/blog/gob-vs-smd-vs-cob-led-display-same-pitch-price-durability-guide"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does GOB coating reduce brightness or cause yellowing over time?", "acceptedAnswer": {"@type": "Answer", "text": "Optical-grade GOB resin introduces minimal luminance transmission loss on indoor screens (S1.95-GOB and S2.6-GOB maintain the exact same 700 nits rating as bare S1.95 and S2.60), and UV-stabilized formulations prevent yellowing indoors."}}, {"@type": "Question", "name": "Why is `Z1.95` COB brighter than `S1.95-GOB` (1,200 nits vs. 700 nits)?", "acceptedAnswer": {"@type": "Answer", "text": "Z1.95 uses flip-chip COB dies with a 1/16S scan ratio and 600 W/m² power budget (1,200 nits), whereas S1.95-GOB runs 1/32S at 460 W/m² (700 nits)."}}, {"@type": "Question", "name": "If I buy GOB or COB, how many spare modules should I order?", "acceptedAnswer": {"@type": "Answer", "text": "Order 3% to 5% spare modules from the exact same production batch and LED bin so any physically damaged module can be swapped in under two minutes with zero color shift."}}, {"@type": "Question", "name": "Where does Asia Vision produce its COB and GOB modules?", "acceptedAnswer": {"@type": "Answer", "text": "Both flip-chip COB (in a Class 10,000 cleanroom) and GOB-coated SMD lines operate inside Asia Vision's 5,000 m² Shenzhen factory, with every batch completing a 72-hour burn-in test before dispatch."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://asiavisionled.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://asiavisionled.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "GOB vs. Standard SMD vs. Flip-Chip COB at Identical Pixel Pitches (P1.25–P2.60): Exact Price Premiums & Durability Math", "item": "https://asiavisionled.com/blog/gob-vs-smd-vs-cob-led-display-same-pitch-price-durability-guide"}]}</script>
+  <style>
+:root {
+  --navy: #0A1F44;
+  --navy-dark: #071633;
+  --orange: #FF6B35;
+  --orange-hover: #E85A24;
+  --bg: #F8FAFC;
+  --surface: #FFFFFF;
+  --text: #1E293B;
+  --muted: #475569;
+  --border: #E2E8F0;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.72;
+  font-size: 16px;
+}
+a { color: var(--orange); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.site-header {
+  background: var(--navy);
+  color: #FFFFFF;
+  border-bottom: 3px solid var(--orange);
+}
+.site-header-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.brand {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  letter-spacing: 0.4px;
+}
+.brand span { color: var(--orange); }
+.site-nav { display: flex; gap: 20px; flex-wrap: wrap; }
+.site-nav a { color: #E2E8F0; font-weight: 500; font-size: 0.95rem; }
+.site-nav a:hover { color: #FFFFFF; text-decoration: none; }
+.hero {
+  background: linear-gradient(135deg, var(--navy) 0%, #133163 100%);
+  color: #FFFFFF;
+  padding: 44px 24px 52px;
+}
+.hero-inner {
+  max-width: 920px;
+  margin: 0 auto;
+}
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 0.88rem;
+  color: #CBD5E1;
+  margin-bottom: 18px;
+}
+.breadcrumb a { color: #FFD2C2; }
+.breadcrumb span.sep { color: #94A3B8; }
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 14px;
+  font-size: 0.88rem;
+}
+.category-badge {
+  background: var(--orange);
+  color: #FFFFFF;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.3px;
+}
+.hero h1 {
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+  line-height: 1.22;
+  font-weight: 800;
+  margin-bottom: 16px;
+  color: #FFFFFF;
+}
+.hero-desc {
+  font-size: 1.06rem;
+  color: #E2E8F0;
+  max-width: 820px;
+}
+.article {
+  max-width: 920px;
+  margin: -28px auto 56px;
+  background: var(--surface);
+  border-radius: 14px;
+  box-shadow: 0 12px 32px rgba(10, 31, 68, 0.08);
+  padding: 36px 40px 44px;
+  border: 1px solid var(--border);
+}
+.article h2 {
+  color: var(--navy);
+  font-size: 1.5rem;
+  line-height: 1.3;
+  margin: 34px 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #EDF2F7;
+}
+.article h3 {
+  color: var(--navy);
+  font-size: 1.18rem;
+  margin: 24px 0 10px;
+}
+.article p { margin-bottom: 16px; color: var(--text); }
+.article ul, .article ol { margin: 0 0 18px 24px; }
+.article li { margin-bottom: 9px; }
+.article code {
+  background: #F1F5F9;
+  color: var(--navy);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.92em;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+.article-img {
+  margin: 24px 0 28px;
+  text-align: center;
+}
+.article-img img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  display: block;
+  margin: 0 auto;
+}
+.article-img figcaption {
+  margin-top: 10px;
+  font-size: 0.88rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 22px 0 26px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+.table-wrap table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.94rem;
+}
+.table-wrap th {
+  background: var(--navy);
+  color: #FFFFFF;
+  text-align: left;
+  padding: 12px 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.table-wrap td {
+  padding: 11px 14px;
+  border-top: 1px solid var(--border);
+  vertical-align: top;
+}
+.table-wrap tbody tr:nth-child(even) { background: #F8FAFC; }
+.data-box {
+  background: #F8FAFC;
+  border: 1px solid #CBD5E1;
+  border-left: 4px solid var(--orange);
+  border-radius: 10px;
+  padding: 18px 20px;
+  margin: 24px 0 28px;
+}
+.data-box-label {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: var(--orange);
+  margin-bottom: 10px;
+}
+.faq-item {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin-bottom: 14px;
+  background: #FFFFFF;
+}
+.faq-q {
+  font-weight: 700;
+  color: var(--navy);
+  font-size: 1.04rem;
+  margin-bottom: 8px;
+}
+.faq-a {
+  color: var(--text);
+  margin-bottom: 0;
+}
+.sources {
+  margin-top: 32px;
+  padding: 20px 24px;
+  background: #F8FAFC;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+.sources h3 { margin-top: 0; color: var(--navy); font-size: 1.08rem; }
+.sources ul { margin: 10px 0 0 20px; font-size: 0.92rem; color: var(--muted); }
+.related-links {
+  margin-top: 28px;
+  padding: 22px 24px;
+  background: #F1F5F9;
+  border-radius: 10px;
+}
+.related-links h3 { margin-top: 0; color: var(--navy); font-size: 1.08rem; }
+.related-links ul { margin: 10px 0 0 20px; }
+.related-links li { margin-bottom: 6px; }
+.author-bio {
+  margin-top: 28px;
+  padding: 20px 24px;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--navy);
+  border-radius: 10px;
+  background: #FFFFFF;
+}
+.author-bio strong { color: var(--navy); display: block; margin-bottom: 4px; }
+.author-bio p { margin-bottom: 0; font-size: 0.93rem; color: var(--muted); }
+.cta-box {
+  margin-top: 32px;
+  padding: 28px 30px;
+  background: linear-gradient(135deg, var(--navy) 0%, #14366E 100%);
+  color: #FFFFFF;
+  border-radius: 12px;
+  text-align: left;
+}
+.cta-box p { color: #E2E8F0; margin-bottom: 18px; font-size: 1.02rem; }
+.cta-box a.cta-link { color: #FFD2C2; text-decoration: underline; }
+.cta-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.cta-btn {
+  display: inline-block;
+  background: var(--orange);
+  color: #FFFFFF !important;
+  font-weight: 700;
+  padding: 12px 22px;
+  border-radius: 8px;
+  text-decoration: none !important;
+}
+.cta-btn:hover { background: var(--orange-hover); }
+.cta-btn-secondary {
+  display: inline-block;
+  background: rgba(255,255,255,0.12);
+  color: #FFFFFF !important;
+  border: 1px solid rgba(255,255,255,0.35);
+  font-weight: 600;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none !important;
+}
+.site-footer {
+  background: var(--navy-dark);
+  color: #94A3B8;
+  text-align: center;
+  padding: 28px 24px;
+  font-size: 0.88rem;
+}
+.site-footer a { color: #CBD5E1; }
+.whatsapp-float {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  background: #25D366;
+  color: #FFFFFF !important;
+  font-weight: 700;
+  font-size: 0.92rem;
+  padding: 12px 18px;
+  border-radius: 999px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.22);
+  z-index: 999;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none !important;
+}
+.whatsapp-float:hover { background: #1EBE5D; }
+@media (max-width: 720px) {
+  .article { padding: 24px 18px 32px; margin: -18px 12px 44px; }
+  .hero { padding: 32px 18px 40px; }
+}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a href="/" class="brand">ASIA VISION <span>LED</span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="/">Home</a>
+        <a href="/products-v2">Products</a>
+        <a href="/factory">Factory</a>
+        <a href="/blog/">Blog</a>
+        <a href="/contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span class="sep">/</span>
+        <a href="/blog/">Blog</a><span class="sep">/</span>
+        <span>GOB vs. Standard SMD vs. Flip-Chip COB at Identical Pixel Pitches (P1.25–P2.60): Exact Price Premiums &amp; Durability Math</span>
+      </nav>
+      <div class="hero-meta">
+        <span class="category-badge">Packaging &amp; Procurement</span>
+        <span>Published: 2026-11-19</span>
+        <span>Asia Vision Engineering Desk</span>
+      </div>
+      <h1>GOB vs. Standard SMD vs. Flip-Chip COB at Identical Pixel Pitches (P1.25–P2.60): Exact Price Premiums &amp; Durability Math</h1>
+      <p class="hero-desc">An engineering price-and-durability audit comparing standard SMD, GOB-coated SMD, and flip-chip COB at matched pixel pitches (P2.60, P1.95, P1.56, and P1.25) using verified Asia Vision EXW pricing.</p>
+    </div>
+  </section>
+
+  <main class="article">
+    <figure class="article-img"><picture><source srcset="./images/gob-vs-smd-vs-cob-led-display-same-pitch-price-durability-guide/gob-vs-smd-vs-cob-led-display-same-pitch-price-durability-guide-hero.webp" type="image/webp"><img src="./images/gob-vs-smd-vs-cob-led-display-same-pitch-price-durability-guide/gob-vs-smd-vs-cob-led-display-same-pitch-price-durability-guide-hero.jpg" alt="Comparison of an Asia Vision flip-chip COB matte black module and M-PRO standard SMD LED cabinet face with same-pitch P1.25 to P2.60 pricing specs" width="1600" height="900" loading="lazy"></picture><figcaption>Same-pitch LED packaging trade-off: GOB adds +14.7% to +18.0% on P1.95-P2.60 rental SMD, while fixed P1.25 flip-chip COB narrows to a +9.7% to +9.8% premium (Asia Vision product photos).</figcaption></figure><p>When B2B integrators specify fine-pitch indoor displays (<code>P1.25</code> to <code>P2.60</code>), the toughest procurement debate is rarely pixel pitch—it is <strong>LED packaging protection</strong>: stick with bare <strong>Standard SMD</strong>, add a <strong>GOB (Glue-on-Board)</strong> epoxy overcoat, or step all the way up to <strong>Flip-Chip COB (Chip-on-Board)</strong>.</p><p>Many buyers assume COB always carries a prohibitive 50%–100% price penalty. Comparing matched same-pitch factory prices across <a href="https://asiavisionled.com/">Asia Vision Technology</a>&#x27;s official quotation reveals a far sharper procurement inflection point: <strong>while rental COB carries a +48.7% to +68.2% premium at P1.95–P2.60 (making GOB the sweet spot for touring stages), fixed fine-pitch COB drops to just a +9.7% to +9.8% premium at P1.25.</strong></p><h2>Same-Pitch Factory Price Ladder: SMD vs. GOB vs. COB</h2><p>Comparing identical cabinet footprints (<code>500×500 mm</code> for rental/modular and <code>600×337.5 mm</code> for 16:9 fixed) isolates the exact dollar premium for each encapsulation tier:</p><div class="table-wrap"><table><thead><tr><th>Pitch &amp; Platform</th><th>Standard SMD (USD/m²)</th><th>GOB-Coated SMD (USD/m²)</th><th>Flip-Chip COB (USD/m²)</th><th>COB vs. SMD Delta</th></tr></thead><tbody><tr><td><strong>P2.60 Rental (500×500)</strong></td><td><code>S2.60</code>: <strong>$889</strong></td><td><code>S2.6-GOB</code>: <strong>$1,049</strong> (+18.0%)</td><td><a href="https://asiavisionled.com/products/cob-z"><code>Z2.6</code></a>: <strong>$1,495</strong></td><td>+$606/m² (<strong>+68.2%</strong>)</td></tr><tr><td><strong>P1.95 Rental (500×500)</strong></td><td><code>S1.95</code>: <strong>$1,152</strong></td><td><code>S1.95-GOB</code>: <strong>$1,321</strong> (+14.7%)</td><td><a href="https://asiavisionled.com/products/cob-z"><code>Z1.95</code></a>: <strong>$1,713</strong></td><td>+$561/m² (<strong>+48.7%</strong>)</td></tr><tr><td><strong>P1.56 Fixed (500×500)</strong></td><td><code>X1.56</code>: <strong>$1,067</strong></td><td>Optional GOB add-on</td><td><code>X1.56-COB</code>: <strong>$1,340</strong></td><td>+$273/m² (<strong>+25.6%</strong>)</td></tr><tr><td><strong>P1.56 16:9 (600×337.5)</strong></td><td><a href="https://asiavisionled.com/products/m-pro"><code>M1.56-PRO</code></a>: <strong>$1,168</strong></td><td>Optional GOB add-on</td><td><code>CV1.56</code>: <strong>$1,402</strong></td><td>+$234/m² (<strong>+20.0%</strong>)</td></tr><tr><td><strong>P1.25 Fixed (500×500)</strong></td><td><code>X1.25</code>: <strong>$1,405</strong></td><td>Optional GOB add-on</td><td><code>X1.25-COB</code>: <strong>$1,542</strong></td><td>+$137/m² (<strong>+9.8%</strong>)</td></tr><tr><td><strong>P1.25 16:9 (600×337.5)</strong></td><td><a href="https://asiavisionled.com/products/m-pro"><code>M1.25-PRO</code></a>: <strong>$1,490</strong></td><td>Optional GOB add-on</td><td><code>CV1.25-PRO</code>: <strong>$1,635</strong></td><td>+$145/m² (<strong>+9.7%</strong>)</td></tr></tbody></table></div><figure class="article-img data-box"><span class="data-box-label">Engineering Data Chart</span><picture><source srcset="./images/gob-vs-smd-vs-cob-led-display-same-pitch-price-durability-guide/gob-vs-smd-vs-cob-led-display-same-pitch-price-durability-guide-data-chart-1.webp" type="image/webp"><img src="./images/gob-vs-smd-vs-cob-led-display-same-pitch-price-durability-guide/gob-vs-smd-vs-cob-led-display-same-pitch-price-durability-guide-data-chart-1.jpg" alt="Same-Pitch Factory Price Comparison: Standard SMD vs. GOB vs. COB (USD/m²)" width="1200" height="675" loading="lazy"></picture><figcaption>Data Chart 1: Same-Pitch Factory Price Comparison: Standard SMD vs. GOB vs. COB (USD/m²)</figcaption></figure><h2>Why the COB Premium Collapses Below 10% at P1.25</h2><p>Look at the convergence curve across pitches:</p><ul><li><strong>At P2.60 (<code>147,456 px/m²</code>)</strong>: Discrete <code>1515</code> SMD packages are mature, fast to pick-and-place, and inexpensive (<code>$889/m²</code> on <code>S2.60</code>). Adding GOB protection (<code>S2.6-GOB</code>, <code>$1,049/m²</code>) costs just <strong>+$160/m² (+18.0%)</strong>—or <code>+$18</code> per <code>250×500 mm</code> module (<code>$77</code> vs. <code>$59</code>)—whereas stepping to <code>Z2.6</code> COB (<code>$1,495/m²</code>) adds <strong>+68.2%</strong>.</li><li><strong>At P1.95 (<code>262,144 px/m²</code>)</strong>: <code>S1.95-GOB</code> (<code>$1,321/m²</code>) adds <strong>+$169/m² (+14.7%)</strong> over <code>S1.95</code> (<code>$1,152/m²</code>), while <code>Z1.95</code> COB (<code>$1,713/m²</code>) adds <strong>+48.7%</strong> (while also boosting brightness from <code>700 nits</code> to <code>1,200 nits</code>).</li><li><strong>At P1.25 (<code>640,000 px/m²</code>)</strong>: Microscopic <code>1010</code> SMD LEDs become slower to mount and suffer higher yield loss during reflow and handling. Meanwhile, mass-transfer flip-chip COB scales effortlessly—narrowing the factory price gap to just <strong>+$137/m² (+9.8%)</strong> on <code>X1.25-COB</code> and <strong>+$145/m² (+9.7%)</strong> on <code>CV1.25-PRO</code>.</li></ul><figure class="article-img data-box"><span class="data-box-label">Engineering Data Chart</span><picture><source srcset="./images/gob-vs-smd-vs-cob-led-display-same-pitch-price-durability-guide/gob-vs-smd-vs-cob-led-display-same-pitch-price-durability-guide-data-chart-2.webp" type="image/webp"><img src="./images/gob-vs-smd-vs-cob-led-display-same-pitch-price-durability-guide/gob-vs-smd-vs-cob-led-display-same-pitch-price-durability-guide-data-chart-2.jpg" alt="Hardware Price Premium Over Standard SMD (%): GOB vs. Flip-Chip COB" width="1200" height="675" loading="lazy"></picture><figcaption>Data Chart 2: Hardware Price Premium Over Standard SMD (%): GOB vs. Flip-Chip COB</figcaption></figure><h2>Impact Resistance, Thermal Load &amp; Field Repair Trade-Offs</h2><ol><li><strong>Anti-Knock Durability</strong>: Bare SMD LEDs at <code>P1.25–P1.95</code> shear easily if struck by flight cases, backpacks, or vacuum wands. Both GOB and COB seal the display face under protective resin; Asia Vision&#x27;s <a href="https://asiavisionled.com/products/cob-z">COB Z Series</a> delivers <strong>3.5× higher anti-knock resistance</strong> than bare SMD while keeping a uniform matte black surface.</li><li><strong>Power &amp; Thermal Advantage of COB</strong>: On <code>600×337.5 mm</code> 16:9 walls, <code>CV1.25-PRO</code> COB runs at <strong>450 W/m²</strong> peak (and <code>CV1.25-PRO+</code> drops to <strong>200 W/m²</strong>) compared to <strong>560 W/m²</strong> on <code>M1.25-PRO</code> SMD—trimming HVAC heat load by <strong>19.6% to 64.3%</strong>.</li><li><strong>Repairability</strong>: Bare SMD can be hot-air reworked pixel-by-pixel by skilled technicians. Both <strong>GOB</strong> and <strong>COB</strong> require <strong>module-level swap</strong> on site, so buyers should always include <strong>3%–5% matched-bin spare modules</strong> in the initial purchase order.</li></ol><figure class="article-img"><picture><source srcset="./images/gob-vs-smd-vs-cob-led-display-same-pitch-price-durability-guide/gob-vs-smd-vs-cob-led-display-same-pitch-price-durability-guide-inline-1.webp" type="image/webp"><img src="./images/gob-vs-smd-vs-cob-led-display-same-pitch-price-durability-guide/gob-vs-smd-vs-cob-led-display-same-pitch-price-durability-guide-inline-1.jpg" alt="Close-up front view of an Asia Vision flip-chip COB LED module showing its seamless resin-sealed matte black surface" width="1200" height="675" loading="lazy"></picture><figcaption>Asia Vision flip-chip COB module face: full resin encapsulation eliminates exposed SMD solder joints and delivers 3.5x higher anti-knock durability (Asia Vision product photo).</figcaption></figure><h2>Procurement Decision Rule by Pitch</h2><ul><li><strong>P2.60–P1.95 Touring Rental</strong>: Specify <strong>GOB-coated SMD (<code>S2.6-GOB</code> / <code>S1.95-GOB</code>)</strong> to eliminate edge-pixel knockoffs for +14.7%–18.0% CapEx; choose <strong>COB (<code>Z2.6</code> / <code>Z1.95</code>)</strong> when clients demand 1,200-nit broadcast contrast and zero-glare camera performance.</li><li><strong>P1.56 Fixed Indoor</strong>: Compare GOB-coated SMD against <code>X1.56-COB</code> / <code>CV1.56</code> (+20.0%–25.6%); COB wins in high-touch public corridors and 24/7 rooms.</li><li><strong>P1.25 Fixed Indoor</strong>: At <strong>+9.7% to +9.8%</strong>, <strong>flip-chip COB (<code>CV1.25-PRO</code> / <code>X1.25-COB</code>)</strong> is almost always the superior long-term value over bare SMD—especially once you factor in GOB coating cost and lower 450 W/m² heat load.</li></ul><figure class="article-img"><picture><source srcset="./images/gob-vs-smd-vs-cob-led-display-same-pitch-price-durability-guide/gob-vs-smd-vs-cob-led-display-same-pitch-price-durability-guide-inline-2.webp" type="image/webp"><img src="./images/gob-vs-smd-vs-cob-led-display-same-pitch-price-durability-guide/gob-vs-smd-vs-cob-led-display-same-pitch-price-durability-guide-inline-2.jpg" alt="Side-by-side view of an Asia Vision SMD LED display front face and rear module PCB with magnetic mounts for rapid spare-module replacement" width="1200" height="675" loading="lazy"></picture><figcaption>GOB-coated SMD and flip-chip COB both require on-site module-level swaps rather than pixel rework, making 3%-5% matched-bin spare modules essential (Asia Vision product photos).</figcaption></figure><h2>Frequently Asked Questions (FAQ)</h2><div class="faq-item"><div class="faq-q">1. Does GOB coating reduce brightness or cause yellowing over time?</div><p class="faq-a">Optical-grade GOB resin introduces minimal luminance transmission loss on indoor screens (<code>S1.95-GOB</code> and <code>S2.6-GOB</code> maintain the exact same <strong>700 nits</strong> rating as bare <code>S1.95</code> and <code>S2.60</code>), and UV-stabilized formulations prevent yellowing indoors.</p></div><div class="faq-item"><div class="faq-q">2. Why is <code>Z1.95</code> COB brighter than <code>S1.95-GOB</code> (1,200 nits vs. 700 nits)?</div><p class="faq-a"><code>Z1.95</code> uses flip-chip COB dies with a <code>1/16S</code> scan ratio and <code>600 W/m²</code> power budget (<code>1,200 nits</code>), whereas <code>S1.95-GOB</code> runs <code>1/32S</code> at <code>460 W/m²</code> (<code>700 nits</code>).</p></div><div class="faq-item"><div class="faq-q">3. If I buy GOB or COB, how many spare modules should I order?</div><p class="faq-a">Order <strong>3% to 5% spare modules</strong> from the exact same production batch and LED bin so any physically damaged module can be swapped in under two minutes with zero color shift.</p></div><div class="faq-item"><div class="faq-q">4. Where does Asia Vision produce its COB and GOB modules?</div><p class="faq-a">Both flip-chip COB (in a Class 10,000 cleanroom) and GOB-coated SMD lines operate inside Asia Vision&#x27;s <a href="https://asiavisionled.com/factory">5,000 m² Shenzhen factory</a>, with every batch completing a <strong>72-hour burn-in test</strong> before dispatch.</p></div>
+
+    <section class="sources">
+      <h3>Sources &amp; Engineering References</h3>
+      <ul>
+        <li>Asia Vision Technology Official Factory EXW Quotation &amp; Engineering Specification Sheets (Shenzhen, 2026)</li><li><a href="https://asiavisionled.com/">Asia Vision Technology</a> — Official Asia Vision Reference</li><li><a href="https://asiavisionled.com/products/cob-z">Z2.6</a> — Official Asia Vision Reference</li><li><a href="https://asiavisionled.com/products/m-pro">M1.56-PRO</a> — Official Asia Vision Reference</li><li><a href="https://asiavisionled.com/factory">5,000 m² Shenzhen factory</a> — Official Asia Vision Reference</li>
+      </ul>
+    </section>
+
+    <section class="related-links">
+      <h3>Related Engineering Guides</h3>
+      <ul>
+        <li><a href="/blog/p0-93-cob-vs-mip-micro-pitch-led-display-control-room-guide">P0.93 Micro-Pitch COB vs. MIP (Micro LED in Package): Pricing, 200 W/m² Power Efficiency &amp; 4K/8K Control-Room Scaling</a></li><li><a href="/blog/outdoor-led-grille-mesh-p10-4-vs-p15-625-vs-solid-cabinet-facade-guide">Outdoor LED Grille &amp; Mesh Curtain Displays (P10.4 vs. P15.625) vs. Solid Cabinets: High-Rise Wind Load, IP67 &amp; Facade Cost Math</a></li><li><a href="/blog/outdoor-led-pixel-pitch-p3-91-to-p10-viewing-distance-cost-guide">Outdoor LED Pixel Pitch Selection (P3.91 to P10): 20/20 Visual Acuity Math, Pixel Density &amp; Cost-per-m² Optimization</a></li>
+      </ul>
+    </section>
+
+    <section class="author-bio">
+      <strong>Asia Vision Technology Engineering Team</strong>
+      <p>Prepared by LED display system engineers at Asia Vision Technology's 5,000 m² Shenzhen manufacturing facility. All EXW pricing, power budgets, and mechanical specs are verified against official factory quotation sheets and 72-hour burn-in production standards.</p>
+    </section>
+
+    <p class="price-note" style="font-size:0.85rem;color:#475569;margin-top:12px;"><em>Note on Reference Figures:</em> All USD/m² pricing, packing configurations, and optical/power figures in this guide and its charts are indicative Shenzhen factory-direct FOB reference benchmarks based on sample 2026 configurations and do not constitute a binding commercial offer; final specifications, packing terms, and pricing are confirmed per project in a written Proforma Invoice.</p>
+<section class="cta-box">
+      <p><strong>Deciding between SMD, GOB, and COB for your next fine-pitch project?</strong> Explore full specifications at <a href="https://asiavisionled.com/">asiavisionled.com</a> to compare matched-pitch quotes and spare-module kits.</p>
+      <div class="cta-actions">
+        <a class="cta-btn" href="https://wa.me/8617276665558" target="_blank" rel="noopener">WhatsApp Engineering Desk</a>
+        <a class="cta-btn-secondary" href="https://asiavisionled.com/contact">Request Official EXW Quote</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Asia Vision Technology Co., Ltd. &middot; Shenzhen, China &middot; <a href="https://asiavisionled.com/">asiavisionled.com</a></p>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/8617276665558" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    WhatsApp Us
+  </a>
+</body>
+</html>
