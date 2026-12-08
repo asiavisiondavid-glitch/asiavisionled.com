@@ -551,6 +551,77 @@
 /zh/faq/index.html             /zh/faq/               301!
 /zh/blog/index.html            /zh/blog/              301!
 
+
+# --- 草稿语种 es / pt / de（noindex，hreflang 与 sitemap 默认关闭）---
+# 公开路径 /pt/ 对应内部语言码 pt-BR。开关见 /i18n/locales.json（默认全关）。
+# 这些规则只提供与 /zh/ 相同的干净 URL，不表示已允许索引。
+/es/index.html                /es/                     301!
+/es/about.html                /es/about                301!
+/es/contact.html              /es/contact              301!
+/es/products-v2.html          /es/products-v2          301!
+/es/products.html             /es/products-v2          301!
+/es/products/cob-cv-pro.html  /es/products/cob-cv-pro  301!
+/es/products/cob-ef.html      /es/products/cob-ef      301!
+/es/products/cob-eh-pro.html  /es/products/cob-eh-pro  301!
+/es/products/cob-z.html       /es/products/cob-z       301!
+/es/products/cob-zh.html      /es/products/cob-zh      301!
+/es/products/d-pro.html       /es/products/d-pro       301!
+/es/products/e-pro.html       /es/products/e-pro       301!
+/es/products/m-pro.html       /es/products/m-pro       301!
+/es/products/r-pro.html       /es/products/r-pro       301!
+/es/products/rh-pro-cob.html  /es/products/rh-pro-cob  301!
+/es/products/s-series.html    /es/products/s-series    301!
+/es/products/x-series.html    /es/products/x-series    301!
+/es/cases/index.html          /es/cases/               301!
+/es/factory/index.html        /es/factory/             301!
+/es/faq/index.html            /es/faq/                 301!
+/es/blog/index.html           /es/blog/                301!
+/pt/index.html                /pt/                     301!
+/pt/about.html                /pt/about                301!
+/pt/contact.html              /pt/contact              301!
+/pt/products-v2.html          /pt/products-v2          301!
+/pt/products.html             /pt/products-v2          301!
+/pt/products/cob-cv-pro.html  /pt/products/cob-cv-pro  301!
+/pt/products/cob-ef.html      /pt/products/cob-ef      301!
+/pt/products/cob-eh-pro.html  /pt/products/cob-eh-pro  301!
+/pt/products/cob-z.html       /pt/products/cob-z       301!
+/pt/products/cob-zh.html      /pt/products/cob-zh      301!
+/pt/products/d-pro.html       /pt/products/d-pro       301!
+/pt/products/e-pro.html       /pt/products/e-pro       301!
+/pt/products/m-pro.html       /pt/products/m-pro       301!
+/pt/products/r-pro.html       /pt/products/r-pro       301!
+/pt/products/rh-pro-cob.html  /pt/products/rh-pro-cob  301!
+/pt/products/s-series.html    /pt/products/s-series    301!
+/pt/products/x-series.html    /pt/products/x-series    301!
+/pt/cases/index.html          /pt/cases/               301!
+/pt/factory/index.html        /pt/factory/             301!
+/pt/faq/index.html            /pt/faq/                 301!
+/pt/blog/index.html           /pt/blog/                301!
+/de/index.html                /de/                     301!
+/de/about.html                /de/about                301!
+/de/contact.html              /de/contact              301!
+/de/products-v2.html          /de/products-v2          301!
+/de/products.html             /de/products-v2          301!
+/de/products/cob-cv-pro.html  /de/products/cob-cv-pro  301!
+/de/products/cob-ef.html      /de/products/cob-ef      301!
+/de/products/cob-eh-pro.html  /de/products/cob-eh-pro  301!
+/de/products/cob-z.html       /de/products/cob-z       301!
+/de/products/cob-zh.html      /de/products/cob-zh      301!
+/de/products/d-pro.html       /de/products/d-pro       301!
+/de/products/e-pro.html       /de/products/e-pro       301!
+/de/products/m-pro.html       /de/products/m-pro       301!
+/de/products/r-pro.html       /de/products/r-pro       301!
+/de/products/rh-pro-cob.html  /de/products/rh-pro-cob  301!
+/de/products/s-series.html    /de/products/s-series    301!
+/de/products/x-series.html    /de/products/x-series    301!
+/de/cases/index.html          /de/cases/               301!
+/de/factory/index.html        /de/factory/             301!
+/de/faq/index.html            /de/faq/                 301!
+/de/blog/index.html           /de/blog/                301!
+# 内部码 pt-BR 不是公开前缀，统一收到 /pt/。
+/pt-BR                         /pt/                   301!
+/pt-BR/                        /pt/                   301!
+/pt-BR/*                       /pt/:splat             301!
 # --- 搜索页（noindex，保持可访问）---
 /search.html                   /search                301!
 /search                        /search.html           200
