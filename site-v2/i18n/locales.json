@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "description": "Locale routing registry. Spanish, Brazilian Portuguese and German are architecture scaffolding only. Public indexing is off until David authorizes each gate below.",
+  "features": {
+    "draftLocaleHreflang": false,
+    "draftLocaleSitemap": false,
+    "draftLocaleIndexing": false
+  },
+  "notes": [
+    "Internal language code for Portuguese is pt-BR. The public URL prefix is /pt/.",
+    "All three features stay false until the enablement checklist below is finished. This file is not a production go-live.",
+    "features.draftLocaleHreflang is the hreflang flip. While false, es / pt-BR / de stay out of the en/zh/x-default cluster.",
+    "features.draftLocaleSitemap is the sitemap flip. sitemapEntries() returns [] until it is true AND each draft locale has sitemap true and noindex/notForIndexing false.",
+    "features.draftLocaleIndexing is the indexing flip. While false, locale pages keep meta robots noindex and the X-Robots-Tag block in netlify.toml."
+  ],
+  "enablement": {
+    "status": "off",
+    "doNotFlipInThisChange": true,
+    "checklist": [
+      "Import the cleared Drive mains for es, pt-BR and de. Do not import the unreviewed blog corpus.",
+      "Complete literary and gate review. Drive drafts stay noindex, hreflang none, review_status draft, not_for_indexing until that review clears them.",
+      "Remove the noindex / not_for_indexing gates on the imported content.",
+      "Indexing: set features.draftLocaleIndexing to true, delete meta robots noindex from the locale pages, and delete the X-Robots-Tag block in site-v2/netlify.toml.",
+      "Sitemap: set features.draftLocaleSitemap to true, set each draft locale sitemap to true and noindex/notForIndexing to false, then append AVLocale.sitemapEntries() to sitemap.xml.",
+      "Hreflang: set features.draftLocaleHreflang to true. locale-flags.js then adds es, pt-BR and de on pages that load it. Add the same static alternate links on EN/ZH pages that do not load the script. Keep x-default on English.",
+      "Preview-verify on a Netlify deploy preview. Do not unlock Auto Publishing and do not run netlify deploy --prod.",
+      "Production publish is a separate approval after the preview matches the flags."
+    ]
+  },
+  "indexedLocales": [
+    {
+      "code": "en",
+      "htmlLang": "en",
+      "publicPath": "/",
+      "hreflang": "en",
+      "label": "EN",
+      "xDefault": true
+    },
+    {
+      "code": "zh",
+      "htmlLang": "zh-CN",
+      "publicPath": "/zh/",
+      "hreflang": "zh",
+      "label": "中文"
+    }
+  ],
+  "draftLocales": [
+    {
+      "code": "es",
+      "htmlLang": "es",
+      "publicPath": "/es/",
+      "hreflang": "es",
+      "label": "ES",
+      "noindex": true,
+      "sitemap": false,
+      "reviewStatus": "draft",
+      "notForIndexing": true
+    },
+    {
+      "code": "pt-BR",
+      "htmlLang": "pt-BR",
+      "publicPath": "/pt/",
+      "hreflang": "pt-BR",
+      "label": "PT",
+      "noindex": true,
+      "sitemap": false,
+      "reviewStatus": "draft",
+      "notForIndexing": true,
+      "note": "Internal code pt-BR. Public path /pt/."
+    },
+    {
+      "code": "de",
+      "htmlLang": "de",
+      "publicPath": "/de/",
+      "hreflang": "de",
+      "label": "DE",
+      "noindex": true,
+      "sitemap": false,
+      "reviewStatus": "draft",
+      "notForIndexing": true
+    }
+  ],
+  "shellPaths": [
+    "",
+    "about",
+    "contact",
+    "products-v2",
+    "cases/",
+    "factory/",
+    "faq/",
+    "blog/",
+    "products/cob-cv-pro",
+    "products/cob-ef",
+    "products/cob-eh-pro",
+    "products/cob-z",
+    "products/cob-zh",
+    "products/d-pro",
+    "products/e-pro",
+    "products/m-pro",
+    "products/r-pro",
+    "products/rh-pro-cob",
+    "products/s-series",
+    "products/x-series",
+    "led-display-calculator",
+    "products/all-in-one"
+  ]
+}
