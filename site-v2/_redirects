@@ -618,6 +618,12 @@
 /de/factory/index.html        /de/factory/             301!
 /de/faq/index.html            /de/faq/                 301!
 /de/blog/index.html           /de/blog/                301!
+/es/led-display-calculator.html  /es/led-display-calculator  301!
+/es/products/all-in-one.html     /es/products/all-in-one     301!
+/pt/led-display-calculator.html  /pt/led-display-calculator  301!
+/pt/products/all-in-one.html     /pt/products/all-in-one     301!
+/de/led-display-calculator.html  /de/led-display-calculator  301!
+/de/products/all-in-one.html     /de/products/all-in-one     301!
 # 内部码 pt-BR 不是公开前缀，统一收到 /pt/。
 /pt-BR                         /pt/                   301!
 /pt-BR/                        /pt/                   301!
