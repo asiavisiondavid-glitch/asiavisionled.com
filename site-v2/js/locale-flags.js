@@ -54,8 +54,7 @@
         });
       }
     });
-    /* Enable path: set features.draftLocaleHreflang to true.
-       Leave it false until the checklist in locales.json enablement is done. */
+    /* Draft locales join only when features.draftLocaleHreflang is true. */
     if (!hreflangUnlocked(cfg)) return links;
     (cfg.draftLocales || []).forEach(function (loc) {
       links.push({
@@ -66,9 +65,9 @@
     return links;
   }
 
-  /* Enable path for sitemap.xml: flip draftLocaleSitemap, then set each
-     draft locale sitemap:true and clear noindex/notForIndexing, then append
-     the returned URLs. Any earlier state returns []. */
+  /* sitemap.xml appends these URLs when draftLocaleSitemap is true and each
+     draft locale has sitemap:true with noindex and notForIndexing cleared.
+     Any earlier state returns []. */
   function sitemapEntries(cfg) {
     if (!sitemapUnlocked(cfg)) return [];
     var out = [];

@@ -552,9 +552,9 @@
 /zh/blog/index.html            /zh/blog/              301!
 
 
-# --- 草稿语种 es / pt / de（noindex，hreflang 与 sitemap 默认关闭）---
-# 公开路径 /pt/ 对应内部语言码 pt-BR。开关见 /i18n/locales.json（默认全关）。
-# 这些规则只提供与 /zh/ 相同的干净 URL，不表示已允许索引。
+# --- es / pt / de（索引、hreflang、sitemap 已打开）---
+# 公开路径 /pt/ 对应内部语言码 pt-BR。开关见 /i18n/locales.json（三枚 features 为 true）。
+# 这些规则提供与 /zh/ 相同的干净 URL。
 /es/index.html                /es/                     301!
 /es/about.html                /es/about                301!
 /es/contact.html              /es/contact              301!
@@ -624,7 +624,7 @@
 /pt/products/all-in-one.html     /pt/products/all-in-one     301!
 /de/led-display-calculator.html  /de/led-display-calculator  301!
 /de/products/all-in-one.html     /de/products/all-in-one     301!
-# 草稿博客正文的干净 URL（noindex）。只去掉 .html，不打开索引。
+# 博客正文的干净 URL。只去掉 .html。
 # index.html 规则在上面，仍收到 /es/blog/、/pt/blog/、/de/blog/。
 /es/blog/*.html               /es/blog/:splat          301!
 /pt/blog/*.html               /pt/blog/:splat          301!
