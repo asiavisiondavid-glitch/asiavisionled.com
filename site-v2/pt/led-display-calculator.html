@@ -81,6 +81,18 @@
 @media(max-width:640px){
   .locale-draft .footer-grid{grid-template-columns:1fr}
 }
+
+.calc-card{border:1px solid rgba(0,0,0,.08);border-radius:16px;padding:8px 20px 12px;margin:8px 0 24px;background:#fafafa}
+.calc-card h2{margin-top:16px}
+.calc-card .sub{margin:0 0 16px;color:#515154}
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px}
+.calc-grid label{display:block;font-size:.78rem;font-weight:650;color:#1d1d1f;margin:0 0 6px}
+.calc-grid input{width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid rgba(0,0,0,.16);border-radius:8px;font-size:1rem;font-family:inherit;color:#1d1d1f;background:#fff}
+.calc-out{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:16px 0 4px}
+.out-box{background:#fff;border:1px solid rgba(0,0,0,.06);border-radius:10px;padding:12px 14px}
+.out-box .k{font-size:.72rem;letter-spacing:.03em;text-transform:uppercase;color:#6e6e73}
+.out-box .v{font-size:1.35rem;font-weight:700;color:#1d1d1f;line-height:1.25}
+.out-box .v small{font-size:.8rem;font-weight:500;color:#515154}
 </style>
 </head>
 <body class="locale-draft">
@@ -105,28 +117,33 @@
 <h1>Calculadora de painel de LED: distância de visualização e resolução</h1>
 <p>Calcule a distância de visualização mínima e recomendada, a resolução do painel e a densidade de pixels a partir do pixel pitch e do tamanho da parede.</p>
 <p>Os dois números que os compradores mais perguntam são <strong>distância de visualização</strong> e <strong>resolução</strong>, e ambos decorrem diretamente do pixel pitch e do tamanho da parede. Estas calculadoras usam a mesma regra prática publicada em nosso <a href="https://asiavisionled.com/blog/led-display-viewing-distance-guide">guia de distância de visualização de painéis de LED</a>: a distância mínima confortável de visualização em metros é o pixel pitch em milímetros multiplicado por <strong>1 a 1.5</strong>. Tudo é calculado no seu navegador — nenhum dado é enviado para fora.</p>
+<div class="calc-card">
 <h2>1. Distância de visualização a partir do pixel pitch</h2>
-<p>Informe o pixel pitch do painel que você está especificando.</p>
-<p>Pixel pitch (mm)</p>
-<p>Mínima confortável</p>
-<p>— m</p>
-<p>Recomendada</p>
-<p>— m</p>
+<p class="sub">Informe o pixel pitch do painel que você está especificando.</p>
+<div class="calc-grid">
+<div><label for="pitch">Pixel pitch (mm)</label><input type="number" id="pitch" value="2.5" min="0.4" max="20" step="0.1"></div>
+</div>
+<div class="calc-out">
+<div class="out-box"><div class="k">Mínima confortável</div><div class="v" id="dmin">— <small>m</small></div></div>
+<div class="out-box"><div class="k">Recomendada</div><div class="v" id="drec">— <small>m</small></div></div>
+</div>
+</div>
+<div class="calc-card">
 <h2>2. Resolução do painel e densidade de pixels</h2>
-<p>Informe o tamanho da parede e o pixel pitch. A resolução é o tamanho da parede dividido pelo pixel pitch.</p>
-<p>Largura do painel (m)</p>
-<p>Altura do painel (m)</p>
-<p>Pixel pitch (mm)</p>
-<p>Resolução</p>
-<p>— px</p>
-<p>Total de pixels</p>
-<p>—</p>
-<p>Densidade de pixels</p>
-<p>— px/m²</p>
-<p>Proporção</p>
-<p>—</p>
-<p>Gabinetes de 500×500mm</p>
-<p>—</p>
+<p class="sub">Informe o tamanho da parede e o pixel pitch. A resolução é o tamanho da parede dividido pelo pixel pitch.</p>
+<div class="calc-grid">
+<div><label for="w">Largura do painel (m)</label><input type="number" id="w" value="6" min="0.5" step="0.1"></div>
+<div><label for="h">Altura do painel (m)</label><input type="number" id="h" value="3.375" min="0.5" step="0.1"></div>
+<div><label for="pitch2">Pixel pitch (mm)</label><input type="number" id="pitch2" value="2.5" min="0.4" max="20" step="0.1"></div>
+</div>
+<div class="calc-out">
+<div class="out-box"><div class="k">Resolução</div><div class="v" id="res">— <small>px</small></div></div>
+<div class="out-box"><div class="k">Total de pixels</div><div class="v" id="tot">—</div></div>
+<div class="out-box"><div class="k">Densidade de pixels</div><div class="v" id="dens">— <small>px/m²</small></div></div>
+<div class="out-box"><div class="k">Proporção</div><div class="v" id="ar">—</div></div>
+<div class="out-box"><div class="k">Gabinetes de 500×500 mm</div><div class="v" id="cab">—</div></div>
+</div>
+</div>
 <h2>3. Tabela de referência: pixel pitch, distância e uso típico</h2>
 <p>Distância mínima confortável = pixel pitch × 1 m; recomendada = pixel pitch × 1.5 m.</p>
 <table>
@@ -343,6 +360,37 @@ document.querySelectorAll(".hamburger").forEach(function (btn) {
     btn.setAttribute("aria-expanded", open ? "true" : "false");
   });
 });
+</script>
+<script>
+(function(){
+  function num(id){ var v = parseFloat(document.getElementById(id).value); return isFinite(v) ? v : 0; }
+  function fmt(n, d){ return n.toLocaleString('en-US', {minimumFractionDigits: d||0, maximumFractionDigits: d||0}); }
+
+  function calcDistance(){
+    var p = num('pitch');
+    document.getElementById('dmin').innerHTML   = (p ? fmt(p*1,1) : '—')   + ' <small>m</small>';
+    document.getElementById('drec').innerHTML   = (p ? fmt(p*1.5,1) : '—') + ' <small>m</small>';
+  }
+  function gcd(a,b){ return b ? gcd(b, a%b) : a; }
+  function calcRes(){
+    var w = num('w'), h = num('h'), p = num('pitch2');
+    if(!w || !h || !p){ return; }
+    var pw = Math.round(w / (p/1000)), ph = Math.round(h / (p/1000));
+    document.getElementById('res').innerHTML  = fmt(pw) + ' × ' + fmt(ph) + ' <small>px</small>';
+    document.getElementById('tot').innerHTML  = fmt(pw*ph);
+    document.getElementById('dens').innerHTML = fmt(Math.round(pw*ph/(w*h))) + ' <small>px/m²</small>';
+    var g = gcd(Math.round(w*1000), Math.round(h*1000));
+    document.getElementById('ar').innerHTML   = Math.round(w*1000/g) + ':' + Math.round(h*1000/g);
+    document.getElementById('cab').innerHTML  = Math.ceil(w/0.5) + ' × ' + Math.ceil(h/0.5) + ' <small>(' + (Math.ceil(w/0.5)*Math.ceil(h/0.5)) + ')</small>';
+  }
+  ['pitch'].forEach(function(id){ document.getElementById(id).addEventListener('input', calcDistance); });
+  ['w','h','pitch2'].forEach(function(id){ document.getElementById(id).addEventListener('input', calcRes); });
+  document.getElementById('pitch2').addEventListener('input', function(){
+    document.getElementById('pitch').value = document.getElementById('pitch2').value;
+    calcDistance();
+  });
+  calcDistance(); calcRes();
+})();
 </script>
 </body>
 </html>

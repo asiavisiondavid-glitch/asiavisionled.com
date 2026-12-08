@@ -81,6 +81,18 @@
 @media(max-width:640px){
   .locale-draft .footer-grid{grid-template-columns:1fr}
 }
+
+.calc-card{border:1px solid rgba(0,0,0,.08);border-radius:16px;padding:8px 20px 12px;margin:8px 0 24px;background:#fafafa}
+.calc-card h2{margin-top:16px}
+.calc-card .sub{margin:0 0 16px;color:#515154}
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px}
+.calc-grid label{display:block;font-size:.78rem;font-weight:650;color:#1d1d1f;margin:0 0 6px}
+.calc-grid input{width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid rgba(0,0,0,.16);border-radius:8px;font-size:1rem;font-family:inherit;color:#1d1d1f;background:#fff}
+.calc-out{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:16px 0 4px}
+.out-box{background:#fff;border:1px solid rgba(0,0,0,.06);border-radius:10px;padding:12px 14px}
+.out-box .k{font-size:.72rem;letter-spacing:.03em;text-transform:uppercase;color:#6e6e73}
+.out-box .v{font-size:1.35rem;font-weight:700;color:#1d1d1f;line-height:1.25}
+.out-box .v small{font-size:.8rem;font-weight:500;color:#515154}
 </style>
 </head>
 <body class="locale-draft">
@@ -105,28 +117,33 @@
 <h1>LED-Display-Rechner: Betrachtungsabstand und Auflösung</h1>
 <p>Berechnen Sie den minimalen und empfohlenen Betrachtungsabstand, die Display-Auflösung und die Pixeldichte anhand von Pixelpitch und Wandgröße.</p>
 <p>Die beiden Kennzahlen, nach denen Einkäufer am häufigsten fragen, sind <strong>Betrachtungsabstand</strong> und <strong>Auflösung</strong> — beide ergeben sich direkt aus Pixelpitch und Wandgröße. Diese Rechner nutzen dieselbe Faustregel wie unser <a href="https://asiavisionled.com/blog/led-display-viewing-distance-guide">Leitfaden zum Betrachtungsabstand von LED-Displays</a>: Der minimale angenehme Betrachtungsabstand in Metern entspricht dem Pixelpitch in Millimetern multipliziert mit <strong>1 bis 1,5</strong>. Alles wird lokal in Ihrem Browser berechnet — es werden keine Daten übermittelt.</p>
+<div class="calc-card">
 <h2>1. Betrachtungsabstand nach Pixelpitch</h2>
-<p>Geben Sie den Pixelpitch des zu spezifizierenden Displays ein.</p>
-<p>Pixelpitch (mm)</p>
-<p>Minimal angenehm</p>
-<p>— m</p>
-<p>Empfohlen</p>
-<p>— m</p>
+<p class="sub">Geben Sie den Pixelpitch des zu spezifizierenden Displays ein.</p>
+<div class="calc-grid">
+<div><label for="pitch">Pixelpitch (mm)</label><input type="number" id="pitch" value="2.5" min="0.4" max="20" step="0.1"></div>
+</div>
+<div class="calc-out">
+<div class="out-box"><div class="k">Minimal angenehm</div><div class="v" id="dmin">— <small>m</small></div></div>
+<div class="out-box"><div class="k">Empfohlen</div><div class="v" id="drec">— <small>m</small></div></div>
+</div>
+</div>
+<div class="calc-card">
 <h2>2. Display-Auflösung und Pixeldichte</h2>
-<p>Geben Sie die Wandgröße und den Pixelpitch ein. Die Auflösung ergibt sich aus Wandgröße geteilt durch Pixelpitch.</p>
-<p>Display-Breite (m)</p>
-<p>Display-Höhe (m)</p>
-<p>Pixelpitch (mm)</p>
-<p>Auflösung</p>
-<p>— px</p>
-<p>Gesamtpixel</p>
-<p>—</p>
-<p>Pixeldichte</p>
-<p>— px/m²</p>
-<p>Seitenverhältnis</p>
-<p>—</p>
-<p>500×500mm Cabinets</p>
-<p>—</p>
+<p class="sub">Geben Sie die Wandgröße und den Pixelpitch ein. Die Auflösung ergibt sich aus Wandgröße geteilt durch Pixelpitch.</p>
+<div class="calc-grid">
+<div><label for="w">Display-Breite (m)</label><input type="number" id="w" value="6" min="0.5" step="0.1"></div>
+<div><label for="h">Display-Höhe (m)</label><input type="number" id="h" value="3.375" min="0.5" step="0.1"></div>
+<div><label for="pitch2">Pixelpitch (mm)</label><input type="number" id="pitch2" value="2.5" min="0.4" max="20" step="0.1"></div>
+</div>
+<div class="calc-out">
+<div class="out-box"><div class="k">Auflösung</div><div class="v" id="res">— <small>px</small></div></div>
+<div class="out-box"><div class="k">Gesamtpixel</div><div class="v" id="tot">—</div></div>
+<div class="out-box"><div class="k">Pixeldichte</div><div class="v" id="dens">— <small>px/m²</small></div></div>
+<div class="out-box"><div class="k">Seitenverhältnis</div><div class="v" id="ar">—</div></div>
+<div class="out-box"><div class="k">500×500 mm Cabinets</div><div class="v" id="cab">—</div></div>
+</div>
+</div>
 <h2>3. Referenztabelle: Pixelpitch, Abstand und typischer Einsatz</h2>
 <p>Minimaler angenehmer Abstand = Pixelpitch × 1 m; empfohlen = Pixelpitch × 1,5 m.</p>
 <table>
@@ -343,6 +360,37 @@ document.querySelectorAll(".hamburger").forEach(function (btn) {
     btn.setAttribute("aria-expanded", open ? "true" : "false");
   });
 });
+</script>
+<script>
+(function(){
+  function num(id){ var v = parseFloat(document.getElementById(id).value); return isFinite(v) ? v : 0; }
+  function fmt(n, d){ return n.toLocaleString('en-US', {minimumFractionDigits: d||0, maximumFractionDigits: d||0}); }
+
+  function calcDistance(){
+    var p = num('pitch');
+    document.getElementById('dmin').innerHTML   = (p ? fmt(p*1,1) : '—')   + ' <small>m</small>';
+    document.getElementById('drec').innerHTML   = (p ? fmt(p*1.5,1) : '—') + ' <small>m</small>';
+  }
+  function gcd(a,b){ return b ? gcd(b, a%b) : a; }
+  function calcRes(){
+    var w = num('w'), h = num('h'), p = num('pitch2');
+    if(!w || !h || !p){ return; }
+    var pw = Math.round(w / (p/1000)), ph = Math.round(h / (p/1000));
+    document.getElementById('res').innerHTML  = fmt(pw) + ' × ' + fmt(ph) + ' <small>px</small>';
+    document.getElementById('tot').innerHTML  = fmt(pw*ph);
+    document.getElementById('dens').innerHTML = fmt(Math.round(pw*ph/(w*h))) + ' <small>px/m²</small>';
+    var g = gcd(Math.round(w*1000), Math.round(h*1000));
+    document.getElementById('ar').innerHTML   = Math.round(w*1000/g) + ':' + Math.round(h*1000/g);
+    document.getElementById('cab').innerHTML  = Math.ceil(w/0.5) + ' × ' + Math.ceil(h/0.5) + ' <small>(' + (Math.ceil(w/0.5)*Math.ceil(h/0.5)) + ')</small>';
+  }
+  ['pitch'].forEach(function(id){ document.getElementById(id).addEventListener('input', calcDistance); });
+  ['w','h','pitch2'].forEach(function(id){ document.getElementById(id).addEventListener('input', calcRes); });
+  document.getElementById('pitch2').addEventListener('input', function(){
+    document.getElementById('pitch').value = document.getElementById('pitch2').value;
+    calcDistance();
+  });
+  calcDistance(); calcRes();
+})();
 </script>
 </body>
 </html>
