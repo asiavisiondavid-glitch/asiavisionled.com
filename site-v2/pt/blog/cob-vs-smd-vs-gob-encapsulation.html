@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-locale-code="pt-BR" data-public-prefix="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="COB vs GOB vs SMD, em resumo: O SMD monta LEDs encapsulados individualmente sobre a superfície do módulo e é a opção mais econômica e amplamente disponível. O GOB (glue-on-board)">
+<link rel="canonical" href="https://asiavisionled.com/pt/blog/cob-vs-smd-vs-gob-encapsulation">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Asia Vision Technology">
+<meta property="og:title" content="Encapsulamento COB vs SMD vs GOB: diferenças, vantagens e qual escolher">
+<meta property="og:description" content="COB vs GOB vs SMD, em resumo: O SMD monta LEDs encapsulados individualmente sobre a superfície do módulo e é a opção mais econômica e amplamente disponível. O GOB (glue-on-board)">
+<meta property="og:url" content="https://asiavisionled.com/pt/blog/cob-vs-smd-vs-gob-encapsulation">
+<!-- noindex: true | hreflang: none | review_status: draft | not_for_indexing: true | human_review_required: true | target_lang: pt-BR -->
+<!-- hreflang: none. Draft locales stay out of the en/zh/x-default cluster while features.draftLocaleHreflang is false. -->
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/css/av-design.css">
+<script src="/js/locale-flags.js" defer></script>
+<title>Encapsulamento COB vs SMD vs GOB: diferenças, vantagens e qual escolher</title>
+<style>
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.locale-draft{margin:0;background:#fff;color:#1d1d1f;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Noto Sans",sans-serif}
+.draft-banner{background:#1d1d1f;color:#fff;text-align:center;padding:10px 16px;font-size:.82rem;line-height:1.45}
+.draft-banner strong{color:#ffb089;letter-spacing:.04em;margin-right:8px}
+.locale-draft .header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid rgba(0,0,0,.08)}
+.locale-draft .header .container{display:flex;align-items:center;gap:16px;max-width:1180px;margin:0 auto;padding:0 24px;min-height:64px}
+.locale-draft .header .logo{margin-right:18px!important}
+.locale-draft .locale-nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.locale-draft .locale-nav a{color:#515154;text-decoration:none;font-size:.86rem;font-weight:600}
+.locale-draft .locale-nav a[aria-current="page"]{color:#c2410c}
+.locale-draft .header-actions{display:flex;align-items:center;gap:8px;margin-left:auto}
+.locale-draft .btn-inquiry{background:#ff6b35;color:#fff;text-decoration:none;border-radius:999px;padding:8px 14px;font-size:.78rem;font-weight:700}
+.locale-draft .lang-links{display:flex;align-items:center;gap:2px}
+.locale-draft .lang-links a{color:#6e6e73;text-decoration:none;font-size:.68rem;font-weight:700;padding:4px 7px;border-radius:4px}
+.locale-draft .lang-links a.active,.locale-draft .lang-links a:hover{color:#c2410c;background:rgba(255,107,53,.1)}
+.locale-draft .hamburger{display:none;background:none;border:0;padding:8px;flex-direction:column;gap:5px;cursor:pointer}
+.locale-draft .hamburger span{display:block;width:22px;height:2px;background:#1d1d1f}
+.locale-draft .mobile-nav{display:none;background:#fff;border-bottom:1px solid rgba(0,0,0,.08);padding:8px 24px 20px}
+.locale-draft .mobile-nav.open{display:flex;flex-direction:column;gap:4px}
+.locale-draft .mobile-nav>a{color:#1d1d1f;text-decoration:none;font-weight:600;padding:10px 0;border-bottom:1px solid rgba(0,0,0,.06)}
+.locale-draft .mobile-nav .lang-links{margin-top:12px}
+.locale-main{max-width:920px;margin:0 auto;padding:40px 24px 72px}
+.locale-prose h1{font-size:clamp(1.8rem,1.2rem + 2vw,2.6rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 16px}
+.locale-prose h2{font-size:1.35rem;line-height:1.3;margin:32px 0 12px}
+.locale-prose h3{font-size:1.08rem;margin:22px 0 8px}
+.locale-prose h4{font-size:1rem;margin:18px 0 8px}
+.locale-prose p,.locale-prose li{font-size:1.02rem;line-height:1.65;color:#3a3a3c}
+.locale-prose a{color:#c2410c}
+.locale-prose img{max-width:100%;height:auto;border-radius:12px;margin:8px 0}
+.locale-prose ul,.locale-prose ol{padding-left:1.2rem}
+.locale-prose table{width:100%;border-collapse:collapse;font-size:.92rem;margin:16px 0 24px;display:block;overflow-x:auto}
+.locale-prose th,.locale-prose td{border:1px solid rgba(0,0,0,.1);padding:8px 10px;text-align:left;vertical-align:top}
+.locale-prose th{background:#f6f6f7}
+.locale-prose hr{border:0;border-top:1px solid rgba(0,0,0,.08);margin:28px 0}
+.locale-prose code{font-size:.92em}
+.series-card{border:1px solid rgba(0,0,0,.08);border-radius:16px;margin:16px 0;overflow:hidden}
+.series-card a{color:inherit;text-decoration:none;display:block}
+.series-card img{width:100%;margin:0;border-radius:0}
+.series-card h3,.series-card p,.series-card ul,.series-card .series-cta{margin:8px 16px}
+.series-card .series-cta{display:inline-block;color:#c2410c;font-weight:700;margin-bottom:16px}
+.series-badge{display:inline-block;margin:12px 16px 0;color:#c2410c;font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.locale-draft .footer{border-top:1px solid rgba(0,0,0,.08);padding:28px 24px 48px;color:#6e6e73;font-size:.88rem;line-height:1.55}
+.locale-draft .footer .container{max-width:920px;margin:0 auto}
+.locale-draft .footer a{color:#c2410c}
+@media(max-width:980px){
+  .locale-draft .locale-nav,.locale-draft .header-actions .lang-links{display:none!important}
+  .locale-draft .hamburger{display:flex}
+}
+</style>
+</head>
+<body class="locale-draft">
+<div class="draft-banner" role="status"><strong>DRAFT · noindex</strong> Rascunho interno. noindex. Não autorizado para buscadores.</div>
+<header class="header scrolled">
+  <div class="container">
+    <a class="logo" href="/pt/"><span class="sr-only">Asia Vision</span></a>
+    <nav class="locale-nav" aria-label="Navigation"><a href="/pt/">Início</a><a href="/pt/products-v2">Produtos</a><a href="/pt/cases/">Projetos</a><a href="/pt/factory/">Fábrica</a><a href="/pt/about">Sobre nós</a><a href="/pt/faq/">Perguntas frequentes</a><a href="/pt/blog/" aria-current="page">Blog</a><a href="/pt/led-display-calculator">Calculadora LED</a><a href="/pt/contact">Contato</a></nav>
+    <div class="header-actions">
+      <a class="btn-inquiry" href="/pt/contact">Solicitar orçamento</a>
+      <div class="lang-links" aria-label="Language"><a href="/blog/cob-vs-smd-vs-gob-encapsulation" lang="en">EN</a><a href="/zh/blog/" lang="zh-CN">中文</a><a href="/es/blog/cob-vs-smd-vs-gob-encapsulation" lang="es">ES</a><a href="/pt/blog/cob-vs-smd-vs-gob-encapsulation" lang="pt-BR" title="Português (Brasil)" class="active">PT</a><a href="/de/blog/cob-vs-smd-vs-gob-encapsulation" lang="de">DE</a></div>
+    </div>
+    <button class="hamburger" type="button" aria-expanded="false" aria-controls="mobileNav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="mobile-nav" id="mobileNav">
+  <a href="/pt/">Início</a><a href="/pt/products-v2">Produtos</a><a href="/pt/cases/">Projetos</a><a href="/pt/factory/">Fábrica</a><a href="/pt/about">Sobre nós</a><a href="/pt/faq/">Perguntas frequentes</a><a href="/pt/blog/" aria-current="page">Blog</a><a href="/pt/led-display-calculator">Calculadora LED</a><a href="/pt/contact">Contato</a>
+  <div class="lang-links" aria-label="Language"><a href="/blog/cob-vs-smd-vs-gob-encapsulation" lang="en">EN</a><a href="/zh/blog/" lang="zh-CN">中文</a><a href="/es/blog/cob-vs-smd-vs-gob-encapsulation" lang="es">ES</a><a href="/pt/blog/cob-vs-smd-vs-gob-encapsulation" lang="pt-BR" title="Português (Brasil)" class="active">PT</a><a href="/de/blog/cob-vs-smd-vs-gob-encapsulation" lang="de">DE</a></div>
+</div>
+<main class="locale-main locale-prose">
+<h1>Encapsulamento COB vs SMD vs GOB: diferenças, vantagens e qual escolher</h1>
+<p><strong>Por David</strong></p>
+<p><strong>COB vs GOB vs SMD, em resumo:</strong> O SMD monta LEDs encapsulados individualmente sobre a superfície do módulo e é a opção mais econômica e amplamente disponível. O GOB (glue-on-board) é um módulo SMD vedado sob uma camada transparente de resina, adicionando proteção contra umidade e impacto por um acréscimo moderado. O COB (chip-on-board) liga chips de LED nus diretamente à placa sob uma camada protetora, entregando a superfície mais lisa e protegida e o menor pixel pitch prático, com o maior custo unitário.</p>
+<ul>
+<li><strong>Escolha SMD</strong> para sinalização interna ou externa protegida onde orçamento e reparo em nível de LED pesam mais.</li>
+<li><strong>Escolha GOB</strong> para locais úmidos, litorâneos ou de alto contato onde se busca preço de SMD com face vedada.</li>
+<li><strong>Escolha COB</strong> para paredes internas fine pitch, visão próxima, estúdios e aluguel onde uma superfície contínua e protegida lidera.</li>
+</ul>
+<p>Todo painel de LED parte dos mesmos componentes básicos: LEDs, circuito controlador e placa do módulo. O que muda entre COB, SMD e GOB é como os LEDs são protegidos nessa placa — decisão que define resistência climática, custo e manutenção.</p>
+<h2>O que são os encapsulamentos COB, SMD e GOB?</h2>
+<p>SMD significa Surface-Mount Device: LEDs individuais soldados na face frontal da placa, com alto brilho e base comprovada, mas com soldas e LEDs expostos ao toque e à umidade.</p>
+<p>COB significa chip-on-board: chips de LED ligados diretamente à placa sob camada protetora, formando superfície lisa e vedada contra contato e umidade.</p>
+<p>GOB significa glue-on-board: parte de um módulo SMD padrão e aplica uma camada transparente de resina sobre os LEDs, mantendo custo próximo ao SMD e ganhando proteção contra umidade, poeira e impactos.</p>
+<table>
+<thead>
+<tr>
+<th>Método</th>
+<th>Como é construído</th>
+<th>Onde se encaixa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SMD</td>
+<td>LEDs individuais soldados na superfície do módulo</td>
+<td>Painéis internos e externos, padrão de volume</td>
+</tr>
+<tr>
+<td>COB</td>
+<td>Chips de LED ligados à placa sob camada protetora</td>
+<td>Fine pitch interno, aluguel, paredes contínuas premium</td>
+</tr>
+<tr>
+<td>GOB</td>
+<td>Módulo SMD vedado sob camada transparente de resina</td>
+<td>Uso severo, úmido, de alto contato e semiexterno</td>
+</tr>
+</tbody>
+</table>
+<p>A Figura 1 mostra módulos GOB e COB lado a lado.</p>
+<p><img alt="Módulos de LED GOB e COB lado a lado" src="/blog/images/b2/cob-vs-smd-vs-gob-encapsulatio-0-gob-vs-cob-module.webp"></p>
+<p>Figura 1. Módulos de LED GOB e COB lado a lado (gráfico de produto da Asia Vision).</p>
+<h2>COB vs GOB vs SMD: tabela comparativa</h2>
+<table>
+<thead>
+<tr>
+<th>Aspecto</th>
+<th>COB</th>
+<th>SMD</th>
+<th>GOB</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Proteção superficial</td>
+<td>Vedada e lisa</td>
+<td>LEDs expostos</td>
+<td>Vedada por camada de resina</td>
+</tr>
+<tr>
+<td>Durabilidade externa</td>
+<td>Alta, resistente à umidade</td>
+<td>Menor, soldas expostas</td>
+<td>Alta, resistente a impactos</td>
+</tr>
+<tr>
+<td>Uniformidade de imagem</td>
+<td>Melhor, quase sem emendas</td>
+<td>Boa, matriz de LEDs visível</td>
+<td>Boa, leve brilho da resina</td>
+</tr>
+<tr>
+<td>Método de reparo</td>
+<td>Substituir módulo</td>
+<td>Substituir LED ou módulo</td>
+<td>Substituir módulo</td>
+</tr>
+<tr>
+<td>Custo relativo</td>
+<td>Mais alto</td>
+<td>Mais baixo</td>
+<td>Moderado</td>
+</tr>
+<tr>
+<td>Projetos ideais</td>
+<td>Fine pitch, aluguel, interior premium</td>
+<td>Volume interno e externo</td>
+<td>Locais severos, úmidos ou de alto contato</td>
+</tr>
+</tbody>
+</table>
+<h2>Durabilidade externa: onde GOB e COB saem na frente</h2>
+<p>Chuva, umidade, poeira, maresia e variações térmicas atacam a face do módulo. Em SMD, a umidade atinge soldas expostas e causa corrosão em áreas úmidas ou costeiras. GOB veda LEDs e soldas sob resina; COB elimina soldas expostas e permite limpeza fácil. Em ambientes úmidos ou de alto contato, prefira GOB ou COB; em paredes internas secas e protegidas, SMD continua adequado e mais econômico.</p>
+<p>A Figura 2 compara os encapsulamentos COB e SMD.</p>
+<p><img alt="Gráfico comparando encapsulamentos de LED COB e SMD" src="/blog/images/b2/cob-vs-smd-vs-gob-encapsulatio-1-cob-vs-smd-main.webp"></p>
+<p>Figura 2. Comparação de encapsulamentos COB e SMD (gráfico da Asia Vision).</p>
+<h2>Custo: pelo que você paga</h2>
+<p>SMD tem menor preço inicial e maior cadeia de suprimentos; GOB acrescenta um prêmio moderado pela proteção; COB tem o maior custo unitário, viabilizando pitches ultrafinos e máxima proteção. Compare sempre o custo total de propriedade, não apenas a linha do orçamento.</p>
+<h2>Manutenção: a diferença real em campo</h2>
+<p>Em SMD, um LED morto pode às vezes ser substituído individualmente. Em COB e GOB, a superfície é vedada e a manutenção ocorre pela troca completa do módulo — processo mais rápido e simples para técnicos em campo, exigindo módulos de reposição em estoque.</p>
+<h2>Painel de LED SMD: ainda o padrão de volume</h2>
+<p>Confiável, versátil e econômico, o SMD segue como referência em implantações de volume em ambientes controlados. Confira a <a href="/pt/products/s-series">S Series</a> como ponto de partida para projetos SMD internos e externos.</p>
+<h2>Painel de LED COB: fine pitch e proteção superficial</h2>
+<p>Ideal quando resolução próxima, superfície uniforme e proteção contra impactos lideram — incluindo salas de controle, estúdios, salas de diretoria e aluguel. A <a href="/pt/products/cob-cv-pro">COB CV-PRO Series</a> chega a P0.9375; para aluguel, compare a <a href="/pt/products/cob-z">COB Z Series</a> flip chip.</p>
+<h2>Painel de LED GOB: o meio-termo robusto</h2>
+<p>Entrega grande parte da resistência do COB a um custo mais próximo ao SMD, suportando impactos acidentais e limpeza em arenas, terminais e varejo. Pode exibir leve brilho superficial em distâncias muito curtas, onde o COB lidera.</p>
+<h2>GOB vs COB: qual é melhor?</h2>
+<table>
+<thead>
+<tr>
+<th>Pergunta</th>
+<th>GOB</th>
+<th>COB</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ponto de partida</td>
+<td>Módulo SMD pronto, depois resinado</td>
+<td>Chips nus ligados à placa</td>
+</tr>
+<tr>
+<td>Menor pitch prático</td>
+<td>Limitado pelo tamanho do LED SMD</td>
+<td>Mais fino; abaixo de 1 mm é território COB</td>
+</tr>
+<tr>
+<td>Aspecto superficial</td>
+<td>Vedado, pode mostrar leve brilho</td>
+<td>Liso, fosco, quase contínuo</td>
+</tr>
+<tr>
+<td>Impacto e umidade</td>
+<td>Bom</td>
+<td>Bom</td>
+</tr>
+<tr>
+<td>Custo unitário no mesmo pitch</td>
+<td>Moderado</td>
+<td>Mais alto</td>
+</tr>
+<tr>
+<td>Uso típico</td>
+<td>Interior de pitch médio, alto contato</td>
+<td>Fine pitch próximo, estúdios, aluguel</td>
+</tr>
+</tbody>
+</table>
+<p>Na nossa linha, a <a href="/pt/products/x-series">X Series multiplataforma</a> reúne ambas as opções em um gabinete com manutenção frontal: COB de P1.25 a P1.95 ou SMD com GOB selecionável de P1.25 a P3.91. A <a href="/pt/products/m-pro">M-PRO</a> oferece SMD ou GOB em gabinete 16:9, e a <a href="/pt/products/cob-z">COB Z</a> utiliza COB flip chip para turnê. Veja também <a href="https://asiavisionled.com/blog/mip-vs-cob-vs-smd-packaging">MIP vs COB vs SMD</a> e <a href="https://asiavisionled.com/blog/flip-chip-vs-face-up-cob-led-display">COB flip-chip vs face-up</a>.</p>
+<h2>Qual encapsulamento combina com seu projeto?</h2>
+<p><strong>Checklist de decisão:</strong>
+✅ Ambiente: seco e protegido ou úmido e de alto contato?
+✅ Distância de visualização: fine pitch próximo ou visão média/longa?
+✅ Modelo de serviço: reparo de LED ou troca rápida de módulo?
+✅ Orçamento: menor preço inicial ou melhor custo total de propriedade?
+✅ Superfície: LEDs expostos ou face vedada e lavável?
+✅ Volume: peças de reposição padrão ou especificação premium?</p>
+<h2>Como escolher: COB vs SMD vs GOB por projeto</h2>
+<table>
+<thead>
+<tr>
+<th>Projeto</th>
+<th>Recomendado</th>
+<th>Motivo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sinalização interna protegida</td>
+<td>SMD</td>
+<td>Menor custo, comprovado, reparo por LED</td>
+</tr>
+<tr>
+<td>Sala de controle fine pitch</td>
+<td>COB</td>
+<td>Face contínua, nitidez de perto</td>
+</tr>
+<tr>
+<td>Externo úmido ou litorâneo</td>
+<td>GOB ou COB</td>
+<td>Superfície vedada resiste à umidade</td>
+</tr>
+<tr>
+<td>Aluguel e turnê</td>
+<td>COB</td>
+<td>Face protegida resiste ao manuseio</td>
+</tr>
+<tr>
+<td>Espaço público de alto contato</td>
+<td>GOB</td>
+<td>Resistência a impacto e umidade</td>
+</tr>
+<tr>
+<td>Rollout de volume com orçamento restrito</td>
+<td>SMD</td>
+<td>Ampla oferta e entrega rápida</td>
+</tr>
+</tbody>
+</table>
+<h2>Especificando sua escolha e erros comuns</h2>
+<p>Especifique ambiente, pixel pitch, distância de visualização, brilho, modelo de manutenção e garantia. Evite escolher apenas pelo menor preço ignorando umidade, especificar pitch mais fino que o necessário ou esquecer o kit adequado de peças de reposição.</p>
+<h2>Capacidade de encapsulamento da Asia Vision</h2>
+<p>A Asia Vision é um fabricante B2B de painéis de LED sediado em Shenzhen que produz SMD, GOB e COB. Nossa unidade em Shenzhen opera 8 linhas de produção IC e 7 linhas de produção LED SMT <em>(Nota de revisão: verificar frente a 7 linhas SMD confirmadas; COB não utiliza montagem SMT)</em>, e nossa linha COB alcança P0.9375 na série CV-PRO. Cada unidade conta com garantia de três anos e suporte técnico 24 horas. Veja o processo na <a href="/pt/factory/">página da fábrica</a>.</p>
+<h2>Planejando sua escolha</h2>
+<p>Avalie o ciclo de vida em nosso <a href="/pt/blog/led-display-total-cost-of-ownership">guia de custo total de propriedade de painéis de LED</a> e <a href="/pt/contact">envie as condições do seu local</a> para receber uma recomendação.</p>
+<h2>Perguntas frequentes</h2>
+<p>P: O que é melhor: COB, SMD ou GOB?</p>
+<p>R: Nenhum vence em todos os casos: SMD é o padrão econômico de volume; GOB veda um módulo SMD por prêmio moderado; COB oferece o menor pitch e a face mais lisa e protegida.</p>
+<p>P: GOB é melhor que COB?</p>
+<p>R: Resolvem problemas diferentes: GOB mantém custos próximos ao SMD em pitches médios com alta proteção; COB lidera em pitches muito finos e visão próxima.</p>
+<p>P: Preciso de painel de LED GOB para uso externo?</p>
+<p>R: Em locais úmidos, litorâneos ou de alto contato, uma superfície vedada (GOB ou COB) traz vantagem clara sobre SMD padrão.</p>
+<p>P: Módulos COB e GOB podem ser reparados no nível do LED?</p>
+<p>R: Em geral não; a manutenção é feita substituindo o módulo completo.</p>
+<p>P: O que devo especificar ao escolher a tecnologia?</p>
+<p>R: Ambiente, pixel pitch, distância de visualização, brilho, modelo de serviço e garantia.</p>
+<p>Leitura relacionada: <a href="https://asiavisionled.com/blog/cob-rental-led-display-touring-guide">COB para aluguel e turnê</a></p>
+<h2>Fontes e leituras complementares</h2>
+<ul>
+<li><a href="https://www.iec.ch" rel="nofollow">IEC</a></li>
+<li><a href="https://developers.google.com/search" rel="nofollow">Google Search Central</a></li>
+</ul>
+<h2>Artigos relacionados</h2>
+<p><a href="https://asiavisionled.com/blog/cob-led-technology-guide">Guia de tecnologia LED COB</a> · <a href="https://asiavisionled.com/blog/led-micro-led-vs-cob-guide">Micro LED vs COB</a> · <a href="https://asiavisionled.com/blog/mip-vs-cob-vs-smd-packaging">Encapsulamento MIP vs COB vs SMD</a> · <a href="https://asiavisionled.com/blog/flip-chip-vs-face-up-cob-led-display">COB Flip-Chip vs Face-Up</a> · <a href="/pt/products/x-series">X Series (COB / SMD / GOB)</a> · <a href="/pt/products/cob-z">COB Z Series</a> · <a href="/pt/products/m-pro">M-PRO Series</a> · <a href="/pt/factory/">Gabinetes personalizados e fábrica</a></p>
+<p><strong>Sobre o autor</strong></p>
+<p>David é especialista em conformidade de exportação na Asia Vision Technology. Revisa especificações de painéis de LED, encapsulamentos COB, SMD e GOB e requisitos de durabilidade para compradores e integradores.</p>
+<h3>Compare COB, SMD e GOB</h3>
+<p>Informe seu projeto, ambiente e distância de visualização, e recomendaremos o encapsulamento ideal para o seu local.</p>
+<p><a href="/pt/contact">Solicitar orientação de encapsulamento</a> · <a href="https://wa.me/8617276665558?text=Hi%20Asia%20Vision%21%20Please%20help%20me%20choose%20between%20COB%2C%20SMD%2C%20and%20GOB%20for%20my%20LED%20display%20project.">Conversar no WhatsApp</a></p>
+</main>
+<footer class="footer"><div class="container"><ul><li><strong>Resumo:</strong> Asia Vision Technology Co., Ltd. — Fabricante de painéis de LED em Shenzhen (8 linhas IC + 7 linhas SMT, fábrica ISO 9001:2015 de 5,000 m², sala limpa Class 10,000).</li><li><strong>Endereço (original sem traduzir):</strong> Room 403, Building 1, Bai'anlong Industrial Building, No.4 Haiwan Road, Zhaoshang Subdistrict, Wuwan Community, Nanshan, Shenzhen, China</li><li><strong>E-mail:</strong> info@asiavisionled.com</li><li><strong>WhatsApp:</strong> David (Cofundador) +86-172-7666-5558 · Cassie (Gerente de Vendas Internacionais) +852 56807518 · Danny (Diretor do Escritório em Hong Kong) +86 131-3885-7858</li><li><strong>Horário comercial:</strong> Seg–Sex 9:00–18:00 (GMT+8) · Resposta em até 24 horas</li><li><strong>Faixa de confiança:</strong> Resposta de orçamento em 24 horas · Garantia de 3 anos · Expedição de fábrica em 18 dias após confirmação do pedido</li><li><strong>Direitos autorais:</strong> © Asia Vision Technology Co., Ltd. Todos os direitos reservados.</li></ul></div></footer>
+<script>
+document.querySelectorAll(".hamburger").forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    var nav = document.getElementById("mobileNav");
+    var open = nav.classList.toggle("open");
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+});
+</script>
+</body>
+</html>

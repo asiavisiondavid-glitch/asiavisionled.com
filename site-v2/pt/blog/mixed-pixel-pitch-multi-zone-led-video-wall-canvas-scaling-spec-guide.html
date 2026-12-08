@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-locale-code="pt-BR" data-public-prefix="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Resposta rápida: quando um ambiente combina um videowall de LED principal fine pitch (como P1.56) com testeiras ou tickers financeiros de pitch maior (como P2.5 ou P3.91) sob uma">
+<link rel="canonical" href="https://asiavisionled.com/pt/blog/mixed-pixel-pitch-multi-zone-led-video-wall-canvas-scaling-spec-guide">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Asia Vision Technology">
+<meta property="og:title" content="Especificação de videowalls de LED multizona e pixel pitch misto: alinhando resoluções de tela principal, ticker e testeira">
+<meta property="og:description" content="Resposta rápida: quando um ambiente combina um videowall de LED principal fine pitch (como P1.56) com testeiras ou tickers financeiros de pitch maior (como P2.5 ou P3.91) sob uma">
+<meta property="og:url" content="https://asiavisionled.com/pt/blog/mixed-pixel-pitch-multi-zone-led-video-wall-canvas-scaling-spec-guide">
+<!-- noindex: true | hreflang: none | review_status: draft | not_for_indexing: true | human_review_required: false | target_lang: pt-BR -->
+<!-- hreflang: none. Draft locales stay out of the en/zh/x-default cluster while features.draftLocaleHreflang is false. -->
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/css/av-design.css">
+<script src="/js/locale-flags.js" defer></script>
+<title>Especificação de videowalls de LED multizona e pixel pitch misto: alinhando resoluções de tela principal, ticker e testeira</title>
+<style>
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.locale-draft{margin:0;background:#fff;color:#1d1d1f;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Noto Sans",sans-serif}
+.draft-banner{background:#1d1d1f;color:#fff;text-align:center;padding:10px 16px;font-size:.82rem;line-height:1.45}
+.draft-banner strong{color:#ffb089;letter-spacing:.04em;margin-right:8px}
+.locale-draft .header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid rgba(0,0,0,.08)}
+.locale-draft .header .container{display:flex;align-items:center;gap:16px;max-width:1180px;margin:0 auto;padding:0 24px;min-height:64px}
+.locale-draft .header .logo{margin-right:18px!important}
+.locale-draft .locale-nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.locale-draft .locale-nav a{color:#515154;text-decoration:none;font-size:.86rem;font-weight:600}
+.locale-draft .locale-nav a[aria-current="page"]{color:#c2410c}
+.locale-draft .header-actions{display:flex;align-items:center;gap:8px;margin-left:auto}
+.locale-draft .btn-inquiry{background:#ff6b35;color:#fff;text-decoration:none;border-radius:999px;padding:8px 14px;font-size:.78rem;font-weight:700}
+.locale-draft .lang-links{display:flex;align-items:center;gap:2px}
+.locale-draft .lang-links a{color:#6e6e73;text-decoration:none;font-size:.68rem;font-weight:700;padding:4px 7px;border-radius:4px}
+.locale-draft .lang-links a.active,.locale-draft .lang-links a:hover{color:#c2410c;background:rgba(255,107,53,.1)}
+.locale-draft .hamburger{display:none;background:none;border:0;padding:8px;flex-direction:column;gap:5px;cursor:pointer}
+.locale-draft .hamburger span{display:block;width:22px;height:2px;background:#1d1d1f}
+.locale-draft .mobile-nav{display:none;background:#fff;border-bottom:1px solid rgba(0,0,0,.08);padding:8px 24px 20px}
+.locale-draft .mobile-nav.open{display:flex;flex-direction:column;gap:4px}
+.locale-draft .mobile-nav>a{color:#1d1d1f;text-decoration:none;font-weight:600;padding:10px 0;border-bottom:1px solid rgba(0,0,0,.06)}
+.locale-draft .mobile-nav .lang-links{margin-top:12px}
+.locale-main{max-width:920px;margin:0 auto;padding:40px 24px 72px}
+.locale-prose h1{font-size:clamp(1.8rem,1.2rem + 2vw,2.6rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 16px}
+.locale-prose h2{font-size:1.35rem;line-height:1.3;margin:32px 0 12px}
+.locale-prose h3{font-size:1.08rem;margin:22px 0 8px}
+.locale-prose h4{font-size:1rem;margin:18px 0 8px}
+.locale-prose p,.locale-prose li{font-size:1.02rem;line-height:1.65;color:#3a3a3c}
+.locale-prose a{color:#c2410c}
+.locale-prose img{max-width:100%;height:auto;border-radius:12px;margin:8px 0}
+.locale-prose ul,.locale-prose ol{padding-left:1.2rem}
+.locale-prose table{width:100%;border-collapse:collapse;font-size:.92rem;margin:16px 0 24px;display:block;overflow-x:auto}
+.locale-prose th,.locale-prose td{border:1px solid rgba(0,0,0,.1);padding:8px 10px;text-align:left;vertical-align:top}
+.locale-prose th{background:#f6f6f7}
+.locale-prose hr{border:0;border-top:1px solid rgba(0,0,0,.08);margin:28px 0}
+.locale-prose code{font-size:.92em}
+.series-card{border:1px solid rgba(0,0,0,.08);border-radius:16px;margin:16px 0;overflow:hidden}
+.series-card a{color:inherit;text-decoration:none;display:block}
+.series-card img{width:100%;margin:0;border-radius:0}
+.series-card h3,.series-card p,.series-card ul,.series-card .series-cta{margin:8px 16px}
+.series-card .series-cta{display:inline-block;color:#c2410c;font-weight:700;margin-bottom:16px}
+.series-badge{display:inline-block;margin:12px 16px 0;color:#c2410c;font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.locale-draft .footer{border-top:1px solid rgba(0,0,0,.08);padding:28px 24px 48px;color:#6e6e73;font-size:.88rem;line-height:1.55}
+.locale-draft .footer .container{max-width:920px;margin:0 auto}
+.locale-draft .footer a{color:#c2410c}
+@media(max-width:980px){
+  .locale-draft .locale-nav,.locale-draft .header-actions .lang-links{display:none!important}
+  .locale-draft .hamburger{display:flex}
+}
+</style>
+</head>
+<body class="locale-draft">
+<div class="draft-banner" role="status"><strong>DRAFT · noindex</strong> Rascunho interno. noindex. Não autorizado para buscadores.</div>
+<header class="header scrolled">
+  <div class="container">
+    <a class="logo" href="/pt/"><span class="sr-only">Asia Vision</span></a>
+    <nav class="locale-nav" aria-label="Navigation"><a href="/pt/">Início</a><a href="/pt/products-v2">Produtos</a><a href="/pt/cases/">Projetos</a><a href="/pt/factory/">Fábrica</a><a href="/pt/about">Sobre nós</a><a href="/pt/faq/">Perguntas frequentes</a><a href="/pt/blog/" aria-current="page">Blog</a><a href="/pt/led-display-calculator">Calculadora LED</a><a href="/pt/contact">Contato</a></nav>
+    <div class="header-actions">
+      <a class="btn-inquiry" href="/pt/contact">Solicitar orçamento</a>
+      <div class="lang-links" aria-label="Language"><a href="/blog/mixed-pixel-pitch-multi-zone-led-video-wall-canvas-scaling-spec-guide" lang="en">EN</a><a href="/zh/blog/" lang="zh-CN">中文</a><a href="/es/blog/mixed-pixel-pitch-multi-zone-led-video-wall-canvas-scaling-spec-guide" lang="es">ES</a><a href="/pt/blog/mixed-pixel-pitch-multi-zone-led-video-wall-canvas-scaling-spec-guide" lang="pt-BR" title="Português (Brasil)" class="active">PT</a><a href="/de/blog/mixed-pixel-pitch-multi-zone-led-video-wall-canvas-scaling-spec-guide" lang="de">DE</a></div>
+    </div>
+    <button class="hamburger" type="button" aria-expanded="false" aria-controls="mobileNav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="mobile-nav" id="mobileNav">
+  <a href="/pt/">Início</a><a href="/pt/products-v2">Produtos</a><a href="/pt/cases/">Projetos</a><a href="/pt/factory/">Fábrica</a><a href="/pt/about">Sobre nós</a><a href="/pt/faq/">Perguntas frequentes</a><a href="/pt/blog/" aria-current="page">Blog</a><a href="/pt/led-display-calculator">Calculadora LED</a><a href="/pt/contact">Contato</a>
+  <div class="lang-links" aria-label="Language"><a href="/blog/mixed-pixel-pitch-multi-zone-led-video-wall-canvas-scaling-spec-guide" lang="en">EN</a><a href="/zh/blog/" lang="zh-CN">中文</a><a href="/es/blog/mixed-pixel-pitch-multi-zone-led-video-wall-canvas-scaling-spec-guide" lang="es">ES</a><a href="/pt/blog/mixed-pixel-pitch-multi-zone-led-video-wall-canvas-scaling-spec-guide" lang="pt-BR" title="Português (Brasil)" class="active">PT</a><a href="/de/blog/mixed-pixel-pitch-multi-zone-led-video-wall-canvas-scaling-spec-guide" lang="de">DE</a></div>
+</div>
+<main class="locale-main locale-prose">
+<h1>Especificação de videowalls de LED multizona e pixel pitch misto: alinhando resoluções de tela principal, ticker e testeira</h1>
+<p><em>Por Equipe de Engenharia da Asia Vision | Categoria: Sistemas de Controle e Engenharia de Sinal</em></p>
+<p><strong>Resposta rápida:</strong> quando um ambiente combina um videowall de LED principal fine pitch (como P1.56) com testeiras ou tickers financeiros de pitch maior (como P2.5 ou P3.91) sob uma única arquitetura sincronizada, as dimensões físicas não escalam linearmente com a contagem de pixels. Para evitar distorções, cortes de texto e falta de portas Ethernet, separe a área física do <strong>canvas lógico de pixels</strong>, atribua arquivos <code>.rcfgx</code> distintos por zona e dimensione portas Gigabit Ethernet em <strong>650,000 pixels/porta (8 bits @ 60 Hz)</strong> ou <strong>≈325,000 pixels/porta (10 bits/120 Hz)</strong>.</p>
+<h2>Por que sistemas de pitch misto quebram o escalonamento padrão</h2>
+<p>Em arenas, lobbies financeiros ou estúdios, a tela principal pode usar <a href="/pt/products/m-pro">M-PRO Series</a> P1.56 (800 cd/㎡) enquanto a testeira usa P2.5/P3.91, ou uma lateral <a href="/pt/products/cob-z">COB Z Series</a> P1.95/P2.6 acompanha um fundo mais largo. Escalar um único quadro 4K por metros físicos gera <strong>esticamento anisotrópico</strong> (~6,400 px horizontais em 10 m de P1.56 contra ~2,560 px em P3.91) e <strong>conflitos de perfil <code>.rcfgx</code></strong> entre taxas de varredura diferentes.</p>
+<h2>Mapeamento lógico 1:1 e cálculo de carga por porta</h2>
+<p><em>Nota de controle:</em> a marca padrão confirmada da Asia Vision Technology é <strong>NovaStar</strong> (com <strong>Colorlight</strong> e <strong>Brompton</strong> também suportados sob confirmação na Fatura Proforma). Ambos os ecossistemas utilizam portas RJ45 1G de <strong>650,000 pixels/porta em 8 bits @ 60 Hz</strong> (<a href="https://www.novastar.tech/product/detail.html?catid=2&id=27" rel="nofollow">especificações NovaStar</a>; <a href="https://www.eagerled.com/colorlight-x8m-led-controller/" rel="nofollow">especificações Colorlight X8m</a>), caindo para <strong>≈325,000 pixels/porta</strong> em HDR 10/12 bits ou 120 Hz (veja <a href="https://asiavisionled.com/blog/novastar-vx1000-pro-vs-vx16s-ethernet-port-loading-guide">Guia de carga de portas Ethernet</a>, <a href="https://asiavisionled.com/blog/led-video-wall-processor-buying-guide-2026">Guia de processadores 2026</a> e <a href="https://asiavisionled.com/blog/led-display-media-specification-guide">Especificação de mídia</a>). <strong>Nunca misture dois pixel pitches na mesma cadeia RJ45.</strong></p>
+<h3>Orçamento ilustrativo de portas multizona (10.62 M pixels totais)</h3>
+<p><em>Modelo ilustrativo:</em> mapeamento 1:1 sem portas de redundância em loop.</p>
+<table>
+<thead>
+<tr>
+<th>Zona</th>
+<th>Pixel pitch (ilustrativo)</th>
+<th>Resolução lógica (px)</th>
+<th>Pixels totais</th>
+<th>Portas RJ45 mín. (8 bits @ 60 Hz)</th>
+<th>Portas RJ45 mín. (10 bits @ 60 Hz)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Zona A: Tela principal</strong></td>
+<td>P1.56</td>
+<td>3840 × 2160</td>
+<td>8,294,400</td>
+<td>13 portas</td>
+<td>26 portas</td>
+</tr>
+<tr>
+<td><strong>Zona B: Testeira lateral</strong></td>
+<td>P2.5</td>
+<td>3200 × 480</td>
+<td>1,536,000</td>
+<td>3 portas</td>
+<td>5 portas</td>
+</tr>
+<tr>
+<td><strong>Zona C: Faixa ticker</strong></td>
+<td>P3.91</td>
+<td>6144 × 128</td>
+<td>786,432</td>
+<td>2 portas</td>
+<td>3 portas</td>
+</tr>
+<tr>
+<td><strong>Sistema combinado</strong></td>
+<td>Misto</td>
+<td>Multizona</td>
+<td><strong>10,616,832</strong></td>
+<td><strong>18 portas</strong></td>
+<td><strong>34 portas</strong></td>
+</tr>
+</tbody>
+</table>
+<h2>Checklist em 5 passos para compras e projeto AV</h2>
+<ol>
+<li><strong>Trave dimensões físicas e mapa de pixels em CAD</strong> antes da PO.</li>
+<li><strong>Confirme marca de controle (NovaStar ou Colorlight) e profundidade de cor (8 vs. 10 bits)</strong> na PI.</li>
+<li><strong>Isole portas Ethernet e arquivos <code>.rcfgx</code> por zona</strong> e sincronize via Genlock.</li>
+<li><strong>Orce portas de redundância em loop</strong> antecipadamente.</li>
+<li><strong>Confirme prazo e peças de reposição:</strong> pedidos padrão da Asia Vision seguem <strong>despacho de fábrica em 18 dias</strong> em Shenzhen (EXW, excluindo frete internacional, alfândega e programação local); peças recomendadas de <strong>3%–5%</strong> do mesmo lote são itens opcionais pagos por pitch.</li>
+</ol>
+<h2>Perguntas frequentes</h2>
+<h3>Um único processador pode operar dois pixel pitches ao mesmo tempo?</h3>
+<p>Sim, desde que possua capacidade total de pixels, portas Gigabit Ethernet suficientes para isolar cada pitch e janelas de escalonamento independentes.</p>
+<h3>Por que um ticker exige várias portas mesmo com poucos pixels?</h3>
+<p>Faixas muito largas e baixas (como 6144 × 128) excedem o limite de largura horizontal por porta ou a geometria de cascata dos gabinetes.</p>
+<hr>
+<p><strong>Planejando uma instalação LED de pitch misto?</strong> Explore nossas <a href="/pt/products-v2">12 séries de painéis de LED</a> ou <a href="/pt/factory/">fale com nossa engenharia em Shenzhen</a> para solicitar diagramas de portas, CAD, <strong>NovaStar</strong> (padrão) ou Colorlight/Brompton e Fatura Proforma com <strong>despacho padrão de fábrica em 18 dias</strong>.</p>
+</main>
+<footer class="footer"><div class="container"><ul><li><strong>Resumo:</strong> Asia Vision Technology Co., Ltd. — Fabricante de painéis de LED em Shenzhen (8 linhas IC + 7 linhas SMT, fábrica ISO 9001:2015 de 5,000 m², sala limpa Class 10,000).</li><li><strong>Endereço (original sem traduzir):</strong> Room 403, Building 1, Bai'anlong Industrial Building, No.4 Haiwan Road, Zhaoshang Subdistrict, Wuwan Community, Nanshan, Shenzhen, China</li><li><strong>E-mail:</strong> info@asiavisionled.com</li><li><strong>WhatsApp:</strong> David (Cofundador) +86-172-7666-5558 · Cassie (Gerente de Vendas Internacionais) +852 56807518 · Danny (Diretor do Escritório em Hong Kong) +86 131-3885-7858</li><li><strong>Horário comercial:</strong> Seg–Sex 9:00–18:00 (GMT+8) · Resposta em até 24 horas</li><li><strong>Faixa de confiança:</strong> Resposta de orçamento em 24 horas · Garantia de 3 anos · Expedição de fábrica em 18 dias após confirmação do pedido</li><li><strong>Direitos autorais:</strong> © Asia Vision Technology Co., Ltd. Todos os direitos reservados.</li></ul></div></footer>
+<script>
+document.querySelectorAll(".hamburger").forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    var nav = document.getElementById("mobileNav");
+    var open = nav.classList.toggle("open");
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+});
+</script>
+</body>
+</html>
