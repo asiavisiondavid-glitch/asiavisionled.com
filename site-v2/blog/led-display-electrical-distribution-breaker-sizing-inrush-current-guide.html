@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LED Video Wall AC Electrical Distribution, Breaker Sizing &amp; Sequential Startup Guide (2026) | Asia Vision Technology</title>
+  <meta name="description" content="Even when an LED video wall&#x27;s running wattage sits comfortably below a circuit breaker&#x27;s amp rating, flipping a single main breaker can still trip the...">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/blog/led-display-electrical-distribution-breaker-sizing-inrush-current-guide">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Asia Vision Technology">
+  <meta property="og:title" content="LED Video Wall AC Electrical Distribution, Breaker Sizing &amp; Sequential Startup Guide (2026)">
+  <meta property="og:description" content="Even when an LED video wall&#x27;s running wattage sits comfortably below a circuit breaker&#x27;s amp rating, flipping a single main breaker can still trip the...">
+  <meta property="og:url" content="https://asiavisionled.com/blog/led-display-electrical-distribution-breaker-sizing-inrush-current-guide">
+  <meta property="og:image" content="https://asiavisionled.com/blog/images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/led-wall-electrical-distribution-breaker-sizing-hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LED Video Wall AC Electrical Distribution, Breaker Sizing &amp; Sequential Startup Guide (2026)">
+  <meta name="twitter:description" content="Even when an LED video wall&#x27;s running wattage sits comfortably below a circuit breaker&#x27;s amp rating, flipping a single main breaker can still trip the...">
+  <meta name="twitter:image" content="https://asiavisionled.com/blog/images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/led-wall-electrical-distribution-breaker-sizing-hero.jpg">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "LED Video Wall AC Electrical Distribution, Breaker Sizing & Sequential Startup Guide (2026)",
+  "description": "Even when an LED video wall's running wattage sits comfortably below a circuit breaker's amp rating, flipping a single main breaker can still trip the...",
+  "image": "https://asiavisionled.com/blog/images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/led-wall-electrical-distribution-breaker-sizing-hero.jpg",
+  "author": {
+    "@type": "Organization",
+    "name": "Asia Vision Technology",
+    "url": "https://asiavisionled.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Asia Vision Technology",
+    "url": "https://asiavisionled.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://asiavisionled.com/favicon.ico"
+    }
+  },
+  "datePublished": "2026-11-20",
+  "dateModified": "2026-11-20",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://asiavisionled.com/blog/led-display-electrical-distribution-breaker-sizing-inrush-current-guide"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I size breakers based on \"average power\" instead of \"maximum power\"?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Always size branch circuits, feeders, and cables for 100% maximum rated power (plus the 125% continuous margin). A software glitch, full-white test pattern during calibration, or bright daytime advertisement can drive the wall to full white load for extended periods."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is a PLC distribution box recommended above 10 kW?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A PLC power distribution box automates staggered step-on / step-off sequencing , integrates remote control via the NovaStar multifunction card or building management system, and includes built-in over-voltage, under-voltage, and phase-loss protection."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Asia Vision supply pre-wired AC distribution boxes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Asia Vision Technology supplies custom 3-phase and single-phase PLC distribution cabinets matched to your regional voltage ( 120/208 V North America or 230/400 V EU/APAC/Middle East), along with schematic wiring diagrams—note that final site electrical sign-off must always be performed by a licensed local electrician under local code."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much electrical infrastructure does `CV-PRO+` save compared to standard indoor SMD?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "At 200 W/m² vs. 560 W/m² ( M-PRO/R-PRO ), a 12 m² CV-PRO+ wall fits on a single 230 V / 16 A circuit ( 2,400 W peak), whereas a 12 m² 560 W/m² wall ( 6,720 W peak) requires three dedicated 16 A circuits ( 2,650 W cap each)."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://asiavisionled.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://asiavisionled.com/blog"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "LED Video Wall AC Electrical Distribution, Breaker Sizing & Sequential Startup Guide (2026)",
+      "item": "https://asiavisionled.com/blog/led-display-electrical-distribution-breaker-sizing-inrush-current-guide"
+    }
+  ]
+}
+  </script>
+  <style>
+:root {
+  --navy: #0A1F44;
+  --navy-light: #132F63;
+  --orange: #FF6B35;
+  --orange-dark: #E55A2B;
+  --bg: #F8FAFC;
+  --card: #FFFFFF;
+  --text: #1E293B;
+  --muted: #64748B;
+  --border: #E2E8F0;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.72;
+  font-size: 16px;
+}
+a { color: var(--orange); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.site-header {
+  background: var(--navy);
+  color: #fff;
+  padding: 16px 24px;
+  border-bottom: 3px solid var(--orange);
+}
+.site-header-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.brand { font-size: 1.25rem; font-weight: 700; color: #fff; letter-spacing: 0.3px; }
+.brand span { color: var(--orange); }
+.nav-links { display: flex; gap: 20px; font-size: 0.95rem; }
+.nav-links a { color: #E2E8F0; font-weight: 500; }
+.nav-links a:hover { color: var(--orange); text-decoration: none; }
+.breadcrumb {
+  max-width: 960px;
+  margin: 20px auto 0;
+  padding: 0 20px;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+.breadcrumb a { color: var(--navy-light); font-weight: 500; }
+.breadcrumb span.sep { margin: 0 8px; color: #94A3B8; }
+.hero {
+  max-width: 960px;
+  margin: 16px auto 24px;
+  padding: 32px 28px;
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+  color: #fff;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(10, 31, 68, 0.14);
+}
+.hero-badge {
+  display: inline-block;
+  background: var(--orange);
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+.hero h1 {
+  font-size: clamp(1.65rem, 3vw, 2.25rem);
+  line-height: 1.25;
+  margin-bottom: 14px;
+  font-weight: 800;
+}
+.hero-meta {
+  font-size: 0.9rem;
+  color: #CBD5E1;
+  margin-bottom: 22px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.hero-media {
+  margin-top: 12px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #071530;
+  border: 1px solid rgba(255,255,255,0.12);
+}
+.hero-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.hero-caption {
+  padding: 10px 14px;
+  font-size: 0.85rem;
+  color: #CBD5E1;
+  background: rgba(7, 21, 48, 0.85);
+}
+.article {
+  max-width: 960px;
+  margin: 0 auto 56px;
+  padding: 36px 32px;
+  background: var(--card);
+  border-radius: 14px;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+  border: 1px solid var(--border);
+}
+.article h2 {
+  color: var(--navy);
+  font-size: 1.48rem;
+  margin: 34px 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #F1F5F9;
+  line-height: 1.3;
+}
+.article h3 {
+  color: var(--navy-light);
+  font-size: 1.15rem;
+  margin: 22px 0 10px;
+}
+.article p { margin-bottom: 14px; }
+.article ul, .article ol { margin: 0 0 16px 24px; }
+.article li { margin-bottom: 8px; }
+.article code {
+  background: #F1F5F9;
+  color: var(--navy);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.9em;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+.data-box {
+  background: #F0F6FF;
+  border-left: 4px solid var(--orange);
+  padding: 18px 22px;
+  border-radius: 0 10px 10px 0;
+  margin: 0 0 26px;
+  color: var(--navy);
+}
+.data-box strong { color: var(--navy); }
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 20px 0 24px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+.table-wrap table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  min-width: 600px;
+}
+.table-wrap th {
+  background: var(--navy);
+  color: #fff;
+  text-align: left;
+  padding: 11px 14px;
+  font-weight: 600;
+}
+.table-wrap td {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+.table-wrap tr:nth-child(even) td { background: #F8FAFC; }
+.article-img {
+  margin: 24px 0;
+  background: #F8FAFC;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.article-img img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.article-img figcaption {
+  padding: 10px 16px;
+  font-size: 0.87rem;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+  background: #fff;
+}
+.faq-item {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin-bottom: 14px;
+  background: #FAFCFF;
+}
+.faq-q {
+  color: var(--navy);
+  font-weight: 700;
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+}
+.faq-a { color: var(--text); margin-bottom: 0; }
+.sources {
+  margin-top: 32px;
+  padding: 20px 22px;
+  background: #F8FAFC;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+.sources h2 { margin-top: 0; font-size: 1.18rem; border-bottom: none; padding-bottom: 4px; }
+.sources ul { margin-bottom: 0; font-size: 0.92rem; }
+.related-links {
+  margin-top: 28px;
+  padding: 20px 22px;
+  background: #F0F6FF;
+  border-radius: 10px;
+  border: 1px solid #DBEAFE;
+}
+.related-links h2 { margin-top: 0; font-size: 1.18rem; border-bottom: none; padding-bottom: 4px; }
+.related-links ul { margin-bottom: 0; }
+.author-bio {
+  margin-top: 28px;
+  padding: 20px 22px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.author-bio-title { font-weight: 700; color: var(--navy); font-size: 1rem; }
+.author-bio p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+.cta-box {
+  margin-top: 32px;
+  padding: 28px 26px;
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+  color: #fff;
+  border-radius: 12px;
+  border-left: 5px solid var(--orange);
+}
+.cta-box h2 { color: #fff; margin: 0 0 10px; border: none; padding: 0; font-size: 1.35rem; }
+.cta-box p { color: #E2E8F0; margin-bottom: 18px; }
+.cta-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.cta-btn {
+  display: inline-block;
+  background: var(--orange);
+  color: #fff !important;
+  font-weight: 700;
+  padding: 11px 22px;
+  border-radius: 8px;
+  text-decoration: none !important;
+}
+.cta-btn:hover { background: var(--orange-dark); }
+.cta-btn-outline {
+  display: inline-block;
+  background: transparent;
+  color: #fff !important;
+  border: 1.5px solid rgba(255,255,255,0.65);
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none !important;
+}
+.cta-btn-outline:hover { border-color: #fff; background: rgba(255,255,255,0.1); }
+.site-footer {
+  background: var(--navy);
+  color: #CBD5E1;
+  text-align: center;
+  padding: 26px 20px;
+  font-size: 0.88rem;
+}
+.site-footer a { color: var(--orange); }
+.wa-float {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 999;
+  background: #25D366;
+  color: #fff !important;
+  font-weight: 700;
+  font-size: 0.92rem;
+  padding: 12px 18px;
+  border-radius: 999px;
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.38);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none !important;
+}
+.wa-float:hover { background: #1EBE5D; }
+@media (max-width: 720px) {
+  .hero { margin: 12px 12px 18px; padding: 22px 18px; }
+  .article { margin: 0 12px 40px; padding: 22px 18px; }
+}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="brand" href="https://asiavisionled.com/">ASIA VISION <span>LED</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="https://asiavisionled.com/">Home</a>
+        <a href="https://asiavisionled.com/products-v2">Products</a>
+        <a href="https://asiavisionled.com/factory">Factory</a>
+        <a href="https://asiavisionled.com/blog">Blog</a>
+        <a href="https://asiavisionled.com/contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="https://asiavisionled.com/">Home</a>
+    <span class="sep">/</span>
+    <a href="https://asiavisionled.com/blog">Blog</a>
+    <span class="sep">/</span>
+    <span>LED Video Wall AC Electrical Distribution, Breaker Sizing &amp; Sequential Startup Guide (2026)</span>
+  </nav>
+
+  <header class="hero">
+    <span class="hero-badge">MEP &amp; Power Engineering</span>
+    <h1>LED Video Wall AC Electrical Distribution, Breaker Sizing &amp; Sequential Startup Guide (2026)</h1>
+    <div class="hero-meta">
+      <span>Published: November 20, 2026</span>
+      <span>Reading Time: 6 min (1,349 words)</span>
+      <span>By Asia Vision Engineering Team</span>
+    </div>
+    <figure class="hero-media"><picture><source srcset="./images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/led-wall-electrical-distribution-breaker-sizing-hero.webp" type="image/webp"><img src="./images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/led-wall-electrical-distribution-breaker-sizing-hero.jpg" alt="Rear of a large concert LED wall during load-in: technicians working on signal and power cabling behind the rigged cabinets under stage lighting" loading="eager"></picture><figcaption class="hero-caption">Behind a concert LED wall at load-in: signal and power cabling, the part of the system that decides whether the wall trips its breakers at power-on. This guide sizes breakers and sequences start-up so it does not (Asia Vision case library).</figcaption></figure>
+  </header>
+
+  <main class="article">
+    <div class="data-box"><p><strong>Quick Answer:</strong> Even when an LED video wall's running wattage sits comfortably below a circuit breaker's amp rating, flipping a single main breaker can still trip the panel instantly due to <strong>switching power supply (SMPS) capacitive inrush current</strong>. Proper AC-side distribution follows three rules: (1) apply the <strong>NEC 125% / 80% continuous-load rule</strong> (or IEC 0.8 practical derating) so continuous current never exceeds 80% of breaker rating; (2) select <strong>IEC 60898-1 Type C (5–10×In) or Type D (10–20×In)</strong> miniature circuit breakers rather than residential Type B; and (3) install a <strong>PLC multi-stage sequential power-up cabinet</strong> on walls exceeding \~10 kW peak load.</p></div><section><h2>Why LED Video Walls Trip Underspecified Breakers</h2><p>An LED display is not a resistive heater—it is an array of dozens or hundreds of switching-mode power supplies (SMPS). Two electrical behaviors catch general electricians off guard:</p>
+<ol>
+<li><strong>Continuous-Load Heating (≥3 Hours):</strong> Commercial displays typically run 8 to 24 hours per day. Under the <strong>National Electrical Code (NEC)</strong> continuous-load standard explained in <a href="https://library.e.abb.com/public/dfd81f0d5f1f4f09b89a42b4b67d1fc4/61914333_circuit_breaker_ratings3-5.pdf">ABB's circuit-breaker application guide</a> and <a href="https://industrialmonitordirect.com/blogs/knowledgebase/nec-panel-sizing-80-vs-125-continuous-load-rule-explained">NEC 80% vs. 125% sizing references</a>, a standard 80%-rated breaker must be sized at <strong>≥125% of continuous current</strong> (mathematically identical to capping continuous load at <strong>80% of breaker rating</strong>). Similarly, <a href="https://industrialmonitordirect.com/blogs/knowledgebase/mcb-sizing-and-trip-curve-selection-iec-60898-reference-guide">IEC 60898-1 sizing guidelines</a> recommend a <strong>0.80 practical derating factor</strong> inside enclosed distribution boards.  </li>
+<li><strong>Cold-Start Capacitive Inrush Current:</strong> At the millisecond power is switched on, every SMPS bulk capacitor charges simultaneously, creating a brief current spike several times higher than steady-state current. Under <strong>IEC 60898-1</strong>—as summarized by <a href="https://blog.se.com/energy-management-energy-efficiency/energy-regulations/2014/02/06/iec-60898-1-iec-60947-2-tale-two-standards/">Schneider Electric</a> and <a href="https://adepatrade.com/choosing-lv-circuit-breakers-mcb-mccb-acb/">AdepaTrade's LV breaker guide</a>—MCB magnetic trip curves separate into:<br/>
+   - <strong>Type B (<code>3–5 × In</code>):</strong> Designed for resistive loads; frequently nuisance-trips on LED SMPS banks.<br/>
+   - <strong>Type C (<code>5–10 × In</code>):</strong> Standard commercial choice for branched LED video wall circuits with moderate inrush.<br/>
+   - <strong>Type D (<code>10–20 × In</code>):</strong> Used for high-inrush sub-feeds when fault-loop impedance still permits safe short-circuit disconnection.</li>
+</ol></section><section><h2>Max Screen Area per Single-Phase Circuit Across Asia Vision Series</h2><p>Using a conservative <strong>Power Factor (<code>PF = 0.90</code>)</strong> consistent with active-PFC power supplies (verified on Asia Vision's <code>&gt;90% efficiency, PFC, 100–240 VAC</code> power specifications) and the <strong>80% continuous-load cap</strong>:</p>
+<ul>
+<li><strong>230 V / 16 A Circuit (EU/UK/APAC):</strong> Max continuous current \= <code>16 A × 0.80 = 12.8 A</code> → Max continuous real power \= <code>230 V × 12.8 A × 0.90 = 2,650 W</code>.  </li>
+<li><strong>120 V / 20 A Circuit (North America):</strong> Max continuous current \= <code>20 A × 0.80 = 16.0 A</code> → Max continuous real power \= <code>120 V × 16.0 A × 0.90 = 1,728 W</code>.</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Asia Vision Series</th>
+<th style="text-align: left;">Max Power Rating (W/m²)</th>
+<th style="text-align: left;">Max Area per 230V / 16A Circuit (<code>2,650 W</code> cap)</th>
+<th style="text-align: left;">Max Area per 120V / 20A Circuit (<code>1,728 W</code> cap)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong><code>CV-PRO+</code> (Ultra-Low-Power COB)</strong></td>
+<td style="text-align: left;"><strong>200</strong></td>
+<td style="text-align: left;"><strong>13.2 m²</strong></td>
+<td style="text-align: left;"><strong>8.6 m²</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>S-Series</code> (Indoor Rental 4.2V)</strong></td>
+<td style="text-align: left;">460</td>
+<td style="text-align: left;">5.7 m²</td>
+<td style="text-align: left;">3.7 m²</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>M-PRO / R-PRO / X-Series</code></strong></td>
+<td style="text-align: left;">560</td>
+<td style="text-align: left;">4.7 m²</td>
+<td style="text-align: left;">3.0 m²</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>D-PRO</code> (Outdoor Common Cathode)</strong></td>
+<td style="text-align: left;">620</td>
+<td style="text-align: left;">4.2 m²</td>
+<td style="text-align: left;">2.7 m²</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>ZH / EH-PRO / EF</code> (Outdoor COB)</strong></td>
+<td style="text-align: left;">680</td>
+<td style="text-align: left;">3.8 m²</td>
+<td style="text-align: left;">2.5 m²</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>A-Series AH4 / AH5</code> (Outdoor SMD)</strong></td>
+<td style="text-align: left;">850</td>
+<td style="text-align: left;"><strong>3.1 m²</strong></td>
+<td style="text-align: left;"><strong>2.0 m²</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Practical Daisy-Chain Rule:</em> Never rely solely on the breaker cap—also check the <strong>cabinet AC jumper cable / PowerCON rating</strong> (commonly 16 A or 20 A per daisy-chain run) and keep each physical power jumper chain under 80% of its connector rating.</p>
+<figure class="article-img"><picture><source srcset="./images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/d-pro-open-power-compartment-dual-psu-hub-board.webp" type="image/webp"><img src="./images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/d-pro-open-power-compartment-dual-psu-hub-board.jpg" alt="Open power compartment of a white D-PRO 960x960mm outdoor LED cabinet showing two black power supplies, a green HUB board and red and yellow cabling" loading="lazy"></picture><figcaption>Open power compartment of a D-PRO 960 x 960 mm outdoor cabinet: two power supplies, a green HUB board and colour-coded cabling in the central channel. Each branch circuit feeds a known number of these power supplies, which is how the per-circuit area table is built (Asia Vision product photo).</figcaption></figure>
+<figure class="article-img"><picture><source srcset="./images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/led-display-electrical-distribution-breaker-sizing-inrush-current-guide-data-chart-1-v1.webp" type="image/webp"><img src="./images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/led-display-electrical-distribution-breaker-sizing-inrush-current-guide-data-chart-1-v1.jpg" alt="Maximum LED screen area per single-phase 230V/16A and 120V/20A circuit across Asia Vision series at 80% continuous load rule" loading="lazy"></picture><figcaption>Data Chart 1: Maximum screen area (m²) per single-phase 230V/16A and 120V/20A branch circuit under the 80% continuous-load rule (PF 0.9).</figcaption></figure></section><section><h2>Worked 3-Phase Distribution Example: 24 m² Outdoor `D-PRO` Billboard</h2><p><strong>Project Brief:</strong></p>
+<ul>
+<li><strong>Screen:</strong> <code>6.0 m × 4.0 m</code> (<code>24.0 m²</code>) outdoor front-service <code>D-PRO</code> billboard (<code>620 W/m²</code> max power)  </li>
+<li><strong>Site Supply:</strong> 3-phase <code>400 V</code> line-to-line (<code>230 V</code> line-to-neutral), <code>50 Hz</code>, <code>PF = 0.90</code></li>
+</ul>
+<h3>Step-by-Step Electrical Verification</h3>
+<ol>
+<li><strong>Total Peak Active Power:</strong> <code>24.0 m² × 620 W/m² = 14,880 W</code> (<code>14.88 kW</code>).  </li>
+<li><strong>Balanced 3-Phase Line Current:</strong> <code>I_line = 14,880 W ÷ (1.732 × 400 V × 0.90) = 14,880 ÷ 623.52 = 23.86 A per phase</code> </li>
+<li><strong>Apply 125% Continuous-Load Sizing Margin:</strong> <code>23.86 A × 1.25 = 29.83 A</code> → Specify a <strong>3-phase 32 A (or 40 A) Type-C/D main breaker</strong> (exceeding 29.83 A cleanly).  </li>
+<li><strong>Branch Circuit Split &amp; Phase Balancing:</strong> Divide the 24 m² wall into <strong>6 balanced single-phase 230 V / 16 A Type-C branch circuits</strong> (2 circuits per phase L1, L2, L3; each feeding <code>4.0 m²</code> \= <code>2,480 W</code> peak \= <code>11.98 A</code> at PF 0.90, safely below the <code>12.8 A</code> 80% limit).  </li>
+<li><strong>Sequential Power-Up (PLC Timer Contactor):</strong> Configure the distribution box with a <strong>3-stage PLC contactor delay</strong> (2–5 second intervals between Stage 1, Stage 2, and Stage 3) so only one-third of the power supplies energize at any instant—cutting peak startup inrush by <strong>67%</strong>.</li>
+</ol>
+<figure class="article-img"><picture><source srcset="./images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/rigged-led-wall-rear-wiring-distribution-structure.webp" type="image/webp"><img src="./images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/rigged-led-wall-rear-wiring-distribution-structure.jpg" alt="Rear of a large rigged LED video wall in a hall: truss structure, cabinet backs and power distribution runs" loading="lazy"></picture><figcaption>Rear of a large rigged LED wall: truss, cabinet backs and the power distribution runs that feed it. A 24 m2 outdoor wall like this one is fed by a 32A (or 40A) three-phase main breaker split into six 16A branches with three-stage sequential power-up (Asia Vision case library).</figcaption></figure></section><section><h2>Grounding, Surge Protection (SPD) &amp; RCD/GFCI Considerations</h2><ul>
+<li><strong>Mandatory Protective Earth (PE):</strong> Every aluminum cabinet row must be bonded to a verified earth ground to eliminate chassis touch leakage and protect sensitive LED driver ICs from ESD.  </li>
+<li><strong>Outdoor Surge Protection (Type 1+2 SPD):</strong> Outdoor facades and roadside billboards require DIN-rail Surge Protection Devices (SPDs) inside the AC distribution cabinet to absorb grid switching surges and nearby lightning-induced transients.  </li>
+<li><strong>Earth-Leakage (RCD / RCCB) Sizing:</strong> Switching power supplies naturally generate small high-frequency earth leakage currents (<code>0.5–1.5 mA</code> per PSU). Putting 40+ power supplies behind a single 30 mA residential RCD almost guarantees nuisance tripping—split loads across multiple branch circuits and have your licensed local electrician verify local IEC/NEC residual-current rules (including Type A or Type F/B waveform compatibility).</li>
+</ul>
+<figure class="article-img"><picture><source srcset="./images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/eh-pro-cabinet-rear-central-power-box-aviation-connectors.webp" type="image/webp"><img src="./images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/eh-pro-cabinet-rear-central-power-box-aviation-connectors.jpg" alt="Rear of a black EH-PRO outdoor COB LED cabinet on a white background showing the central power box, aviation connectors and locking hardware" loading="lazy"></picture><figcaption>Rear of an EH-PRO outdoor COB cabinet: the central power box and aviation power/signal connectors. Sealed power boxes and locking connectors are the install points where grounding and surge protection (SPD) are actually connected (Asia Vision product photo).</figcaption></figure>
+<figure class="article-img"><picture><source srcset="./images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/die-cast-cabinet-rear-hub-board-psu-wiring.webp" type="image/webp"><img src="./images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/die-cast-cabinet-rear-hub-board-psu-wiring.jpg" alt="Rear of a black die-cast LED cabinet with a central HUB board, green receiving card, power supply and cabling fitted, and one LED module mounted at the lower right" loading="lazy"></picture><figcaption>Rear of a die-cast LED cabinet with the HUB board, receiving card, power supply and cabling fitted. Splitting the wall across several branch circuits — each with its own RCD/GFCI — is what keeps one branch&#x27;s leakage from tripping the whole wall (photo provided by David, 2026-11-18).</figcaption></figure>
+<figure class="article-img"><picture><source srcset="./images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/led-display-electrical-distribution-breaker-sizing-inrush-current-guide-data-chart-2-v1.webp" type="image/webp"><img src="./images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/led-display-electrical-distribution-breaker-sizing-inrush-current-guide-data-chart-2-v1.jpg" alt="IEC 60898-1 MCB magnetic trip curve thresholds (Type B, Type C, Type D) for LED SMPS capacitive inrush current protection" loading="lazy"></picture><figcaption>Data Chart 2: IEC 60898-1 MCB instantaneous magnetic trip multipliers (Type B 3–5×In, Type C 5–10×In, Type D 10–20×In) for LED SMPS banks.</figcaption></figure></section><section id="faq"><h2>Frequently Asked Questions (FAQ)</h2><div class="faq-item"><h3 class="faq-q">Can I size breakers based on &quot;average power&quot; instead of &quot;maximum power&quot;?</h3><div class="faq-a"><p>No. Always size branch circuits, feeders, and cables for <strong>100% maximum rated power</strong> (plus the 125% continuous margin). A software glitch, full-white test pattern during calibration, or bright daytime advertisement can drive the wall to full white load for extended periods.</p></div></div>
+<div class="faq-item"><h3 class="faq-q">Why is a PLC distribution box recommended above 10 kW?</h3><div class="faq-a"><p>A PLC power distribution box automates <strong>staggered step-on / step-off sequencing</strong>, integrates remote control via the NovaStar multifunction card or building management system, and includes built-in over-voltage, under-voltage, and phase-loss protection.</p></div></div>
+<div class="faq-item"><h3 class="faq-q">Does Asia Vision supply pre-wired AC distribution boxes?</h3><div class="faq-a"><p>Yes. <a href="https://asiavisionled.com/">Asia Vision Technology</a> supplies custom 3-phase and single-phase PLC distribution cabinets matched to your regional voltage (<code>120/208 V</code> North America or <code>230/400 V</code> EU/APAC/Middle East), along with schematic wiring diagrams—note that final site electrical sign-off must always be performed by a licensed local electrician under local code.</p></div></div>
+<div class="faq-item"><h3 class="faq-q">How much electrical infrastructure does `CV-PRO+` save compared to standard indoor SMD?</h3><div class="faq-a"><p>At <code>200 W/m²</code> vs. <code>560 W/m²</code> (<code>M-PRO/R-PRO</code>), a 12 m² <code>CV-PRO+</code> wall fits on a <strong>single 230 V / 16 A circuit</strong> (<code>2,400 W</code> peak), whereas a 12 m² <code>560 W/m²</code> wall (<code>6,720 W</code> peak) requires <strong>three dedicated 16 A circuits</strong> (<code>2,650 W</code> cap each).</p></div></div></section>
+    <section class="sources"><h2>Verified Sources &amp; Technical References</h2><ul><li><a href="https://library.e.abb.com/public/dfd81f0d5f1f4f09b89a42b4b67d1fc4/61914333_circuit_breaker_ratings3-5.pdf" target="_blank" rel="noopener">ABB&#x27;s circuit-breaker application guide</a> — <span>https://library.e.abb.com/public/dfd81f0d5f1f4f09b89a42b4b67d1fc4/61914333_circuit_breaker_ratings3-5.pdf</span></li><li><a href="https://industrialmonitordirect.com/blogs/knowledgebase/nec-panel-sizing-80-vs-125-continuous-load-rule-explained" target="_blank" rel="noopener">NEC 80% vs. 125% sizing references</a> — <span>https://industrialmonitordirect.com/blogs/knowledgebase/nec-panel-sizing-80-vs-125-continuous-load-rule-explained</span></li><li><a href="https://industrialmonitordirect.com/blogs/knowledgebase/mcb-sizing-and-trip-curve-selection-iec-60898-reference-guide" target="_blank" rel="noopener">IEC 60898-1 sizing guidelines</a> — <span>https://industrialmonitordirect.com/blogs/knowledgebase/mcb-sizing-and-trip-curve-selection-iec-60898-reference-guide</span></li><li><a href="https://blog.se.com/energy-management-energy-efficiency/energy-regulations/2014/02/06/iec-60898-1-iec-60947-2-tale-two-standards/" target="_blank" rel="noopener">Schneider Electric</a> — <span>https://blog.se.com/energy-management-energy-efficiency/energy-regulations/2014/02/06/iec-60898-1-iec-60947-2-tale-two-standards/</span></li><li><a href="https://adepatrade.com/choosing-lv-circuit-breakers-mcb-mccb-acb/" target="_blank" rel="noopener">AdepaTrade&#x27;s LV breaker guide</a> — <span>https://adepatrade.com/choosing-lv-circuit-breakers-mcb-mccb-acb/</span></li><li><a href="https://asiavisionled.com/" target="_blank" rel="noopener">Asia Vision Technology</a> — <span>https://asiavisionled.com/</span></li><li><a href="https://asiavisionled.com/factory" target="_blank" rel="noopener">Shenzhen plant</a> — <span>https://asiavisionled.com/factory</span></li></ul></section>
+    <section class="related-links"><h2>Related Engineering Guides</h2><ul><li><a href="./90-degree-corner-led-display-chamfered-cabinet-splicing-guide.html">90-Degree Seamless Corner LED Displays: 45° Beveled Cabinet Engineering, Cost Premium &amp; Splicing Guide (2026)</a></li><li><a href="./gob-led-display-encapsulation-rental-s-series-vs-ep-vs-x-series-guide.html">GOB (Glue-on-Board) LED Displays for Rental &amp; Commercial Walls: Cost Premium, TCO Payback &amp; Series Guide (2026)</a></li><li><a href="./outdoor-led-display-768x768-vs-960x960-vs-1000x1000-cabinet-sizing-guide.html">Compact Outdoor LED Cabinets: 768×768 mm (B-Series) vs. 960×960 mm &amp; 1000×1000 mm Sizing Guide (2026)</a></li><li><a href="https://asiavisionled.com/products-v2">Explore Asia Vision Commercial &amp; Rental LED Display Series</a></li></ul></section>
+    <section class="author-bio"><div class="author-bio-title">Asia Vision Technology Engineering &amp; B2B Editorial Team</div><p>Compiled by Asia Vision Technology's Shenzhen LED display engineering and factory QA specialists. Specifications and pricing references are verified against Asia Vision's 2026 factory quotation schedules, 72-hour burn-in test protocols, and commercial installation benchmarks.</p></section>
+    <section class="cta-box"><h2>Request an Electrical Load Schedule for Your Project</h2><p>Send your screen dimensions, pitch, and local site voltage (<code>120/208 V</code> or <code>230/400 V</code>) to <a href="https://asiavisionled.com/">Asia Vision Technology</a>. Our engineers at our <a href="https://asiavisionled.com/factory">Shenzhen plant</a> will prepare a complete power-load schedule, branch-circuit map, and FOB quote within 24 hours.</p><div class="cta-actions"><a class="cta-btn" href="https://asiavisionled.com/contact">Request Factory Engineering Quote</a><a class="cta-btn-outline" href="https://wa.me/8617276665558" target="_blank" rel="noopener">WhatsApp Engineering Desk</a></div></section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Asia Vision Technology (Shenzhen). All rights reserved. | <a href="https://asiavisionled.com/">www.asiavisionled.com</a></p>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/8617276665558" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    WhatsApp Engineering Desk
+  </a>
+</body>
+</html>

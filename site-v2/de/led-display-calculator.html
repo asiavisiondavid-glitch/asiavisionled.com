@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="de" data-locale-code="de" data-public-prefix="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Berechnen Sie minimalen und empfohlenen Betrachtungsabstand, Auflösung, Pixeldichte und Anzahl der 500×500 mm Cabinets.">
+<link rel="canonical" href="https://asiavisionled.com/de/led-display-calculator">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="Asia Vision Technology">
+<meta property="og:title" content="LED-Display-Rechner: Abstand &amp; Auflösung | Asia Vision">
+<meta property="og:description" content="Berechnen Sie minimalen und empfohlenen Betrachtungsabstand, Auflösung, Pixeldichte und Anzahl der 500×500 mm Cabinets.">
+<meta property="og:url" content="https://asiavisionled.com/de/led-display-calculator">
+<!-- noindex: false | hreflang: en,zh,es,pt-BR,de,x-default | review_status: ready | not_for_indexing: false | human_review_required: false | target_lang: de -->
+<link rel="alternate" hreflang="en" href="https://asiavisionled.com/led-display-calculator">
+<link rel="alternate" hreflang="x-default" href="https://asiavisionled.com/led-display-calculator">
+<link rel="alternate" hreflang="es" href="https://asiavisionled.com/es/led-display-calculator">
+<link rel="alternate" hreflang="pt-BR" href="https://asiavisionled.com/pt/led-display-calculator">
+<link rel="alternate" hreflang="de" href="https://asiavisionled.com/de/led-display-calculator">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/css/av-design.css">
+<script src="/js/locale-flags.js" defer></script>
+<title>LED-Display-Rechner: Abstand &amp; Auflösung | Asia Vision</title>
+<style>
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.locale-draft{margin:0;background:#fff;color:#1d1d1f;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Noto Sans",sans-serif}
+.locale-draft .header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid rgba(0,0,0,.08)}
+.locale-draft .header .container{display:flex;align-items:center;gap:16px;max-width:1180px;margin:0 auto;padding:0 24px;min-height:64px}
+.locale-draft .header .logo{margin-right:18px!important}
+.locale-draft .locale-nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.locale-draft .locale-nav a{color:#515154;text-decoration:none;font-size:.86rem;font-weight:600}
+.locale-draft .locale-nav a[aria-current="page"]{color:#c2410c}
+.locale-draft .header-actions{display:flex;align-items:center;gap:8px;margin-left:auto}
+.locale-draft .btn-inquiry{background:#ff6b35;color:#fff;text-decoration:none;border-radius:999px;padding:8px 14px;font-size:.78rem;font-weight:700}
+.locale-draft .lang-links{display:flex;align-items:center;gap:2px}
+.locale-draft .lang-links a{color:#6e6e73;text-decoration:none;font-size:.68rem;font-weight:700;padding:4px 7px;border-radius:4px}
+.locale-draft .lang-links a.active,.locale-draft .lang-links a:hover{color:#c2410c;background:rgba(255,107,53,.1)}
+.locale-draft .hamburger{display:none;background:none;border:0;padding:8px;flex-direction:column;gap:5px;cursor:pointer}
+.locale-draft .hamburger span{display:block;width:22px;height:2px;background:#1d1d1f}
+.locale-draft .mobile-nav{display:none;background:#fff;border-bottom:1px solid rgba(0,0,0,.08);padding:8px 24px 20px}
+.locale-draft .mobile-nav.open{display:flex;flex-direction:column;gap:4px}
+.locale-draft .mobile-nav>a{color:#1d1d1f;text-decoration:none;font-weight:600;padding:10px 0;border-bottom:1px solid rgba(0,0,0,.06)}
+.locale-draft .mobile-nav .lang-links{margin-top:12px}
+.locale-main{max-width:920px;margin:0 auto;padding:40px 24px 72px}
+.locale-prose h1{font-size:clamp(1.8rem,1.2rem + 2vw,2.6rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 16px}
+.locale-prose h2{font-size:1.35rem;line-height:1.3;margin:32px 0 12px}
+.locale-prose h3{font-size:1.08rem;margin:22px 0 8px}
+.locale-prose h4{font-size:1rem;margin:18px 0 8px}
+.locale-prose p,.locale-prose li{font-size:1.02rem;line-height:1.65;color:#3a3a3c}
+.locale-prose a{color:#c2410c}
+.locale-prose img{max-width:100%;height:auto;border-radius:12px;margin:8px 0}
+.locale-prose ul,.locale-prose ol{padding-left:1.2rem}
+.locale-prose table{width:100%;border-collapse:collapse;font-size:.92rem;margin:16px 0 24px;display:block;overflow-x:auto}
+.locale-prose th,.locale-prose td{border:1px solid rgba(0,0,0,.1);padding:8px 10px;text-align:left;vertical-align:top}
+.locale-prose th{background:#f6f6f7}
+.locale-prose hr{border:0;border-top:1px solid rgba(0,0,0,.08);margin:28px 0}
+.locale-prose code{font-size:.92em}
+.series-card{border:1px solid rgba(0,0,0,.08);border-radius:16px;margin:16px 0;overflow:hidden}
+.series-card a{color:inherit;text-decoration:none;display:block}
+.series-card img{width:100%;margin:0;border-radius:0}
+.series-card h3,.series-card p,.series-card ul,.series-card .series-cta{margin:8px 16px}
+.series-card .series-cta{display:inline-block;color:#c2410c;font-weight:700;margin-bottom:16px}
+.series-badge{display:inline-block;margin:12px 16px 0;color:#c2410c;font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.locale-draft .footer{border-top:1px solid rgba(0,0,0,.08);padding:36px 24px 48px;color:#6e6e73;font-size:.88rem;line-height:1.55}
+.locale-draft .footer .container{max-width:1100px;margin:0 auto}
+.locale-draft .footer a{color:#c2410c;text-decoration:none}
+.locale-draft .footer a:hover{text-decoration:underline}
+.locale-draft .footer-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,.8fr) minmax(0,.8fr) minmax(0,.8fr);gap:28px 32px;margin:0 0 22px}
+.locale-draft .footer h4{margin:0 0 10px;font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;color:#1d1d1f}
+.locale-draft .footer p{margin:0 0 8px}
+.locale-draft .footer ul{list-style:none;margin:0;padding:0}
+.locale-draft .footer li{margin:0 0 8px}
+.locale-draft .footer .footer-logo{display:inline-flex;margin:0 0 12px}
+.locale-draft .footer .footer-logo img{height:16px;width:auto;display:block}
+.locale-draft .footer-bottom{border-top:1px solid rgba(0,0,0,.08);padding-top:16px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.8rem}
+@media(max-width:980px){
+  .locale-draft .locale-nav,.locale-draft .header-actions .lang-links{display:none!important}
+  .locale-draft .hamburger{display:flex}
+  .locale-draft .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+  .locale-draft .footer-grid{grid-template-columns:1fr}
+}
+
+.calc-card{border:1px solid rgba(0,0,0,.08);border-radius:16px;padding:8px 20px 12px;margin:8px 0 24px;background:#fafafa}
+.calc-card h2{margin-top:16px}
+.calc-card .sub{margin:0 0 16px;color:#515154}
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px}
+.calc-grid label{display:block;font-size:.78rem;font-weight:650;color:#1d1d1f;margin:0 0 6px}
+.calc-grid input{width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid rgba(0,0,0,.16);border-radius:8px;font-size:1rem;font-family:inherit;color:#1d1d1f;background:#fff}
+.calc-out{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:16px 0 4px}
+.out-box{background:#fff;border:1px solid rgba(0,0,0,.06);border-radius:10px;padding:12px 14px}
+.out-box .k{font-size:.72rem;letter-spacing:.03em;text-transform:uppercase;color:#6e6e73}
+.out-box .v{font-size:1.35rem;font-weight:700;color:#1d1d1f;line-height:1.25}
+.out-box .v small{font-size:.8rem;font-weight:500;color:#515154}
+</style>
+</head>
+<body class="locale-draft">
+<header class="header scrolled">
+  <div class="container">
+    <a class="logo" href="/de/"><span class="sr-only">Asia Vision</span></a>
+    <nav class="locale-nav" aria-label="Navigation"><a href="/de/">Startseite</a><a href="/de/products-v2">Produkte</a><a href="/de/cases/">Projekte</a><a href="/de/factory/">Werk</a><a href="/de/about">Über uns</a><a href="/de/faq/">Häufige Fragen</a><a href="/de/blog/">Blog</a><a href="/de/led-display-calculator" aria-current="page">LED-Rechner</a><a href="/de/contact">Kontakt</a></nav>
+    <div class="header-actions">
+      <a class="btn-inquiry" href="/de/contact">Angebot anfordern</a>
+      <div class="lang-links" aria-label="Language"><a href="/led-display-calculator" lang="en">EN</a><a href="/zh/led-display-calculator" lang="zh-CN">中文</a><a href="/es/led-display-calculator" lang="es">ES</a><a href="/pt/led-display-calculator" lang="pt-BR" title="Português (Brasil)">PT</a><a href="/de/led-display-calculator" lang="de" class="active">DE</a></div>
+    </div>
+    <button class="hamburger" type="button" aria-expanded="false" aria-controls="mobileNav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="mobile-nav" id="mobileNav">
+  <a href="/de/">Startseite</a><a href="/de/products-v2">Produkte</a><a href="/de/cases/">Projekte</a><a href="/de/factory/">Werk</a><a href="/de/about">Über uns</a><a href="/de/faq/">Häufige Fragen</a><a href="/de/blog/">Blog</a><a href="/de/led-display-calculator" aria-current="page">LED-Rechner</a><a href="/de/contact">Kontakt</a>
+  <div class="lang-links" aria-label="Language"><a href="/led-display-calculator" lang="en">EN</a><a href="/zh/led-display-calculator" lang="zh-CN">中文</a><a href="/es/led-display-calculator" lang="es">ES</a><a href="/pt/led-display-calculator" lang="pt-BR" title="Português (Brasil)">PT</a><a href="/de/led-display-calculator" lang="de" class="active">DE</a></div>
+</div>
+<main class="locale-main locale-prose">
+<p><a href="/de/">Startseite</a> / LED-Display-Rechner</p>
+<p><a href="/de/">Startseite</a>›<a href="/de/blog/">Ressourcen</a>›LED-Display-Rechner</p>
+<h1>LED-Display-Rechner: Betrachtungsabstand und Auflösung</h1>
+<p>Berechnen Sie den minimalen und empfohlenen Betrachtungsabstand, die Display-Auflösung und die Pixeldichte anhand von Pixelpitch und Wandgröße.</p>
+<p>Die beiden Kennzahlen, nach denen Einkäufer am häufigsten fragen, sind <strong>Betrachtungsabstand</strong> und <strong>Auflösung</strong> — beide ergeben sich direkt aus Pixelpitch und Wandgröße. Diese Rechner nutzen dieselbe Faustregel wie unser <a href="https://asiavisionled.com/blog/led-display-viewing-distance-guide">Leitfaden zum Betrachtungsabstand von LED-Displays</a>: Der minimale angenehme Betrachtungsabstand in Metern entspricht dem Pixelpitch in Millimetern multipliziert mit <strong>1 bis 1,5</strong>. Alles wird lokal in Ihrem Browser berechnet — es werden keine Daten übermittelt.</p>
+<div class="calc-card">
+<h2>1. Betrachtungsabstand nach Pixelpitch</h2>
+<p class="sub">Geben Sie den Pixelpitch des zu spezifizierenden Displays ein.</p>
+<div class="calc-grid">
+<div><label for="pitch">Pixelpitch (mm)</label><input type="number" id="pitch" value="2.5" min="0.4" max="20" step="0.1"></div>
+</div>
+<div class="calc-out">
+<div class="out-box"><div class="k">Minimal angenehm</div><div class="v" id="dmin">— <small>m</small></div></div>
+<div class="out-box"><div class="k">Empfohlen</div><div class="v" id="drec">— <small>m</small></div></div>
+</div>
+</div>
+<div class="calc-card">
+<h2>2. Display-Auflösung und Pixeldichte</h2>
+<p class="sub">Geben Sie die Wandgröße und den Pixelpitch ein. Die Auflösung ergibt sich aus Wandgröße geteilt durch Pixelpitch.</p>
+<div class="calc-grid">
+<div><label for="w">Display-Breite (m)</label><input type="number" id="w" value="6" min="0.5" step="0.1"></div>
+<div><label for="h">Display-Höhe (m)</label><input type="number" id="h" value="3.375" min="0.5" step="0.1"></div>
+<div><label for="pitch2">Pixelpitch (mm)</label><input type="number" id="pitch2" value="2.5" min="0.4" max="20" step="0.1"></div>
+</div>
+<div class="calc-out">
+<div class="out-box"><div class="k">Auflösung</div><div class="v" id="res">— <small>px</small></div></div>
+<div class="out-box"><div class="k">Gesamtpixel</div><div class="v" id="tot">—</div></div>
+<div class="out-box"><div class="k">Pixeldichte</div><div class="v" id="dens">— <small>px/m²</small></div></div>
+<div class="out-box"><div class="k">Seitenverhältnis</div><div class="v" id="ar">—</div></div>
+<div class="out-box"><div class="k">500×500 mm Cabinets</div><div class="v" id="cab">—</div></div>
+</div>
+</div>
+<h2>3. Referenztabelle: Pixelpitch, Abstand und typischer Einsatz</h2>
+<p>Minimaler angenehmer Abstand = Pixelpitch × 1 m; empfohlen = Pixelpitch × 1,5 m.</p>
+<table>
+<thead>
+<tr>
+<th>Pixelpitch</th>
+<th>Min. angenehm</th>
+<th>Empfohlen</th>
+<th>Typische Anwendung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P0.9</td>
+<td>0.9 m</td>
+<td>1.4 m</td>
+<td>Leitstände, Vorstandsräume, Einzelhandel im Nahbereich</td>
+</tr>
+<tr>
+<td>P1.25</td>
+<td>1.3 m</td>
+<td>1.9 m</td>
+<td>Vorstandsräume, Lobbys, hochwertiger Innenbereich</td>
+</tr>
+<tr>
+<td>P1.5</td>
+<td>1.5 m</td>
+<td>2.3 m</td>
+<td>Unternehmensbereiche, Studios</td>
+</tr>
+<tr>
+<td>P1.86</td>
+<td>1.9 m</td>
+<td>2.8 m</td>
+<td>Besprechungsräume, Einzelhandelsflächen</td>
+</tr>
+<tr>
+<td>P2.5</td>
+<td>2.5 m</td>
+<td>3.8 m</td>
+<td>Konferenzsäle, Hotel-Ballsäle</td>
+</tr>
+<tr>
+<td>P3</td>
+<td>3.0 m</td>
+<td>4.5 m</td>
+<td>Bühnen, Hörsäle, große Innenhallen</td>
+</tr>
+<tr>
+<td>P3.91</td>
+<td>3.9 m</td>
+<td>5.9 m</td>
+<td>Vermietung und Touring, Event-Displays</td>
+</tr>
+<tr>
+<td>P4.81</td>
+<td>4.8 m</td>
+<td>7.2 m</td>
+<td>Großveranstaltungen und Arena-Displays</td>
+</tr>
+<tr>
+<td>P6.67</td>
+<td>6.7 m</td>
+<td>10.0 m</td>
+<td>Außenwerbung, LED an Straßen</td>
+</tr>
+<tr>
+<td>P10</td>
+<td>10.0 m</td>
+<td>15.0 m</td>
+<td>Großformatige Werbetafeln im Außenbereich</td>
+</tr>
+</tbody>
+</table>
+<h2>So funktionieren diese LED-Display-Berechnungen</h2>
+<p><strong>Betrachtungsabstand.</strong> Als Branchenfaustregel gilt: Der minimale angenehme Betrachtungsabstand in Metern entspricht dem Pixelpitch in Millimetern multipliziert mit 1 bis 1,5. Ein P2.5-Display ist daher ab etwa 2,5 m angenehm und ab rund 3,8 m empfohlen. Unterschreitet man das Minimum, werden einzelne LEDs sichtbar und Text wirkt pixelig.</p>
+<p><strong>Auflösung.</strong> Die Display-Auflösung ist einfach die physische Wandgröße geteilt durch den Pixelpitch. Eine 6 m breite Wand mit P2.5 ergibt 6 ÷ 0,0025 = 2.400 Pixel Breite. Für die Höhe gilt dasselbe. Die Pixeldichte ist der Kehrwert in Pixeln pro Quadratmeter.</p>
+<p><strong>Cabinet-Anzahl.</strong> Die Cabinet-Berechnung geht vom Standard-Cabinet 500 × 500 mm aus, das in weiten Teilen unserer Vermietungs- und Fine-Pitch-Serien verwendet wird. Eine Wand, die nicht exakt aufgeht, erfordert kundenspezifische Cabinet-Größen — siehe unseren <a href="https://asiavisionled.com/blog/led-display-cabinet-size-guide-2026">Leitfaden zu Cabinet-Größen</a>.</p>
+<p><strong>Was dieser Rechner nicht abdeckt:</strong> Leistungsaufnahme und Wärmelast. Diese hängen von den durchschnittlichen und maximalen Leistungswerten des jeweiligen Modells ab und lassen sich nicht allein aus dem Pixelpitch ableiten. Nutzen Sie das Datenblatt der jeweiligen Serie oder lesen Sie unseren <a href="https://asiavisionled.com/blog/led-display-power-distribution-guide">Leitfaden zur Stromverteilung</a> sowie unseren <a href="https://asiavisionled.com/blog/led-display-cooling-ventilation-guide">Leitfaden zu Kühlung und Belüftung</a>.</p>
+<h2>Welche Asia Vision Serie welchen Pixelpitch abdeckt</h2>
+<p>Unser Portfolio deckt P0.9 bis P10 über zwölf Serien ab:</p>
+<table>
+<thead>
+<tr>
+<th>Serie</th>
+<th>Pixelpitch-Bereich</th>
+<th>Ideal für</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/de/products/cob-cv-pro">CV-PRO</a> — COB Fine Pitch</td>
+<td>Fine Pitch</td>
+<td>Leitstände, Broadcast, Unternehmensbereiche</td>
+</tr>
+<tr>
+<td><a href="/de/products/rh-pro-cob">RH-PRO</a> — Fine Pitch COB</td>
+<td>Fine Pitch</td>
+<td>Sicherheitskritische Wände mit Vollredundanz</td>
+</tr>
+<tr>
+<td><a href="/de/products/cob-ef">EF</a> — Outdoor COB</td>
+<td>Außenbereich</td>
+<td>Outdoor-COB mit hoher Helligkeit</td>
+</tr>
+<tr>
+<td><a href="/de/products/cob-eh-pro">EH-PRO</a> — IP65 Outdoor COB</td>
+<td>Outdoor Fine Pitch</td>
+<td>Wetterfest abgedichtetes Outdoor Fine Pitch</td>
+</tr>
+<tr>
+<td><a href="/de/products/cob-z">Z Series</a> — Vermietung COB</td>
+<td>Vermietung</td>
+<td>7680Hz kamerataugliche Vermietung, ±5° Kurvenbau</td>
+</tr>
+<tr>
+<td><a href="/de/products/cob-zh">ZH Series</a> — Touring COB</td>
+<td>Vermietung</td>
+<td>Touring, -7.5° bis +7.5° Kurvenbau, windlastgeprüft</td>
+</tr>
+<tr>
+<td><a href="/de/products/d-pro">D-PRO</a> — Outdoor SMD</td>
+<td>Außenbereich</td>
+<td>IP65 Outdoor-SMD, Frontservice</td>
+</tr>
+<tr>
+<td><a href="/de/products/m-pro">M-PRO</a> — Indoor Fine Pitch</td>
+<td>Innenbereich</td>
+<td>Vorstandsräume, Einzelhandel, Unternehmen</td>
+</tr>
+<tr>
+<td><a href="/de/products/r-pro">R-PRO</a> — Indoor Festinstallation</td>
+<td>Innenbereich</td>
+<td>Festinstallationen im Innenbereich</td>
+</tr>
+<tr>
+<td><a href="/de/products/s-series">S Series</a> — Vermietung</td>
+<td>Vermietung</td>
+<td>Vermietungs-Cabinets für Innen- und Außenbereich</td>
+</tr>
+<tr>
+<td><a href="/de/products/e-pro">E-PRO</a> — XR-Studio-Vermietung</td>
+<td>Vermietung</td>
+<td>XR-Studios, virtuelle Produktion</td>
+</tr>
+<tr>
+<td><a href="/de/products/x-series">X Series</a> — All-Platform</td>
+<td>Alle</td>
+<td>Ein Cabinet-Ökosystem für COB, SMD und GOB</td>
+</tr>
+</tbody>
+</table>
+<h2>Häufige Fragen</h2>
+<p><strong>Welcher Betrachtungsabstand gilt für ein P3-LED-Display?</strong>
+Nach der Regel Pixelpitch × 1 bis 1,5 ist ein P3-Display ab rund 3 m angenehm und ab etwa 4,5 m optimal.</p>
+<p><strong>Wie berechne ich die Auflösung einer LED-Wand?</strong>
+Teilen Sie die physische Breite durch den Pixelpitch. Eine 6 m breite Wand mit P2.5 entspricht 6 ÷ 0,0025 = 2.400 px Breite; eine Höhe von 3,375 m ergibt 1.350 px. Das Seitenverhältnis folgt den Wandmaßen, nicht der Auflösung.</p>
+<p><strong>Bedeutet ein kleinerer Pixelpitch immer ein besseres Display?</strong>
+Nein. Ein feinerer Pitch kostet mehr pro Quadratmeter und lohnt sich nur, wenn das Publikum nah genug sitzt, um ihn aufzulösen. Jenseits des empfohlenen Abstands bezahlen Sie für Pixel, die niemand erkennt.</p>
+<p><strong>Kann ich den Stromverbrauch aus dem Pixelpitch berechnen?</strong>
+Nicht zuverlässig. Der Verbrauch hängt von der Ansteuerung, Helligkeit und dem Bildinhalt ab. Verwenden Sie die Durchschnitts- und Maximalleistungswerte im Datenblatt der gewünschten Serie.</p>
+<h2>Benötigen Sie die exakte Spezifikation für Ihr Projekt?</h2>
+<p>Senden Sie uns Wandgröße, Betrachtungsabstand und Anwendung — wir bestätigen Pixelpitch, Auflösung sowie Cabinet-Layout und erstellen ein Angebot.</p>
+<p><a href="/de/contact">Angebot anfordern</a></p>
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="brand-info">
+        <a class="footer-logo" href="/de/"><img loading="lazy" decoding="async" width="774" height="120" src="/images/logo-dark.png" alt="Asia Vision Technology"></a>
+        <p>Asia Vision Technology Co., Ltd. — LED-Display-Hersteller in Shenzhen (8 IC-Linien + 7 SMT-Linien, 5.000 m² ISO-9001:2015-Werk, Reinraum Class 10,000).</p>
+        <p>Room 403, Building 1, Bai'anlong Industrial Building, No.4 Haiwan Road, Zhaoshang Subdistrict, Wuwan Community, Nanshan, Shenzhen, China</p>
+        <p><a href="mailto:info@asiavisionled.com">info@asiavisionled.com</a></p>
+        <p>David (Mitgründer) <a href="https://wa.me/8617276665558">+86-172-7666-5558</a></p>
+        <p>Mo–Fr 9:00–18:00 (GMT+8) · Antwort innerhalb von 24 Stunden</p>
+        <p>Angebotsantwort innerhalb von 24 Stunden · 3 Jahre Garantie · 18 Tage Werksversand ab Auftragsbestätigung</p>
+        <p><a href="https://www.linkedin.com/in/david-lu-362231414" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.facebook.com/share/1UyQpFjwsf/" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.instagram.com/asia_vision_technology/" target="_blank" rel="noopener">Instagram</a> · <a href="https://youtube.com/@asiavision-led" target="_blank" rel="noopener">YouTube</a></p>
+      </div>
+      <div>
+        <h4>Produkte</h4>
+        <ul>
+          <li><a href="/de/products-v2">Produkte</a></li>
+          <li><a href="/de/cases/">Projekte</a></li>
+          <li><a href="/de/led-display-calculator">LED-Rechner</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="/de/contact">Kontakt</a></li>
+          <li><a href="/de/faq/">Häufige Fragen</a></li>
+          <li><a href="/de/blog/">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Unternehmen</h4>
+        <ul>
+          <li><a href="/de/about">Über uns</a></li>
+          <li><a href="/de/factory/">Werk</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© Asia Vision Technology Co., Ltd. Alle Rechte vorbehalten.</span>
+      <span>T/T · L/C · PayPal · Western Union</span>
+    </div>
+  </div>
+</footer>
+<script>
+document.querySelectorAll(".hamburger").forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    var nav = document.getElementById("mobileNav");
+    var open = nav.classList.toggle("open");
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+});
+</script>
+<script>
+(function(){
+  function num(id){ var v = parseFloat(document.getElementById(id).value); return isFinite(v) ? v : 0; }
+  function fmt(n, d){ return n.toLocaleString('en-US', {minimumFractionDigits: d||0, maximumFractionDigits: d||0}); }
+
+  function calcDistance(){
+    var p = num('pitch');
+    document.getElementById('dmin').innerHTML   = (p ? fmt(p*1,1) : '—')   + ' <small>m</small>';
+    document.getElementById('drec').innerHTML   = (p ? fmt(p*1.5,1) : '—') + ' <small>m</small>';
+  }
+  function gcd(a,b){ return b ? gcd(b, a%b) : a; }
+  function calcRes(){
+    var w = num('w'), h = num('h'), p = num('pitch2');
+    if(!w || !h || !p){ return; }
+    var pw = Math.round(w / (p/1000)), ph = Math.round(h / (p/1000));
+    document.getElementById('res').innerHTML  = fmt(pw) + ' × ' + fmt(ph) + ' <small>px</small>';
+    document.getElementById('tot').innerHTML  = fmt(pw*ph);
+    document.getElementById('dens').innerHTML = fmt(Math.round(pw*ph/(w*h))) + ' <small>px/m²</small>';
+    var g = gcd(Math.round(w*1000), Math.round(h*1000));
+    document.getElementById('ar').innerHTML   = Math.round(w*1000/g) + ':' + Math.round(h*1000/g);
+    document.getElementById('cab').innerHTML  = Math.ceil(w/0.5) + ' × ' + Math.ceil(h/0.5) + ' <small>(' + (Math.ceil(w/0.5)*Math.ceil(h/0.5)) + ')</small>';
+  }
+  ['pitch'].forEach(function(id){ document.getElementById(id).addEventListener('input', calcDistance); });
+  ['w','h','pitch2'].forEach(function(id){ document.getElementById(id).addEventListener('input', calcRes); });
+  document.getElementById('pitch2').addEventListener('input', function(){
+    document.getElementById('pitch').value = document.getElementById('pitch2').value;
+    calcDistance();
+  });
+  calcDistance(); calcRes();
+})();
+</script>
+</body>
+</html>

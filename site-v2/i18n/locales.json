@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "description": "Locale routing registry. Spanish, Brazilian Portuguese and German are cleared for indexing. Public indexing, sitemap and hreflang are on.",
+  "features": {
+    "draftLocaleHreflang": true,
+    "draftLocaleSitemap": true,
+    "draftLocaleIndexing": true
+  },
+  "notes": [
+    "Internal language code for Portuguese is pt-BR. The public URL prefix is /pt/.",
+    "David authorized indexing on 2026-12-08. All three feature flags are true.",
+    "features.draftLocaleHreflang is on. es, pt-BR and de join the en/zh cluster. x-default stays on English.",
+    "features.draftLocaleSitemap is on. sitemapEntries() includes each draft locale because sitemap is true and noindex/notForIndexing are false.",
+    "features.draftLocaleIndexing is on. Locale pages are indexable: meta robots noindex is removed and the X-Robots-Tag blocks for /es, /pt and /de are removed from site-v2/netlify.toml."
+  ],
+  "enablement": {
+    "status": "on",
+    "doNotFlipInThisChange": false,
+    "authorizedBy": "David",
+    "authorizedOn": "2026-12-08",
+    "checklist": [
+      "David authorized es, pt-BR and de indexing on 2026-12-08.",
+      "Indexing: features.draftLocaleIndexing is true. Meta robots noindex is removed from the locale pages. The X-Robots-Tag blocks for /es, /pt and /de are removed from site-v2/netlify.toml.",
+      "Sitemap: features.draftLocaleSitemap is true. Each draft locale has sitemap true and noindex/notForIndexing false. AVLocale.sitemapEntries() is appended to sitemap.xml.",
+      "Hreflang: features.draftLocaleHreflang is true. locale-flags.js adds es, pt-BR and de on pages that load it. Static alternate links are on shell pages that do not rely on the script alone. x-default stays on English.",
+      "Auto Publishing stays as already unlocked. This change does not relock it and does not run netlify deploy --prod.",
+      "Do not change the Netlify Production branch, Base directory, or Publish directory for this gate."
+    ]
+  },
+  "indexedLocales": [
+    {
+      "code": "en",
+      "htmlLang": "en",
+      "publicPath": "/",
+      "hreflang": "en",
+      "label": "EN",
+      "xDefault": true
+    },
+    {
+      "code": "zh",
+      "htmlLang": "zh-CN",
+      "publicPath": "/zh/",
+      "hreflang": "zh",
+      "label": "中文"
+    }
+  ],
+  "draftLocales": [
+    {
+      "code": "es",
+      "htmlLang": "es",
+      "publicPath": "/es/",
+      "hreflang": "es",
+      "label": "ES",
+      "noindex": false,
+      "sitemap": true,
+      "reviewStatus": "ready",
+      "notForIndexing": false
+    },
+    {
+      "code": "pt-BR",
+      "htmlLang": "pt-BR",
+      "publicPath": "/pt/",
+      "hreflang": "pt-BR",
+      "label": "PT",
+      "noindex": false,
+      "sitemap": true,
+      "reviewStatus": "ready",
+      "notForIndexing": false,
+      "note": "Internal code pt-BR. Public path /pt/."
+    },
+    {
+      "code": "de",
+      "htmlLang": "de",
+      "publicPath": "/de/",
+      "hreflang": "de",
+      "label": "DE",
+      "noindex": false,
+      "sitemap": true,
+      "reviewStatus": "ready",
+      "notForIndexing": false
+    }
+  ],
+  "shellPaths": [
+    "",
+    "about",
+    "contact",
+    "products-v2",
+    "cases/",
+    "factory/",
+    "faq/",
+    "blog/",
+    "products/cob-cv-pro",
+    "products/cob-ef",
+    "products/cob-eh-pro",
+    "products/cob-z",
+    "products/cob-zh",
+    "products/d-pro",
+    "products/e-pro",
+    "products/m-pro",
+    "products/r-pro",
+    "products/rh-pro-cob",
+    "products/s-series",
+    "products/x-series",
+    "led-display-calculator",
+    "products/all-in-one"
+  ]
+}

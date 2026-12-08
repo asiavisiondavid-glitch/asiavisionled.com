@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es" data-locale-code="es" data-public-prefix="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Respuesta rápida: una tasa agregada de píxeles fuera de control &lt;0.0002 (200 ppm) por sí sola deja una laguna crítica: en un muro P1.25 de 20 m², 200 ppm equivalen a 2,560">
+<link rel="canonical" href="https://asiavisionled.com/es/blog/auditing-led-display-dead-pixel-bright-dark-line-rma-tiered-criteria-guide">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Asia Vision Technology">
+<meta property="og:title" content="Auditoría de criterios RMA escalonados en pantallas LED: píxeles muertos, líneas brillantes/oscuras y deriva de color">
+<meta property="og:description" content="Respuesta rápida: una tasa agregada de píxeles fuera de control &lt;0.0002 (200 ppm) por sí sola deja una laguna crítica: en un muro P1.25 de 20 m², 200 ppm equivalen a 2,560">
+<meta property="og:url" content="https://asiavisionled.com/es/blog/auditing-led-display-dead-pixel-bright-dark-line-rma-tiered-criteria-guide">
+<!-- noindex: false | hreflang: en,zh,es,pt-BR,de,x-default | review_status: ready | not_for_indexing: false | human_review_required: false | target_lang: es -->
+<!-- hreflang: /js/locale-flags.js adds en, zh, x-default, es, pt-BR and de because features.draftLocaleHreflang is true. x-default stays on English. -->
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/css/av-design.css">
+<script src="/js/locale-flags.js" defer></script>
+<title>Auditoría de criterios RMA escalonados en pantallas LED: píxeles muertos, líneas brillantes/oscuras y deriva de color</title>
+<style>
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.locale-draft{margin:0;background:#fff;color:#1d1d1f;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Noto Sans",sans-serif}
+.locale-draft .header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid rgba(0,0,0,.08)}
+.locale-draft .header .container{display:flex;align-items:center;gap:16px;max-width:1180px;margin:0 auto;padding:0 24px;min-height:64px}
+.locale-draft .header .logo{margin-right:18px!important}
+.locale-draft .locale-nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.locale-draft .locale-nav a{color:#515154;text-decoration:none;font-size:.86rem;font-weight:600}
+.locale-draft .locale-nav a[aria-current="page"]{color:#c2410c}
+.locale-draft .header-actions{display:flex;align-items:center;gap:8px;margin-left:auto}
+.locale-draft .btn-inquiry{background:#ff6b35;color:#fff;text-decoration:none;border-radius:999px;padding:8px 14px;font-size:.78rem;font-weight:700}
+.locale-draft .lang-links{display:flex;align-items:center;gap:2px}
+.locale-draft .lang-links a{color:#6e6e73;text-decoration:none;font-size:.68rem;font-weight:700;padding:4px 7px;border-radius:4px}
+.locale-draft .lang-links a.active,.locale-draft .lang-links a:hover{color:#c2410c;background:rgba(255,107,53,.1)}
+.locale-draft .hamburger{display:none;background:none;border:0;padding:8px;flex-direction:column;gap:5px;cursor:pointer}
+.locale-draft .hamburger span{display:block;width:22px;height:2px;background:#1d1d1f}
+.locale-draft .mobile-nav{display:none;background:#fff;border-bottom:1px solid rgba(0,0,0,.08);padding:8px 24px 20px}
+.locale-draft .mobile-nav.open{display:flex;flex-direction:column;gap:4px}
+.locale-draft .mobile-nav>a{color:#1d1d1f;text-decoration:none;font-weight:600;padding:10px 0;border-bottom:1px solid rgba(0,0,0,.06)}
+.locale-draft .mobile-nav .lang-links{margin-top:12px}
+.locale-main{max-width:920px;margin:0 auto;padding:40px 24px 72px}
+.locale-prose h1{font-size:clamp(1.8rem,1.2rem + 2vw,2.6rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 16px}
+.locale-prose h2{font-size:1.35rem;line-height:1.3;margin:32px 0 12px}
+.locale-prose h3{font-size:1.08rem;margin:22px 0 8px}
+.locale-prose h4{font-size:1rem;margin:18px 0 8px}
+.locale-prose p,.locale-prose li{font-size:1.02rem;line-height:1.65;color:#3a3a3c}
+.locale-prose a{color:#c2410c}
+.locale-prose img{max-width:100%;height:auto;border-radius:12px;margin:8px 0}
+.locale-prose ul,.locale-prose ol{padding-left:1.2rem}
+.locale-prose table{width:100%;border-collapse:collapse;font-size:.92rem;margin:16px 0 24px;display:block;overflow-x:auto}
+.locale-prose th,.locale-prose td{border:1px solid rgba(0,0,0,.1);padding:8px 10px;text-align:left;vertical-align:top}
+.locale-prose th{background:#f6f6f7}
+.locale-prose hr{border:0;border-top:1px solid rgba(0,0,0,.08);margin:28px 0}
+.locale-prose code{font-size:.92em}
+.series-card{border:1px solid rgba(0,0,0,.08);border-radius:16px;margin:16px 0;overflow:hidden}
+.series-card a{color:inherit;text-decoration:none;display:block}
+.series-card img{width:100%;margin:0;border-radius:0}
+.series-card h3,.series-card p,.series-card ul,.series-card .series-cta{margin:8px 16px}
+.series-card .series-cta{display:inline-block;color:#c2410c;font-weight:700;margin-bottom:16px}
+.series-badge{display:inline-block;margin:12px 16px 0;color:#c2410c;font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.locale-draft .footer{border-top:1px solid rgba(0,0,0,.08);padding:36px 24px 48px;color:#6e6e73;font-size:.88rem;line-height:1.55}
+.locale-draft .footer .container{max-width:1100px;margin:0 auto}
+.locale-draft .footer a{color:#c2410c;text-decoration:none}
+.locale-draft .footer a:hover{text-decoration:underline}
+.locale-draft .footer-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,.8fr) minmax(0,.8fr) minmax(0,.8fr);gap:28px 32px;margin:0 0 22px}
+.locale-draft .footer h4{margin:0 0 10px;font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;color:#1d1d1f}
+.locale-draft .footer p{margin:0 0 8px}
+.locale-draft .footer ul{list-style:none;margin:0;padding:0}
+.locale-draft .footer li{margin:0 0 8px}
+.locale-draft .footer .footer-logo{display:inline-flex;margin:0 0 12px}
+.locale-draft .footer .footer-logo img{height:16px;width:auto;display:block}
+.locale-draft .footer-bottom{border-top:1px solid rgba(0,0,0,.08);padding-top:16px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.8rem}
+@media(max-width:980px){
+  .locale-draft .locale-nav,.locale-draft .header-actions .lang-links{display:none!important}
+  .locale-draft .hamburger{display:flex}
+  .locale-draft .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+  .locale-draft .footer-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body class="locale-draft">
+<header class="header scrolled">
+  <div class="container">
+    <a class="logo" href="/es/"><span class="sr-only">Asia Vision</span></a>
+    <nav class="locale-nav" aria-label="Navigation"><a href="/es/">Inicio</a><a href="/es/products-v2">Productos</a><a href="/es/cases/">Proyectos</a><a href="/es/factory/">Fábrica</a><a href="/es/about">Sobre nosotros</a><a href="/es/faq/">Preguntas frecuentes</a><a href="/es/blog/" aria-current="page">Blog</a><a href="/es/led-display-calculator">Calculadora LED</a><a href="/es/contact">Contacto</a></nav>
+    <div class="header-actions">
+      <a class="btn-inquiry" href="/es/contact">Solicitar cotización</a>
+      <div class="lang-links" aria-label="Language"><a href="/blog/auditing-led-display-dead-pixel-bright-dark-line-rma-tiered-criteria-guide" lang="en">EN</a><a href="/zh/blog/" lang="zh-CN">中文</a><a href="/es/blog/auditing-led-display-dead-pixel-bright-dark-line-rma-tiered-criteria-guide" lang="es" class="active">ES</a><a href="/pt/blog/auditing-led-display-dead-pixel-bright-dark-line-rma-tiered-criteria-guide" lang="pt-BR" title="Português (Brasil)">PT</a><a href="/de/blog/auditing-led-display-dead-pixel-bright-dark-line-rma-tiered-criteria-guide" lang="de">DE</a></div>
+    </div>
+    <button class="hamburger" type="button" aria-expanded="false" aria-controls="mobileNav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="mobile-nav" id="mobileNav">
+  <a href="/es/">Inicio</a><a href="/es/products-v2">Productos</a><a href="/es/cases/">Proyectos</a><a href="/es/factory/">Fábrica</a><a href="/es/about">Sobre nosotros</a><a href="/es/faq/">Preguntas frecuentes</a><a href="/es/blog/" aria-current="page">Blog</a><a href="/es/led-display-calculator">Calculadora LED</a><a href="/es/contact">Contacto</a>
+  <div class="lang-links" aria-label="Language"><a href="/blog/auditing-led-display-dead-pixel-bright-dark-line-rma-tiered-criteria-guide" lang="en">EN</a><a href="/zh/blog/" lang="zh-CN">中文</a><a href="/es/blog/auditing-led-display-dead-pixel-bright-dark-line-rma-tiered-criteria-guide" lang="es" class="active">ES</a><a href="/pt/blog/auditing-led-display-dead-pixel-bright-dark-line-rma-tiered-criteria-guide" lang="pt-BR" title="Português (Brasil)">PT</a><a href="/de/blog/auditing-led-display-dead-pixel-bright-dark-line-rma-tiered-criteria-guide" lang="de">DE</a></div>
+</div>
+<main class="locale-main locale-prose">
+<h1>Auditoría de criterios RMA escalonados en pantallas LED: píxeles muertos, líneas brillantes/oscuras y deriva de color</h1>
+<p><em>Por el equipo de ingeniería y exportación de Asia Vision | Actualizado: 29 de noviembre de 2026 | Categoría: Auditoría de proveedores y aseguramiento de calidad</em></p>
+<p><strong>Respuesta rápida:</strong> una tasa agregada de píxeles fuera de control <strong><code>&lt;0.0002</code> (200 ppm)</strong> por sí sola deja una laguna crítica: en un muro P1.25 de 20 m², 200 ppm equivalen a <strong>2,560 píxeles</strong>, lo que permitiría rechazar un RMA por un grupo visible de 20 píxeles muertos o 3 columnas de CI fallidas. Antes de firmar la PI, audite una <strong>matriz RMA escalonada en 5 niveles</strong> que separe puntos brillantes, clústeres adyacentes, líneas completas y deriva de color (<code>ΔE &gt; 3.0</code>).</p>
+<blockquote>
+<p><em>Aviso:</em> referencia de control de calidad en compras B2B, no asesoría legal; los umbrales RMA vinculantes se rigen únicamente por la PI o acuerdo de garantía firmado.</p>
+</blockquote>
+<h2>1. Matriz de aceptación RMA en 5 niveles (no copiar ISO 9241-307 de LCD)</h2>
+<p>Evite copiar estándares de monitores LCD sellados (ISO 9241-307) en contratos dvLED modulares y verifique estos cinco niveles antes de contratar:</p>
+<table>
+<thead>
+<tr>
+<th>Nivel de defecto</th>
+<th>Condición observable</th>
+<th>Impacto visual</th>
+<th>Remedio contractual recomendado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Nivel 1: Punto oscuro aislado</strong></td>
+<td>1 LED muerto no adyacente dentro de <code>&lt;0.0002</code></td>
+<td>Casi invisible a distancia normal</td>
+<td>Registrar en mantenimiento; sin RMA urgente si cumple PI</td>
+</tr>
+<tr>
+<td><strong>Nivel 2: Punto brillante fijo</strong></td>
+<td>Subpíxel R/G/B encendido fijo a alta luminancia</td>
+<td>Muy molesto en fondos oscuros</td>
+<td>Cambio con repuesto pagado en sitio; RMA por lote</td>
+</tr>
+<tr>
+<td><strong>Nivel 3: Clúster adyacente</strong></td>
+<td>2 o más píxeles contiguos muertos o brillantes</td>
+<td>Crea un «agujero» visible en texto fino</td>
+<td><strong>Cero tolerancia en FAT</strong>; cambio inmediato de módulo</td>
+</tr>
+<tr>
+<td><strong>Nivel 4: Línea fila/columna</strong></td>
+<td>Línea de escaneo o columna CI fija o parpadeante</td>
+<td>Fallo de CI controlador, pista PCB o placa HUB</td>
+<td>Reemplazo RMA inmediato + análisis de causa raíz</td>
+</tr>
+<tr>
+<td><strong>Nivel 5: Deriva de color (<code>ΔE &gt; 3.0</code>)</strong></td>
+<td>Rectángulo de distinto tono en blanco/gris uniforme</td>
+<td>Diferencia de bin o ganancia de CI</td>
+<td>Calibración <strong>NovaStar</strong> NovaLCT primero; cambio si persiste</td>
+</tr>
+</tbody>
+</table>
+<h2>2. Cierre de lagunas: repuestos pagados del mismo lote y QA de 72 h</h2>
+<p>Combine el RMA con <strong>3%–5% de módulos de repuesto opcionales de pago del mismo lote</strong> en sitio para restaurar el servicio en 60 segundos (y enviar los averiados a Shenzhen en lotes; toda fabricación nueva sigue <strong>18 días de despacho de fábrica</strong>). En nuestra <a href="/es/factory/">planta de Shenzhen</a> (sala limpia Clase 10,000), cada pantalla pasa <strong>72 horas de burn-in</strong> antes del embalaje.</p>
+<h2>Preguntas frecuentes</h2>
+<h3>1. ¿Por qué las líneas completas de fila o columna exigen RMA inmediato sin esperar al límite ppm?</h3>
+<p>Un LED aislado es un fallo de diodo; una línea completa indica fallo de CI controlador, MOSFET de escaneo o PCB que puede agravarse con el calor.</p>
+<h3>2. ¿Están incluidos automáticamente los 3%–5% de módulos de repuesto para cubrir los niveles 2–4?</h3>
+<p>No. Los <strong>3%–5% de repuestos del mismo lote</strong> son partidas opcionales de pago añadidas a la orden de compra inicial.</p>
+<hr>
+<p><strong>¿Listo para fijar criterios RMA claros en su próxima orden?</strong> Explore nuestras <a href="/es/products-v2">12 series de pantallas LED</a> y nuestros <a href="/es/factory/">estándares de QA en Shenzhen</a> para solicitar una PI con umbrales exactos y BOM de repuestos.</p>
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="brand-info">
+        <a class="footer-logo" href="/es/"><img loading="lazy" decoding="async" width="774" height="120" src="/images/logo-dark.png" alt="Asia Vision Technology"></a>
+        <p>Asia Vision Technology Co., Ltd. — Fabricante de pantallas LED en Shenzhen (8 líneas IC + 7 líneas SMT, planta ISO 9001:2015 de 5,000 m², sala limpia Class 10,000).</p>
+        <p>Room 403, Building 1, Bai'anlong Industrial Building, No.4 Haiwan Road, Zhaoshang Subdistrict, Wuwan Community, Nanshan, Shenzhen, China</p>
+        <p><a href="mailto:info@asiavisionled.com">info@asiavisionled.com</a></p>
+        <p>David (Cofundador) <a href="https://wa.me/8617276665558">+86-172-7666-5558</a></p>
+        <p>Lun–Vie 9:00–18:00 (GMT+8) · Respuesta en 24 horas</p>
+        <p>Respuesta de cotización en 24 horas · Garantía de 3 años · Despacho de fábrica en 18 días tras confirmación del pedido</p>
+        <p><a href="https://www.linkedin.com/in/david-lu-362231414" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.facebook.com/share/1UyQpFjwsf/" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.instagram.com/asia_vision_technology/" target="_blank" rel="noopener">Instagram</a> · <a href="https://youtube.com/@asiavision-led" target="_blank" rel="noopener">YouTube</a></p>
+      </div>
+      <div>
+        <h4>Productos</h4>
+        <ul>
+          <li><a href="/es/products-v2">Productos</a></li>
+          <li><a href="/es/cases/">Proyectos</a></li>
+          <li><a href="/es/led-display-calculator">Calculadora LED</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Soporte</h4>
+        <ul>
+          <li><a href="/es/contact">Contacto</a></li>
+          <li><a href="/es/faq/">Preguntas frecuentes</a></li>
+          <li><a href="/es/blog/">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Empresa</h4>
+        <ul>
+          <li><a href="/es/about">Sobre nosotros</a></li>
+          <li><a href="/es/factory/">Fábrica</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© Asia Vision Technology Co., Ltd. Todos los derechos reservados.</span>
+      <span>T/T · L/C · PayPal · Western Union</span>
+    </div>
+  </div>
+</footer>
+<script>
+document.querySelectorAll(".hamburger").forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    var nav = document.getElementById("mobileNav");
+    var open = nav.classList.toggle("open");
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+});
+</script>
+</body>
+</html>

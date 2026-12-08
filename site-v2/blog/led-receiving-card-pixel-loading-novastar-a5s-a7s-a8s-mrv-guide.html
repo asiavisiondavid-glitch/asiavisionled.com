@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LED Receiving Card Architecture &amp; Pixel Loading Math: NovaStar MRV208-1, MRV412, A5s Plus, A7s Plus, A8s-N &amp; A8s Pro | Asia Vision LED</title>
+  <meta name="description" content="An integrator&#x27;s guide to NovaStar receiving card pixel limits, cabinet utilization ratios across Asia Vision LED displays, and Gigabit Ethernet port budgeting for 8-bit vs. 10-bit HDR walls.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/blog/led-receiving-card-pixel-loading-novastar-a5s-a7s-a8s-mrv-guide">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Asia Vision Technology">
+  <meta property="og:title" content="LED Receiving Card Architecture &amp; Pixel Loading Math: NovaStar MRV208-1, MRV412, A5s Plus, A7s Plus, A8s-N &amp; A8s Pro">
+  <meta property="og:description" content="An integrator&#x27;s guide to NovaStar receiving card pixel limits, cabinet utilization ratios across Asia Vision LED displays, and Gigabit Ethernet port budgeting for 8-bit vs. 10-bit HDR walls.">
+  <meta property="og:url" content="https://asiavisionled.com/blog/led-receiving-card-pixel-loading-novastar-a5s-a7s-a8s-mrv-guide">
+  <meta property="og:image" content="https://asiavisionled.com/blog/images/led-receiving-card-pixel-loading-novastar-a5s-a7s-a8s-mrv-guide/led-receiving-card-pixel-loading-novastar-a5s-a7s-a8s-mrv-guide-hero_v1.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LED Receiving Card Architecture &amp; Pixel Loading Math: NovaStar MRV208-1, MRV412, A5s Plus, A7s Plus, A8s-N &amp; A8s Pro">
+  <meta name="twitter:description" content="An integrator&#x27;s guide to NovaStar receiving card pixel limits, cabinet utilization ratios across Asia Vision LED displays, and Gigabit Ethernet port budgeting for 8-bit vs. 10-bit HDR walls.">
+  <meta name="twitter:image" content="https://asiavisionled.com/blog/images/led-receiving-card-pixel-loading-novastar-a5s-a7s-a8s-mrv-guide/led-receiving-card-pixel-loading-novastar-a5s-a7s-a8s-mrv-guide-hero_v1.jpg">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "LED Receiving Card Architecture & Pixel Loading Math: NovaStar MRV208-1, MRV412, A5s Plus, A7s Plus, A8s-N & A8s Pro",
+  "description": "An integrator's guide to NovaStar receiving card pixel limits, cabinet utilization ratios across Asia Vision LED displays, and Gigabit Ethernet port budgeting for 8-bit vs. 10-bit HDR walls.",
+  "image": [
+    "https://asiavisionled.com/blog/images/led-receiving-card-pixel-loading-novastar-a5s-a7s-a8s-mrv-guide/led-receiving-card-pixel-loading-novastar-a5s-a7s-a8s-mrv-guide-hero_v1.jpg"
+  ],
+  "datePublished": "2026-11-19",
+  "dateModified": "2026-11-19",
+  "author": {
+    "@type": "Organization",
+    "name": "Asia Vision Technology",
+    "url": "https://asiavisionled.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Asia Vision Technology",
+    "url": "https://asiavisionled.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://asiavisionled.com/favicon.ico"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://asiavisionled.com/blog/led-receiving-card-pixel-loading-novastar-a5s-a7s-a8s-mrv-guide"
+  },
+  "articleSection": "Control Systems & Engineering"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why does Asia Vision list dual receiving card options like `A5s plus/K5+` or `A8s-N/K8` on quotes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A5s Plus / A8s-N are NovaStar Armor receiving cards, while K5+ / K8 are compatible Colorlight alternatives. Asia Vision builds cabinets for either ecosystem—specify your preferred control brand in the PO so all cabinets match your existing processors."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does `A8s Pro` improve image quality compared to `A5s Plus` on the same LED module?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, when paired with compatible NovaStar sending processors and 10-bit HDR sources. A8s Pro supports HDR10/HLG ( SMPTE ST 2084/2086 ), multi-layer grayscale calibration, thermal compensation, and 1-frame low-latency mode (with RAM-equipped driver ICs)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many cabinets can I daisy-chain on one Gigabit Ethernet cable?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Divide 650,000 (8-bit) by your single-cabinet pixel count, then round down. For E3.91 500×500 mm ( 128×128 = 16,384 px ), one port loads up to 39 cabinets ; for M1.25-PRO ( 480×270 = 129,600 px ), one port loads 5 cabinets (8-bit) or 2 cabinets (10-bit)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are receiving cards pre-configured and calibrated before leaving Asia Vision's factory?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Every batch undergoes full calibration and a 72-hour burn-in aging test at Asia Vision's Shenzhen factory , with .rcfgx files supplied on delivery."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://asiavisionled.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://asiavisionled.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "LED Receiving Card Architecture & Pixel Loading Math: NovaStar MRV208-1, MRV412, A5s Plus, A7s Plus, A8s-N & A8s Pro",
+      "item": "https://asiavisionled.com/blog/led-receiving-card-pixel-loading-novastar-a5s-a7s-a8s-mrv-guide"
+    }
+  ]
+}
+  </script>
+  <style>
+:root {
+  --navy: #0A1F44;
+  --navy-dark: #06152E;
+  --orange: #FF6B35;
+  --orange-hover: #E55A2B;
+  --bg: #F8FAFC;
+  --surface: #FFFFFF;
+  --text: #1E293B;
+  --muted: #64748B;
+  --border: #E2E8F0;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.75;
+  font-size: 16px;
+}
+a { color: var(--orange); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.site-header {
+  background: var(--navy);
+  color: #fff;
+  padding: 14px 24px;
+  border-bottom: 3px solid var(--orange);
+}
+.site-header-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.brand { font-weight: 800; font-size: 1.15rem; color: #fff; letter-spacing: 0.4px; }
+.brand span { color: var(--orange); }
+.nav-links { display: flex; gap: 20px; font-size: 0.92rem; }
+.nav-links a { color: #E2E8F0; font-weight: 500; }
+.nav-links a:hover { color: var(--orange); text-decoration: none; }
+.hero {
+  background: linear-gradient(135deg, var(--navy) 0%, #132F61 100%);
+  color: #fff;
+  padding: 44px 24px 36px;
+}
+.hero-inner { max-width: 920px; margin: 0 auto; }
+.breadcrumb {
+  font-size: 0.85rem;
+  color: #CBD5E1;
+  margin-bottom: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+.breadcrumb a { color: #93C5FD; }
+.breadcrumb span.sep { color: #64748B; }
+.cat-badge {
+  display: inline-block;
+  background: var(--orange);
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  padding: 4px 10px;
+  border-radius: 4px;
+  margin-bottom: 14px;
+}
+.hero h1 {
+  font-size: clamp(1.65rem, 3vw, 2.35rem);
+  line-height: 1.25;
+  font-weight: 800;
+  margin-bottom: 14px;
+  color: #fff;
+}
+.hero-meta {
+  font-size: 0.9rem;
+  color: #CBD5E1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+.article {
+  max-width: 920px;
+  margin: 0 auto;
+  background: var(--surface);
+  padding: 36px 40px 48px;
+  box-shadow: 0 2px 16px rgba(10, 31, 68, 0.06);
+}
+@media (max-width: 720px) {
+  .article { padding: 24px 18px 36px; }
+}
+.article h2 {
+  color: var(--navy);
+  font-size: 1.45rem;
+  font-weight: 700;
+  margin: 34px 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--border);
+}
+.article h3 {
+  color: var(--navy);
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin: 22px 0 10px;
+}
+.article p { margin-bottom: 16px; }
+.article ul, .article ol { margin: 0 0 18px 22px; }
+.article li { margin-bottom: 8px; }
+.article code {
+  background: #F1F5F9;
+  color: var(--navy);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.9em;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+.article-img {
+  margin: 24px 0;
+  background: #F8FAFC;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.article-img picture, .article-img img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.article-img figcaption {
+  font-size: 0.88rem;
+  color: var(--muted);
+  padding: 10px 14px;
+  background: #F8FAFC;
+  border-top: 1px solid var(--border);
+}
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 22px 0;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.table-wrap table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  min-width: 540px;
+}
+.table-wrap th {
+  background: var(--navy);
+  color: #fff;
+  text-align: left;
+  padding: 11px 14px;
+  font-weight: 600;
+}
+.table-wrap td {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border);
+}
+.table-wrap tr:nth-child(even) td { background: #F8FAFC; }
+.data-box {
+  background: #F1F5F9;
+  border-left: 4px solid var(--orange);
+  padding: 16px 20px;
+  margin: 20px 0;
+  border-radius: 0 8px 8px 0;
+  font-size: 0.96rem;
+}
+.data-box .formula {
+  font-family: "Cambria Math", Georgia, serif;
+  font-size: 1.08rem;
+  color: var(--navy);
+  font-weight: 600;
+  text-align: center;
+  padding: 6px 0;
+}
+.faq-section { margin-top: 32px; }
+.faq-item {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin-bottom: 14px;
+  background: #FAFCFF;
+}
+.faq-q {
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 8px;
+  font-size: 1.02rem;
+}
+.faq-a { color: var(--text); margin: 0; }
+.sources {
+  margin-top: 34px;
+  padding: 20px 22px;
+  background: #F8FAFC;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.sources h3 { margin-top: 0; font-size: 1.05rem; color: var(--navy); }
+.sources ul { margin: 10px 0 0 20px; font-size: 0.9rem; }
+.related-links {
+  margin-top: 28px;
+  padding: 20px 22px;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--navy);
+  border-radius: 8px;
+}
+.related-links h3 { margin-top: 0; font-size: 1.05rem; color: var(--navy); }
+.related-links ul { margin: 10px 0 0 20px; }
+.author-bio {
+  margin-top: 28px;
+  padding: 20px 22px;
+  background: #F8FAFC;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--navy);
+  border-radius: 8px;
+  font-size: 0.93rem;
+}
+.author-bio strong { color: var(--navy); }
+.cta-box {
+  margin-top: 32px;
+  background: linear-gradient(135deg, var(--navy) 0%, #15346A 100%);
+  color: #fff;
+  padding: 28px 26px;
+  border-radius: 10px;
+  text-align: center;
+}
+.cta-box h3 { color: #fff; margin: 0 0 10px; font-size: 1.3rem; }
+.cta-box p { color: #E2E8F0; margin: 0 0 18px; }
+.cta-btn {
+  display: inline-block;
+  background: var(--orange);
+  color: #fff !important;
+  font-weight: 700;
+  padding: 12px 24px;
+  border-radius: 6px;
+  margin: 4px 8px;
+  text-decoration: none !important;
+}
+.cta-btn:hover { background: var(--orange-hover); }
+.cta-btn.secondary {
+  background: transparent;
+  border: 2px solid #fff;
+}
+.site-footer {
+  background: var(--navy-dark);
+  color: #94A3B8;
+  text-align: center;
+  padding: 24px;
+  font-size: 0.88rem;
+  margin-top: 36px;
+}
+.site-footer a { color: #CBD5E1; }
+.whatsapp-float {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  background: #25D366;
+  color: #fff !important;
+  font-weight: 700;
+  font-size: 0.92rem;
+  padding: 12px 18px;
+  border-radius: 999px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+  z-index: 999;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none !important;
+}
+.whatsapp-float:hover { background: #1EBE5D; transform: translateY(-1px); }
+</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="brand" href="https://asiavisionled.com/">ASIA <span>VISION</span> LED</a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="https://asiavisionled.com/">Home</a>
+        <a href="https://asiavisionled.com/products-v2">Products</a>
+        <a href="https://asiavisionled.com/blog/">Blog</a>
+        <a href="https://asiavisionled.com/contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://asiavisionled.com/">Home</a>
+        <span class="sep">/</span>
+        <a href="https://asiavisionled.com/blog/">Blog</a>
+        <span class="sep">/</span>
+        <span>Control Systems &amp; Engineering</span>
+      </nav>
+      <div class="cat-badge">Control Systems &amp; Engineering</div>
+      <h1>LED Receiving Card Architecture &amp; Pixel Loading Math: NovaStar MRV208-1, MRV412, A5s Plus, A7s Plus, A8s-N &amp; A8s Pro</h1>
+      <div class="hero-meta">
+        <span>Published: 2026-11-19</span>
+        <span>By Asia Vision Engineering Team</span>
+        <span>4 min read (988 words)</span>
+      </div>
+    </div>
+  </section>
+
+  <main class="article">
+    <figure class="article-img">
+  <picture>
+    <source srcset="./images/led-receiving-card-pixel-loading-novastar-a5s-a7s-a8s-mrv-guide/led-receiving-card-pixel-loading-novastar-a5s-a7s-a8s-mrv-guide-hero_v1.webp" type="image/webp">
+    <img src="./images/led-receiving-card-pixel-loading-novastar-a5s-a7s-a8s-mrv-guide/led-receiving-card-pixel-loading-novastar-a5s-a7s-a8s-mrv-guide-hero_v1.jpg" alt="NovaLCT Gigabit Ethernet port mapping and receiving card cabinet grid displayed on an LED video wall during commissioning" width="1600" height="900" loading="lazy">
+  </picture>
+  <figcaption>Live Ethernet port and receiving card cabinet mapping on an Asia Vision LED video wall showing rectangular port load boundaries (Asia Vision engineering photo)</figcaption>
+</figure>
+    <p>Every cabinet in a modular LED video wall contains a <strong>receiving card</strong> that translates incoming Gigabit Ethernet frames from the video processor into synchronized RGB data groups for the module driver ICs. Specifying an undersized receiving card—or under-budgeting Ethernet ports when a client switches from 8-bit SDR to <strong>10-bit HDR</strong>—is one of the fastest ways to trigger frame drops, black-out columns, or costly last-minute controller upgrades on site.</p>
+<p>This guide maps all six NovaStar receiving card tiers deployed across <a href="https://asiavisionled.com/">Asia Vision Technology</a>'s indoor and outdoor portfolios, verifies their official single-card pixel limits, and walks through the exact Gigabit Ethernet port math for Full HD and 4K walls.</p>
+<h2>Comparing the Six NovaStar Receiving Card Tiers</h2>
+<p>Across Asia Vision's quotation matrix, receiving cards scale cleanly with cabinet pixel density, connector type (HUB75E ribbon vs. high-density board-to-board Armor connectors), and HDR calibration requirements:</p><figure class="article-img">
+<picture>
+<source srcset="./images/led-receiving-card-pixel-loading-novastar-a5s-a7s-a8s-mrv-guide/led-receiving-card-pixel-loading-novastar-a5s-a7s-a8s-mrv-guide-inline-1_v1.webp" type="image/webp"/>
+<img alt="Rear interior of an Asia Vision die-cast LED cabinet showing the green receiving card mounted on the central HUB board beside the power supply" height="675" loading="lazy" src="./images/led-receiving-card-pixel-loading-novastar-a5s-a7s-a8s-mrv-guide/led-receiving-card-pixel-loading-novastar-a5s-a7s-a8s-mrv-guide-inline-1_v1.jpg" width="1200"/>
+</picture>
+<figcaption>Inside an Asia Vision die-cast cabinet: the receiving card plugs into the central HUB board to distribute synchronized RGB data groups to each LED module (Asia Vision product photo)</figcaption>
+</figure>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Receiving Card</th>
+<th style="text-align: left;">Rated Max Capacity (@60 Hz)</th>
+<th style="text-align: left;">Data Interface / RGB Groups</th>
+<th style="text-align: left;">Example Asia Vision Cabinet</th>
+<th style="text-align: left;">Cabinet Pixel Load</th>
+<th style="text-align: left;">Card Utilization</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><a href="https://oss.novastar.tech/uploads/2022/09/MRV208-Receiving-Card-Specifications-V1.0.3.pdf"><strong>MRV208-1</strong></a></td>
+<td style="text-align: left;">256 × 256 (65,536 px)</td>
+<td style="text-align: left;">8× HUB75E / 16 parallel RGB</td>
+<td style="text-align: left;">AH5 (960×960 mm, 192×192)</td>
+<td style="text-align: left;">36,864 px</td>
+<td style="text-align: left;"><strong>56.3%</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://www.novastar.tech/product/detail.html?catid=2&amp;id=32"><strong>MRV412</strong></a></td>
+<td style="text-align: left;">512 × 512 (262,144 px, PWM)</td>
+<td style="text-align: left;">12× HUB75E / 24 parallel RGB</td>
+<td style="text-align: left;">AH4 (960×960 mm, 240×240)</td>
+<td style="text-align: left;">57,600 px</td>
+<td style="text-align: left;"><strong>22.0%</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://oss.novastar.tech/uploads/2024/07/A5s-Plus-Receiving-Card-Specifications-V1.3.0.pdf"><strong>A5s Plus</strong></a></td>
+<td style="text-align: left;">512 × 384 (196,608 px)</td>
+<td style="text-align: left;">High-density / 32 parallel RGB</td>
+<td style="text-align: left;">X1.25 (500×500 mm, 400×400)</td>
+<td style="text-align: left;">160,000 px</td>
+<td style="text-align: left;"><strong>81.4%</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://www.ledscreenparts.com/product/novastar-a7-a7s-a7s-plus-receiving-card-armor-series/"><strong>A7s Plus</strong></a></td>
+<td style="text-align: left;">512 × 512 (262,144 px, PWM)</td>
+<td style="text-align: left;">High-density / 32 parallel RGB</td>
+<td style="text-align: left;">R1.25-PRO (640×480 mm, 512×384)</td>
+<td style="text-align: left;">196,608 px</td>
+<td style="text-align: left;"><strong>75.0%</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://www.ledincloud.com/novastar-a8s-receiving-card/"><strong>A8s-N</strong></a></td>
+<td style="text-align: left;">512 × 384 (196,608 px)</td>
+<td style="text-align: left;">High-density / 32 parallel RGB, HDR</td>
+<td style="text-align: left;">ZH1.25-PRO (500×500 mm, 400×400)</td>
+<td style="text-align: left;">160,000 px</td>
+<td style="text-align: left;"><strong>81.4%</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://ledcontroldepot.com/product/novastar-a8s-pro/"><strong>A8s Pro</strong></a></td>
+<td style="text-align: left;">512 × 512 (262,144 px)</td>
+<td style="text-align: left;">High-density / 40 parallel RGB, HDR</td>
+<td style="text-align: left;">CV0.93 (600×337.5 mm, 640×360)</td>
+<td style="text-align: left;">230,400 px</td>
+<td style="text-align: left;"><strong>87.9%</strong></td>
+</tr>
+</tbody>
+</table></div>
+<figure class="article-img">
+<picture>
+<source srcset="./images/led-receiving-card-pixel-loading-novastar-a5s-a7s-a8s-mrv-guide/led-receiving-card-pixel-loading-novastar-a5s-a7s-a8s-mrv-guide-data-chart-1_v1.webp" type="image/webp"/>
+<img alt="NovaStar Receiving Card Max Capacity vs. Actual Cabinet Pixel Load — Asia Vision LED Display engineering data chart 1" height="675" loading="lazy" src="./images/led-receiving-card-pixel-loading-novastar-a5s-a7s-a8s-mrv-guide/led-receiving-card-pixel-loading-novastar-a5s-a7s-a8s-mrv-guide-data-chart-1_v1.jpg" width="1200"/>
+</picture>
+<figcaption>Data Chart 1: NovaStar Receiving Card Max Capacity vs. Actual Cabinet Pixel Load.</figcaption>
+</figure>
+<p>Notice why Asia Vision steps up to <strong><code>A8s Pro</code></strong> on <code>CV0.93</code> (<code>640 × 360 = 230,400 pixels/cabinet</code>):</p>
+<ul>
+<li>Both <code>A5s Plus</code> and <code>A8s-N</code> cap out at <strong>196,608 pixels</strong> (<code>512 × 384</code>)—which cannot hold a <code>230,400</code>-pixel P0.93 cabinet.  </li>
+<li><code>A8s Pro</code> raises single-card loading to <strong>262,144 pixels</strong> (<code>512 × 512</code> area budget) and expands parallel RGB output to <strong>40 groups</strong>, keeping cabinet utilization at <strong>87.9%</strong> while unlocking multi-layer grayscale calibration and HDR10/HLG processing.</li>
+</ul>
+<h2>Gigabit Ethernet Port Budgeting: 8-Bit SDR vs. 10-Bit HDR</h2>
+<p>A common field mistake is sizing the sending controller solely by receiving card capacity while forgetting <strong>Gigabit Ethernet port bandwidth</strong>. Per NovaStar's <a href="https://www.colorlitled.com/novastar-mctrl4k/">MCTRL4K</a> and <a href="https://www.bhphotovideo.com/c/product/1994751-REG/american_dj_h_20xrj45_output_card_novastar_h_series_20x_rj45.html">H-Series 20xRJ45</a> output specifications at 60 Hz:</p>
+<ul>
+<li><strong>8-bit input source</strong>: Maximum <strong>650,000 pixels per Gigabit Ethernet port</strong>.  </li>
+<li><strong>10-bit / 12-bit HDR input source</strong>: Maximum <strong>320,000 pixels per Gigabit Ethernet port</strong> (effectively halving port capacity).</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Display Resolution &amp; Bit Depth</th>
+<th style="text-align: left;">Total Pixels</th>
+<th style="text-align: left;">Max Pixels / Port</th>
+<th style="text-align: left;">Minimum Primary Ports</th>
+<th style="text-align: left;">With 1+1 Loop Redundancy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Full HD 8-Bit (1920×1080)</strong></td>
+<td style="text-align: left;">2,073,600</td>
+<td style="text-align: left;">650,000</td>
+<td style="text-align: left;"><strong>4 ports</strong></td>
+<td style="text-align: left;"><strong>8 ports</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Full HD 10-Bit (1920×1080)</strong></td>
+<td style="text-align: left;">2,073,600</td>
+<td style="text-align: left;">320,000</td>
+<td style="text-align: left;"><strong>7 ports</strong></td>
+<td style="text-align: left;"><strong>14 ports</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>4K UHD 8-Bit (3840×2160)</strong></td>
+<td style="text-align: left;">8,294,400</td>
+<td style="text-align: left;">650,000</td>
+<td style="text-align: left;"><strong>13 ports</strong></td>
+<td style="text-align: left;"><strong>26 ports</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>4K UHD 10-Bit (3840×2160)</strong></td>
+<td style="text-align: left;">8,294,400</td>
+<td style="text-align: left;">320,000</td>
+<td style="text-align: left;"><strong>26 ports</strong></td>
+<td style="text-align: left;"><strong>52 ports</strong></td>
+</tr>
+</tbody>
+</table></div>
+<figure class="article-img">
+<picture>
+<source srcset="./images/led-receiving-card-pixel-loading-novastar-a5s-a7s-a8s-mrv-guide/led-receiving-card-pixel-loading-novastar-a5s-a7s-a8s-mrv-guide-data-chart-2_v1.webp" type="image/webp"/>
+<img alt="Gigabit Ethernet Port Budget: Full HD vs. 4K UHD (8-Bit vs. 10-Bit) — Asia Vision LED Display engineering data chart 2" height="675" loading="lazy" src="./images/led-receiving-card-pixel-loading-novastar-a5s-a7s-a8s-mrv-guide/led-receiving-card-pixel-loading-novastar-a5s-a7s-a8s-mrv-guide-data-chart-2_v1.jpg" width="1200"/>
+</picture>
+<figcaption>Data Chart 2: Gigabit Ethernet Port Budget: Full HD vs. 4K UHD (8-Bit vs. 10-Bit).</figcaption>
+</figure>
+<p>Look at the practical consequence on a <strong>4K UHD wall</strong>:</p>
+<ul>
+<li>A single 16-port controller (<code>MCTRL4K</code>) handles an <strong>8-bit 4K wall</strong> cleanly (<code>13 primary ports</code> used, 3 spare).  </li>
+<li>The moment the broadcast director requests <strong>10-bit HDR</strong> <em>plus</em> <strong>1+1 Ethernet loop redundancy</strong>, port demand jumps from <strong>13 ports to 52 ports</strong>—requiring a modular splicer chassis (such as NovaStar H-Series with multiple 20-port output cards) or dual synchronized controllers.</li>
+</ul>
+<h2>Three Field Commissioning Rules to Avoid Signal Failures</h2><figure class="article-img">
+<picture>
+<source srcset="./images/led-receiving-card-pixel-loading-novastar-a5s-a7s-a8s-mrv-guide/led-receiving-card-pixel-loading-novastar-a5s-a7s-a8s-mrv-guide-inline-2_v1.webp" type="image/webp"/>
+<img alt="Full-wall 72-hour burn-in and receiving card calibration test at Asia Vision's Shenzhen factory" height="675" loading="lazy" src="./images/led-receiving-card-pixel-loading-novastar-a5s-a7s-a8s-mrv-guide/led-receiving-card-pixel-loading-novastar-a5s-a7s-a8s-mrv-guide-inline-2_v1.jpg" width="1200"/>
+</picture>
+<figcaption>Factory 72-hour burn-in aging and receiving card .rcfgx calibration check at Asia Vision's 5,000 m² Shenzhen facility prior to dispatch (Asia Vision factory photo)</figcaption>
+</figure>
+<ol>
+<li><strong>Never Mix Unbacked-Up Firmware</strong>: Before swapping any spare receiving card on site, archive the factory <code>.rcfgx</code> / <code>.ncp</code> configuration file and calibration coefficients in NovaLCT. Even cards with similar labels (e.g., <code>A8s-N</code> vs. <code>A8s Pro</code>) are <strong>not drop-in interchangeable</strong> without matching hub-board pinouts and firmware.  </li>
+<li><strong>Respect Rectangular Port Mapping</strong>: Ethernet port capacity is bounded by the <strong>bounding-box rectangle</strong> mapped to that port, not just active pixels. Leaving irregular L-shaped or jagged gaps inside a port's load rectangle can cause NovaLCT to flag an overload below 650,000 active pixels.  </li>
+<li><strong>Budget 10%–15% Port Headroom on Rental Walls</strong>: On touring stages (<code>E-Series</code>, <code>S-Series</code>, <a href="https://asiavisionled.com/products/cob-z">COB Z Series</a>), keep each Cat6 run below ~550,000 pixels (8-bit) so technicians can re-patch around a damaged jumper cable during live show changeovers without re-mapping the entire processor.</li>
+</ol>
+    <section class="faq-section" id="faq">
+  <h2>Frequently Asked Questions (FAQ)</h2>
+<div class="faq-item">
+  <div class="faq-q">1. Why does Asia Vision list dual receiving card options like `A5s plus/K5+` or `A8s-N/K8` on quotes?</div>
+  <p class="faq-a"><code>A5s Plus</code> / <code>A8s-N</code> are NovaStar Armor receiving cards, while <code>K5+</code> / <code>K8</code> are compatible Colorlight alternatives. Asia Vision builds cabinets for either ecosystem—specify your preferred control brand in the PO so all cabinets match your existing processors.</p>
+</div>
+<div class="faq-item">
+  <div class="faq-q">2. Does `A8s Pro` improve image quality compared to `A5s Plus` on the same LED module?</div>
+  <p class="faq-a">Yes, when paired with compatible NovaStar sending processors and 10-bit HDR sources. <code>A8s Pro</code> supports HDR10/HLG (<code>SMPTE ST 2084/2086</code>), multi-layer grayscale calibration, thermal compensation, and 1-frame low-latency mode (with RAM-equipped driver ICs).</p>
+</div>
+<div class="faq-item">
+  <div class="faq-q">3. How many cabinets can I daisy-chain on one Gigabit Ethernet cable?</div>
+  <p class="faq-a">Divide <code>650,000</code> (8-bit) by your single-cabinet pixel count, then round down. For <code>E3.91</code> 500×500 mm (<code>128×128 = 16,384 px</code>), one port loads up to <strong>39 cabinets</strong>; for <code>M1.25-PRO</code> (<code>480×270 = 129,600 px</code>), one port loads <strong>5 cabinets</strong> (8-bit) or <strong>2 cabinets</strong> (10-bit).</p>
+</div>
+<div class="faq-item">
+  <div class="faq-q">4. Are receiving cards pre-configured and calibrated before leaving Asia Vision&#x27;s factory?</div>
+  <p class="faq-a">Yes. Every batch undergoes full calibration and a <strong>72-hour burn-in aging test</strong> at Asia Vision's <a href="https://asiavisionled.com/factory">Shenzhen factory</a>, with <code>.rcfgx</code> files supplied on delivery.</p>
+</div>
+</section>
+    <section class="sources">
+  <h3>Engineering References &amp; Primary Sources</h3>
+  <ul>
+    <li><a href="https://asiavisionled.com/" target="_blank" rel="noopener noreferrer">Asia Vision Technology</a> (https://asiavisionled.com/)</li>
+    <li><a href="https://oss.novastar.tech/uploads/2022/09/MRV208-Receiving-Card-Specifications-V1.0.3.pdf" target="_blank" rel="noopener noreferrer">**MRV208-1**</a> (https://oss.novastar.tech/uploads/2022/09/MRV208-Receiving-Card-Specifications-V1.0.3.pdf)</li>
+    <li><a href="https://www.novastar.tech/product/detail.html?catid=2&amp;id=32" target="_blank" rel="noopener noreferrer">**MRV412**</a> (https://www.novastar.tech/product/detail.html?catid=2&amp;id=32)</li>
+    <li><a href="https://oss.novastar.tech/uploads/2024/07/A5s-Plus-Receiving-Card-Specifications-V1.3.0.pdf" target="_blank" rel="noopener noreferrer">**A5s Plus**</a> (https://oss.novastar.tech/uploads/2024/07/A5s-Plus-Receiving-Card-Specifications-V1.3.0.pdf)</li>
+    <li><a href="https://www.ledscreenparts.com/product/novastar-a7-a7s-a7s-plus-receiving-card-armor-series/" target="_blank" rel="noopener noreferrer">**A7s Plus**</a> (https://www.ledscreenparts.com/product/novastar-a7-a7s-a7s-plus-receiving-card-armor-series/)</li>
+    <li><a href="https://www.ledincloud.com/novastar-a8s-receiving-card/" target="_blank" rel="noopener noreferrer">**A8s-N**</a> (https://www.ledincloud.com/novastar-a8s-receiving-card/)</li>
+    <li><a href="https://ledcontroldepot.com/product/novastar-a8s-pro/" target="_blank" rel="noopener noreferrer">**A8s Pro**</a> (https://ledcontroldepot.com/product/novastar-a8s-pro/)</li>
+    <li><a href="https://www.colorlitled.com/novastar-mctrl4k/" target="_blank" rel="noopener noreferrer">MCTRL4K</a> (https://www.colorlitled.com/novastar-mctrl4k/)</li>
+    <li><a href="https://www.bhphotovideo.com/c/product/1994751-REG/american_dj_h_20xrj45_output_card_novastar_h_series_20x_rj45.html" target="_blank" rel="noopener noreferrer">H-Series 20xRJ45</a> (https://www.bhphotovideo.com/c/product/1994751-REG/american_dj_h_20xrj45_output_card_novastar_h_series_20x_rj45.html)</li>
+    <li><a href="https://asiavisionled.com/products/cob-z" target="_blank" rel="noopener noreferrer">COB Z Series</a> (https://asiavisionled.com/products/cob-z)</li>
+    <li><a href="https://asiavisionled.com/factory" target="_blank" rel="noopener noreferrer">Shenzhen factory</a> (https://asiavisionled.com/factory)</li>
+  </ul>
+</section>
+    <section class="related-links">
+  <h3>Related Technical Guides</h3>
+  <ul>
+    <li><a href="/blog/outdoor-cob-vs-outdoor-smd-led-display-p1-56-to-p3-91-guide">Outdoor COB vs. Outdoor SMD LED Displays (P1.25–P3.91): Price Ladder, Pixel Density &amp; Daylight Brightness Trade-Offs</a></li>
+    <li><a href="/blog/led-display-power-distribution-3-phase-breaker-inrush-guide">LED Display Power Distribution &amp; 3-Phase Load Planning: Breaker Sizing, NEC 80% Derating &amp; Inrush Control</a></li>
+    <li><a href="/blog/common-cathode-vs-common-anode-led-display-power-voltage-guide">Common Cathode vs. Common Anode LED Displays: Dual-Rail Voltage Physics, Peak Power &amp; 5-Year Energy Math</a></li>
+  </ul>
+</section>
+    <section class="author-bio">
+  <strong>About the Author — Asia Vision Technology Engineering Team</strong><br>
+  Written by the B2B systems engineering team at <a href="https://asiavisionled.com/">Asia Vision Technology</a> (5,000 m&sup2; Shenzhen LED display manufacturing facility, Class 10,000 COB cleanroom, 72-hour burn-in QA). All power densities, cabinet geometries, scan ratios, and EXW reference pricing are derived from verified factory production specifications.
+</section>
+    <section class="cta-box">
+  <h3>Request Engineering Drawings &amp; Factory EXW Quote</h3>
+  <p>Designing a 4K, 10-bit HDR, or redundant control topology? Explore cabinet pixel matrices and receiving card pairings at asiavisionled.com to verify exact port counts before ordering processors.</p>
+  <a class="cta-btn" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer">Chat on WhatsApp (+86 172 7666 5558)</a>
+  <a class="cta-btn secondary" href="https://asiavisionled.com/contact">Request Project Quote</a>
+</section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Asia Vision Technology Co., Ltd. &middot; Shenzhen, China &middot; <a href="https://asiavisionled.com/">www.asiavisionled.com</a></p>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer" aria-label="Chat with Asia Vision on WhatsApp">
+    <span>WhatsApp Quote</span>
+  </a>
+</body>
+</html>

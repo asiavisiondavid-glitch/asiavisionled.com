@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="de" data-locale-code="de" data-public-prefix="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Von Asia Vision Engineering Team | Aktualisiert: 28. November 2026 | Kategorie: TGA &amp; Stromversorgung">
+<link rel="canonical" href="https://asiavisionled.com/de/blog/led-video-wall-ac-power-vs-data-cable-tray-separation-emi-guide">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="Asia Vision Technology">
+<meta property="og:title" content="Trennung von AC-Strom- &amp; Datenkabeltrassen hinter LED-Videowänden: TIA-569-EMV-Abstände &amp; geschirmte Leitungsführung">
+<meta property="og:description" content="Von Asia Vision Engineering Team | Aktualisiert: 28. November 2026 | Kategorie: TGA &amp; Stromversorgung">
+<meta property="og:url" content="https://asiavisionled.com/de/blog/led-video-wall-ac-power-vs-data-cable-tray-separation-emi-guide">
+<!-- noindex: false | hreflang: en,zh,es,pt-BR,de,x-default | review_status: ready | not_for_indexing: false | human_review_required: false | target_lang: de -->
+<!-- hreflang: /js/locale-flags.js adds en, zh, x-default, es, pt-BR and de because features.draftLocaleHreflang is true. x-default stays on English. -->
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/css/av-design.css">
+<script src="/js/locale-flags.js" defer></script>
+<title>Trennung von AC-Strom- &amp; Datenkabeltrassen hinter LED-Videowänden: TIA-569-EMV-Abstände &amp; geschirmte Leitungsführung</title>
+<style>
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.locale-draft{margin:0;background:#fff;color:#1d1d1f;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Noto Sans",sans-serif}
+.locale-draft .header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid rgba(0,0,0,.08)}
+.locale-draft .header .container{display:flex;align-items:center;gap:16px;max-width:1180px;margin:0 auto;padding:0 24px;min-height:64px}
+.locale-draft .header .logo{margin-right:18px!important}
+.locale-draft .locale-nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.locale-draft .locale-nav a{color:#515154;text-decoration:none;font-size:.86rem;font-weight:600}
+.locale-draft .locale-nav a[aria-current="page"]{color:#c2410c}
+.locale-draft .header-actions{display:flex;align-items:center;gap:8px;margin-left:auto}
+.locale-draft .btn-inquiry{background:#ff6b35;color:#fff;text-decoration:none;border-radius:999px;padding:8px 14px;font-size:.78rem;font-weight:700}
+.locale-draft .lang-links{display:flex;align-items:center;gap:2px}
+.locale-draft .lang-links a{color:#6e6e73;text-decoration:none;font-size:.68rem;font-weight:700;padding:4px 7px;border-radius:4px}
+.locale-draft .lang-links a.active,.locale-draft .lang-links a:hover{color:#c2410c;background:rgba(255,107,53,.1)}
+.locale-draft .hamburger{display:none;background:none;border:0;padding:8px;flex-direction:column;gap:5px;cursor:pointer}
+.locale-draft .hamburger span{display:block;width:22px;height:2px;background:#1d1d1f}
+.locale-draft .mobile-nav{display:none;background:#fff;border-bottom:1px solid rgba(0,0,0,.08);padding:8px 24px 20px}
+.locale-draft .mobile-nav.open{display:flex;flex-direction:column;gap:4px}
+.locale-draft .mobile-nav>a{color:#1d1d1f;text-decoration:none;font-weight:600;padding:10px 0;border-bottom:1px solid rgba(0,0,0,.06)}
+.locale-draft .mobile-nav .lang-links{margin-top:12px}
+.locale-main{max-width:920px;margin:0 auto;padding:40px 24px 72px}
+.locale-prose h1{font-size:clamp(1.8rem,1.2rem + 2vw,2.6rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 16px}
+.locale-prose h2{font-size:1.35rem;line-height:1.3;margin:32px 0 12px}
+.locale-prose h3{font-size:1.08rem;margin:22px 0 8px}
+.locale-prose h4{font-size:1rem;margin:18px 0 8px}
+.locale-prose p,.locale-prose li{font-size:1.02rem;line-height:1.65;color:#3a3a3c}
+.locale-prose a{color:#c2410c}
+.locale-prose img{max-width:100%;height:auto;border-radius:12px;margin:8px 0}
+.locale-prose ul,.locale-prose ol{padding-left:1.2rem}
+.locale-prose table{width:100%;border-collapse:collapse;font-size:.92rem;margin:16px 0 24px;display:block;overflow-x:auto}
+.locale-prose th,.locale-prose td{border:1px solid rgba(0,0,0,.1);padding:8px 10px;text-align:left;vertical-align:top}
+.locale-prose th{background:#f6f6f7}
+.locale-prose hr{border:0;border-top:1px solid rgba(0,0,0,.08);margin:28px 0}
+.locale-prose code{font-size:.92em}
+.series-card{border:1px solid rgba(0,0,0,.08);border-radius:16px;margin:16px 0;overflow:hidden}
+.series-card a{color:inherit;text-decoration:none;display:block}
+.series-card img{width:100%;margin:0;border-radius:0}
+.series-card h3,.series-card p,.series-card ul,.series-card .series-cta{margin:8px 16px}
+.series-card .series-cta{display:inline-block;color:#c2410c;font-weight:700;margin-bottom:16px}
+.series-badge{display:inline-block;margin:12px 16px 0;color:#c2410c;font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.locale-draft .footer{border-top:1px solid rgba(0,0,0,.08);padding:36px 24px 48px;color:#6e6e73;font-size:.88rem;line-height:1.55}
+.locale-draft .footer .container{max-width:1100px;margin:0 auto}
+.locale-draft .footer a{color:#c2410c;text-decoration:none}
+.locale-draft .footer a:hover{text-decoration:underline}
+.locale-draft .footer-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,.8fr) minmax(0,.8fr) minmax(0,.8fr);gap:28px 32px;margin:0 0 22px}
+.locale-draft .footer h4{margin:0 0 10px;font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;color:#1d1d1f}
+.locale-draft .footer p{margin:0 0 8px}
+.locale-draft .footer ul{list-style:none;margin:0;padding:0}
+.locale-draft .footer li{margin:0 0 8px}
+.locale-draft .footer .footer-logo{display:inline-flex;margin:0 0 12px}
+.locale-draft .footer .footer-logo img{height:16px;width:auto;display:block}
+.locale-draft .footer-bottom{border-top:1px solid rgba(0,0,0,.08);padding-top:16px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.8rem}
+@media(max-width:980px){
+  .locale-draft .locale-nav,.locale-draft .header-actions .lang-links{display:none!important}
+  .locale-draft .hamburger{display:flex}
+  .locale-draft .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+  .locale-draft .footer-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body class="locale-draft">
+<header class="header scrolled">
+  <div class="container">
+    <a class="logo" href="/de/"><span class="sr-only">Asia Vision</span></a>
+    <nav class="locale-nav" aria-label="Navigation"><a href="/de/">Startseite</a><a href="/de/products-v2">Produkte</a><a href="/de/cases/">Projekte</a><a href="/de/factory/">Werk</a><a href="/de/about">Über uns</a><a href="/de/faq/">Häufige Fragen</a><a href="/de/blog/" aria-current="page">Blog</a><a href="/de/led-display-calculator">LED-Rechner</a><a href="/de/contact">Kontakt</a></nav>
+    <div class="header-actions">
+      <a class="btn-inquiry" href="/de/contact">Angebot anfordern</a>
+      <div class="lang-links" aria-label="Language"><a href="/blog/led-video-wall-ac-power-vs-data-cable-tray-separation-emi-guide" lang="en">EN</a><a href="/zh/blog/" lang="zh-CN">中文</a><a href="/es/blog/led-video-wall-ac-power-vs-data-cable-tray-separation-emi-guide" lang="es">ES</a><a href="/pt/blog/led-video-wall-ac-power-vs-data-cable-tray-separation-emi-guide" lang="pt-BR" title="Português (Brasil)">PT</a><a href="/de/blog/led-video-wall-ac-power-vs-data-cable-tray-separation-emi-guide" lang="de" class="active">DE</a></div>
+    </div>
+    <button class="hamburger" type="button" aria-expanded="false" aria-controls="mobileNav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="mobile-nav" id="mobileNav">
+  <a href="/de/">Startseite</a><a href="/de/products-v2">Produkte</a><a href="/de/cases/">Projekte</a><a href="/de/factory/">Werk</a><a href="/de/about">Über uns</a><a href="/de/faq/">Häufige Fragen</a><a href="/de/blog/" aria-current="page">Blog</a><a href="/de/led-display-calculator">LED-Rechner</a><a href="/de/contact">Kontakt</a>
+  <div class="lang-links" aria-label="Language"><a href="/blog/led-video-wall-ac-power-vs-data-cable-tray-separation-emi-guide" lang="en">EN</a><a href="/zh/blog/" lang="zh-CN">中文</a><a href="/es/blog/led-video-wall-ac-power-vs-data-cable-tray-separation-emi-guide" lang="es">ES</a><a href="/pt/blog/led-video-wall-ac-power-vs-data-cable-tray-separation-emi-guide" lang="pt-BR" title="Português (Brasil)">PT</a><a href="/de/blog/led-video-wall-ac-power-vs-data-cable-tray-separation-emi-guide" lang="de" class="active">DE</a></div>
+</div>
+<main class="locale-main locale-prose">
+<h1>Trennung von AC-Strom- &amp; Datenkabeltrassen hinter LED-Videowänden: TIA-569-EMV-Abstände &amp; geschirmte Leitungsführung</h1>
+<p><em>Von Asia Vision Engineering Team | Aktualisiert: 28. November 2026 | Kategorie: TGA &amp; Stromversorgung</em></p>
+<p><strong>Kurzantwort:</strong> Parallel zu ungeschirmten Cat6-Datenkabeln verlegte AC-Zuleitungen in engen Unterkonstruktionen erzeugen EMV-Störungen (grüne/magenta Bildfehler, Flimmern). Gemäß <strong>ANSI/TIA-569</strong> (<code>≤480 V</code>) erfordern Stromleitungen <strong><code>&gt;5 kVA</code></strong> <strong>24 Zoll (610 mm)</strong> Abstand zu offenen Datenwegen bzw. <strong>12 Zoll (305 mm)</strong> in geerdetem Metallrohr. Bei einer <strong>30-m²-LED-Wand</strong> (<code>6,7</code> bis <code>28,3 kVA</code>) überschreitet jede Plattform 5 kVA — daher sind getrennte geerdete Trassen, <strong>90°-Kreuzungen</strong> und <strong>Glasfaser-Trunks</strong> unverzichtbar.</p>
+<h2>1. Mindestabstände nach ANSI/TIA-569 (<code>≤480 V</code>) &amp; kVA-Stufen auf 30 m²</h2>
+<p>Laut <a href="https://www.elliottelectric.com/StaticPages/ElectricalReferences/DataComm/separation_interference.aspx" rel="nofollow">ANSI/TIA-569-Referenz von Elliott Electric</a> (<em>Normhinweis:</em> lokale Elektrovorschriften VDE/IEC/NEC haben stets Vorrang):</p>
+<table>
+<thead>
+<tr>
+<th>EMV-Quelle / Leitungsweg</th>
+<th><code>&lt; 2 kVA</code></th>
+<th><code>2–5 kVA</code></th>
+<th><code>&gt; 5 kVA</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ungeschirmte Stromleitung neben offenem Datenweg</strong></td>
+<td>5 in (127 mm)</td>
+<td>12 in (305 mm)</td>
+<td><strong>24 in (610 mm)</strong></td>
+</tr>
+<tr>
+<td><strong>Ungeschirmte Stromleitung neben geerdetem Metall-Datenrohr</strong></td>
+<td>2,5 in (64 mm)</td>
+<td>6 in (152 mm)</td>
+<td><strong>12 in (305 mm)</strong></td>
+</tr>
+<tr>
+<td><strong>Transformatoren &amp; Elektromotoren</strong></td>
+<td>40 in (1.016 mm)</td>
+<td>40 in (1.016 mm)</td>
+<td><strong>40 in (1.016 mm)</strong></td>
+</tr>
+<tr>
+<td><strong>Leuchtstofflampen</strong></td>
+<td>12 in (305 mm)</td>
+<td>12 in (305 mm)</td>
+<td><strong>12 in (305 mm)</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Bei PF = 0,90 auf <strong>30 m²</strong> liegen alle Serien — von <a href="/de/products/cob-cv-pro">COB CV-PRO</a> (<code>200 W/m²</code> → <strong>6,7 kVA</strong>) und <a href="/de/products/m-pro">M-PRO</a> (<code>560 W/m²</code> → <strong>18,7 kVA</strong>) bis <a href="/de/products/d-pro">D-PRO</a> (<code>20,7 kVA</code>) und A-Series (<code>28,3 kVA</code>) — über <code>5 kVA</code>.</p>
+<h2>2. Vier Praxisregeln für flache Unterkonstruktionen</h2>
+<ol>
+<li><strong>Geerdete Metalltrennstege:</strong> Bei Bautiefen <code>&lt;300 mm</code> geerdete Stahlrohre oder durchgehende Metalltrennstege einsetzen.</li>
+<li><strong>Nur im 90°-Winkel kreuzen:</strong> PowerCON- und Cat6-Kabel niemals zusammenbinden.</li>
+<li><strong>Glasfaser vom Rack zur Wand:</strong> Bei <code>&gt;15 m</code> Distanz zum <strong>NovaStar</strong>-Controller (Standard; Colorlight/Brompton gemäß PI) Glasfaser mit Konverter (<code>CVT10</code>) zur galvanischen Trennung nutzen.</li>
+<li><strong>Geschirmtes Cat6A &amp; Potenzialausgleich:</strong> F/UTP- oder S/FTP-Patchkabel verwenden.</li>
+</ol>
+<h2>Häufige Fragen</h2>
+<h3>1. Warum beseitigt Glasfaser Flimmern durch Erdschleifen?</h3>
+<p>Glasfaser leitet keinen Strom und unterbricht die Masseverbindung zwischen entferntem AV-Rack und LED-Verteiler.</p>
+<h3>2. Liefert Asia Vision vorkonfektionierte Strom- und Datenkabel mit?</h3>
+<p>Ja: Sendungen ab <a href="/de/factory/">Shenzhen</a> (<strong>18 Tage Werksversand</strong>, Klasse 10.000, <strong>72-h-Burn-In</strong>) enthalten Standard-Jumper; <strong>3%–5% Ersatzkabel und -module</strong> sind als bezahlte Position bestellbar.</p>
+<hr>
+<p><strong>Prüfen Sie Ihre TGA-Kabelwege?</strong> Entdecken Sie <a href="/de/products/m-pro">M-PRO</a>, <a href="/de/products/cob-z">COB Z</a>, <a href="/de/products/d-pro">D-PRO</a> und <a href="/de/products/rh-pro-cob">RH-PRO COB</a> unter <a href="/de/products-v2">asiavisionled.com/products-v2</a> und fordern Sie NovaStar-CAD-Pläne an.</p>
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="brand-info">
+        <a class="footer-logo" href="/de/"><img loading="lazy" decoding="async" width="774" height="120" src="/images/logo-dark.png" alt="Asia Vision Technology"></a>
+        <p>Asia Vision Technology Co., Ltd. — LED-Display-Hersteller in Shenzhen (8 IC-Linien + 7 SMT-Linien, 5.000 m² ISO-9001:2015-Werk, Reinraum Class 10,000).</p>
+        <p>Room 403, Building 1, Bai'anlong Industrial Building, No.4 Haiwan Road, Zhaoshang Subdistrict, Wuwan Community, Nanshan, Shenzhen, China</p>
+        <p><a href="mailto:info@asiavisionled.com">info@asiavisionled.com</a></p>
+        <p>David (Mitgründer) <a href="https://wa.me/8617276665558">+86-172-7666-5558</a></p>
+        <p>Mo–Fr 9:00–18:00 (GMT+8) · Antwort innerhalb von 24 Stunden</p>
+        <p>Angebotsantwort innerhalb von 24 Stunden · 3 Jahre Garantie · 18 Tage Werksversand ab Auftragsbestätigung</p>
+        <p><a href="https://www.linkedin.com/in/david-lu-362231414" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.facebook.com/share/1UyQpFjwsf/" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.instagram.com/asia_vision_technology/" target="_blank" rel="noopener">Instagram</a> · <a href="https://youtube.com/@asiavision-led" target="_blank" rel="noopener">YouTube</a></p>
+      </div>
+      <div>
+        <h4>Produkte</h4>
+        <ul>
+          <li><a href="/de/products-v2">Produkte</a></li>
+          <li><a href="/de/cases/">Projekte</a></li>
+          <li><a href="/de/led-display-calculator">LED-Rechner</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="/de/contact">Kontakt</a></li>
+          <li><a href="/de/faq/">Häufige Fragen</a></li>
+          <li><a href="/de/blog/">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Unternehmen</h4>
+        <ul>
+          <li><a href="/de/about">Über uns</a></li>
+          <li><a href="/de/factory/">Werk</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© Asia Vision Technology Co., Ltd. Alle Rechte vorbehalten.</span>
+      <span>T/T · L/C · PayPal · Western Union</span>
+    </div>
+  </div>
+</footer>
+<script>
+document.querySelectorAll(".hamburger").forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    var nav = document.getElementById("mobileNav");
+    var open = nav.classList.toggle("open");
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+});
+</script>
+</body>
+</html>

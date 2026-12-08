@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curved LED Video Walls: Concave vs. Convex Radius Math, ±5° Arc Locks &amp; Gap Control (2026) | Asia Vision LED</title>
+  <meta name="description" content="Standard flat LED cabinets cannot bend cleanly around a studio curve or circular column without forcing the aluminum frames apart. Using 500 × 500 mm...">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/blog/led-display-curved-concave-convex-splicing-radius-arc-lock-guide">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Curved LED Video Walls: Concave vs. Convex Radius Math, ±5° Arc Locks &amp; Gap Control (2026)">
+  <meta property="og:description" content="Standard flat LED cabinets cannot bend cleanly around a studio curve or circular column without forcing the aluminum frames apart. Using 500 × 500 mm...">
+  <meta property="og:url" content="https://asiavisionled.com/blog/led-display-curved-concave-convex-splicing-radius-arc-lock-guide">
+  <meta property="og:image" content="https://asiavisionled.com/blog/images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-concave-convex-splicing-radius-arc-lock-guide-hero.jpg">
+  <meta property="og:site_name" content="Asia Vision Technology">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Curved LED Video Walls: Concave vs. Convex Radius Math, ±5° Arc Locks &amp; Gap Control (2026)">
+  <meta name="twitter:description" content="Standard flat LED cabinets cannot bend cleanly around a studio curve or circular column without forcing the aluminum frames apart. Using 500 × 500 mm...">
+  <meta name="twitter:image" content="https://asiavisionled.com/blog/images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-concave-convex-splicing-radius-arc-lock-guide-hero.jpg">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Curved LED Video Walls: Concave vs. Convex Radius Math, ±5° Arc Locks & Gap Control (2026)", "description": "Standard flat LED cabinets cannot bend cleanly around a studio curve or circular column without forcing the aluminum frames apart. Using 500 × 500 mm...", "image": "https://asiavisionled.com/blog/images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-concave-convex-splicing-radius-arc-lock-guide-hero.jpg", "author": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com/"}, "publisher": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com/", "logo": {"@type": "ImageObject", "url": "https://asiavisionled.com/favicon.ico"}}, "datePublished": "2026-11-20", "dateModified": "2026-11-20", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://asiavisionled.com/blog/led-display-curved-concave-convex-splicing-radius-arc-lock-guide"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I curve a wall vertically (floor-to-ceiling wave) as well as horizontally?", "acceptedAnswer": {"@type": "Answer", "text": "Standard rental arc locks (±5°) operate on the vertical side seams to create horizontal concave/convex walls. Floor-to-ceiling vertical curves require specialized top/bottom tilt-lock frames or flexible rubber-PCB soft modules."}}, {"@type": "Question", "name": "Does curving a screen change my NovaStar controller or pixel mapping?", "acceptedAnswer": {"@type": "Answer", "text": "No—pixel resolution stays identical (W × H cabinets). Simply ensure your content team renders wide-aspect or equirectangular/camera-frustum media matched to the physical arc width, and keep all cabinets in the curve on the same LED color bin."}}, {"@type": "Question", "name": "Why should I test-fit curved locks at the factory before shipping?", "acceptedAnswer": {"@type": "Answer", "text": "Even a 0.5° tolerance error per lock across 18 cabinets accumulates into a 9° structural drift at the end of a 90° arc. Always request a pre-shipment curved test rig inspection at Asia Vision's Shenzhen plant. ---"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://asiavisionled.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://asiavisionled.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Curved LED Video Walls: Concave vs. Convex Radius Math, ±5° Arc Locks & Gap Control (2026)", "item": "https://asiavisionled.com/blog/led-display-curved-concave-convex-splicing-radius-arc-lock-guide"}]}</script>
+  <style>
+    :root {
+      --navy: #0A1F44;
+      --navy-light: #153166;
+      --orange: #FF6B35;
+      --orange-dark: #E55622;
+      --text: #1E293B;
+      --muted: #526074;
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --border: #E2E8F0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.72;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--navy-light); text-decoration: none; border-bottom: 1px solid rgba(21,49,102,0.28); transition: color 0.15s, border-color 0.15s; }
+    a:hover { color: var(--orange); border-bottom-color: var(--orange); }
+    .site-header {
+      background: var(--navy);
+      color: #fff;
+      padding: 14px 20px;
+      border-bottom: 3px solid var(--orange);
+    }
+    .site-header-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand { font-size: 18px; font-weight: 700; color: #fff; border: none; letter-spacing: 0.3px; }
+    .brand span { color: var(--orange); }
+    .nav-links { display: flex; gap: 18px; font-size: 14px; }
+    .nav-links a { color: #E2E8F0; border: none; }
+    .nav-links a:hover { color: var(--orange); }
+    .hero {
+      background: linear-gradient(135deg, #0A1F44 0%, #143266 100%);
+      color: #fff;
+      padding: 40px 20px 36px;
+    }
+    .hero-inner { max-width: 920px; margin: 0 auto; }
+    .breadcrumb {
+      font-size: 13px;
+      color: #CBD5E1;
+      margin-bottom: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .breadcrumb a { color: #E2E8F0; border: none; }
+    .breadcrumb a:hover { color: var(--orange); }
+    .category-badge {
+      display: inline-block;
+      background: rgba(255,107,53,0.18);
+      color: #FFB08E;
+      border: 1px solid rgba(255,107,53,0.45);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(26px, 3.6vw, 38px);
+      line-height: 1.24;
+      font-weight: 800;
+      margin-bottom: 14px;
+      color: #FFFFFF;
+    }
+    .hero-meta {
+      font-size: 14px;
+      color: #CBD5E1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .article {
+      max-width: 920px;
+      margin: -18px auto 56px;
+      background: var(--surface);
+      border-radius: 12px;
+      box-shadow: 0 8px 28px rgba(10,31,68,0.08);
+      padding: 36px 40px 44px;
+    }
+    @media (max-width: 680px) {
+      .article { padding: 24px 18px 32px; margin-top: 0; border-radius: 0; }
+    }
+    .article h2 {
+      font-size: 23px;
+      color: var(--navy);
+      margin: 34px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #EDF2F7;
+      line-height: 1.32;
+    }
+    .article h3 {
+      font-size: 18px;
+      color: var(--navy-light);
+      margin: 22px 0 10px;
+      line-height: 1.38;
+    }
+    .article p { margin-bottom: 16px; }
+    .article ul, .article ol { margin: 0 0 18px 22px; }
+    .article li { margin-bottom: 8px; }
+    .article code {
+      background: #F1F5F9;
+      color: #0F172A;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.92em;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .data-box {
+      background: #F0F5FF;
+      border-left: 4px solid var(--orange);
+      border-radius: 0 8px 8px 0;
+      padding: 18px 22px;
+      margin: 22px 0 26px;
+      color: #0F172A;
+    }
+    .data-box strong:first-child { color: var(--navy); }
+    .article-img {
+      margin: 26px 0;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .article-img img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .article-img figcaption {
+      font-size: 13.5px;
+      color: var(--muted);
+      padding: 10px 14px;
+      background: #F8FAFC;
+      border-top: 1px solid var(--border);
+      line-height: 1.5;
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 22px 0 26px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    .table-wrap table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14.5px;
+      min-width: 560px;
+    }
+    .table-wrap th {
+      background: var(--navy);
+      color: #FFFFFF;
+      text-align: left;
+      padding: 11px 13px;
+      font-weight: 600;
+    }
+    .table-wrap td {
+      padding: 10px 13px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    .table-wrap tr:nth-child(even) td { background: #F8FAFC; }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 14px;
+      overflow: hidden;
+    }
+    .faq-q {
+      background: #F1F5F9;
+      color: var(--navy);
+      font-weight: 700;
+      padding: 13px 18px;
+      font-size: 16px;
+    }
+    .faq-a {
+      padding: 14px 18px;
+      background: #FFFFFF;
+      color: var(--text);
+    }
+    .faq-a p:last-child { margin-bottom: 0; }
+    .sources {
+      margin-top: 30px;
+      padding: 18px 22px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 14px;
+    }
+    .sources h3 { margin-top: 0; font-size: 16px; color: var(--navy); }
+    .sources ul { margin: 8px 0 0 18px; }
+    .related-links {
+      margin-top: 28px;
+      padding: 20px 22px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    .related-links h3 { margin-top: 0; font-size: 17px; color: var(--navy); margin-bottom: 10px; }
+    .related-links ul { margin: 0 0 0 18px; }
+    .related-links li { margin-bottom: 6px; }
+    .author-bio {
+      margin-top: 28px;
+      padding: 20px 22px;
+      background: #F0F4FA;
+      border-left: 4px solid var(--navy);
+      border-radius: 0 8px 8px 0;
+      font-size: 14.5px;
+    }
+    .author-bio strong { color: var(--navy); font-size: 15.5px; display: block; margin-bottom: 4px; }
+    .cta-box {
+      margin-top: 32px;
+      background: linear-gradient(135deg, #0A1F44 0%, #173A73 100%);
+      color: #FFFFFF;
+      padding: 28px 30px;
+      border-radius: 10px;
+      border-top: 4px solid var(--orange);
+    }
+    .cta-box h2 {
+      color: #FFFFFF;
+      border: none;
+      margin: 0 0 10px;
+      padding: 0;
+      font-size: 22px;
+    }
+    .cta-box p { color: #E2E8F0; margin-bottom: 18px; }
+    .cta-box a.cta-link { color: #FFB08E; border-bottom-color: rgba(255,176,142,0.5); }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .cta-btn {
+      display: inline-block;
+      background: var(--orange);
+      color: #FFFFFF;
+      font-weight: 700;
+      padding: 11px 22px;
+      border-radius: 6px;
+      border: none;
+      font-size: 15px;
+    }
+    .cta-btn:hover { background: var(--orange-dark); color: #FFFFFF; }
+    .cta-btn-outline {
+      display: inline-block;
+      background: transparent;
+      color: #FFFFFF;
+      font-weight: 600;
+      padding: 10px 20px;
+      border-radius: 6px;
+      border: 1.5px solid rgba(255,255,255,0.65);
+      font-size: 15px;
+    }
+    .cta-btn-outline:hover { border-color: var(--orange); color: var(--orange); }
+    .site-footer {
+      background: var(--navy);
+      color: #CBD5E1;
+      text-align: center;
+      padding: 24px 20px;
+      font-size: 13.5px;
+    }
+    .site-footer a { color: #FFFFFF; border: none; }
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 999;
+      background: #25D366;
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.22);
+      border: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wa-float:hover { background: #1EBE5D; color: #FFFFFF; transform: translateY(-1px); }
+</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="brand" href="https://asiavisionled.com/">ASIA <span>VISION</span> LED</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="https://asiavisionled.com/">Home</a>
+        <a href="https://asiavisionled.com/products-v2">Products</a>
+        <a href="https://asiavisionled.com/factory">Factory</a>
+        <a href="https://asiavisionled.com/blog/">Blog</a>
+        <a href="https://asiavisionled.com/contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://asiavisionled.com/">Home</a>
+        <span>/</span>
+        <a href="https://asiavisionled.com/blog/">Blog</a>
+        <span>/</span>
+        <span>Installation &amp; Structural Design</span>
+      </nav>
+      <div class="category-badge">Installation &amp; Structural Design</div>
+      <h1>Curved LED Video Walls: Concave vs. Convex Radius Math, ±5° Arc Locks &amp; Gap Control (2026)</h1>
+      <div class="hero-meta">
+        <span>By Asia Vision Engineering Team</span>
+        <span>Updated: November 20, 2026</span>
+        <span>5 min read (904 words)</span>
+      </div>
+    </div>
+  </section>
+
+  <main class="article">
+    <figure class="article-img"><picture><source srcset="./images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-concave-convex-splicing-radius-arc-lock-guide-hero.webp" type="image/webp"><img src="./images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-concave-convex-splicing-radius-arc-lock-guide-hero.jpg" alt="Concave curved broadcast studio LED video wall paired with precision curved arc-lock splicing hardware" width="1600" height="900" loading="lazy"></picture><figcaption>Curved LED video wall engineering: ±5° arc-lock cabinets (500 mm wide) form a 5.73 m minimum radius ring with 72 cabinets (Asia Vision case &amp; product photos)</figcaption></figure>
+<div class="data-box"><p style="margin:0;"><strong>Quick Answer:</strong> Standard flat LED cabinets cannot bend cleanly around a studio curve or circular column without forcing the aluminum frames apart. Using <code>500 × 500 mm</code> arc-lock cabinets rated for <strong>±5° per joint</strong> (such as Asia Vision&#x27;s <a href="https://asiavisionled.com/products/cob-z">COB Z Series</a>), the tightest true polygon radius is <strong><code>5.73 meters</code></strong> (requiring <code>72</code> cabinets for a full 360° ring, or <code>18</code> cabinets for a 90° sweeping quarter-circle). Crucially, <strong>concave curves</strong> close seamlessly at the front pixel plane, whereas <strong>convex curves</strong> open a small mechanical wedge at the front seam—requiring angle restraint and careful pixel-edge protection.</p></div>
+<h2>The Exact Geometry Formula for Curved LED Walls</h2>
+<p>When rigid rectangular cabinets form a curve, they create a faceted polygon rather than a continuously bent sheet. Given a cabinet width <code>W</code> (in meters) and an arc-lock angle <code>θ</code> per cabinet joint (in degrees):</p>
+<ul><li><strong>Curve Radius Formula:</strong> <code>R = (W / 2) ÷ sin(θ / 2)</code></li><li><strong>Full-Circle Cabinet Count:</strong> <code>N_360 = 360° ÷ θ</code></li></ul>
+<h3>Worked Radius Table for <code>500 mm</code> (<code>0.50 m</code>) Wide Cabinets</h3>
+<div class="table-wrap"><table><thead><tr><th>Arc-Lock Angle per Joint (<code>θ</code>)</th><th><code>sin(θ / 2)</code></th><th>Minimum Curve Radius (<code>R</code>)</th><th>Full 360° Circle (<code>N</code> Cabinets / Circumference)</th><th>90° Sweeping Arc (<code>N</code> Cabinets / Arc Width)</th><th>Typical Application</th></tr></thead><tbody><tr><td><strong>±2.5°</strong></td><td>0.02181</td><td><strong>11.46 m</strong></td><td>144 cabinets (72.0 m)</td><td>36 cabinets (18.0 m)</td><td>Large arena backdrops &amp; wide XR stages</td></tr><tr><td><strong>±5.0°</strong> (Standard <code>COB Z</code>)</td><td>0.04362</td><td><strong>5.73 m</strong></td><td><strong>72 cabinets (36.0 m)</strong></td><td><strong>18 cabinets (9.0 m)</strong></td><td>Compact XR studios, corporate lobbies, stage wings</td></tr><tr><td><em>±10.0° (High-angle custom)</em></td><td>0.08716</td><td>2.87 m</td><td>36 cabinets (18.0 m)</td><td>9 cabinets (4.5 m)</td><td>Tight architectural columns (requires specialized bevel/arc frame)</td></tr></tbody></table></div>
+<p><em>Note:</em> If your project needs a curve tighter than <code>R = 5.73 m</code> with <code>500 mm</code> cabinets, you must either switch to narrower <code>250 mm</code> / flexible soft modules, use a <strong>90° beveled corner</strong> (<code>EP1.95/EP2.6 Right-Angle</code> or <code>COB Z</code>), or confirm custom <code>±10°</code> arc-lock hardware with the factory.</p>
+<figure class="article-img"><picture><source srcset="./images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-ehpro-arc-lock-hardware.webp" type="image/webp"><img src="./images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-ehpro-arc-lock-hardware.jpg" alt="Precision black curved arc-lock hardware strip with mechanical clamp latches for angled LED cabinet splicing" width="1200" height="675" loading="lazy"></picture><figcaption>Dedicated curved arc-lock hardware maintains repeatable joint angles across adjacent 500 mm cabinets to prevent cumulative structural drift (Asia Vision product photo)</figcaption></figure>
+<figure class="article-img"><picture><source srcset="./images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-concave-convex-splicing-radius-arc-lock-guide-data-chart-1.webp" type="image/webp"><img src="./images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-concave-convex-splicing-radius-arc-lock-guide-data-chart-1.jpg" alt="Geometric curve-radius chart plotting minimum curved LED video wall radius in meters against cabinet width and arc-lock angle from 2.5 to 10 degrees" width="1200" height="675" loading="lazy"></picture><figcaption>Data Chart 1: Minimum curved LED wall radius (R) as a function of cabinet width (500 mm vs. 1000 mm) and inter-cabinet arc-lock angle (±2.5° to ±10°).</figcaption></figure>
+<h2>Concave vs. Convex Curves: Why They Behave Differently</h2>
+<ol><li><strong>Concave Curves (Inward-Facing — XR Studios &amp; Control Rooms):</strong></li></ol>
+<ul><li><strong>Pivot Point:</strong> The front pixel edges touch cleanly at the hinge line while the rear of the cabinets fan slightly outward.</li><li><strong>Result:</strong> Virtually <strong>zero visible front seam gap</strong>, making concave builds ideal for camera-tracked XR stages (such as Asia Vision&#x27;s <a href="https://asiavisionled.com/products/e-pro">E-PRO Series</a> and <a href="https://asiavisionled.com/products/cob-z">COB Z Series</a>) and curved broadcast desks.</li></ul>
+<ol><li><strong>Convex Curves (Outward-Facing — Columns &amp; Mall Rotundas):</strong></li></ol>
+<ul><li><strong>Pivot Point:</strong> The rear cabinet frames touch while the <strong>front pixel edges fan slightly apart</strong>.</li><li><strong>Result:</strong> Even a <code>5°</code> outward angle opens a small geometric gap on the front face (<code>2 × d_pivot × sin(2.5°)</code> depending on hinge depth). Keep convex steps conservative (<code>1°–3°</code> per joint where possible) and specify <strong>Flip-Chip COB (<code>COB Z</code>) or GOB protection</strong> so exposed module edges are not chipped during installation.</li><li><strong>Rear Ventilation:</strong> As noted in <a href="https://www.szlitestar.net/blog/what-are-the-installation-methods-for-a-large-scale-convex-led-screen-6213230.html" target="_blank" rel="noopener noreferrer">convex LED installation best practices</a>, convex columns can trap heat behind closely converging cabinet backs—maintain at least <strong>50–75 mm (2–3 inches) of rear ventilation clearance</strong> around the internal mounting ring.</li></ul>
+<figure class="article-img"><picture><source srcset="./images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-concave-convex-splicing-radius-arc-lock-guide-data-chart-2.webp" type="image/webp"><img src="./images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-concave-convex-splicing-radius-arc-lock-guide-data-chart-2.jpg" alt="Comparison diagram of concave versus convex LED cabinet splicing showing front-face seam clearance, rear-lock swing, and Asia Vision curved platform limits" width="1200" height="675" loading="lazy"></picture><figcaption>Data Chart 2: Concave vs. convex splicing tolerance and angular adjustment limits across Asia Vision curved-capable rental and COB platforms.</figcaption></figure>
+<h2>Asia Vision Curved-Capable Platforms</h2>
+<ul><li><a href="https://asiavisionled.com/products/cob-z"><strong>COB Z Series</strong></a> <strong>(<code>Z1.95</code> $1,713/m² / <code>Z2.6</code> $1,495/m²):</strong> <code>500 × 500 mm</code> indoor Flip-Chip COB cabinet rated for <strong>±5° concave/convex arc splicing and 90° corners</strong>, <code>≥7,680 Hz</code> refresh, <code>1,200 nits</code>, <code>1/16S</code> scan, and <code>3.5×</code> anti-knock durability vs. SMD (product-page relative figure).</li><li><a href="https://asiavisionled.com/products/cob-eh-pro"><strong>COB EH-PRO Series</strong></a> <strong>(<code>EH1.56-PRO</code> / <code>EH1.95-PRO</code>):</strong> <code>500 × 500 × 90 mm</code> IP65 outdoor COB (<code>3,500 cd/m²</code>, <code>≥10,000:1</code> contrast) supporting dedicated curved arc-locking hardware for outdoor stage and facade curves.</li><li><a href="https://asiavisionled.com/products/e-pro"><strong>E-PRO Series</strong></a><strong>:</strong> Dual COB+SMD <code>500×500</code> and <code>500×1000 mm</code> rental ecosystem engineered for XR virtual production stages.</li></ul>
+<figure class="article-img"><picture><source srcset="./images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-cobzh-quick-lock-detail.webp" type="image/webp"><img src="./images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-cobzh-quick-lock-detail.jpg" alt="Close-up of the red quick-lock lever and die-cast corner alignment pins on an Asia Vision COB rental LED cabinet" width="1200" height="675" loading="lazy"></picture><figcaption>Fast-lock lever and alignment pins on an Asia Vision COB rental cabinet, enabling rapid single-technician curved or flat stage rigging (Asia Vision product photo)</figcaption></figure>
+<h2>Frequently Asked Questions (FAQ)</h2>
+<div class="faq-item"><div class="faq-q">Can I curve a wall vertically (floor-to-ceiling wave) as well as horizontally?</div><div class="faq-a"><p>Standard rental arc locks (<code>±5°</code>) operate on the <strong>vertical side seams</strong> to create horizontal concave/convex walls. Floor-to-ceiling vertical curves require specialized top/bottom tilt-lock frames or flexible rubber-PCB soft modules.</p></div></div>
+<div class="faq-item"><div class="faq-q">Does curving a screen change my NovaStar controller or pixel mapping?</div><div class="faq-a"><p>No—pixel resolution stays identical (<code>W × H</code> cabinets). Simply ensure your content team renders wide-aspect or equirectangular/camera-frustum media matched to the physical arc width, and keep all cabinets in the curve on the <strong>same LED color bin</strong>.</p></div></div>
+<div class="faq-item"><div class="faq-q">Why should I test-fit curved locks at the factory before shipping?</div><div class="faq-a"><p>Even a <code>0.5°</code> tolerance error per lock across 18 cabinets accumulates into a <code>9°</code> structural drift at the end of a 90° arc. Always request a pre-shipment curved test rig inspection at <a href="https://asiavisionled.com/factory">Asia Vision&#x27;s Shenzhen plant</a>.</p></div></div>
+<div class="sources"><h3>Sources &amp; Technical References</h3><ul><li><a href="https://asiavisionled.com/products/cob-z" target="_blank" rel="noopener noreferrer">COB Z Series</a></li><li><a href="https://asiavisionled.com/products/e-pro" target="_blank" rel="noopener noreferrer">E-PRO Series</a></li><li><a href="https://www.szlitestar.net/blog/what-are-the-installation-methods-for-a-large-scale-convex-led-screen-6213230.html" target="_blank" rel="noopener noreferrer">convex LED installation best practices</a></li><li><a href="https://asiavisionled.com/products/cob-eh-pro" target="_blank" rel="noopener noreferrer">COB EH-PRO Series</a></li><li><a href="https://asiavisionled.com/factory" target="_blank" rel="noopener noreferrer">Asia Vision&#x27;s Shenzhen plant</a></li><li><a href="https://asiavisionled.com/" target="_blank" rel="noopener noreferrer">Asia Vision Technology</a></li></ul></div>
+<div class="related-links"><h3>Related Engineering &amp; Procurement Guides</h3><ul><li><a href="./led-display-l70-lifetime-lumen-degradation-lm80-tm21-guide.html">What &quot;100,000-Hour LED Lifespan&quot; Really Means: L70 Lumen Maintenance, LM-80/TM-21 &amp; Thermal Derating (2026)</a></li><li><a href="./led-display-grayscale-13bit-14bit-16bit-low-brightness-gamma-guide.html">13-Bit vs. 14-Bit vs. 16-Bit LED Display Grayscale: Low-Brightness Banding &amp; Gamma Guide (2026)</a></li><li><a href="./outdoor-led-display-fanless-convection-vs-fan-cooling-thermal-guide.html">Outdoor LED Display Thermal Management: Fanless Natural Convection vs. Forced-Air Cooling (2026)</a></li></ul></div>
+<div class="author-bio"><strong>Asia Vision Engineering &amp; B2B Procurement Team</strong>Published by <a href="https://asiavisionled.com/">Asia Vision Technology</a> (Shenzhen, China) — direct manufacturer of commercial SMD, COB, rental, transparent, and outdoor LED display systems with 72-hour pre-shipment burn-in QC.</div>
+<p class="price-note" style="font-size:0.85rem;color:#475569;margin-top:12px;"><em>Note on Reference Figures:</em> All USD/m² pricing, packing configurations, and optical/power figures in this guide and its charts are indicative Shenzhen factory-direct FOB reference benchmarks based on sample 2026 configurations and do not constitute a binding commercial offer; final specifications, packing terms, and pricing are confirmed per project in a written Proforma Invoice.</p>
+<div class="cta-box"><h2>Get a Curved Wall CAD Layout &amp; Arc-Lock Quote</h2><p>Send your target radius, arc chord width, and indoor/outdoor environment to <a class="cta-link" href="https://asiavisionled.com/">Asia Vision Technology</a>. Our engineers will calculate exact cabinet count, arc-lock angles, and truss/wall mounting drawings within 24 hours.</p><div class="cta-actions"><a class="cta-btn" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer">Chat on WhatsApp (+86 172 7666 5558)</a><a class="cta-btn-outline" href="https://asiavisionled.com/contact">Request 24-Hour Factory Quote</a></div></div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 <a href="https://asiavisionled.com/">Asia Vision Technology</a> &middot; Shenzhen LED Display Manufacturer &middot; <a href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer">WhatsApp: +86 172 7666 5558</a></p>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer" aria-label="Chat with Asia Vision on WhatsApp">
+    <span>&#128172; WhatsApp Quote</span>
+  </a>
+</body>
+</html>

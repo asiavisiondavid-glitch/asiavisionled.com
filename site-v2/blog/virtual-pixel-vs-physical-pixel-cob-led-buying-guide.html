@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Physical vs. Virtual (Sub-Pixel) Pitch in COB LED Displays: Optical Math, Controller Load &amp; Procurement Guide for 2026 | Asia Vision</title>
+  <meta name="description" content="Engineering buying guide: Physical vs. Virtual (Sub-Pixel) Pitch in COB LED Displays: Optical Math, Controller Load &amp; Procurement Guide for 2026.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/blog/virtual-pixel-vs-physical-pixel-cob-led-buying-guide">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Asia Vision Technology">
+  <meta property="og:title" content="Physical vs. Virtual (Sub-Pixel) Pitch in COB LED Displays: Optical Math, Controller Load &amp; Procurement Guide for 2026 | Asia Vision">
+  <meta property="og:description" content="Engineering buying guide: Physical vs. Virtual (Sub-Pixel) Pitch in COB LED Displays: Optical Math, Controller Load &amp; Procurement Guide for 2026.">
+  <meta property="og:url" content="https://asiavisionled.com/blog/virtual-pixel-vs-physical-pixel-cob-led-buying-guide">
+  <meta property="og:image" content="https://asiavisionled.com/blog/images/virtual-pixel-vs-physical-pixel-cob-led-buying-guide/virtual-vs-physical-pixel-cob-led-launch-stage-hero.jpg">
+  <meta property="og:image:width" content="800">
+  <meta property="og:image:height" content="450">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Physical vs. Virtual (Sub-Pixel) Pitch in COB LED Displays: Optical Math, Controller Load &amp; Procurement Guide for 2026 | Asia Vision">
+  <meta name="twitter:description" content="Engineering buying guide: Physical vs. Virtual (Sub-Pixel) Pitch in COB LED Displays: Optical Math, Controller Load &amp; Procurement Guide for 2026.">
+  <meta name="twitter:image" content="https://asiavisionled.com/blog/images/virtual-pixel-vs-physical-pixel-cob-led-buying-guide/virtual-vs-physical-pixel-cob-led-launch-stage-hero.jpg">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Physical vs. Virtual (Sub-Pixel) Pitch in COB LED Displays: Optical Math, Controller Load & Procurement Guide for 2026",
+  "description": "Engineering buying guide: Physical vs. Virtual (Sub-Pixel) Pitch in COB LED Displays: Optical Math, Controller Load & Procurement Guide for 2026.",
+  "image": [
+    "https://asiavisionled.com/blog/images/virtual-pixel-vs-physical-pixel-cob-led-buying-guide/virtual-vs-physical-pixel-cob-led-launch-stage-hero.jpg"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "David",
+    "jobTitle": "Export & Project Compliance Specialist",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Asia Vision Technology"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Asia Vision Technology",
+    "url": "https://asiavisionled.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://asiavisionled.com/images/logo.png"
+    }
+  },
+  "datePublished": "2026-11-21",
+  "dateModified": "2026-11-21",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://asiavisionled.com/blog/virtual-pixel-vs-physical-pixel-cob-led-buying-guide"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How many physical LEDs are in a Virtual P0.97 COB Z cabinet compared to a Physical P0.9375 cabinet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In Asia Vision's COB Z Series (P1.95 / Virtual P0.97) , the physical pixel pitch is 1.953 mm, giving 262,144 physical 1R1G1B pixels/m² (65,536 physical pixels per 500 × 500 mm cabinet) that are addressed via sub-pixel multiplexing as a 512 × 512 (1,048,576 virtual dots/m²) canvas. A true physical P0.9375 COB CV-PRO panel physically populates 1,137,777 dedicated 1R1G1B pixel clusters/m² —roughly 4.34 times as many physical LED dies per square meter."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When is Virtual P0.97 or Virtual P1.3 the smarter engineering choice?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Virtual P0.97 and P1.3 on the COB Z Series are ideal for live events, touring stages, product launch backdrops, broadcast/streaming sets, and hotel or showroom video walls where the audience stands 2.5 meters or further from the screen and the content consists of video, camera feeds, and large stage typography. You gain smoother gradients, 1,200 cd/m² brightness, ≥7,680 Hz camera refresh, and lower power/heat than a dense physical sub-1 mm wall."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When should I insist on Physical P0.78, P0.93, or P1.25 instead of virtual pixel pitch?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Insist on true physical 1R1G1B pitch ( RH-PRO COB or COB CV-PRO ) when viewers sit or stand within 1.0 to 2.5 meters and read fine 1-pixel spreadsheet gridlines, small UI fonts, GIS maps, or engineering schematics for hours at a time, where sub-pixel smoothing would soften single-pixel edges."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does enabling virtual pixel mode reduce the refresh rate of the COB Z Series?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The COB Z Series operates at a 1/16 scan rate with a ≥7,680 Hz refresh rate and 1,200 cd/m² brightness, ensuring zero black scan lines on broadcast or smartphone cameras whether driven in physical or virtual mode."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What warranty and production lead time apply to Asia Vision COB Z and CV-PRO displays?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "All standard Asia Vision COB cabinets ship from our Shenzhen factory within 18 days of order confirmation (15 to 20 working days standard production) and are backed by a 3-year system warranty (confirm the 3-year system warranty and same-batch spare module percentage in your formal quotation)."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://asiavisionled.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://asiavisionled.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Physical vs. Virtual (Sub-Pixel) Pitch in COB LED Displays: Optical Math, Controller Load & Procurement Guide for 2026",
+      "item": "https://asiavisionled.com/blog/virtual-pixel-vs-physical-pixel-cob-led-buying-guide"
+    }
+  ]
+}
+  </script>
+  <style>
+    :root {
+      --navy: #0A1F44;
+      --navy-light: #143266;
+      --orange: #FF6B35;
+      --orange-dark: #E05520;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --text: #1E293B;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--navy-light); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--orange); }
+    .site-header {
+      background: var(--navy);
+      color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 3px solid var(--orange);
+    }
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.4px;
+      color: #fff;
+      text-decoration: none;
+    }
+    .brand span { color: var(--orange); }
+    .site-nav { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
+    .site-nav a {
+      color: #E2E8F0;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+    .site-nav a:hover { color: var(--orange); }
+    .nav-cta {
+      background: var(--orange);
+      color: #fff !important;
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-weight: 600 !important;
+    }
+    .nav-cta:hover { background: var(--orange-dark); }
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #102B5C 100%);
+      color: #fff;
+      padding: 44px 24px 52px;
+    }
+    .hero-inner {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .breadcrumb {
+      font-size: 0.86rem;
+      color: #CBD5E1;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .breadcrumb a { color: #CBD5E1; text-decoration: none; }
+    .breadcrumb a:hover { color: var(--orange); text-decoration: underline; }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 107, 53, 0.18);
+      color: #FFB090;
+      border: 1px solid rgba(255, 107, 53, 0.45);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(1.75rem, 3.2vw, 2.55rem);
+      line-height: 1.22;
+      font-weight: 800;
+      margin-bottom: 16px;
+      color: #fff;
+    }
+    .hero-meta {
+      font-size: 0.92rem;
+      color: #CBD5E1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 26px;
+    }
+    .hero-media {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.16);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+      background: #06142E;
+    }
+    .hero-media picture, .hero-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+    .article {
+      max-width: 920px;
+      margin: 36px auto 64px;
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 40px 44px;
+      box-shadow: 0 4px 24px rgba(10, 31, 68, 0.06);
+      border: 1px solid var(--border);
+    }
+    .article h2 {
+      color: var(--navy);
+      font-size: 1.55rem;
+      line-height: 1.3;
+      margin: 36px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #EEF2F7;
+    }
+    .article h3 {
+      color: var(--navy-light);
+      font-size: 1.2rem;
+      line-height: 1.35;
+      margin: 26px 0 10px;
+    }
+    .article p { margin-bottom: 16px; }
+    .article ul, .article ol {
+      margin: 0 0 18px 24px;
+    }
+    .article li { margin-bottom: 8px; }
+    .data-box {
+      background: #F1F5F9;
+      border-left: 4px solid var(--orange);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 18px 22px;
+      margin: 24px 0;
+    }
+    .data-box-title {
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+      font-size: 0.98rem;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 24px 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      min-width: 560px;
+    }
+    thead th {
+      background: var(--navy);
+      color: #fff;
+      text-align: left;
+      padding: 12px 14px;
+      font-weight: 600;
+    }
+    tbody td {
+      padding: 11px 14px;
+      border-top: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tbody tr:nth-child(even) { background: #F8FAFC; }
+    .article-img {
+      margin: 28px 0;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .article-img picture, .article-img img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .article-img figcaption {
+      padding: 12px 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: #fff;
+    }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+      background: #FAFBFD;
+    }
+    .faq-q {
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .faq-a {
+      color: var(--text);
+      margin-bottom: 0 !important;
+    }
+    .sources {
+      margin-top: 36px;
+      padding: 22px 24px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+    .sources h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .sources ul { margin-bottom: 0; font-size: 0.92rem; }
+    .related-links {
+      margin-top: 28px;
+      padding: 22px 24px;
+      background: #F1F5F9;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+    .related-links h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .related-links ul { margin-bottom: 0; }
+    .author-bio {
+      margin-top: 32px;
+      padding: 22px 24px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: var(--radius);
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+    }
+    .author-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 800;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .author-bio h3 { margin: 0 0 4px; font-size: 1.04rem; color: var(--navy); }
+    .author-bio p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    .cta-box {
+      margin-top: 32px;
+      background: linear-gradient(135deg, var(--navy) 0%, #17376E 100%);
+      color: #fff;
+      padding: 28px 30px;
+      border-radius: var(--radius);
+    }
+    .cta-box h2 {
+      color: #fff;
+      margin-top: 0;
+      border-bottom: none;
+      padding-bottom: 0;
+      font-size: 1.4rem;
+    }
+    .cta-box p { color: #E2E8F0; }
+    .cta-box a { color: #FFB090; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .cta-btn {
+      display: inline-block;
+      background: var(--orange);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.96rem;
+    }
+    .cta-btn:hover { background: var(--orange-dark); }
+    .cta-btn-sec {
+      display: inline-block;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.35);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.96rem;
+    }
+    .cta-btn-sec:hover { background: rgba(255,255,255,0.22); }
+    .site-footer {
+      background: var(--navy);
+      color: #94A3B8;
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 0.88rem;
+    }
+    .site-footer a { color: #E2E8F0; }
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 999;
+      background: #25D366;
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wa-float:hover { background: #1EBE5D; transform: translateY(-1px); }
+    @media (max-width: 720px) {
+      .article { padding: 24px 18px; margin: 20px 12px 48px; }
+      .hero { padding: 30px 18px 36px; }
+      .author-bio { flex-direction: column; }
+    }
+
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="https://asiavisionled.com/">ASIA <span>VISION</span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="https://asiavisionled.com/products-v2">Products</a>
+        <a href="https://asiavisionled.com/solutions">Solutions</a>
+        <a href="https://asiavisionled.com/cases">Cases</a>
+        <a href="https://asiavisionled.com/blog/">Blog</a>
+        <a class="nav-cta" href="https://asiavisionled.com/contact">Get Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://asiavisionled.com/">Home</a>
+        <span>/</span>
+        <a href="https://asiavisionled.com/blog/">Blog</a>
+        <span>/</span>
+        <span>COB &amp; MicroLED Technology</span>
+      </nav>
+      <div class="hero-badge">COB &amp; MicroLED Technology</div>
+      <h1>Physical vs. Virtual (Sub-Pixel) Pitch in COB LED Displays: Optical Math, Controller Load &amp; Procurement Guide for 2026</h1>
+      <div class="hero-meta">
+        <span>By David (Export &amp; Project Compliance Specialist, Asia Vision Technology)</span>
+        <span>Updated: 2026-11-21</span>
+        <span>2,567 words</span>
+      </div>
+      <div class="hero-media">
+        <picture>
+          <source srcset="./images/virtual-pixel-vs-physical-pixel-cob-led-buying-guide/virtual-vs-physical-pixel-cob-led-launch-stage-hero.webp" type="image/webp">
+          <img src="./images/virtual-pixel-vs-physical-pixel-cob-led-buying-guide/virtual-vs-physical-pixel-cob-led-launch-stage-hero.jpg" alt="Three curved LED video screens showing a city skyline on a modern product launch stage with blue lighting and rows of audience seats" width="800" height="450" fetchpriority="high">
+        </picture>
+      </div>
+    </div>
+  </section>
+
+  <main class="article">
+    <p>If you compare three quotations for a &quot;P0.9&quot; or &quot;P1.3&quot; Chip-on-Board (COB) LED video wall in 2026, you may find one supplier quoting a price per square meter nearly 35% to 45% lower than the other two. Often, the difference is not factory margin or LED chip grade—it is that one quotation is specifying a<strong>physical 1R1G1B pixel pitch</strong>(such as P0.9375 or P1.25), while the other is quoting a virtual (sub-pixel multiplexed) pitch built on a coarser physical LED matrix (such as physical P1.95 driven as Virtual P0.97, or physical P2.6 driven as Virtual P1.3).</p>
+<p>Virtual pixel technology is not a trick when disclosed transparently; in fact,<a href="https://asiavisionled.com/">Asia Vision Technology</a>explicitly offers optional virtual-pixel configurations on our<strong><a href="https://asiavisionled.com/products/cob-z">COB Z Series</a></strong>and all-platform<strong>X Series</strong>alongside our true physical fine-pitch COB CV-PRO and RH-PRO COB lines. The problem arises when a tender specification fails to distinguish between physical LED package density and virtual addressable resolution, leaving an integrator with a sub-pixel wall in a boardroom designed for 1-pixel spreadsheet borders—or overpaying for physical P0.93 on a concert stage where Virtual P0.97 looks identical on camera.</p>
+<p>This guide explains the optical math of sub-pixel multiplexing, verified pixel counts across Asia Vision&#x27;s COB portfolio, Modulation Transfer Function (MTF) findings from<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10547812/" target="_blank" rel="noopener noreferrer">peer-reviewed display optics research (PMC10547812)</a>, controller port loading, and how to write unambiguous RFP clauses.</p>
+<div class="data-box">
+  <div class="data-box-title">Engineering Brief &amp; Scope</div>
+  <p style="margin-bottom:0;">Engineering buying guide: Physical vs. Virtual (Sub-Pixel) Pitch in COB LED Displays: Optical Math, Controller Load &amp; Procurement Guide for 2026.</p>
+</div>
+<h2 id="physical-1r1g1b-vs-virtual-sub-pixel-pitch-what-physically-s">Physical 1R1G1B vs. Virtual (Sub-Pixel) Pitch: What Physically Sits on the PCB?</h2>
+<p>As covered in our<a href="https://asiavisionled.com/blog/cob-dvled-for-av-integrators">CoB dvLED Integrator Guide</a>and<a href="https://asiavisionled.com/blog/cob-vs-smd-vs-gob-encapsulation">COB vs. SMD vs. GOB Encapsulation Guide</a>, a flip-chip COB module bonds bare red, green, and blue LED dies directly onto the circuit board under a continuous optical resin coating. Within that COB encapsulation, manufacturers can wire and address the LED dies in two ways:</p>
+<h3>1. True Physical Pixel Pitch (1R1G1B Real Pixel)</h3>
+<p>In a physical pixel array—used across our<strong>RH-PRO COB (P0.78 / P0.93 / P1.25)</strong>,<strong>COB CV-PRO (P0.9375 / P1.25 / P1.5625 / P1.875)</strong>,<strong><a href="https://asiavisionled.com/products/cob-eh-pro">COB EH-PRO (P1.5625 / P1.953)</a></strong>, and<strong><a href="https://asiavisionled.com/products/cob-ef">COB EF (P1.5625 / P1.953)</a></strong>—every single addressable pixel in the video frame corresponds to its own dedicated trio of 1 Red, 1 Green, and 1 Blue (1R1G1B) flip-chip LED dies.</p>
+<ul>
+<li><strong>How it renders</strong>: A 1-pixel-wide vertical white line in an Excel sheet or CAD drawing illuminates a single column of dedicated 1R1G1B clusters without borrowing light from adjacent columns.</li><li><strong>Physical LED chip count per m²</strong>: At P0.9375 (1,137,777 pixels/m²), each square meter contains<strong>1,137,777 × 3 = 3,413,331 individual LED dies</strong>.</li>
+</ul>
+<h3>2. Virtual Pixel Pitch (Dynamic Sub-Pixel Multiplexing)</h3>
+<p>In a virtual-pixel configuration—offered as an option on Asia Vision&#x27;s<strong><a href="https://asiavisionled.com/products/cob-z">COB Z Series (Physical P1.95 / P2.6 → Virtual P0.97 / P1.3)</a></strong>and<strong>X Series (COB P1.25 / P1.56 / P1.95 flip-chip + virtual)</strong>(see our <a href="https://asiavisionled.com/products/cob-z">COB Z Series</a> and <a href="https://asiavisionled.com/products/m-pro">M-PRO Indoor Fine-Pitch Series</a>)—the physical LED clusters sit at a coarser center-to-center spacing (for example, 1.953 mm or 2.604 mm), or use a uniform sub-pixel arrangement where each physical sub-pixel is dynamically shared across adjacent virtual sampling positions.</p>
+<p>As modeled in the<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10547812/" target="_blank" rel="noopener noreferrer">Chinese Academy of Sciences optical study on LED sub-pixel multiplexing (Scientific Reports / PMC10547812)</a>, the video processor and receiving card apply a two-stage 2 × 2 spatial anti-aliasing convolution filter and phase-shifted sub-pixel addressing. By reusing sub-pixels across horizontal and vertical neighbors, a physical P1.953 grid (256 × 256 physical dots per 500 × 500 mm cabinet) accepts and renders a<strong>512 × 512 addressable canvas</strong>—halving the effective pitch to<strong>Virtual P0.976 (P0.97)</strong>and multiplying addressable resolution by<strong>4×</strong>without quadrupling the physical LED die count.</p>
+<figure class="article-img">
+  <picture>
+    <source srcset="./images/virtual-pixel-vs-physical-pixel-cob-led-buying-guide/cob-module-face-close-up-pixel-grid.webp" type="image/webp">
+    <img src="./images/virtual-pixel-vs-physical-pixel-cob-led-buying-guide/cob-module-face-close-up-pixel-grid.jpg" alt="Close-up of the flat dark face of a fine-pitch LED module showing a uniform pixel grid" width="1200" height="675" loading="lazy">
+  </picture>
+  <figcaption>Close-up of a fine-pitch LED module face. True physical 1R1G1B arrays dedicate three LED dies to every addressable pixel, while virtual-pixel arrays share sub-pixels across adjacent positions (Asia Vision product photo).</figcaption>
+</figure>
+<h2 id="side-by-side-comparison-asia-vision-physical-vs-virtual-cob-">Side-by-Side Comparison: Asia Vision Physical vs. Virtual COB Series</h2>
+<p>All specifications below are taken directly from Asia Vision&#x27;s published product pages and technical tables (<a href="https://asiavisionled.com/blog/what-is-a-dvled-video-wall">What Is a dvLED Video Wall</a>). Note how the<strong>COB Z Series</strong>explicitly lists both its physical pixel density and its virtual effective pitch so buyers always know the underlying hardware count.</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th><strong>Specification Parameter</strong></th><th><strong>COB Z Series (P1.95 / Virtual P0.97)</strong></th><th><strong>COB Z Series (P2.6 / Virtual P1.3)</strong></th><th><strong>X Series (COB All-Platform)</strong></th><th><strong>COB CV-PRO Series (Physical Indoor COB)</strong></th><th><strong>RH-PRO COB Series (Flagship Physical COB)</strong></th></tr></thead>
+<tbody>
+<tr><td>Physical Pixel Pitch</td><td>P1.95 (exact 1.953 mm)</td><td>P2.6 (exact 2.604 mm)</td><td>P1.25 / P1.56 / P1.95</td><td>P0.9375 / P1.25 / P1.5625 / P1.875</td><td>P0.78 / P0.93 / P1.25 / P1.56</td></tr>
+<tr><td>Virtual Effective Pitch Option</td><td>Virtual P0.97 (0.976 mm)</td><td>Virtual P1.3 (1.302 mm)</td><td>Flip-Chip + Virtual supported</td><td>None (1:1 Physical 1R1G1B only)</td><td>None (1:1 Physical 1R1G1B only)</td></tr>
+<tr><td>Physical Pixel Density (dots/m²)</td><td>262,144 physical dots/m²</td><td>147,456 physical dots/m²</td><td>640,000 / 409,600 / 262,144 physical dots/m²</td><td>1,137,777 (P0.93) to 284,444 (P1.87) dots/m²</td><td>Up to 1,643,655 physical dots/m² (at P0.78)</td></tr>
+<tr><td>Virtual Addressable Density (at 2×2 Multiplex)</td><td>1,048,576 addressable dots/m² (at Virtual P0.97)</td><td>589,824 addressable dots/m² (at Virtual P1.3)</td><td>Pitch-dependent (exact sub-pixel arrangement confirmed per X Series SKU on factory datasheet)</td><td>N/A (Physical = Addressable)</td><td>N/A (Physical = Addressable)</td></tr>
+<tr><td>Physical Pixels per Cabinet</td><td>256 × 256 = 65,536 dots (per 500×500 mm)</td><td>192 × 192 = 36,864 dots (per 500×500 mm)</td><td>500×500 / 500×250 / 1000×500 mm formats</td><td>600 × 337.5 mm (16:9 die-cast cabinet)</td><td>600 × 337.5 mm (16:9 die-cast cabinet)</td></tr>
+<tr><td>Virtual Canvas per 500×500 Cabinet</td><td>512 × 512 = 262,144 addressable dots</td><td>384 × 384 = 147,456 addressable dots</td><td>Controller-configurable</td><td>N/A</td><td>N/A</td></tr>
+<tr><td>Module Size (W × H)</td><td>250 × 250 mm (no backshell)</td><td>250 × 250 mm (no backshell)</td><td>250 × 250 mm ecosystem</td><td>150 × 337.5 mm / 300 × 168.75 mm</td><td>150 × 337.5 mm</td></tr>
+<tr><td>Scanning Method &amp; Refresh</td><td>1/16 scan, ≥7,680 Hz</td><td>1/16 scan, ≥7,680 Hz</td><td>≥3,840 Hz to 7,680 Hz</td><td>≥3,840 Hz (common anode)</td><td>≥3,840 Hz (full redundancy, DCI-P3 ≥99%)</td></tr>
+<tr><td>White Balance Brightness</td><td>1,200 cd/m²</td><td>1,200 cd/m²</td><td>Application-dependent</td><td>800 cd/m²</td><td>800–1,200 cd/m²</td></tr>
+<tr><td>Supply Voltage &amp; Current</td><td>DC 4.2 V, Max 6 A</td><td>DC 4.2 V, Max 6 A</td><td>Platform-dependent</td><td>Low-voltage indoor rail</td><td>Redundant indoor rail</td></tr>
+<tr><td>Mechanical Splicing Features</td><td>±5° curved &amp; 90° right-angle splicing; 3.5× anti-knock over SMD</td><td>±5° curved &amp; 90° right-angle splicing; 3.5× anti-knock over SMD</td><td>Fast-lock front service</td><td>Fixed wall precision 16:9</td><td>Fixed control room / boardroom 16:9</td></tr>
+</tbody>
+</table>
+</div>
+<figure class="article-img data-chart">
+  <picture>
+    <source srcset="./images/virtual-pixel-vs-physical-pixel-cob-led-buying-guide/virtual-pixel-vs-physical-pixel-cob-led-buying-guide-data-chart-1-v1.webp" type="image/webp">
+    <img src="./images/virtual-pixel-vs-physical-pixel-cob-led-buying-guide/virtual-pixel-vs-physical-pixel-cob-led-buying-guide-data-chart-1-v1.jpg" alt="Physical 1R1G1B vs virtual sub-pixel COB LED chip density per square meter and apparent pixel pitch math across P0.78 to P2.6." width="1200" height="675" loading="lazy">
+  </picture>
+  <figcaption>Figure: Physical LED chip density vs. virtual sub-pixel pitch comparison across Asia Vision COB series.</figcaption>
+</figure>
+<figure class="article-img">
+  <picture>
+    <source srcset="./images/virtual-pixel-vs-physical-pixel-cob-led-buying-guide/cob-front-panel-angle-slim-profile.webp" type="image/webp">
+    <img src="./images/virtual-pixel-vs-physical-pixel-cob-led-buying-guide/cob-front-panel-angle-slim-profile.jpg" alt="Three-quarter view of a COB LED display panel showing the dark front screen and slim side profile" width="1200" height="675" loading="lazy">
+  </picture>
+  <figcaption>Three-quarter view of an Asia Vision COB panel showing the sealed front surface and slim die-cast profile (Asia Vision product photo).</figcaption>
+</figure>
+<figure class="article-img">
+  <picture>
+    <source srcset="./images/virtual-pixel-vs-physical-pixel-cob-led-buying-guide/indoor-outdoor-pitch-comparison-grid-p1-25-p3.webp" type="image/webp">
+    <img src="./images/virtual-pixel-vs-physical-pixel-cob-led-buying-guide/indoor-outdoor-pitch-comparison-grid-p1-25-p3.jpg" alt="Six LED display modules of different pixel pitches — indoor P1.25, P1.53, P1.86, P2 and P2.5, and outdoor P3 — arranged in a grid, each shown front and back with a magnified pixel detail" width="1139" height="641" loading="lazy">
+  </picture>
+  <figcaption>Factory pitch comparison graphic: indoor P1.25, P1.53, P1.86, P2 and P2.5 modules and an outdoor P3 module, each shown front and back with a magnified pixel detail. Labels in the original graphic are in Chinese. Physical pitch sets the density baseline that virtual-pixel processing builds on (graphic provided by David, 2026-11-18).</figcaption>
+</figure>
+<h2 id="optical-science-where-virtual-pixels-match-physical-pixels-a">Optical Science: Where Virtual Pixels Match Physical Pixels—and Where They Do Not</h2>
+<p>Buyers often ask a binary question:<em>&quot;Does Virtual P0.97 look as sharp as Physical P0.93?&quot;</em>According to optical Modulation Transfer Function (MTF) measurements and Barten Square-Root Integral (SQRI) human-vision modeling published in<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10547812/" target="_blank" rel="noopener noreferrer">Scientific Reports (PMC10547812)</a>, the answer depends strictly on spatial frequency (content type) and viewing distance:</p>
+<h3>1. Continuous-Tone Video, Camera Backdrops &amp; Stage Graphics (Virtual Wins on Value)</h3>
+<p>In the<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10547812/" target="_blank" rel="noopener noreferrer">PMC10547812 optical experiment</a>comparing a 0.9 mm virtual-pixel display against a 0.9 mm real-pixel display at 600 nits (1920 × 1080 canvas):</p>
+<ul>
+<li>Because the human eye&#x27;s luminance perception (Y = 0.299R + 0.587G + 0.114B) is dominated by green luminance, and sub-pixel multiplexing preserves high modulation depth in the mid-frequency band (0.5 to 1.0 cycles/pixel), natural video, live camera IMAG feeds, gradient motion graphics, and 3D stage backdrops benefit immediately from the 2×2 smoothing filter.</li><li>Once the viewer stands at or beyond the optimal viewing distance (<strong>≥2.92 meters</strong>in the 0.9 mm experiment), the subjective quality difference between virtual-pixel and real-pixel panels drops below<strong>1 JND (Just Noticeable Difference)</strong>—which is practically imperceptible to the human eye—and beyond<strong>5.0 meters</strong>drops below<strong>0.1 JND</strong>.</li><li>For live events, product launches (such as our Shenzhen curved triple-screen launch stage), and broadcast sets (<a href="https://asiavisionled.com/blog/led-fashion-runway-guide">Fashion Show &amp; Runway LED Guide</a>and<a href="https://asiavisionled.com/blog/concert-led-screen-buying-guide">Concert LED Screen Buying Guide</a>), choosing the<strong><a href="https://asiavisionled.com/products/cob-z">COB Z Series</a></strong>at physical P1.95 / Virtual P0.97 gives you a<strong>≥7,680 Hz</strong>camera-safe refresh rate,<strong>1,200 cd/m²</strong>stage punch, and<strong>3.5× anti-knock flip-chip durability</strong>(note: 3.5× is Asia Vision&#x27;s relative product durability metric over SMD, not an IEC 62262 IK class) at a fraction of the cost and weight of a sub-1 mm physical wall.</li>
+</ul>
+<h3>2. Single-Pixel Text, CAD Lines &amp; Close-Range Control Rooms (Physical 1R1G1B Wins)</h3>
+<p>Why not use virtual pixels everywhere? As proven in the same<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10547812/" target="_blank" rel="noopener noreferrer">MTF derivation (PMC10547812)</a>, multiplexing red and blue sub-pixels across a 2 × 2 neighborhood acts as an amplitude low-pass filter that halves the monochromatic MTF cutoff frequency for red and blue along the multiplexed axis from 1/(2p) to 1/(4p).</p>
+<p>In practical AV terms, if an operator stands<strong>1.0 to 2.0 meters</strong>from the wall viewing:</p>
+<ul>
+<li>Un-antialiased<strong>1-pixel-wide white, red, or blue spreadsheet gridlines</strong>,</li><li><strong>8-point or 10-point terminal fonts</strong>and financial tickers, or</li><li><strong>SCADA / CAD vector schematics</strong>in a 24/7 command center,</li>
+</ul>
+<p>the 2 × 2 convolution filter will slightly soften 1-pixel edges or show subtle color fringing on single-pixel strokes. As we advise in our<a href="https://asiavisionled.com/blog/led-display-fine-pitch-buying-guide">Fine Pixel Pitch LED Display Guide</a>, any boardroom, war room, or network operations center where executives or operators read dense spreadsheets up close should specify true physical 1R1G1B panels—specifically our<strong>COB CV-PRO Series (P0.9375 / P1.25)</strong>or<strong>RH-PRO COB Series (P0.78 / P0.93 / P1.25)</strong>.</p>
+<figure class="article-img">
+  <picture>
+    <source srcset="./images/virtual-pixel-vs-physical-pixel-cob-led-buying-guide/cob-cv-pro-module-front-smooth-face.webp" type="image/webp">
+    <img src="./images/virtual-pixel-vs-physical-pixel-cob-led-buying-guide/cob-cv-pro-module-front-smooth-face.jpg" alt="Front face of a fine-pitch COB LED module with a continuous dark matte surface and no exposed lamp beads" width="1200" height="675" loading="lazy">
+  </picture>
+  <figcaption>Front face of a COB CV-PRO module (P0.9375-P1.875 physical pitch) designed for close-range boardrooms and control centers (Asia Vision product photo).</figcaption>
+</figure>
+<h2 id="controller-receiving-card-engineering-the-hidden-4-bandwidth">Controller &amp; Receiving-Card Engineering: The Hidden 4× Bandwidth Trap</h2>
+<p>A critical engineering detail that catches integrators off guard is<strong>where the virtual pixel rendering happens in the signal chain</strong>and how it affects Ethernet port capacity.</p>
+<h3>1. Receiving-Card Dynamic Sub-Pixel Support</h3>
+<p>Not every LED receiving card supports dynamic sub-pixel multiplexing. For example, in the<a href="https://www.novastar.tech/product/detail.html?catid=2&amp;id=32" target="_blank" rel="noopener noreferrer">NovaStar MRV Series official comparison</a>and<a href="https://www.ledscreenparts.com/product/novastar-mrv412-n-led-receiving-card/" target="_blank" rel="noopener noreferrer">MRV412-N datasheet</a>(third-party controllers integrated by Asia Vision), standard cards like the MRV208-1, MRV412-N, and MRV416-N drive physical pixel matrices up to 512 × 512, whereas specialized cards such as the<strong>NovaStar MRV532</strong>(or A-series / Armor-series cards paired with compatible NovaStar / Colorlight processors) include dedicated hardware engines for Dynamic Sub-pixel rendering (exact NovaStar or Colorlight receiving card model for virtual-pixel builds is specified on the project BOM prior to order lock).</p>
+<h3>2. Calculating Port Loading: 16-Cabinet (4 m²) Stage Wall Example</h3>
+<p>Consider a<strong>4.0 m × 1.0 m (4.0 m²)</strong>stage banner built from<strong>16 cabinets</strong>of<strong><a href="https://asiavisionled.com/products/cob-z">COB Z Series (500 × 500 mm)</a></strong>at<strong>Physical P1.95 / Virtual P0.97</strong>:</p>
+<ul>
+<li><strong>In Physical P1.95 Mode</strong>: Each 500 × 500 mm cabinet has<strong>256 × 256 = 65,536 physical pixels</strong>. Across 16 cabinets (8 wide × 2 high), the canvas resolution is<strong>2,048 × 512 = 1,048,576 pixels</strong>—which easily runs on<strong>2 Gigabit Ethernet ports</strong>(at 650,000 pixels/port).</li><li><strong>In Virtual P0.97 (2×2 Input Canvas) Mode</strong>: If the video processor outputs the full virtual canvas resolution so the media server can address<strong>512 × 512 = 262,144 virtual pixels per cabinet</strong>, the 16-cabinet wall becomes a<strong>4,096 × 1,024 = 4,194,304-pixel (4K) canvas</strong>. Because each Gigabit Ethernet port carries up to 650,000 pixels at 60 Hz (8-bit), driving that 4.19-million-pixel input stream requires<strong>7 Gigabit Ethernet ports</strong>(4,194,304 ÷ 650,000 = 6.45 ports)!</li>
+</ul>
+<p>Always confirm with Asia Vision&#x27;s engineering team before cabling whether your virtual-pixel project will do sub-pixel interpolation inside the processor/sending unit or across the Ethernet trunk, as that single choice changes your Cat6 cable count and processor model by a factor of four.</p>
+<figure class="article-img data-chart">
+  <picture>
+    <source srcset="./images/virtual-pixel-vs-physical-pixel-cob-led-buying-guide/virtual-pixel-vs-physical-pixel-cob-led-buying-guide-data-chart-2-v1.webp" type="image/webp">
+    <img src="./images/virtual-pixel-vs-physical-pixel-cob-led-buying-guide/virtual-pixel-vs-physical-pixel-cob-led-buying-guide-data-chart-2-v1.jpg" alt="NovaStar receiving card port loading and total wall cost comparison between true physical COB and virtual-pixel COB configurations." width="1200" height="675" loading="lazy">
+  </picture>
+  <figcaption>Figure: Controller port loading and cost-efficiency trade-offs for physical vs. virtual COB LED video walls.</figcaption>
+</figure>
+<h2 id="how-to-write-unambiguous-rfp-specifications-preventing-quote">How to Write Unambiguous RFP Specifications (Preventing Quote Substitution)</h2>
+<p>Following the contract-ready methodology in our<a href="https://asiavisionled.com/blog/led-display-specification-writing-guide">LED Display Specification Writing Guide</a>and<a href="https://asiavisionled.com/blog/how-to-choose-led-display-supplier-china-2026">China Supplier Selection Guide</a>, include these four lines in every fine-pitch or rental COB tender:</p>
+<ol>
+<li><strong>State Both Physical Pitch and Physical LED Package Density</strong>: Never write<em>&quot;Pixel Pitch: P0.9&quot;</em>alone. Write either:</li>
+</ol>
+<ul>
+<li><em>Option A (True Physical)</em>:&quot;Physical Pixel Pitch: ≤0.9375 mm; Physical 1R1G1B LED Cluster Density: ≥1,137,777 physical RGB pixels/m² (sub-pixel or virtual multiplexing not accepted for primary text display).&quot;</li><li><em>Option B (Approved Virtual COB)</em>:&quot;Physical Pixel Pitch: 1.953 mm (262,144 physical RGB dots/m²) with 2×2 Dynamic Sub-Pixel Virtual Pitch of 0.976 mm (1,048,576 addressable virtual dots/m²), ≥7,680 Hz refresh rate, and 1,200 cd/m² calibrated brightness (Asia Vision COB Z Series or approved equivalent).&quot;</li>
+</ul>
+<ol>
+<li><strong>Require Cabinet-Level Electrical Figures</strong>: Specify the DC rail voltage and maximum current—such as<strong>DC 4.2 V / 6 A max</strong>on the<strong><a href="https://asiavisionled.com/products/cob-z">COB Z Series</a></strong>—and cross-check total wall power using our<a href="https://asiavisionled.com/blog/led-power-supply-guide">LED Display Power Supply Guide</a>.</li><li><strong>Verify Mechanical Splicing &amp; Curving Locks</strong>: If the wall requires concave/convex curves or 90° corners, specify the<strong><a href="https://asiavisionled.com/products/cob-z">COB Z Series</a>500 × 500 mm</strong>cabinet with<strong>±5° arc locks and right-angle splicing</strong>(or pair with<strong><a href="https://asiavisionled.com/products/e-pro">E-PRO Dual-Platform cabinets</a></strong>for XR studio builds).</li><li><strong>Mandate Factory Calibration and 72-Hour Burn-In</strong>: At<a href="https://asiavisionled.com/factory">Asia Vision&#x27;s 5,000 m² ISO 9001:2015 Shenzhen factory</a>, every COB panel is bonded in a Class 10,000 cleanroom, inspected by AOI, calibrated with Chroma/LightSpace, and aged for<strong>72 hours</strong>prior to dispatch (<a href="https://asiavisionled.com/blog/led-display-white-balance-calibration-guide">White Balance Calibration Guide</a>).</li>
+</ol>
+<figure class="article-img">
+  <picture>
+    <source srcset="./images/virtual-pixel-vs-physical-pixel-cob-led-buying-guide/cob-assembly-line-shenzhen-factory.webp" type="image/webp">
+    <img src="./images/virtual-pixel-vs-physical-pixel-cob-led-buying-guide/cob-assembly-line-shenzhen-factory.jpg" alt="Technician in cleanroom clothing operating a COB bonding machine on the Asia Vision factory floor in Shenzhen" width="800" height="450" loading="lazy">
+  </picture>
+  <figcaption>Flip-chip COB bonding in Asia Vision&#x27;s Class 10,000 cleanroom in Shenzhen (Asia Vision factory photo).</figcaption>
+</figure>
+<h2 id="frequently-asked-questions-faq">Frequently Asked Questions (FAQ)</h2>
+<div class="faq-item">
+  <div class="faq-q">Q1: How many physical LEDs are in a Virtual P0.97 COB Z cabinet compared to a Physical P0.9375 cabinet?</div>
+  <p class="faq-a">In Asia Vision&#x27;s<strong><a href="https://asiavisionled.com/products/cob-z">COB Z Series (P1.95 / Virtual P0.97)</a></strong>, the physical pixel pitch is 1.953 mm, giving 262,144 physical 1R1G1B pixels/m² (65,536 physical pixels per 500 × 500 mm cabinet) that are addressed via sub-pixel multiplexing as a 512 × 512 (1,048,576 virtual dots/m²) canvas. A true physical<strong>P0.9375 COB CV-PRO</strong>panel physically populates<strong>1,137,777 dedicated 1R1G1B pixel clusters/m²</strong>—roughly 4.34 times as many physical LED dies per square meter.</p>
+</div>
+<div class="faq-item">
+  <div class="faq-q">Q2: When is Virtual P0.97 or Virtual P1.3 the smarter engineering choice?</div>
+  <p class="faq-a">Virtual P0.97 and P1.3 on the<a href="https://asiavisionled.com/products/cob-z">COB Z Series</a>are ideal for live events, touring stages, product launch backdrops, broadcast/streaming sets, and hotel or showroom video walls where the audience stands<strong>2.5 meters or further</strong>from the screen and the content consists of video, camera feeds, and large stage typography. You gain smoother gradients, 1,200 cd/m² brightness, ≥7,680 Hz camera refresh, and lower power/heat than a dense physical sub-1 mm wall.</p>
+</div>
+<div class="faq-item">
+  <div class="faq-q">Q3: When should I insist on Physical P0.78, P0.93, or P1.25 instead of virtual pixel pitch?</div>
+  <p class="faq-a">Insist on true physical 1R1G1B pitch (<strong>RH-PRO COB</strong>or<strong>COB CV-PRO</strong>) when viewers sit or stand within 1.0 to 2.5 meters and read fine 1-pixel spreadsheet gridlines, small UI fonts, GIS maps, or engineering schematics for hours at a time, where sub-pixel smoothing would soften single-pixel edges.</p>
+</div>
+<div class="faq-item">
+  <div class="faq-q">Q4: Does enabling virtual pixel mode reduce the refresh rate of the COB Z Series?</div>
+  <p class="faq-a">No. The<strong><a href="https://asiavisionled.com/products/cob-z">COB Z Series</a></strong>operates at a<strong>1/16 scan rate</strong>with a<strong>≥7,680 Hz refresh rate</strong>and<strong>1,200 cd/m²</strong>brightness, ensuring zero black scan lines on broadcast or smartphone cameras whether driven in physical or virtual mode.</p>
+</div>
+<div class="faq-item">
+  <div class="faq-q">Q5: What warranty and production lead time apply to Asia Vision COB Z and CV-PRO displays?</div>
+  <p class="faq-a">All standard Asia Vision COB cabinets ship from our Shenzhen factory within<strong>18 days of order confirmation</strong>(15 to 20 working days standard production) and are backed by a 3-year system warranty (confirm the 3-year system warranty and same-batch spare module percentage in your formal quotation).</p>
+</div>
+    <section class="sources">
+  <h2>Technical Standards &amp; Verified References</h2>
+  <ul><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10547812/" target="_blank" rel="noopener noreferrer">peer-reviewed display optics research (PMC10547812)</a></li><li><a href="https://www.novastar.tech/product/detail.html?catid=2&amp;id=32" target="_blank" rel="noopener noreferrer">NovaStar MRV Series official comparison</a></li><li><a href="https://www.ledscreenparts.com/product/novastar-mrv412-n-led-receiving-card/" target="_blank" rel="noopener noreferrer">MRV412-N datasheet</a></li></ul>
+</section>
+    <section class="related-links">
+  <h2>Related Engineering Guides</h2>
+  <ul><li><a href="/blog/led-display-factory-acceptance-test-72h-burn-in-packing-guide">Led Display Factory Acceptance Test 72H Burn In Packing Guide</a></li><li><a href="/blog/dc-4-5v-vs-5v-led-power-supply-pfc-sizing-guide">Dc 4 5V Vs 5V Led Power Supply Pfc Sizing Guide</a></li><li><a href="/blog/novastar-vx1000-pro-vs-vx16s-ethernet-port-loading-guide">Novastar Vx1000 Pro Vs Vx16S Ethernet Port Loading Guide</a></li></ul>
+</section>
+    <div class="author-bio">
+  <div class="author-avatar">AV</div>
+  <div>
+    <h3>David (Export &amp; Project Compliance Specialist, Asia Vision Technology)</h3>
+    <p>Engineering and export compliance guidance from Asia Vision Technology's 5,000 m² Shenzhen LED display manufacturing facility—covering COB, SMD, GOB, transparent facades, and global IEC/UL/CE project delivery.</p>
+  </div>
+</div>
+    <div class="cta-box">
+<h2>Conclusion &amp; Request a Physical vs. Virtual COB Sample Comparison</h2>
+<p>You do not have to guess whether your project needs physical 1R1G1B fine pitch or virtual sub-pixel COB. Because<a href="https://asiavisionled.com/">Asia Vision Technology</a>manufactures both true physical fine-pitch cabinets (RH-PRO COB and<strong>COB CV-PRO</strong>) and high-refresh virtual-capable rental/fixed platforms (<strong><a href="https://asiavisionled.com/products/cob-z">COB Z Series</a></strong>and<strong>X Series</strong>) on our own Shenzhen COB lines, we can quote both options transparently with full physical and virtual pixel disclosures.</p>
+<p>Send your screen dimensions, minimum viewing distance, and primary content type (live video/camera backdrop vs. close-range data/spreadsheets) via the<a href="https://asiavisionled.com/factory">Asia Vision Contact Page</a> or our<a href="https://asiavisionled.com/">main inquiry portal</a>(Email: info@asiavisionled.com | WhatsApp: +86-172-7666-5558) to receive a side-by-side optical and electrical quotation within 24 hours.</p>
+<div class="cta-actions"><a class="cta-btn" href="https://asiavisionled.com/contact">Request Engineering Quote</a><a class="cta-btn-sec" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a></div>
+</div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Asia Vision Technology Co., Ltd. Shenzhen, China. | <a href="https://asiavisionled.com/products-v2">Products</a> &middot; <a href="https://asiavisionled.com/blog/">Blog</a> &middot; <a href="https://asiavisionled.com/contact">Contact</a></p>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer" aria-label="Chat with Asia Vision on WhatsApp">
+    WhatsApp Engineering Support
+  </a>
+</body>
+</html>
