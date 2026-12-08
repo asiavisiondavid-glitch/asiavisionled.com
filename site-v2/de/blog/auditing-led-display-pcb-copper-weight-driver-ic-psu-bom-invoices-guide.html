@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="de" data-locale-code="de" data-public-prefix="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Kurzantwort: Eine allgemeine Marketing-BOM („1,6 mm PCB, PWM-Treiber-IC, 5V-Netzteil“) schützt nicht vor heimlicher Bauteilsubstitution. Bei der Lieferantenqualifizierung sollten">
+<link rel="canonical" href="https://asiavisionled.com/de/blog/auditing-led-display-pcb-copper-weight-driver-ic-psu-bom-invoices-guide">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="Asia Vision Technology">
+<meta property="og:title" content="Audit der Sub-Tier-Stückliste (BOM) eines LED-Display-Lieferanten: Leiterplattendicke, Kupferauflage, Treiber-ICs und Netzteile prüfen">
+<meta property="og:description" content="Kurzantwort: Eine allgemeine Marketing-BOM („1,6 mm PCB, PWM-Treiber-IC, 5V-Netzteil“) schützt nicht vor heimlicher Bauteilsubstitution. Bei der Lieferantenqualifizierung sollten">
+<meta property="og:url" content="https://asiavisionled.com/de/blog/auditing-led-display-pcb-copper-weight-driver-ic-psu-bom-invoices-guide">
+<!-- noindex: true | hreflang: none | review_status: draft | not_for_indexing: true | human_review_required: false | target_lang: de -->
+<!-- hreflang: none. Draft locales stay out of the en/zh/x-default cluster while features.draftLocaleHreflang is false. -->
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/css/av-design.css">
+<script src="/js/locale-flags.js" defer></script>
+<title>Audit der Sub-Tier-Stückliste (BOM) eines LED-Display-Lieferanten: Leiterplattendicke, Kupferauflage, Treiber-ICs und Netzteile prüfen</title>
+<style>
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.locale-draft{margin:0;background:#fff;color:#1d1d1f;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Noto Sans",sans-serif}
+.draft-banner{background:#1d1d1f;color:#fff;text-align:center;padding:10px 16px;font-size:.82rem;line-height:1.45}
+.draft-banner strong{color:#ffb089;letter-spacing:.04em;margin-right:8px}
+.locale-draft .header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid rgba(0,0,0,.08)}
+.locale-draft .header .container{display:flex;align-items:center;gap:16px;max-width:1180px;margin:0 auto;padding:0 24px;min-height:64px}
+.locale-draft .header .logo{margin-right:18px!important}
+.locale-draft .locale-nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.locale-draft .locale-nav a{color:#515154;text-decoration:none;font-size:.86rem;font-weight:600}
+.locale-draft .locale-nav a[aria-current="page"]{color:#c2410c}
+.locale-draft .header-actions{display:flex;align-items:center;gap:8px;margin-left:auto}
+.locale-draft .btn-inquiry{background:#ff6b35;color:#fff;text-decoration:none;border-radius:999px;padding:8px 14px;font-size:.78rem;font-weight:700}
+.locale-draft .lang-links{display:flex;align-items:center;gap:2px}
+.locale-draft .lang-links a{color:#6e6e73;text-decoration:none;font-size:.68rem;font-weight:700;padding:4px 7px;border-radius:4px}
+.locale-draft .lang-links a.active,.locale-draft .lang-links a:hover{color:#c2410c;background:rgba(255,107,53,.1)}
+.locale-draft .hamburger{display:none;background:none;border:0;padding:8px;flex-direction:column;gap:5px;cursor:pointer}
+.locale-draft .hamburger span{display:block;width:22px;height:2px;background:#1d1d1f}
+.locale-draft .mobile-nav{display:none;background:#fff;border-bottom:1px solid rgba(0,0,0,.08);padding:8px 24px 20px}
+.locale-draft .mobile-nav.open{display:flex;flex-direction:column;gap:4px}
+.locale-draft .mobile-nav>a{color:#1d1d1f;text-decoration:none;font-weight:600;padding:10px 0;border-bottom:1px solid rgba(0,0,0,.06)}
+.locale-draft .mobile-nav .lang-links{margin-top:12px}
+.locale-main{max-width:920px;margin:0 auto;padding:40px 24px 72px}
+.locale-prose h1{font-size:clamp(1.8rem,1.2rem + 2vw,2.6rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 16px}
+.locale-prose h2{font-size:1.35rem;line-height:1.3;margin:32px 0 12px}
+.locale-prose h3{font-size:1.08rem;margin:22px 0 8px}
+.locale-prose h4{font-size:1rem;margin:18px 0 8px}
+.locale-prose p,.locale-prose li{font-size:1.02rem;line-height:1.65;color:#3a3a3c}
+.locale-prose a{color:#c2410c}
+.locale-prose img{max-width:100%;height:auto;border-radius:12px;margin:8px 0}
+.locale-prose ul,.locale-prose ol{padding-left:1.2rem}
+.locale-prose table{width:100%;border-collapse:collapse;font-size:.92rem;margin:16px 0 24px;display:block;overflow-x:auto}
+.locale-prose th,.locale-prose td{border:1px solid rgba(0,0,0,.1);padding:8px 10px;text-align:left;vertical-align:top}
+.locale-prose th{background:#f6f6f7}
+.locale-prose hr{border:0;border-top:1px solid rgba(0,0,0,.08);margin:28px 0}
+.locale-prose code{font-size:.92em}
+.series-card{border:1px solid rgba(0,0,0,.08);border-radius:16px;margin:16px 0;overflow:hidden}
+.series-card a{color:inherit;text-decoration:none;display:block}
+.series-card img{width:100%;margin:0;border-radius:0}
+.series-card h3,.series-card p,.series-card ul,.series-card .series-cta{margin:8px 16px}
+.series-card .series-cta{display:inline-block;color:#c2410c;font-weight:700;margin-bottom:16px}
+.series-badge{display:inline-block;margin:12px 16px 0;color:#c2410c;font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.locale-draft .footer{border-top:1px solid rgba(0,0,0,.08);padding:28px 24px 48px;color:#6e6e73;font-size:.88rem;line-height:1.55}
+.locale-draft .footer .container{max-width:920px;margin:0 auto}
+.locale-draft .footer a{color:#c2410c}
+@media(max-width:980px){
+  .locale-draft .locale-nav,.locale-draft .header-actions .lang-links{display:none!important}
+  .locale-draft .hamburger{display:flex}
+}
+</style>
+</head>
+<body class="locale-draft">
+<div class="draft-banner" role="status"><strong>DRAFT · noindex</strong> Interner Entwurf. noindex. Nicht zur Indexierung freigegeben.</div>
+<header class="header scrolled">
+  <div class="container">
+    <a class="logo" href="/de/"><span class="sr-only">Asia Vision</span></a>
+    <nav class="locale-nav" aria-label="Navigation"><a href="/de/">Startseite</a><a href="/de/products-v2">Produkte</a><a href="/de/cases/">Projekte</a><a href="/de/factory/">Werk</a><a href="/de/about">Über uns</a><a href="/de/faq/">Häufige Fragen</a><a href="/de/blog/" aria-current="page">Blog</a><a href="/de/led-display-calculator">LED-Rechner</a><a href="/de/contact">Kontakt</a></nav>
+    <div class="header-actions">
+      <a class="btn-inquiry" href="/de/contact">Angebot anfordern</a>
+      <div class="lang-links" aria-label="Language"><a href="/blog/auditing-led-display-pcb-copper-weight-driver-ic-psu-bom-invoices-guide" lang="en">EN</a><a href="/zh/blog/" lang="zh-CN">中文</a><a href="/es/blog/auditing-led-display-pcb-copper-weight-driver-ic-psu-bom-invoices-guide" lang="es">ES</a><a href="/pt/blog/auditing-led-display-pcb-copper-weight-driver-ic-psu-bom-invoices-guide" lang="pt-BR" title="Português (Brasil)">PT</a><a href="/de/blog/auditing-led-display-pcb-copper-weight-driver-ic-psu-bom-invoices-guide" lang="de" class="active">DE</a></div>
+    </div>
+    <button class="hamburger" type="button" aria-expanded="false" aria-controls="mobileNav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="mobile-nav" id="mobileNav">
+  <a href="/de/">Startseite</a><a href="/de/products-v2">Produkte</a><a href="/de/cases/">Projekte</a><a href="/de/factory/">Werk</a><a href="/de/about">Über uns</a><a href="/de/faq/">Häufige Fragen</a><a href="/de/blog/" aria-current="page">Blog</a><a href="/de/led-display-calculator">LED-Rechner</a><a href="/de/contact">Kontakt</a>
+  <div class="lang-links" aria-label="Language"><a href="/blog/auditing-led-display-pcb-copper-weight-driver-ic-psu-bom-invoices-guide" lang="en">EN</a><a href="/zh/blog/" lang="zh-CN">中文</a><a href="/es/blog/auditing-led-display-pcb-copper-weight-driver-ic-psu-bom-invoices-guide" lang="es">ES</a><a href="/pt/blog/auditing-led-display-pcb-copper-weight-driver-ic-psu-bom-invoices-guide" lang="pt-BR" title="Português (Brasil)">PT</a><a href="/de/blog/auditing-led-display-pcb-copper-weight-driver-ic-psu-bom-invoices-guide" lang="de" class="active">DE</a></div>
+</div>
+<main class="locale-main locale-prose">
+<h1>Audit der Sub-Tier-Stückliste (BOM) eines LED-Display-Lieferanten: Leiterplattendicke, Kupferauflage, Treiber-ICs und Netzteile prüfen</h1>
+<p><em>Von Asia Vision Engineering Team | Kategorie: SQE-Audit &amp; Beschaffung</em></p>
+<p><strong>Kurzantwort:</strong> Eine allgemeine Marketing-BOM („1,6 mm PCB, PWM-Treiber-IC, 5V-Netzteil“) schützt nicht vor heimlicher Bauteilsubstitution. Bei der Lieferantenqualifizierung sollten SQE-Ingenieure <strong>vier Nachweise</strong> prüfen: (1) Leiterplattendicke und Kupferauflage (1 oz ≈ 35 µm vs. 2 oz ≈ 70 µm), (2) Original-Rollenetiketten und Chargencodes der Treiber-ICs im Wareneingang (IQC), (3) OEM-Einkaufsrechnungen und Seriennummern der Netzteile sowie (4) 72-Stunden-Alterungsprotokolle derselben Fertigungscharge.</p>
+<p>Ergänzend zu <a href="https://asiavisionled.com/blog/kinglight-vs-nationstar-led-encapsulation-wire-bonding-buying-guide">Kinglight vs. NationStar</a>, <a href="https://asiavisionled.com/blog/led-display-component-traceability-guide">Bauteil-Rückverfolgbarkeit</a>, <a href="https://asiavisionled.com/blog/led-display-sub-supplier-management-guide">Unterlieferanten-Management</a> und <a href="https://asiavisionled.com/blog/led-display-counterfeit-component-guide">Fälschungsschutz</a> prüft dieser Leitfaden die Elektronik hinter den LEDs.</p>
+<p><em>Spezifikationsgrenze:</em> Die öffentlichen Produktseiten von Asia Vision Technology (z. B. <a href="/de/products/m-pro">M-PRO</a> und <a href="/de/products/d-pro">D-PRO</a>) veröffentlichen <strong>keine</strong> einheitliche PCB-Dicke oder pauschale 2-oz-Kupferauflage über alle 12 Serien; exakter Aufbau, Kupfergewicht, Treiber-IC und Netzteilmarke werden projektbezogen in der Proforma-Rechnung bestätigt.</p>
+<h2>1. Prüfung von Leiterplattendicke &amp; Kupferauflage (1 oz vs. 2 oz)</h2>
+<p>Gemäß PCB-Fachreferenzen (<a href="https://www.atlaspcb.com/blog/pcb-copper-weight-thickness/" rel="nofollow">AtlasPCB</a>; <a href="https://www.bestpcbs.com/blog/tag/pcb-copper-thickness/" rel="nofollow">EBest Circuit</a>):</p>
+<ul>
+<li><strong>1 oz Kupfer ≈ 35 µm (1,4 mil):</strong> Standard-Signallage; höherer Wärmewiderstand (~90 °C/W).</li>
+<li><strong>2 oz Kupfer ≈ 70 µm (2,8 mil):</strong> Verdoppelt näherungsweise die Stromtragfähigkeit und halbiert Spannungsabfall sowie Wärmewiderstand (~45 °C/W) bei ca. 15%–25% Mehrkosten der Roh-Leiterplatte.</li>
+</ul>
+<p>Fordern Sie <strong>Schliffbild-Prüfberichte (Micro-Section Coupons)</strong> des Leiterplattenherstellers in µm an und prüfen Sie die Gesamtdicke (üblich 1,6 mm bzw. 1,8–2,0 mm) per Mikrometer.</p>
+<h2>2. Prüfung von Treiber-IC-Rollen, IQC und Netzteil-Rechnungen</h2>
+<p>Im <a href="/de/factory/">5.000 m² Werk in Shenzhen</a> von Asia Vision (ISO 9001:2015, <strong>Reinraum Klasse 10.000</strong> für Flip-Chip-COB, automatische SPI- und AOI-Prüfung):</p>
+<ol>
+<li><strong>IC-Rollen &amp; IQC:</strong> Teilenummer, Date Code und Losnummer auf versiegelten ESD-Rollen sowie SMT-Feeder-Protokolle und Chargengleichheit mit optionalen kostenpflichtigen <strong>3%–5%</strong> Ersatzmodulen abgleichen.</li>
+<li><strong>Netzteil-Rechnungsprüfung:</strong> Geschwärzte Einkaufsrechnungen autorisierter Distributoren (z. B. Mean Well oder projektspezifische Tier-1-Marken) aus dem laufenden Quartal prüfen und thermische Reserve abgleichen (besonders bei <a href="/de/products/d-pro">D-PRO</a> bis 10.000 cd/㎡).</li>
+<li><strong>72-Stunden-Burn-In &amp; Versand:</strong> 72-h-Protokolle (<a href="https://asiavisionled.com/blog/led-display-factory-acceptance-test-72h-burn-in-packing-guide">FAT- &amp; 72h-Leitfaden</a>) vor unserem <strong>18-tägigen Werksversand</strong> ab Shenzhen prüfen.</li>
+</ol>
+<h2>Häufige Fragen</h2>
+<h3>Garantiert Asia Vision 2 oz Kupferauflage bei jeder Serie?</h3>
+<p>Nein. Öffentliche Seiten veröffentlichen keine einheitliche 2-oz-Angabe über alle Serien; exakte Werte werden projektbezogen in der Proforma-Rechnung bestätigt.</p>
+<h3>Können Käufer ICs und Netzteile auch aus der Ferne prüfen?</h3>
+<p>Ja — per Live-Video-Rundgang durch IQC/SMT, Fotos der IC-Rollenetiketten, geschwärzten Netzteil-Belegen und 72-h-OQC-Protokollen vor Restzahlung.</p>
+<hr>
+<p><strong>Benötigen Sie eine detaillierte Sub-Tier-BOM für Ihre Ausschreibung?</strong> Entdecken Sie unsere <a href="/de/products-v2">12 LED-Display-Serien</a> oder <strong><a href="/de/factory/">kontaktieren Sie unser Engineering-Team in Shenzhen</a></strong> für Datenblätter, CAD, <strong>NovaStar</strong> (Standard) oder Colorlight/Brompton und Proforma-Rechnung mit <strong>18 Tagen Werksversand</strong>.</p>
+</main>
+<footer class="footer"><div class="container"><ul><li><strong>Kurzbeschreibung:</strong> Asia Vision Technology Co., Ltd. — LED-Display-Hersteller in Shenzhen (8 IC-Linien + 7 SMT-Linien, 5.000 m² ISO-9001:2015-Werk, Reinraum Class 10,000).</li><li><strong>Adresse (Original unverändert):</strong> Room 403, Building 1, Bai'anlong Industrial Building, No.4 Haiwan Road, Zhaoshang Subdistrict, Wuwan Community, Nanshan, Shenzhen, China</li><li><strong>E-Mail:</strong> info@asiavisionled.com</li><li><strong>WhatsApp:</strong> David (Mitgründer) +86-172-7666-5558 · Cassie (Intl Sales Manager) +852 56807518 · Danny (Leitung Büro Hongkong) +86 131-3885-7858</li><li><strong>Geschäftszeiten:</strong> Mo–Fr 9:00–18:00 (GMT+8) · Antwort innerhalb von 24 Stunden</li><li><strong>Vertrauenszeile:</strong> Angebotsantwort innerhalb von 24 Stunden · 3 Jahre Garantie · 18 Tage Werksversand ab Auftragsbestätigung</li><li><strong>Copyright:</strong> © Asia Vision Technology Co., Ltd. Alle Rechte vorbehalten.</li></ul></div></footer>
+<script>
+document.querySelectorAll(".hamburger").forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    var nav = document.getElementById("mobileNav");
+    var open = nav.classList.toggle("open");
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+});
+</script>
+</body>
+</html>

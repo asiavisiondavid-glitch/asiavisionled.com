@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es" data-locale-code="es" data-public-prefix="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Respuesta rápida: los rótulos LED exteriores aislados de la red en carreteras, parques o gasolineras remotas fallan cuando se dimensionan los paneles solares y baterías sin">
+<link rel="canonical" href="https://asiavisionled.com/es/blog/off-grid-solar-battery-backed-outdoor-led-signage-power-sizing-guide">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Asia Vision Technology">
+<meta property="og:title" content="Especificación de señalización LED exterior aislada (Off-Grid) con energía solar y baterías: atenuación por ciclo de trabajo, bus DC y cálculo de autonomía">
+<meta property="og:description" content="Respuesta rápida: los rótulos LED exteriores aislados de la red en carreteras, parques o gasolineras remotas fallan cuando se dimensionan los paneles solares y baterías sin">
+<meta property="og:url" content="https://asiavisionled.com/es/blog/off-grid-solar-battery-backed-outdoor-led-signage-power-sizing-guide">
+<!-- noindex: true | hreflang: none | review_status: draft | not_for_indexing: true | human_review_required: false | target_lang: es -->
+<!-- hreflang: none. Draft locales stay out of the en/zh/x-default cluster while features.draftLocaleHreflang is false. -->
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/css/av-design.css">
+<script src="/js/locale-flags.js" defer></script>
+<title>Especificación de señalización LED exterior aislada (Off-Grid) con energía solar y baterías: atenuación por ciclo de trabajo, bus DC y cálculo de autonomía</title>
+<style>
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.locale-draft{margin:0;background:#fff;color:#1d1d1f;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Noto Sans",sans-serif}
+.draft-banner{background:#1d1d1f;color:#fff;text-align:center;padding:10px 16px;font-size:.82rem;line-height:1.45}
+.draft-banner strong{color:#ffb089;letter-spacing:.04em;margin-right:8px}
+.locale-draft .header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid rgba(0,0,0,.08)}
+.locale-draft .header .container{display:flex;align-items:center;gap:16px;max-width:1180px;margin:0 auto;padding:0 24px;min-height:64px}
+.locale-draft .header .logo{margin-right:18px!important}
+.locale-draft .locale-nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.locale-draft .locale-nav a{color:#515154;text-decoration:none;font-size:.86rem;font-weight:600}
+.locale-draft .locale-nav a[aria-current="page"]{color:#c2410c}
+.locale-draft .header-actions{display:flex;align-items:center;gap:8px;margin-left:auto}
+.locale-draft .btn-inquiry{background:#ff6b35;color:#fff;text-decoration:none;border-radius:999px;padding:8px 14px;font-size:.78rem;font-weight:700}
+.locale-draft .lang-links{display:flex;align-items:center;gap:2px}
+.locale-draft .lang-links a{color:#6e6e73;text-decoration:none;font-size:.68rem;font-weight:700;padding:4px 7px;border-radius:4px}
+.locale-draft .lang-links a.active,.locale-draft .lang-links a:hover{color:#c2410c;background:rgba(255,107,53,.1)}
+.locale-draft .hamburger{display:none;background:none;border:0;padding:8px;flex-direction:column;gap:5px;cursor:pointer}
+.locale-draft .hamburger span{display:block;width:22px;height:2px;background:#1d1d1f}
+.locale-draft .mobile-nav{display:none;background:#fff;border-bottom:1px solid rgba(0,0,0,.08);padding:8px 24px 20px}
+.locale-draft .mobile-nav.open{display:flex;flex-direction:column;gap:4px}
+.locale-draft .mobile-nav>a{color:#1d1d1f;text-decoration:none;font-weight:600;padding:10px 0;border-bottom:1px solid rgba(0,0,0,.06)}
+.locale-draft .mobile-nav .lang-links{margin-top:12px}
+.locale-main{max-width:920px;margin:0 auto;padding:40px 24px 72px}
+.locale-prose h1{font-size:clamp(1.8rem,1.2rem + 2vw,2.6rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 16px}
+.locale-prose h2{font-size:1.35rem;line-height:1.3;margin:32px 0 12px}
+.locale-prose h3{font-size:1.08rem;margin:22px 0 8px}
+.locale-prose h4{font-size:1rem;margin:18px 0 8px}
+.locale-prose p,.locale-prose li{font-size:1.02rem;line-height:1.65;color:#3a3a3c}
+.locale-prose a{color:#c2410c}
+.locale-prose img{max-width:100%;height:auto;border-radius:12px;margin:8px 0}
+.locale-prose ul,.locale-prose ol{padding-left:1.2rem}
+.locale-prose table{width:100%;border-collapse:collapse;font-size:.92rem;margin:16px 0 24px;display:block;overflow-x:auto}
+.locale-prose th,.locale-prose td{border:1px solid rgba(0,0,0,.1);padding:8px 10px;text-align:left;vertical-align:top}
+.locale-prose th{background:#f6f6f7}
+.locale-prose hr{border:0;border-top:1px solid rgba(0,0,0,.08);margin:28px 0}
+.locale-prose code{font-size:.92em}
+.series-card{border:1px solid rgba(0,0,0,.08);border-radius:16px;margin:16px 0;overflow:hidden}
+.series-card a{color:inherit;text-decoration:none;display:block}
+.series-card img{width:100%;margin:0;border-radius:0}
+.series-card h3,.series-card p,.series-card ul,.series-card .series-cta{margin:8px 16px}
+.series-card .series-cta{display:inline-block;color:#c2410c;font-weight:700;margin-bottom:16px}
+.series-badge{display:inline-block;margin:12px 16px 0;color:#c2410c;font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.locale-draft .footer{border-top:1px solid rgba(0,0,0,.08);padding:28px 24px 48px;color:#6e6e73;font-size:.88rem;line-height:1.55}
+.locale-draft .footer .container{max-width:920px;margin:0 auto}
+.locale-draft .footer a{color:#c2410c}
+@media(max-width:980px){
+  .locale-draft .locale-nav,.locale-draft .header-actions .lang-links{display:none!important}
+  .locale-draft .hamburger{display:flex}
+}
+</style>
+</head>
+<body class="locale-draft">
+<div class="draft-banner" role="status"><strong>DRAFT · noindex</strong> Borrador interno. noindex. No autorizado para buscadores.</div>
+<header class="header scrolled">
+  <div class="container">
+    <a class="logo" href="/es/"><span class="sr-only">Asia Vision</span></a>
+    <nav class="locale-nav" aria-label="Navigation"><a href="/es/">Inicio</a><a href="/es/products-v2">Productos</a><a href="/es/cases/">Proyectos</a><a href="/es/factory/">Fábrica</a><a href="/es/about">Sobre nosotros</a><a href="/es/faq/">Preguntas frecuentes</a><a href="/es/blog/" aria-current="page">Blog</a><a href="/es/led-display-calculator">Calculadora LED</a><a href="/es/contact">Contacto</a></nav>
+    <div class="header-actions">
+      <a class="btn-inquiry" href="/es/contact">Solicitar cotización</a>
+      <div class="lang-links" aria-label="Language"><a href="/blog/off-grid-solar-battery-backed-outdoor-led-signage-power-sizing-guide" lang="en">EN</a><a href="/zh/blog/" lang="zh-CN">中文</a><a href="/es/blog/off-grid-solar-battery-backed-outdoor-led-signage-power-sizing-guide" lang="es" class="active">ES</a><a href="/pt/blog/off-grid-solar-battery-backed-outdoor-led-signage-power-sizing-guide" lang="pt-BR" title="Português (Brasil)">PT</a><a href="/de/blog/off-grid-solar-battery-backed-outdoor-led-signage-power-sizing-guide" lang="de">DE</a></div>
+    </div>
+    <button class="hamburger" type="button" aria-expanded="false" aria-controls="mobileNav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="mobile-nav" id="mobileNav">
+  <a href="/es/">Inicio</a><a href="/es/products-v2">Productos</a><a href="/es/cases/">Proyectos</a><a href="/es/factory/">Fábrica</a><a href="/es/about">Sobre nosotros</a><a href="/es/faq/">Preguntas frecuentes</a><a href="/es/blog/" aria-current="page">Blog</a><a href="/es/led-display-calculator">Calculadora LED</a><a href="/es/contact">Contacto</a>
+  <div class="lang-links" aria-label="Language"><a href="/blog/off-grid-solar-battery-backed-outdoor-led-signage-power-sizing-guide" lang="en">EN</a><a href="/zh/blog/" lang="zh-CN">中文</a><a href="/es/blog/off-grid-solar-battery-backed-outdoor-led-signage-power-sizing-guide" lang="es" class="active">ES</a><a href="/pt/blog/off-grid-solar-battery-backed-outdoor-led-signage-power-sizing-guide" lang="pt-BR" title="Português (Brasil)">PT</a><a href="/de/blog/off-grid-solar-battery-backed-outdoor-led-signage-power-sizing-guide" lang="de">DE</a></div>
+</div>
+<main class="locale-main locale-prose">
+<h1>Especificación de señalización LED exterior aislada (Off-Grid) con energía solar y baterías: atenuación por ciclo de trabajo, bus DC y cálculo de autonomía</h1>
+<p><em>Por el equipo de ingeniería de Asia Vision | Categoría: Ingeniería exterior y energía</em></p>
+<p><strong>Respuesta rápida:</strong> los rótulos LED exteriores aislados de la red en carreteras, parques o gasolineras remotas fallan cuando se dimensionan los paneles solares y baterías sin contemplar las Horas Solares Pico (PSH) invernales, la profundidad de descarga (DoD) y la autonomía ante días nublados. Combinar una pantalla exterior eficiente (como <a href="/es/products/d-pro">D-PRO</a> con cátodo común) con atenuación automática por sensor lux reduce casi a la mitad el consumo diario en kWh antes de dimensionar el sistema fotovoltaico y banco LiFePO4 de terceros.</p>
+<p><em>Límite de alcance: los módulos fotovoltaicos, controladores MPPT, inversores y bancos de baterías LiFePO4 son componentes externos (BOS) de terceros; Asia Vision Technology <strong>no</strong> actúa como contratista EPC solar/almacenamiento. El hardware estándar se entrega con fuentes conmutadas AC; cualquier modificación a bus DC directo debe evaluarse y confirmarse por escrito en la Factura Proforma.</em></p>
+<h2>Paso 1: presupuesto energético con atenuación por ciclo de trabajo (24 h)</h2>
+<p>En un modelo ilustrativo de rótulo exterior de <strong>2 m²</strong> (600 W promedio a 100% diurno):</p>
+<ul>
+<li><strong>Operación continua al 100% sin atenuar:</strong> $0.60\text{ kW} \times 24\text{ h} = 14.40\text{ kWh/día}$.</li>
+<li><strong>Atenuación automática por sensor lux</strong> (100% sol pico 10:00–16:00, 55% mañana/atardecer, 15%–20% noche): reduce el consumo a <strong>7.62 kWh/día</strong> (<strong>−47%</strong>).</li>
+</ul>
+<p>La serie <a href="/es/products/d-pro">D-PRO</a> (P5–P10, módulo de aluminio fundido 480×320 mm, hasta 10,000 cd/m²) ofrece opción de <strong>cátodo común</strong> además de ánodo común para reducir carga térmica en operación prolongada.</p>
+<h2>Paso 2: dimensionamiento del banco LiFePO4 y arreglo fotovoltaico</h2>
+<p>Según referencias de dimensionamiento solar LED (<a href="https://www.streetlights-solar.com/knowledge-base/articles/sizing-a-solar-lighting-system" rel="nofollow">Streetlights Solar</a>; <a href="https://linksolar.net/blogs/guide/solar-led-light-strip-guide" rel="nofollow">LinkSolar</a>), usando 80% DoD y 90% de eficiencia ($0.80 \times 0.90 = 0.72$) sobre 7.62 kWh/día (con factor 1.25× de recarga):</p>
+<table>
+<thead>
+<tr>
+<th>Objetivo de autonomía</th>
+<th>Carga diaria (kWh)</th>
+<th>Banco LiFePO4 requerido (kWh)</th>
+<th>Arreglo PV @ 3.5 PSH (kWp)</th>
+<th>Arreglo PV @ 5.0 PSH (kWp)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>2 días de autonomía</strong></td>
+<td>7.62 kWh/día</td>
+<td>21.2 kWh</td>
+<td>2.72 kWp</td>
+<td>1.91 kWp</td>
+</tr>
+<tr>
+<td><strong>3 días de autonomía</strong></td>
+<td>7.62 kWh/día</td>
+<td>31.8 kWh</td>
+<td>2.72 kWp</td>
+<td>1.91 kWp</td>
+</tr>
+<tr>
+<td><strong>5 días de autonomía</strong></td>
+<td>7.62 kWh/día</td>
+<td>52.9 kWh</td>
+<td>2.72 kWp</td>
+<td>1.91 kWp</td>
+</tr>
+</tbody>
+</table>
+<h2>Paso 3: inversor AC frente a bus DC directo y checklist previo</h2>
+<ol>
+<li><strong>Batería 48V DC → Inversor onda senoidal pura → Gabinetes AC estándar:</strong> mantiene el hardware 100% estándar (apto para <strong>despacho de fábrica en 18 días</strong> desde Shenzhen y garantía de 3 años), asumiendo ~8%–12% de pérdida del inversor.</li>
+<li><strong>Bus DC-DC personalizado:</strong> elimina el inversor pero exige ingeniería específica y confirmación escrita en la PI.</li>
+<li><strong>Checklist:</strong> contemplar picos de blanco total, corte por baja temperatura (&lt;0 °C) en LiFePO4, carga de viento combinada (pantalla + paneles), <strong>NovaStar</strong> predeterminado (Colorlight/Brompton opcionales) y repuestos opcionales de pago del <strong>3%–5%</strong> del mismo lote.</li>
+</ol>
+<p>Consulte también nuestra <a href="https://asiavisionled.com/blog/led-display-power-distribution-3-phase-breaker-inrush-guide">Guía de distribución trifásica</a>, <a href="https://asiavisionled.com/blog/led-display-energy-consumption-guide">Guía de consumo energético</a> y <a href="https://asiavisionled.com/blog/led-display-procurement-guide-2026">Guía de compras 2026</a>.</p>
+<h2>Preguntas frecuentes</h2>
+<h3>1. ¿Suministra Asia Vision paneles solares, controladores MPPT o baterías LiFePO4?</h3>
+<p>No. Asia Vision fabrica el hardware de pantalla LED en Shenzhen; el sistema solar y almacenamiento (BOS) se adquiere a proveedores especializados.</p>
+<h3>2. ¿Cuál es el plazo de despacho de fábrica para módulos exteriores estándar?</h3>
+<p><strong>18 días de despacho de fábrica</strong> desde Shenzhen tras confirmación del pedido (excluyendo transporte internacional, aduanas e integración solar de terceros).</p>
+<h2>Fuentes y referencias</h2>
+<ul>
+<li><a href="https://www.streetlights-solar.com/knowledge-base/articles/sizing-a-solar-lighting-system" rel="nofollow">Streetlights Solar — Dimensionamiento de sistemas solares</a></li>
+<li><a href="https://linksolar.net/blogs/guide/solar-led-light-strip-guide" rel="nofollow">LinkSolar — Guía de energía solar LED y baterías</a></li>
+<li><a href="/es/products/d-pro">Asia Vision — Serie exterior SMD D-PRO</a></li>
+<li><a href="https://asiavisionled.com/blog/led-display-power-distribution-3-phase-breaker-inrush-guide">Asia Vision — Guía de distribución eléctrica trifásica</a></li>
+<li><a href="/es/factory/">Asia Vision — Fábrica en Shenzhen</a></li>
+</ul>
+<hr>
+<p><strong>¿Especificando un rótulo LED exterior para un sitio remoto?</strong> Explore nuestras <a href="/es/products-v2">12 series de pantallas LED</a> o <a href="/es/factory/">contacte a nuestro equipo en Shenzhen</a> para solicitar especificaciones eléctricas verificadas, planos CAD, <strong>NovaStar</strong> (predeterminado) o Colorlight/Brompton y Factura Proforma con <strong>despacho estándar de fábrica en 18 días</strong>.</p>
+</main>
+<footer class="footer"><div class="container"><ul><li><strong>Descripción breve:</strong> Asia Vision Technology Co., Ltd. — Fabricante de pantallas LED en Shenzhen (8 líneas IC + 7 líneas SMT, planta ISO 9001:2015 de 5,000 m², sala limpia Class 10,000).</li><li><strong>Dirección (original sin traducir):</strong> Room 403, Building 1, Bai'anlong Industrial Building, No.4 Haiwan Road, Zhaoshang Subdistrict, Wuwan Community, Nanshan, Shenzhen, China</li><li><strong>Correo electrónico:</strong> info@asiavisionled.com</li><li><strong>WhatsApp:</strong> David (Cofundador) +86-172-7666-5558 · Cassie (Gerente de Ventas Internacionales) +852 56807518 · Danny (Director de Oficina en Hong Kong) +86 131-3885-7858</li><li><strong>Horario comercial:</strong> Lun–Vie 9:00–18:00 (GMT+8) · Respuesta en 24 horas</li><li><strong>Franja de confianza:</strong> Respuesta de cotización en 24 horas · Garantía de 3 años · Despacho de fábrica en 18 días tras confirmación del pedido</li><li><strong>Derechos de autor:</strong> © Asia Vision Technology Co., Ltd. Todos los derechos reservados.</li></ul></div></footer>
+<script>
+document.querySelectorAll(".hamburger").forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    var nav = document.getElementById("mobileNav");
+    var open = nav.classList.toggle("open");
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+});
+</script>
+</body>
+</html>

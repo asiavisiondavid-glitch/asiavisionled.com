@@ -624,6 +624,11 @@
 /pt/products/all-in-one.html     /pt/products/all-in-one     301!
 /de/led-display-calculator.html  /de/led-display-calculator  301!
 /de/products/all-in-one.html     /de/products/all-in-one     301!
+# 草稿博客正文的干净 URL（noindex）。只去掉 .html，不打开索引。
+# index.html 规则在上面，仍收到 /es/blog/、/pt/blog/、/de/blog/。
+/es/blog/*.html               /es/blog/:splat          301!
+/pt/blog/*.html               /pt/blog/:splat          301!
+/de/blog/*.html               /de/blog/:splat          301!
 # 内部码 pt-BR 不是公开前缀，统一收到 /pt/。
 /pt-BR                         /pt/                   301!
 /pt-BR/                        /pt/                   301!

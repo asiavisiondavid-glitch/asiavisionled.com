@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-locale-code="pt-BR" data-public-prefix="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Por que painéis de LED cintilam na câmera? Um painel de LED é acionado em pulsos rápidos, linha por linha, e o olho humano integra esses pulsos em uma imagem estável. Uma câmera">
+<link rel="canonical" href="https://asiavisionled.com/pt/blog/led-display-camera-flicker-guide">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Asia Vision Technology">
+<meta property="og:title" content="Por que painéis de LED cintilam na câmera? Taxa de atualização, obturador e varredura">
+<meta property="og:description" content="Por que painéis de LED cintilam na câmera? Um painel de LED é acionado em pulsos rápidos, linha por linha, e o olho humano integra esses pulsos em uma imagem estável. Uma câmera">
+<meta property="og:url" content="https://asiavisionled.com/pt/blog/led-display-camera-flicker-guide">
+<!-- noindex: true | hreflang: none | review_status: draft | not_for_indexing: true | human_review_required: false | target_lang: pt-BR -->
+<!-- hreflang: none. Draft locales stay out of the en/zh/x-default cluster while features.draftLocaleHreflang is false. -->
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/css/av-design.css">
+<script src="/js/locale-flags.js" defer></script>
+<title>Por que painéis de LED cintilam na câmera? Taxa de atualização, obturador e varredura</title>
+<style>
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.locale-draft{margin:0;background:#fff;color:#1d1d1f;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Noto Sans",sans-serif}
+.draft-banner{background:#1d1d1f;color:#fff;text-align:center;padding:10px 16px;font-size:.82rem;line-height:1.45}
+.draft-banner strong{color:#ffb089;letter-spacing:.04em;margin-right:8px}
+.locale-draft .header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid rgba(0,0,0,.08)}
+.locale-draft .header .container{display:flex;align-items:center;gap:16px;max-width:1180px;margin:0 auto;padding:0 24px;min-height:64px}
+.locale-draft .header .logo{margin-right:18px!important}
+.locale-draft .locale-nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.locale-draft .locale-nav a{color:#515154;text-decoration:none;font-size:.86rem;font-weight:600}
+.locale-draft .locale-nav a[aria-current="page"]{color:#c2410c}
+.locale-draft .header-actions{display:flex;align-items:center;gap:8px;margin-left:auto}
+.locale-draft .btn-inquiry{background:#ff6b35;color:#fff;text-decoration:none;border-radius:999px;padding:8px 14px;font-size:.78rem;font-weight:700}
+.locale-draft .lang-links{display:flex;align-items:center;gap:2px}
+.locale-draft .lang-links a{color:#6e6e73;text-decoration:none;font-size:.68rem;font-weight:700;padding:4px 7px;border-radius:4px}
+.locale-draft .lang-links a.active,.locale-draft .lang-links a:hover{color:#c2410c;background:rgba(255,107,53,.1)}
+.locale-draft .hamburger{display:none;background:none;border:0;padding:8px;flex-direction:column;gap:5px;cursor:pointer}
+.locale-draft .hamburger span{display:block;width:22px;height:2px;background:#1d1d1f}
+.locale-draft .mobile-nav{display:none;background:#fff;border-bottom:1px solid rgba(0,0,0,.08);padding:8px 24px 20px}
+.locale-draft .mobile-nav.open{display:flex;flex-direction:column;gap:4px}
+.locale-draft .mobile-nav>a{color:#1d1d1f;text-decoration:none;font-weight:600;padding:10px 0;border-bottom:1px solid rgba(0,0,0,.06)}
+.locale-draft .mobile-nav .lang-links{margin-top:12px}
+.locale-main{max-width:920px;margin:0 auto;padding:40px 24px 72px}
+.locale-prose h1{font-size:clamp(1.8rem,1.2rem + 2vw,2.6rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 16px}
+.locale-prose h2{font-size:1.35rem;line-height:1.3;margin:32px 0 12px}
+.locale-prose h3{font-size:1.08rem;margin:22px 0 8px}
+.locale-prose h4{font-size:1rem;margin:18px 0 8px}
+.locale-prose p,.locale-prose li{font-size:1.02rem;line-height:1.65;color:#3a3a3c}
+.locale-prose a{color:#c2410c}
+.locale-prose img{max-width:100%;height:auto;border-radius:12px;margin:8px 0}
+.locale-prose ul,.locale-prose ol{padding-left:1.2rem}
+.locale-prose table{width:100%;border-collapse:collapse;font-size:.92rem;margin:16px 0 24px;display:block;overflow-x:auto}
+.locale-prose th,.locale-prose td{border:1px solid rgba(0,0,0,.1);padding:8px 10px;text-align:left;vertical-align:top}
+.locale-prose th{background:#f6f6f7}
+.locale-prose hr{border:0;border-top:1px solid rgba(0,0,0,.08);margin:28px 0}
+.locale-prose code{font-size:.92em}
+.series-card{border:1px solid rgba(0,0,0,.08);border-radius:16px;margin:16px 0;overflow:hidden}
+.series-card a{color:inherit;text-decoration:none;display:block}
+.series-card img{width:100%;margin:0;border-radius:0}
+.series-card h3,.series-card p,.series-card ul,.series-card .series-cta{margin:8px 16px}
+.series-card .series-cta{display:inline-block;color:#c2410c;font-weight:700;margin-bottom:16px}
+.series-badge{display:inline-block;margin:12px 16px 0;color:#c2410c;font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.locale-draft .footer{border-top:1px solid rgba(0,0,0,.08);padding:28px 24px 48px;color:#6e6e73;font-size:.88rem;line-height:1.55}
+.locale-draft .footer .container{max-width:920px;margin:0 auto}
+.locale-draft .footer a{color:#c2410c}
+@media(max-width:980px){
+  .locale-draft .locale-nav,.locale-draft .header-actions .lang-links{display:none!important}
+  .locale-draft .hamburger{display:flex}
+}
+</style>
+</head>
+<body class="locale-draft">
+<div class="draft-banner" role="status"><strong>DRAFT · noindex</strong> Rascunho interno. noindex. Não autorizado para buscadores.</div>
+<header class="header scrolled">
+  <div class="container">
+    <a class="logo" href="/pt/"><span class="sr-only">Asia Vision</span></a>
+    <nav class="locale-nav" aria-label="Navigation"><a href="/pt/">Início</a><a href="/pt/products-v2">Produtos</a><a href="/pt/cases/">Projetos</a><a href="/pt/factory/">Fábrica</a><a href="/pt/about">Sobre nós</a><a href="/pt/faq/">Perguntas frequentes</a><a href="/pt/blog/" aria-current="page">Blog</a><a href="/pt/led-display-calculator">Calculadora LED</a><a href="/pt/contact">Contato</a></nav>
+    <div class="header-actions">
+      <a class="btn-inquiry" href="/pt/contact">Solicitar orçamento</a>
+      <div class="lang-links" aria-label="Language"><a href="/blog/led-display-camera-flicker-guide" lang="en">EN</a><a href="/zh/blog/" lang="zh-CN">中文</a><a href="/es/blog/led-display-camera-flicker-guide" lang="es">ES</a><a href="/pt/blog/led-display-camera-flicker-guide" lang="pt-BR" title="Português (Brasil)" class="active">PT</a><a href="/de/blog/led-display-camera-flicker-guide" lang="de">DE</a></div>
+    </div>
+    <button class="hamburger" type="button" aria-expanded="false" aria-controls="mobileNav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="mobile-nav" id="mobileNav">
+  <a href="/pt/">Início</a><a href="/pt/products-v2">Produtos</a><a href="/pt/cases/">Projetos</a><a href="/pt/factory/">Fábrica</a><a href="/pt/about">Sobre nós</a><a href="/pt/faq/">Perguntas frequentes</a><a href="/pt/blog/" aria-current="page">Blog</a><a href="/pt/led-display-calculator">Calculadora LED</a><a href="/pt/contact">Contato</a>
+  <div class="lang-links" aria-label="Language"><a href="/blog/led-display-camera-flicker-guide" lang="en">EN</a><a href="/zh/blog/" lang="zh-CN">中文</a><a href="/es/blog/led-display-camera-flicker-guide" lang="es">ES</a><a href="/pt/blog/led-display-camera-flicker-guide" lang="pt-BR" title="Português (Brasil)" class="active">PT</a><a href="/de/blog/led-display-camera-flicker-guide" lang="de">DE</a></div>
+</div>
+<main class="locale-main locale-prose">
+<p><a href="/pt/">Início</a>›<a href="/pt/blog/">Blog</a>›Por que painéis de LED cintilam na câmera? Taxa de atualização, obturador e varredura</p>
+<h1>Por que painéis de LED cintilam na câmera? Taxa de atualização, obturador e varredura</h1>
+<p>2026-09-11 Guia técnico · Especificações</p>
+<p><strong>Por David</strong></p>
+<p><strong>Por que painéis de LED cintilam na câmera?</strong> Um painel de LED é acionado em pulsos rápidos, linha por linha, e o olho humano integra esses pulsos em uma imagem estável. Uma câmera não faz isso: o obturador amostra o painel por uma fração de segundo e, se esse intervalo não contiver um número inteiro de ciclos de atualização ou capturar linhas entre pulsos, a gravação exibe faixas escuras, linhas móveis ou cintilação. A solução é fornecer à câmera mais ciclos de atualização por exposição: uma taxa de atualização mais alta, obturador e taxa de quadros compatíveis e um projeto de driver e varredura que permaneça limpo no brilho real de filmagem.</p>
+<p>Este guia é voltado para equipes de eventos, broadcast, estúdio e XR que filmam painéis de LED, bem como compradores que precisam de um painel apto para câmera. Explica o mecanismo, indica os ajustes a verificar no set e detalha o que incluir na especificação antes de comprar ou alugar.</p>
+<h2>Por que painéis de LED cintilam na câmera?</h2>
+<p>Um painel de LED não acende todos os pixels ao mesmo tempo; ele os aciona linha por linha em altíssima velocidade para que o olho veja uma imagem completa. O obturador da câmera abre por uma fração de segundo e amostra o painel naquele instante. Se capturar o painel no meio do ciclo de atualização, as linhas ainda não acesas aparecem como uma faixa escura.</p>
+<p>Quanto mais rápida a atualização do painel, menor a chance de o obturador capturá-lo no meio do ciclo. Por isso, uma alta taxa de atualização é a principal defesa contra a cintilação.</p>
+<h2>Taxa de atualização versus velocidade do obturador</h2>
+<p>A cintilação depende da relação entre a taxa de atualização do painel e a velocidade do obturador da câmera. Um obturador curto, como 1/1000 de segundo, amostra o painel por um instante muito breve e expõe facilmente faixas (banding). Um obturador mais longo, como 1/50 de segundo, agrega mais ciclos e oculta o efeito.</p>
+<table>
+<thead>
+<tr>
+<th>Velocidade do obturador</th>
+<th>Risco de faixas</th>
+<th>Comentário</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1/1000 s</td>
+<td>Muito alto</td>
+<td>Comum à luz do dia e em esportes</td>
+</tr>
+<tr>
+<td>1/500 s</td>
+<td>Alto</td>
+<td>Ação rápida e cenas muito claras</td>
+</tr>
+<tr>
+<td>1/250 s</td>
+<td>Moderado</td>
+<td>Exposição equilibrada</td>
+</tr>
+<tr>
+<td>1/100 s</td>
+<td>Baixo</td>
+<td>Interior com luz reduzida</td>
+</tr>
+<tr>
+<td>1/50 s</td>
+<td>Muito baixo</td>
+<td>Alinhado a regiões com rede elétrica de 50Hz</td>
+</tr>
+</tbody>
+</table>
+<p>Um painel de 1,920 Hz pode ficar limpo a 1/50 de segundo e apresentar faixas intensas a 1/1000. Já um painel de 3,840 Hz ou superior mantém-se limpo em obturadores bem mais curtos, razão pela qual broadcast e esportes exigem altas taxas de atualização.</p>
+<p>A Figura 1 mostra uma instalação de LED para interior.</p>
+<p><img alt="Instalação de LED para interior" src="/blog/images/b4/led-display-camera-flicker-gui-0-led-screen-brightness-guide.webp"></p>
+<p>Figura 1. Instalação de LED para interior (biblioteca de imagens da Asia Vision).</p>
+<h2>Ângulo de obturação e taxa de quadros</h2>
+<p>Câmeras de vídeo expressam o obturador em frações de segundo ou em ângulo de obturação (graus). Um ângulo de 180 graus a 25 quadros por segundo gera exposição de 1/50 de segundo. Passar de 25 para 50 quadros por segundo reduz pela metade o tempo de exposição e dobra o risco de faixas no mesmo ângulo. Equipes de câmera e painel devem alinhar taxa de quadros e obturador antes da gravação.</p>
+<h2>Rolling shutter e direção das faixas</h2>
+<p>A maioria das câmeras lê o sensor linha por linha (rolling shutter). Ao filmar um painel de LED, essa varredura pode interagir com a atualização do painel e criar faixas que se movem pelo quadro.</p>
+<table>
+<thead>
+<tr>
+<th>Sintoma</th>
+<th>Causa provável</th>
+<th>Primeira solução</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Faixas escuras estáticas</td>
+<td>Obturador captura meio ciclo de atualização</td>
+<td>Aumentar taxa de atualização ou alongar obturador</td>
+</tr>
+<tr>
+<td>Faixas deslizando lentamente</td>
+<td>Atualização próxima à taxa de quadros da câmera</td>
+<td>Aumentar taxa de atualização</td>
+</tr>
+<tr>
+<td>Faixas se movendo rápido</td>
+<td>Grande desalinhamento entre atualização e quadros</td>
+<td>Ajustar atualização à taxa de quadros</td>
+</tr>
+<tr>
+<td>Cintilação em baixo brilho</td>
+<td>Driver limitado em escala de cinza baixa</td>
+<td>Driver melhor; testar no brilho real</td>
+</tr>
+<tr>
+<td>Linhas brilhantes aleatórias</td>
+<td>Falha de modo de varredura ou driver</td>
+<td>Verificar varredura e CI controlador</td>
+</tr>
+</tbody>
+</table>
+<p>A Figura 2 mostra uma instalação de LED para interior.</p>
+<p><img alt="Instalação de LED para interior" src="/blog/images/b4/led-display-camera-flicker-gui-1-uk-led-video-wall-rental-market2.webp"></p>
+<p>Figura 2. Instalação de LED para interior (biblioteca de imagens da Asia Vision).</p>
+<h2>Frequência da rede elétrica e diferenças regionais</h2>
+<p>Muitas regiões operam com rede de 50 Hz (câmeras a 25 ou 50 fps) e outras com 60 Hz (30 ou 60 fps). Empresas de aluguel que atuam em diferentes regiões devem confirmar que o painel pode ser ajustado para ambos os padrões. Uma taxa de atualização múltipla exata da taxa de quadros produz o resultado mais limpo.</p>
+<p><strong>Configuração sem cintilação:</strong>
+✅ Defina atualização de 3,840 Hz ou superior para broadcast
+✅ Ajuste a velocidade do obturador à taxa de atualização
+✅ Alinhe a taxa de quadros antes da filmagem
+✅ Evite obturadores curtos sem confirmar suporte do painel
+✅ Teste com a câmera de produção, não com um celular
+✅ Confirme que o CI controlador suporta a taxa de atualização</p>
+<h2>Cintilação na fotografia</h2>
+<p>Fotógrafos de imprensa em eventos esportivos com obturadores rápidos à luz do dia enfrentam o mesmo problema. Em locais com cobertura fotográfica, especifique a taxa de atualização considerando também os obturadores de fotografia.</p>
+<h2>Escala de cinza e cintilação em baixo brilho</h2>
+<p>Um segundo tipo de cintilação surge ao dimerizar o painel, quando os pulsos do driver ficam muito curtos. Peça sempre um teste de câmera no brilho real de produção, não apenas em branco máximo.</p>
+<h2>Modo de varredura e efeito fantasma (ghosting)</h2>
+<p>Painéis que varrem menos linhas simultaneamente tendem a se comportar melhor em câmera.</p>
+<ul>
+<li>Confirme o modo de varredura e seu impacto em câmera</li>
+<li>Pergunte qual CI controlador é utilizado e sua capacidade de atualização</li>
+<li>Teste varredura e atualização em conjunto</li>
+<li>Verifique efeito fantasma em cenas escuras além de faixas</li>
+<li>Registre os ajustes que geraram imagem limpa</li>
+</ul>
+<h2>Corrigindo a cintilação na prática</h2>
+<p>Atue nesta ordem: primeiro eleve a taxa de atualização do painel; segundo alongue o obturador se a luz permitir; terceiro confira taxa de quadros e ângulo de obturação; quarto verifique driver e varredura.</p>
+<h2>Escolhendo um painel para estúdio, broadcast e XR</h2>
+<p>Compare candidatos por quatro números publicados: taxa de atualização, relação de varredura, menor brilho operacional e estabilidade da escala de cinza nesse nível — e exija um teste de câmera.</p>
+<p>Na linha da Asia Vision, a plataforma de aluguel <a href="/pt/products/cob-z">COB Z Series</a> publica taxa de atualização de 7,680 Hz ou superior com varredura 1/16, e a linha fine pitch <a href="/pt/products/rh-pro-cob">RH-PRO COB</a> também lista 7,680 Hz ou superior. A <a href="/pt/products/e-pro">E-PRO Series</a> é nossa plataforma de aluguel para cinema e produção virtual XR com módulos COB ou SMD no mesmo gabinete; confirme o ajuste de atualização no orçamento. A série interna <a href="/pt/products/m-pro">M-PRO</a> lista 3,840 Hz ou superior, adequada para salas fixas e estúdios corporativos.</p>
+<p>Consulte também nosso <a href="https://asiavisionled.com/blog/xr-virtual-production-led-wall-spec">guia de especificação de parede de LED XR</a>, o artigo sobre <a href="https://asiavisionled.com/blog/xr-led-wall-multi-camera-frame-remapping">remapeamento de quadros multicâmera</a> e o <a href="https://asiavisionled.com/blog/led-display-refresh-rate-guide-2026">guia de taxa de atualização de painéis de LED</a>.</p>
+<h2>O que especificar para um painel pronto para câmera</h2>
+<p>Registre na especificação as câmeras, taxas de quadros (25, 50, 30 ou 60 fps), velocidades de obturador e níveis de brilho por cena, exigindo teste com o equipamento de produção antes da aceitação. Se estiver planejando um projeto de estúdio, broadcast ou XR, <a href="/pt/contact">envie seus ajustes de câmera e obturador</a> e indicaremos a configuração adequada.</p>
+<h2>Perguntas frequentes</h2>
+<p>P: Por que meu painel de LED cintila na câmera mas não a olho nu?</p>
+<p>R: O olho integra a varredura rápida linha por linha em uma imagem contínua. O obturador da câmera amostra um único instante e pode capturar o painel no meio do ciclo, gerando uma faixa escura.</p>
+<p>P: Qual taxa de atualização elimina a cintilação em câmera?</p>
+<p>R: Para broadcast e esportes, utilize 3,840 Hz ou superior, sempre testando com a câmera e o obturador reais da produção.</p>
+<p>P: A velocidade do obturador afeta a cintilação do LED?</p>
+<p>R: Sim. Obturadores curtos como 1/1000 s expõem faixas com facilidade; obturadores mais longos como 1/50 s agregam mais ciclos.</p>
+<p>P: A fotografia pode registrar cintilação em LED?</p>
+<p>R: Sim, especialmente em obturadores rápidos à luz do dia.</p>
+<p>P: Como corrigir cintilação durante uma filmagem?</p>
+<p>R: Primeiro aumente a taxa de atualização se houver margem; depois alongue o obturador se a luz permitir; em seguida verifique taxa de quadros, ângulo de obturação, driver e varredura.</p>
+<h2>Fontes e leituras complementares</h2>
+<ul>
+<li><a href="https://www.iec.ch" rel="nofollow">IEC</a></li>
+<li><a href="https://www.ul.com/product-iq" rel="nofollow">UL Product iQ</a></li>
+</ul>
+<h2>Artigos relacionados</h2>
+<p><a href="https://asiavisionled.com/blog/led-display-refresh-rate-guide-2026">Guia de taxa de atualização de painéis de LED</a> · <a href="https://asiavisionled.com/blog/led-display-drive-ic-guide">Guia de CIs controladores de LED</a> · <a href="https://asiavisionled.com/blog/led-display-stadium-broadcast-guide">Guia de broadcast em estádio para painéis de LED</a> · <a href="https://asiavisionled.com/blog/xr-virtual-production-led-wall-spec">Especificação de parede de LED XR</a> · <a href="https://asiavisionled.com/blog/xr-led-wall-multi-camera-frame-remapping">Remapeamento de quadros multicâmera XR</a> · <a href="https://asiavisionled.com/blog/led-video-wall-processor-buying-guide-2026">Guia de compra de processadores de videowall de LED</a> · <a href="https://asiavisionled.com/blog/led-display-public-procurement-guide#procurement-markets">Licitações públicas de painéis de LED na Arábia Saudita</a></p>
+<p><strong>Sobre o autor</strong></p>
+<p>David é especialista em conformidade de exportação na Asia Vision Technology. Revisa desempenho em câmera, dados de taxa de atualização e especificações broadcast de painéis de LED para eventos e estúdios.</p>
+<p>Produtos para trabalho em câmera: <a href="/pt/products/e-pro">aluguel para estúdio XR E-PRO</a>, <a href="/pt/products/cob-z">aluguel COB Z (7,680 Hz ou superior)</a>, <a href="/pt/products/rh-pro-cob">COB fine pitch RH-PRO</a> e <a href="/pt/products/m-pro">M-PRO para interior</a>.</p>
+<h3>Filme seu painel sem cintilação</h3>
+<p>Informe suas câmeras e obturadores, e definiremos a taxa de atualização e o driver ideais para sua produção.</p>
+<p><a href="/pt/contact">Solicitar especificação para câmera</a> · <a href="https://wa.me/8617276665558?text=Hi%20Asia%20Vision%21%20Please%20help%20me%20choose%20an%20LED%20display%20that%20films%20without%20flicker.">Conversar no WhatsApp</a></p>
+</main>
+<footer class="footer"><div class="container"><ul><li><strong>Resumo:</strong> Asia Vision Technology Co., Ltd. — Fabricante de painéis de LED em Shenzhen (8 linhas IC + 7 linhas SMT, fábrica ISO 9001:2015 de 5,000 m², sala limpa Class 10,000).</li><li><strong>Endereço (original sem traduzir):</strong> Room 403, Building 1, Bai'anlong Industrial Building, No.4 Haiwan Road, Zhaoshang Subdistrict, Wuwan Community, Nanshan, Shenzhen, China</li><li><strong>E-mail:</strong> info@asiavisionled.com</li><li><strong>WhatsApp:</strong> David (Cofundador) +86-172-7666-5558 · Cassie (Gerente de Vendas Internacionais) +852 56807518 · Danny (Diretor do Escritório em Hong Kong) +86 131-3885-7858</li><li><strong>Horário comercial:</strong> Seg–Sex 9:00–18:00 (GMT+8) · Resposta em até 24 horas</li><li><strong>Faixa de confiança:</strong> Resposta de orçamento em 24 horas · Garantia de 3 anos · Expedição de fábrica em 18 dias após confirmação do pedido</li><li><strong>Direitos autorais:</strong> © Asia Vision Technology Co., Ltd. Todos os direitos reservados.</li></ul></div></footer>
+<script>
+document.querySelectorAll(".hamburger").forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    var nav = document.getElementById("mobileNav");
+    var open = nav.classList.toggle("open");
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+});
+</script>
+</body>
+</html>
