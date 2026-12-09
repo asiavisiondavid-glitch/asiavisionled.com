@@ -82,6 +82,16 @@
 @media(max-width:640px){
   .locale-draft .footer-grid{grid-template-columns:1fr}
 }
+.locale-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.06fr);gap:28px 48px;align-items:center;margin:0 0 8px}
+.locale-hero-copy{min-width:0}
+.locale-hero-copy>:first-child{margin-top:0}
+.locale-hero-copy>:last-child{margin-bottom:0}
+.locale-hero .hero-demo{position:relative;width:100%;aspect-ratio:1.26/1;min-width:0}
+@media(max-width:980px){
+  .locale-hero{grid-template-columns:1fr;gap:24px}
+  .locale-hero .hero-demo{aspect-ratio:1.18/1}
+}
+@media(prefers-reduced-motion:reduce){.locale-hero .hero-demo{cursor:default}}
 </style>
 </head>
 <body class="locale-draft">
@@ -101,10 +111,15 @@
   <div class="lang-links" aria-label="Language"><a href="/" lang="en">EN</a><a href="/zh/" lang="zh-CN">中文</a><a href="/es/" lang="es">ES</a><a href="/pt/" lang="pt-BR" class="active" title="Português (Brasil)">PT</a><a href="/de/" lang="de">DE</a></div>
 </div>
 <main class="locale-main locale-prose">
+<div class="locale-hero">
+<div class="locale-hero-copy">
 <p>Asia Vision Technology</p>
 <h1>Fabricante de painéis de LED em Shenzhen</h1>
 <p>Painéis de LED COB de pitch fino, para aluguel e personalizados — fabricados em nossa própria fábrica em Shenzhen e enviados para integradores AV, distribuidores e empresas de aluguel em todo o mundo.</p>
 <p><a href="/pt/contact">Solicitar orçamento em 24h</a> · <a href="/pt/products-v2">Explorar produtos</a> · <a href="/pt/cases/">Ver projetos</a></p>
+</div>
+<div class="hero-demo" id="hero-demo" data-base="/images/unfold/" role="img" aria-label="Animação: seis módulos de LED deslizam para fora de um gabinete e, em seguida, a tela reproduz uma abertura ASIA VISION em estilo nanquim"></div>
+</div>
 <ul>
 <li>OEM / ODM Fabricado para a sua marca</li>
 <li>ISO 9001 Fabricação certificada</li>
@@ -266,6 +281,7 @@
     </div>
   </div>
 </footer>
+<script src="/js/av-unfold.js" defer></script>
 <script>
 document.querySelectorAll(".hamburger").forEach(function (btn) {
   btn.addEventListener("click", function () {
