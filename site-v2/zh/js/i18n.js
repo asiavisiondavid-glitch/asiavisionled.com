@@ -118,7 +118,7 @@ const i18n = {
 
     // About
     'about.title': '关于我们',
-    'about.desc': '深圳亚洲视觉科技有限公司成立于2015年，是一家集研发、生产、销售、服务于一体的专业LED显示屏高新技术企业。',
+    'about.desc': '深圳亚洲视觉科技有限公司成立于2021年，是一家集研发、生产、销售、服务于一体的专业LED显示屏高新技术企业。',
 
     // Contact
     'contact.title': '联系我们',
@@ -267,7 +267,7 @@ const i18n = {
 
     // About
     'about.title': 'About Us',
-    'about.desc': 'Founded in 2015, Shenzhen Asia Vision Technology Co., Ltd. is a professional LED display high-tech enterprise integrating R&D, production, sales, and service.',
+    'about.desc': 'Founded in 2021, Shenzhen Asia Vision Technology Co., Ltd. is a professional LED display high-tech enterprise integrating R&D, production, sales, and service.',
 
     // Contact
     'contact.title': 'Contact Us',
