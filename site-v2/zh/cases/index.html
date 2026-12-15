@@ -718,7 +718,7 @@ function doSearch() {
   for (var i = 0; i < allProducts.length; i++) {
     var p = allProducts[i];
     if (p.name.toLowerCase().indexOf(q) > -1 || p.desc.toLowerCase().indexOf(q) > -1) {
-      h += '<a href="/zh/products/' + p.id + '"><img loading="lazy" decoding="async" src="../../images/products/' + p.id + '.jpg" alt="' + p.name + '"><div><strong>' + p.name + '</strong><br><small style="color:rgba(29,29,31,0.4)">' + p.desc + '</small></div></a>';
+      h += '<a href="/zh/products-v2' + p.id + '"><img loading="lazy" decoding="async" src="../../images/products/' + p.id + '.jpg" alt="' + p.name + '"><div><strong>' + p.name + '</strong><br><small style="color:rgba(29,29,31,0.4)">' + p.desc + '</small></div></a>';
     }
   }
   r.innerHTML = h || '<p style="color:rgba(29,29,31,0.4);padding:12px">未找到产品</p>';

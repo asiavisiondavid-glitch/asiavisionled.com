@@ -54,3 +54,9 @@
   for = "/apple-touch-icon.png"
   [headers.values]
     Cache-Control = "public, max-age=604800"
+
+# --- Prevent spec sheet PDFs from diluting HTML product page indexing ---
+[[headers]]
+  for = "/downloads/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, follow"

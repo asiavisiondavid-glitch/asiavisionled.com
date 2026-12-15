@@ -657,3 +657,33 @@
 
 # --- 404 ---
 /*                             /404.html              404
+
+# --- SEO 404 cleanup redirects (2026-12-15) ---
+/blog/all-in-one-led-display-meeting-guide /blog/led-display-all-in-one-meeting-guide 301!
+/blog/commissioning-acceptance /blog/led-display-commissioning-acceptance-guide 301!
+/blog/component-traceability /blog/led-display-component-traceability-guide 301!
+/blog/corporate-office-lobby-led-display-guide /blog/led-corporate-lobby-guide 301!
+/blog/counterfeit-component /blog/led-display-counterfeit-component-guide 301!
+/blog/end-of-life-recycling /blog/led-display-end-of-life-recycling-guide 301!
+/blog/energy-consumption-guide /blog/led-display-energy-consumption-guide 301!
+/blog/escrow-payment /blog/led-display-escrow-payment-guide 301!
+/blog/factory-audit-guide /blog/led-display-factory-audit-guide 301!
+/blog/how-to-write-an-led-display-rfq /blog/how-to-write-led-display-rfp-request-for-quotation 301!
+/blog/led-display-brightness-calibration-guide /blog/led-display-brightness-calibration-auto-dimming-nighttime-zoning-guide 301!
+/blog/led-display-moq-oem-customization-guide /blog/led-display-moq-guide 301!
+/blog/led-video-processor-buying-guide-2026 /blog/led-video-wall-processor-buying-guide-2026 301!
+/blog/obsolescence-management /blog/led-display-obsolescence-management-guide 301!
+/blog/outdoor-led-16-level-auto-dimming-ambient-light-sensor-guide /blog/outdoor-led-16-level-auto-dimming-curfew-pwm-grayscale-guide 301!
+/blog/power-distribution-guide /blog/led-display-power-distribution-guide 301!
+/blog/project-handover /blog/led-display-project-handover-guide 301!
+/blog/second-source-qualification /blog/led-display-second-source-qualification-guide 301!
+/blog/service-level-agreement /blog/led-display-service-level-agreement-guide 301!
+/blog/single-source-risk /blog/led-display-single-source-risk-guide 301!
+/blog/sub-supplier-management /blog/led-display-sub-supplier-management-guide 301!
+/products /products-v2 301!
+/products/ /products-v2 301!
+/solutions /products-v2 301!
+/zh/led-display-calculator /led-display-calculator 301!
+/zh/products /zh/products-v2 301!
+/zh/products/ /zh/products-v2 301!
+/zh/products/all-in-one /products/all-in-one 301!
