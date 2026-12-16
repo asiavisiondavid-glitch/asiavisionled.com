@@ -2019,7 +2019,7 @@ section.hero-full#hero .hero-bg,section.hero-full#hero .hero-scroll-indicator,se
   <div class="hero-split">
     <div class="hero-copy">
       <span class="hero-eyebrow">Asia Vision Technology</span>
-      <h1>Painel de LED em Shenzhen <span class="highlight">Fabricante</span></h1>
+      <h1>Fabricante de painéis de LED <span class="highlight">em Shenzhen</span></h1>
       <p>Painéis de LED COB fine pitch, de aluguel e personalizados — fabricados em nossa própria planta em Shenzhen e enviados para integradores AV, distribuidores e empresas de aluguel em todo o mundo.</p>
       <div class="hero-btns">
       <a href="/pt/contact" class="btn-hero-primary">Solicitar Orçamento em 24h</a>
@@ -2497,7 +2497,7 @@ function doSearch() {
   for (var i = 0; i < allProducts.length; i++) {
     var p = allProducts[i];
     if (p.name.toLowerCase().indexOf(q) > -1 || p.desc.toLowerCase().indexOf(q) > -1) {
-      h += '<a href="/products/' + p.id + '"><img loading="lazy" decoding="async" src="/images/products/' + p.id + '.' + p.ext + '" alt="' + p.name + '"><div><strong>' + p.name + '</strong><br><small style="opacity:0.5">' + p.desc + '</small></div></a>';
+      h += '<a href="/pt/products/' + p.id + '"><img loading="lazy" decoding="async" src="/images/products/' + p.id + '.' + p.ext + '" alt="' + p.name + '"><div><strong>' + p.name + '</strong><br><small style="opacity:0.5">' + p.desc + '</small></div></a>';
     }
   }
   r.innerHTML = h || '<p style="color:var(--white-50);padding:16px;text-align:center">No products found</p>';

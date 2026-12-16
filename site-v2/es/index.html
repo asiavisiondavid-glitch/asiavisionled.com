@@ -2019,7 +2019,7 @@ section.hero-full#hero .hero-bg,section.hero-full#hero .hero-scroll-indicator,se
   <div class="hero-split">
     <div class="hero-copy">
       <span class="hero-eyebrow">Asia Vision Technology</span>
-      <h1>Pantallas LED en Shenzhen <span class="highlight">Fabricante</span></h1>
+      <h1>Fabricante de pantallas LED <span class="highlight">en Shenzhen</span></h1>
       <p>Pantallas LED COB de paso fino, de alquiler y personalizadas, fabricadas en nuestra propia planta de Shenzhen y enviadas a integradores AV, distribuidores y empresas de alquiler en todo el mundo.</p>
       <div class="hero-btns">
       <a href="/es/contact" class="btn-hero-primary">Solicitar cotización en 24h</a>
@@ -2497,7 +2497,7 @@ function doSearch() {
   for (var i = 0; i < allProducts.length; i++) {
     var p = allProducts[i];
     if (p.name.toLowerCase().indexOf(q) > -1 || p.desc.toLowerCase().indexOf(q) > -1) {
-      h += '<a href="/products/' + p.id + '"><img loading="lazy" decoding="async" src="/images/products/' + p.id + '.' + p.ext + '" alt="' + p.name + '"><div><strong>' + p.name + '</strong><br><small style="opacity:0.5">' + p.desc + '</small></div></a>';
+      h += '<a href="/es/products/' + p.id + '"><img loading="lazy" decoding="async" src="/images/products/' + p.id + '.' + p.ext + '" alt="' + p.name + '"><div><strong>' + p.name + '</strong><br><small style="opacity:0.5">' + p.desc + '</small></div></a>';
     }
   }
   r.innerHTML = h || '<p style="color:var(--white-50);padding:16px;text-align:center">No products found</p>';
