@@ -579,7 +579,7 @@
 </table></div>
 <p>When mixing indoor concourse screens (such as <a href="https://asiavisionled.com/products/m-pro">M-PRO Series</a> 16:9 cabinets) with outdoor high-brightness displays (such as <a href="https://asiavisionled.com/products/d-pro">D-PRO Series</a> up to 10,000 cd/m² or <a href="https://asiavisionled.com/products/cob-eh-pro">COB EH-PRO Series</a> IP65 3,500 cd/m²), lock all processors to a single master frame rate (50 Hz or 59.94/60 Hz) so media servers do not introduce frame-rate conversion judder.</p>
 <h2 id="3-timecode-genlock-synchronization-keeping-skew-under-2-ms">3. Timecode &amp; Genlock Synchronization: Keeping Skew Under 2 ms</h2>
-<p>To eliminate visual tearing between a main centerhung scoreboard, East/West ribbon boards, and concourse displays, separate <strong>video frame sync</strong> from <strong>show-control timecode</strong>:</p>
+<p>To eliminate visual tearing between a main centerhung scoreboard, East/West <a href="/blog/stadium-ribbon-board-led-guide">ribbon boards</a>, and concourse displays, separate <strong>video frame sync</strong> from <strong>show-control timecode</strong>:</p>
 <ol>
 <li><strong>Blackburst / Tri-Level Genlock Distribution:</strong> Feed a master house-sync reference signal to every LED video processor over fiber-to-BNC converters so all screens scan out frame N at the exact same microsecond.</li>
 <li><strong>SMPTE LTC / NTP Show-Control Timecode:</strong> Lock the media servers driving scoreboards, ribbon boards, and perimeter audio to a common SMPTE/NTP clock so sponsored animations trigger simultaneously across all zones.</li>
