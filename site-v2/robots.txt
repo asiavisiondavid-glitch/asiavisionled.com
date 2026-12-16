@@ -1,7 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /js/
-Disallow: /css/
 Disallow: /search-index.json
 
 Sitemap: https://asiavisionled.com/sitemap.xml
