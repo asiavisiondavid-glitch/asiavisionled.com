@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAT Site Acceptance Punch-List &amp; Deficiency Grading Spec: Critical vs. Minor Defects Before Final Handover | Asia Vision</title>
+  <meta name="description" content="Define Grade A (Automatic Fail), Grade B (Conditional Pass), and Grade C punch-list thresholds plus retest scope rules for commercial LED video wall Site Acceptance Testing.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/blog/led-video-wall-sat-punch-list-deficiency-grading-handover-spec-guide">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Asia Vision Technology">
+  <meta property="og:title" content="SAT Site Acceptance Punch-List &amp; Deficiency Grading Spec: Critical vs. Minor Defects Before Final Handover | Asia Vision">
+  <meta property="og:description" content="Define Grade A (Automatic Fail), Grade B (Conditional Pass), and Grade C punch-list thresholds plus retest scope rules for commercial LED video wall Site Acceptance Testing.">
+  <meta property="og:url" content="https://asiavisionled.com/blog/led-video-wall-sat-punch-list-deficiency-grading-handover-spec-guide">
+  <meta property="og:image" content="https://asiavisionled.com/images/blog/led-video-wall-sat-punch-list-deficiency-grading-handover-spec-guide-hero.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SAT Site Acceptance Punch-List &amp; Deficiency Grading Spec: Critical vs. Minor Defects Before Final Handover | Asia Vision">
+  <meta name="twitter:description" content="Define Grade A (Automatic Fail), Grade B (Conditional Pass), and Grade C punch-list thresholds plus retest scope rules for commercial LED video wall Site Acceptance Testing.">
+  <meta name="twitter:image" content="https://asiavisionled.com/images/blog/led-video-wall-sat-punch-list-deficiency-grading-handover-spec-guide-hero.webp">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "SAT Site Acceptance Punch-List & Deficiency Grading Spec: Critical vs. Minor Defects Before Final Handover",
+  "description": "Define Grade A (Automatic Fail), Grade B (Conditional Pass), and Grade C punch-list thresholds plus retest scope rules for commercial LED video wall Site Acceptance Testing.",
+  "image": [
+    "https://asiavisionled.com/images/blog/led-video-wall-sat-punch-list-deficiency-grading-handover-spec-guide-hero.webp"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Asia Vision Technology",
+    "url": "https://asiavisionled.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Asia Vision Technology",
+    "url": "https://asiavisionled.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://asiavisionled.com/images/logo.png"
+    }
+  },
+  "datePublished": "2026-11-30",
+  "dateModified": "2026-11-30",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://asiavisionled.com/blog/led-video-wall-sat-punch-list-deficiency-grading-handover-spec-guide"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Q1: What is the difference between factory FAT and on-site SAT?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Factory Acceptance Testing (FAT) verifies hardware quality, 72-hour burn-in, and NovaStar (or Colorlight/Brompton) mapping at Asia Vision's Shenzhen factory prior to our 18-day factory dispatch . Site Acceptance Testing (SAT) verifies the complete installed system—structural mounting, site power, network VLANs, weather sealing, and CMS playback—under real operating conditions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Q2: Can a Conditional Pass ever be granted for unsafe wiring or water ingress?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Structural instability, ungrounded AC circuits, and active water entry are Grade A Automatic Fails and must be resolved before energizing or handing over the display."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Q3: How do we prevent color mismatch if a punch-list module swap is needed during SAT?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Include an optional paid 3%–5% same-batch spare parts package on the original purchase order so any module damaged during site rigging is replaced from the exact same LED wavelength bin and mask lot."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Q4: How long should the display run continuously during SAT before signing off?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Run a minimum 4-to-24-hour continuous thermal and playback soak test at normal operating brightness after calibration so any infant-mortality PSU or receiving-card thermal drift surfaces before handover."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Q5: Who signs off on structural anchor torque and electrical grounding at SAT?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The licensed structural engineer or electrical contractor of record must sign off on anchor torque and earth-bond continuity; LED hardware manufacturers do not certify local building structural work."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://asiavisionled.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://asiavisionled.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "SAT Site Acceptance Punch-List & Deficiency Grading Spec: Critical vs. Minor Defects Before Final Handover",
+      "item": "https://asiavisionled.com/blog/led-video-wall-sat-punch-list-deficiency-grading-handover-spec-guide"
+    }
+  ]
+}
+  </script>
+  <style>
+
+    :root {
+      --navy: #0A1F44;
+      --navy-light: #143266;
+      --orange: #FF6B35;
+      --orange-dark: #E05520;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --text: #1E293B;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--navy-light); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--orange); }
+    .site-header {
+      background: var(--navy);
+      color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 3px solid var(--orange);
+    }
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.4px;
+      color: #fff;
+      text-decoration: none;
+    }
+    .brand span { color: var(--orange); }
+    .site-nav { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
+    .site-nav a {
+      color: #E2E8F0;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+    .site-nav a:hover { color: var(--orange); }
+    .nav-cta {
+      background: var(--orange);
+      color: #fff !important;
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-weight: 600 !important;
+    }
+    .nav-cta:hover { background: var(--orange-dark); }
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #102B5C 100%);
+      color: #fff;
+      padding: 44px 24px 52px;
+    }
+    .hero-inner {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .breadcrumb {
+      font-size: 0.86rem;
+      color: #CBD5E1;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .breadcrumb a { color: #CBD5E1; text-decoration: none; }
+    .breadcrumb a:hover { color: var(--orange); text-decoration: underline; }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 107, 53, 0.18);
+      color: #FFB090;
+      border: 1px solid rgba(255, 107, 53, 0.45);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(1.75rem, 3.2vw, 2.55rem);
+      line-height: 1.22;
+      font-weight: 800;
+      margin-bottom: 16px;
+      color: #fff;
+    }
+    .hero-meta {
+      font-size: 0.92rem;
+      color: #CBD5E1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 26px;
+    }
+    .hero-media {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.16);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+      background: #06142E;
+    }
+    .hero-media picture, .hero-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+    .article {
+      max-width: 920px;
+      margin: 36px auto 64px;
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 40px 44px;
+      box-shadow: 0 4px 24px rgba(10, 31, 68, 0.06);
+      border: 1px solid var(--border);
+    }
+    .article h2 {
+      color: var(--navy);
+      font-size: 1.55rem;
+      line-height: 1.3;
+      margin: 36px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #EEF2F7;
+    }
+    .article h3 {
+      color: var(--navy-light);
+      font-size: 1.2rem;
+      line-height: 1.35;
+      margin: 26px 0 10px;
+    }
+    .article p { margin-bottom: 16px; }
+    .article ul, .article ol {
+      margin: 0 0 18px 24px;
+    }
+    .article li { margin-bottom: 8px; }
+    .data-box {
+      background: #F1F5F9;
+      border-left: 4px solid var(--orange);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 18px 22px;
+      margin: 24px 0;
+    }
+    .data-box-title {
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+      font-size: 0.98rem;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 24px 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      min-width: 560px;
+    }
+    thead th {
+      background: var(--navy);
+      color: #fff;
+      text-align: left;
+      padding: 12px 14px;
+      font-weight: 600;
+    }
+    tbody td {
+      padding: 11px 14px;
+      border-top: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tbody tr:nth-child(even) { background: #F8FAFC; }
+    .article-img {
+      margin: 28px 0;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .article-img picture, .article-img img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .article-img figcaption {
+      padding: 12px 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: #fff;
+    }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+      background: #FAFBFD;
+    }
+    .faq-q {
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .faq-a {
+      color: var(--text);
+      margin-bottom: 0 !important;
+    }
+    .sources {
+      margin-top: 36px;
+      padding: 22px 24px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+    .sources h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .sources ul { margin-bottom: 0; font-size: 0.92rem; }
+    .related-links {
+      margin-top: 28px;
+      padding: 22px 24px;
+      background: #F1F5F9;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+    .related-links h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .related-links ul { margin-bottom: 0; }
+    .author-bio {
+      margin-top: 32px;
+      padding: 22px 24px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: var(--radius);
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+    }
+    .author-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 800;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .author-bio h3 { margin: 0 0 4px; font-size: 1.04rem; color: var(--navy); }
+    .author-bio p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    .cta-box {
+      margin-top: 32px;
+      background: linear-gradient(135deg, var(--navy) 0%, #17376E 100%);
+      color: #fff;
+      padding: 28px 30px;
+      border-radius: var(--radius);
+    }
+    .cta-box h2 {
+      color: #fff;
+      margin-top: 0;
+      border-bottom: none;
+      padding-bottom: 0;
+      font-size: 1.4rem;
+    }
+    .cta-box p { color: #E2E8F0; }
+    .cta-box a { color: #FFB090; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .cta-btn {
+      display: inline-block;
+      background: var(--orange);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.96rem;
+    }
+    .cta-btn:hover { background: var(--orange-dark); }
+    .cta-btn-sec {
+      display: inline-block;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.35);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.96rem;
+    }
+    .cta-btn-sec:hover { background: rgba(255,255,255,0.22); }
+    .site-footer {
+      background: var(--navy);
+      color: #94A3B8;
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 0.88rem;
+    }
+    .site-footer a { color: #E2E8F0; }
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 999;
+      background: #25D366;
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wa-float:hover { background: #1EBE5D; transform: translateY(-1px); }
+    @media (max-width: 720px) {
+      .article { padding: 24px 18px; margin: 20px 12px 48px; }
+      .hero { padding: 30px 18px 36px; }
+      .author-bio { flex-direction: column; }
+    }
+
+  
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="https://asiavisionled.com/">ASIA <span>VISION</span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="https://asiavisionled.com/products-v2">Products</a>
+        <a href="https://asiavisionled.com/solutions">Solutions</a>
+        <a href="https://asiavisionled.com/cases">Cases</a>
+        <a href="https://asiavisionled.com/blog/">Blog</a>
+        <a class="nav-cta" href="https://asiavisionled.com/contact">Get Quote</a>
+      </nav>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="hero-inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://asiavisionled.com/">Home</a>
+        <span>/</span>
+        <a href="https://asiavisionled.com/blog/">Blog</a>
+        <span>/</span>
+        <span>Spec Matching</span>
+      </nav>
+      <div class="hero-badge">Spec Matching</div>
+      <h1>SAT Site Acceptance Punch-List &amp; Deficiency Grading Spec: Critical vs. Minor Defects Before Final Handover</h1>
+      <div class="hero-meta">
+        <span>By Asia Vision Engineering &amp; Export Team</span>
+        <span>Updated: 2026-11-30</span>
+        <span>1,807 words</span>
+      </div>
+      <div class="hero-media">
+        <img src="https://asiavisionled.com/images/blog/led-video-wall-sat-punch-list-deficiency-grading-handover-spec-guide-hero.webp" alt="Commercial LED video wall undergoing Site Acceptance Testing (SAT) and punch-list inspection before handover" width="1200" height="675" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+  <main class="article">
+    <div class="data-box">
+      <div class="data-box-title">Engineering Brief &amp; Scope</div>
+      <p style="margin-bottom:0;">Define Grade A (Automatic Fail), Grade B (Conditional Pass), and Grade C punch-list thresholds plus retest scope rules for commercial LED video wall Site Acceptance Testing.</p>
+    </div>
+<p><strong>Quick Answer:</strong> During final Site Acceptance Testing (SAT) of a commercial LED video wall, any defect affecting <strong>structural anchoring, electrical safety/grounding, water ingress sealing, full-cabinet blackout, or failover loss</strong> triggers an <strong>Automatic Fail (Grade A)</strong> that blocks handover and milestone payment. By contrast, isolated <strong>single dead pixels within contract tolerance, minor mask/bezel alignment (&lt; 1 mm cosmetic), or non-blocking CMS label typos</strong> qualify as <strong>Conditional Pass (Grade B/C) punch-list items</strong>—releasing provisional handover under a <strong>14-to-30-day cure window</strong> and targeted <strong>retest scope</strong>.</p>
+<blockquote>
+<p><strong>Acceptance Threshold &amp; Scope Boundary:</strong> Industry figures referenced below (such as ±1 mm surface flatness, &lt; 1 mm inter-module gap, or ≤ 0.3% dead-pixel ceilings from <a href="https://www.vmxvisual.com/blogs/blog/how-to-evaluate-led-display-quality-9-standards-every-buyer-must-verify-before-signing">commercial LED quality benchmarks</a>) are cited strictly as <strong>Industry Reference</strong> baselines—actual pass/fail tolerances for any project must be governed by the signed Proforma Invoice (PI) or technical specification. Asia Vision Technology manufactures in Shenzhen on an <strong>18-day factory dispatch</strong> schedule (excluding international freight and customs); site installation, structural rigging, and local SAT execution are performed by the buyer's local AV integrator.</p>
+</blockquote>
+<hr/>
+<h2 id="1-why-unstructured-sat-sign-offs-cause-handover-deadlocks">1. Why Unstructured SAT Sign-Offs Cause Handover Deadlocks</h2>
+<p>Without an explicit <strong>deficiency grading rubric</strong> written into the supply and integration contract before installation begins, Site Acceptance Testing frequently stalls over subjective disputes: an integrator insists a single dark pixel should not block final payment, while the owner's representative refuses to sign off until every minor cosmetic blemish is 100% cleared.</p>
+<p>For general commissioning test sequences and calibration procedures, see our <a href="https://asiavisionled.com/blog/led-display-commissioning-acceptance-guide">LED Display Commissioning Acceptance Guide</a>. <strong>Differentiation Scope (v2):</strong> Rather than repeating general commissioning steps, this specification focuses strictly on <strong>SAT punch-list deficiency grading (Grade A Automatic Fail vs. Grade B/C Conditional Pass), payment holdback gates, and coupled retest-scope formulas</strong> as outlined in <a href="https://www.chipshow.com/outdoor-led-network-sat-checklist/">outdoor LED network SAT acceptance frameworks</a>.</p>
+<figure class="article-img"><img alt="Inspector checking indoor commercial LED video wall module seams with a precision straightedge on uniform white pattern" loading="lazy" src="https://asiavisionled.com/images/blog/led-video-wall-sat-punch-list-deficiency-grading-handover-spec-guide-real-1.webp"/><figcaption>Inspector checking indoor commercial LED video wall module seams with a precision straightedge on uniform white pattern</figcaption></figure>
+<hr/>
+<h2 id="2-three-tier-sat-deficiency-grading-matrix">2. Three-Tier SAT Deficiency Grading Matrix</h2>
+<p>Grade every observed defect by <strong>safety and operational impact</strong> and tie each grade to a clear handover gate:</p>
+<figure class="article-img"><img alt="SAT Punch-List Deficiency Grading &amp; Handover Gate Outcomes" loading="lazy" src="https://asiavisionled.com/images/blog/led-video-wall-sat-punch-list-deficiency-grading-handover-spec-guide-chart-1.webp"/><figcaption>SAT Punch-List Deficiency Grading &amp; Handover Gate Outcomes</figcaption></figure>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Deficiency Grade</th>
+<th style="text-align: left;">Handover Gate</th>
+<th style="text-align: left;">Qualifying Defect Examples (Structural, Electrical &amp; Optical)</th>
+<th style="text-align: left;">Illustrative Payment / Cure Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Grade A: Critical</strong></td>
+<td style="text-align: left;"><strong>Automatic Fail</strong> (Handover Blocked)</td>
+<td style="text-align: left;">• Uncertified structural anchor torque or missing secondary safety tether<br/>• Exposed live AC terminals, missing ground bond, or failed GFCI/RCD trip<br/>• Active water ingress / unsealed cable glands on outdoor walls (e.g., <a href="https://asiavisionled.com/products/d-pro">D-PRO Series</a>)<br/>• Full module/cabinet blackout, mosaic IC block failure, or dual-power/signal failover failure</td>
+<td style="text-align: left;"><strong>100% SAT milestone held</strong> until corrected and full-wall retest passes</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Grade B: Major</strong></td>
+<td style="text-align: left;"><strong>Conditional Pass</strong> (14-Day Cure)</td>
+<td style="text-align: left;">• Surface step or flatness exceeding contract tolerance (e.g., &gt; ±1 mm industry ref.)<br/>• Visible cabinet-to-cabinet color/brightness patch at 20% low grayscale<br/>• Ambient light sensor hunting or unverified remote CMS alert trigger<br/>• Missing unlocked <strong>NovaStar</strong> <code>.rcfgx</code> / <code>.scr</code> backup archive (or Colorlight/Brompton equiv.)</td>
+<td style="text-align: left;"><strong>25% SAT holdback</strong>; integrator must close within 14 calendar days</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Grade C: Minor</strong></td>
+<td style="text-align: left;"><strong>Punch-List Pass</strong> (30-Day Cure)</td>
+<td style="text-align: left;">• Isolated single dead pixel within contract spec (e.g., below project ppm/rate cap)<br/>• Minor cosmetic bezel scratch or cable-tie dressing in rear service bay<br/>• Minor naming mismatch between CMS asset ID and as-built drawing</td>
+<td style="text-align: left;"><strong>5% standard retention</strong>; 30-day cosmetic cure window</td>
+</tr>
+</tbody>
+</table></div>
+<hr/>
+<h2 id="3-optical-electrical-mechanical-verification-steps-at-sat">3. Optical, Electrical &amp; Mechanical Verification Steps at SAT</h2>
+<p>To prevent post-handover surprises on fine-pitch indoor walls (such as <a href="https://asiavisionled.com/products/m-pro">M-PRO</a> or <a href="https://asiavisionled.com/products/rh-pro-cob">RH-PRO COB</a>) and outdoor fixed billboards:</p>
+<ol>
+<li><strong>Solid-Color &amp; Low-Grayscale Uniformity Patterns:</strong> Run full-screen Red, Green, Blue, Pure White (at 100% and 20% brightness), and Black patterns after the wall reaches <strong>thermal equilibrium</strong> (minimum 30–60 minutes warm-up). Check for dead pixels, stuck bright dots, or cabinet-boundary brightness steps.</li>
+<li><strong>Straightedge / Laser Flatness Check:</strong> Measure across cabinet-to-cabinet junctions horizontally and vertically; record exact millimeter readings on the SAT sheet rather than writing vague "looks flat" notes.</li>
+<li><strong>Outdoor Weather-Seal &amp; Drainage Audit:</strong> On outdoor walls, inspect rear door gaskets, breather vents, drip loops, and cable glands—because an IP65 cabinet rating applies to the tested enclosure and can be compromised by field-drilled penetrations.</li>
+<li><strong>Full-Load Thermal &amp; Redundancy Failover Test:</strong> Pull one primary AC feed or primary signal cable during live playback to verify automatic failover without frame drop or reboot lag.</li>
+</ol>
+<figure class="article-img"><img alt="Close-up of outdoor fixed SMD LED cabinet edge showing weather-sealed housing and cable glands" loading="lazy" src="https://asiavisionled.com/images/blog/led-video-wall-sat-punch-list-deficiency-grading-handover-spec-guide-real-2.webp"/><figcaption>Close-up of outdoor fixed SMD LED cabinet edge showing weather-sealed housing and cable glands</figcaption></figure>
+<hr/>
+<h2 id="4-deficiency-closure-the-coupled-subsystem-retest-formula">4. Deficiency Closure: The Coupled-Subsystem Retest Formula</h2>
+<p>Closing a punch-list item is not complete when a technician says "swapped." Follow the industry retest scope formula:</p>
+<blockquote>
+<p><strong>Retest Scope = Corrected Item + Connected Systems + Affected Signal &amp; Content Paths</strong></p>
+</blockquote>
+<figure class="article-img"><img alt="SAT Deficiency Closure: Required Retest Scope by Corrected Component" loading="lazy" src="https://asiavisionled.com/images/blog/led-video-wall-sat-punch-list-deficiency-grading-handover-spec-guide-chart-2.webp"/><figcaption>SAT Deficiency Closure: Required Retest Scope by Corrected Component</figcaption></figure>
+<ul>
+<li><strong>Single LED Module Swap (2 Checks):</strong> Verify the swapped module's mechanical seating and flatness <strong>plus</strong> adjacent-module color/brightness match at 20% and 100% white using your paid <strong>3%–5% same-batch spare kit</strong> (see our <a href="https://asiavisionled.com/blog/led-display-spare-parts-bom-ratio-batch-binning-guide">Spare Parts BOM &amp; Binning Guide</a>).</li>
+<li><strong>Cabinet PSU Replacement (4 Checks):</strong> Verify cabinet power-on, branch circuit current balance, receiving-card link stability, and 30-minute thermal stability.</li>
+<li><strong>Receiving Card Swap (5 Checks):</strong> Verify physical seating, <code>.rcfgx</code> profile load, port-mapping order, calibration coefficient sync, and grayscale gradient smoothness.</li>
+<li><strong>Main Processor / Redundancy Fix (6 Checks):</strong> Verify full-wall canvas, primary/backup failover, CMS scheduling, and unplanned-reboot recovery.</li>
+</ul>
+<h3>Handover Package Sign-Off Gate</h3>
+<p>Even when all Grade A and Grade B items clear, final SAT sign-off should remain conditional until the integrator delivers the digital handover binder containing unlocked <strong>NovaStar</strong> <code>.rcfgx</code>/<code>.scr</code> files, calibration coefficients, as-built power-distribution schedules, and serialized spare-part inventory logs.</p>
+<hr/>
+<h3>Sample SAT Punch-List Log Template for Owner Representatives</h3>
+<p>To keep Site Acceptance Testing objective and auditable across multiple walls or multi-phase handovers, require the commissioning engineer to record every observation in a standardized 7-column SAT punch-list log:
+1. <strong>Item ID &amp; Wall Zone:</strong> Unique sequential ID plus exact cabinet row/column coordinates (e.g., <code>R03-C07</code>).
+2. <strong>Deficiency Grade (A / B / C):</strong> Assigned strictly per the signed contract grading matrix.
+3. <strong>Observed Symptom &amp; Test Pattern:</strong> Exact test pattern where the fault appeared (e.g., <code>20% Grayscale</code>, <code>100% Pure White</code>, or <code>AC Failover Test</code>).
+4. <strong>Measured Deviation vs. Spec:</strong> Quantitative reading (e.g., <code>1.8 mm surface step vs. ±1.0 mm contract spec</code> or <code>2 adjacent dead pixels</code>).
+5. <strong>Root-Cause Subsystem:</strong> Module, PSU, <strong>NovaStar</strong> receiving card, signal trunk, or structural mount.
+6. <strong>Cure Deadline &amp; Holdback:</strong> Immediate block (Grade A), 14-day cure with 25% holdback (Grade B), or 30-day cure with 5% retention (Grade C).
+7. <strong>Coupled Retest Sign-Off:</strong> Date, technician initials, and witness signature confirming all connected subsystems passed retest.</p>
+<h3>Avoiding Subjective "Golden-Eye" Disputes at Handover</h3>
+<p>Without quantitative test-distance rules, an inspector standing 15 centimeters from a P1.87 <a href="https://asiavisionled.com/products/m-pro">M-PRO</a> wall or P5 <a href="https://asiavisionled.com/products/d-pro">D-PRO</a> billboard will spot normal mechanical tolerances that are invisible at the designed viewing distance. Always lock <strong>viewing distance, ambient lux level, and nominal operating nit level</strong> into the SAT protocol before testing begins.</p>
+<hr/>
+<h3>Aligning SAT Holdbacks With Factory Warranty &amp; Payment Milestones</h3>
+<p>To prevent commercial friction between the owner, the general contractor, and the AV integrator, tie SAT deficiency grades directly to payment release terms in the master integration agreement:
+- <strong>Pre-Shipment FAT Gate (Shenzhen):</strong> Verify 72-hour burn-in aging, <strong>NovaStar</strong> mapping, and optional paid <strong>3%–5% same-batch spare parts</strong> before <strong>18-day factory dispatch</strong> ex-works handover.
+- <strong>SAT Grade A Gate:</strong> Zero safety, structural, grounding, water-ingress, or full-cabinet blackout defects allowed; 100% SAT milestone held until retested.
+- <strong>SAT Grade B / C Gate:</strong> Release 75%–95% of the SAT milestone upon Provisional Acceptance, holding 25% for Grade B (14-day cure) or 5% retention for Grade C (30-day cure) until coupled subsystem retests are signed off by the owner's representative. Always attach time-stamped thermal images, straightedge flatness logs, and <strong>NovaLCT</strong> hardware health screenshots to the signed SAT certificate so warranty baselines and post-handover SLA responsibilities remain unambiguous for all parties.</p>
+<hr/>
+<h3>Post-SAT Warranty Transition &amp; Attic Stock Handover</h3>
+<p>Once all Grade A and Grade B punch-list items pass coupled subsystem retests, formally transfer remaining <strong>3%–5% optional paid same-batch spare modules</strong>, spare PSUs, and pre-flashed <strong>NovaStar</strong> receiving cards into the owner's asset register with signed serial counts and climate-controlled storage instructions.</p>
+<hr/>
+<h2 id="frequently-asked-questions-faq">Frequently Asked Questions (FAQ)</h2><div class="faq-item"><div class="faq-q">Q1: What is the difference between factory FAT and on-site SAT?</div><p class="faq-a">Factory Acceptance Testing (FAT) verifies hardware quality, 72-hour burn-in, and <strong>NovaStar</strong> (or Colorlight/Brompton) mapping at <a href="https://asiavisionled.com/factory">Asia Vision's Shenzhen factory</a> prior to our <strong>18-day factory dispatch</strong>. Site Acceptance Testing (SAT) verifies the complete installed system—structural mounting, site power, network VLANs, weather sealing, and CMS playback—under real operating conditions.</p></div><div class="faq-item"><div class="faq-q">Q2: Can a Conditional Pass ever be granted for unsafe wiring or water ingress?</div><p class="faq-a">No. Structural instability, ungrounded AC circuits, and active water entry are <strong>Grade A Automatic Fails</strong> and must be resolved before energizing or handing over the display.</p></div><div class="faq-item"><div class="faq-q">Q3: How do we prevent color mismatch if a punch-list module swap is needed during SAT?</div><p class="faq-a">Include an optional paid <strong>3%–5% same-batch spare parts package</strong> on the original purchase order so any module damaged during site rigging is replaced from the exact same LED wavelength bin and mask lot.</p></div><div class="faq-item"><div class="faq-q">Q4: How long should the display run continuously during SAT before signing off?</div><p class="faq-a">Run a minimum 4-to-24-hour continuous thermal and playback soak test at normal operating brightness after calibration so any infant-mortality PSU or receiving-card thermal drift surfaces before handover.</p></div><div class="faq-item"><div class="faq-q">Q5: Who signs off on structural anchor torque and electrical grounding at SAT?</div><p class="faq-a">The licensed structural engineer or electrical contractor of record must sign off on anchor torque and earth-bond continuity; LED hardware manufacturers do not certify local building structural work.</p></div>
+
+
+
+
+
+
+
+
+
+
+
+<h2 id="sources-and-further-reading">Sources and Further Reading</h2>
+<ol>
+<li><a href="https://www.vmxvisual.com/blogs/blog/how-to-evaluate-led-display-quality-9-standards-every-buyer-must-verify-before-signing">VMX Visual — How to Evaluate LED Display Quality: 9 Standards Every Buyer Must Verify</a></li>
+<li><a href="https://www.chipshow.com/outdoor-led-network-sat-checklist/">Chipshow — Outdoor LED Network SAT Acceptance Checklist</a></li>
+<li><a href="https://asiavisionled.com/blog/led-display-commissioning-acceptance-guide">Asia Vision — LED Display Commissioning Acceptance Guide</a></li>
+</ol>
+<h2 id="related-articles">Related Articles</h2>
+<ul>
+<li><a href="https://asiavisionled.com/blog/led-display-commissioning-acceptance-guide">LED Display Commissioning Acceptance Guide</a></li>
+<li><a href="https://asiavisionled.com/blog/led-display-project-handover-guide">LED Display Project Handover Guide</a></li>
+<li><a href="https://asiavisionled.com/blog/led-display-spare-parts-bom-ratio-batch-binning-guide">LED Display Spare Parts BOM Ratios &amp; Same-Batch Binning Guide</a></li>
+</ul>
+<hr/>
+<h2 id="about-the-author">About the Author</h2>
+<p>Asia Vision Engineering &amp; Export Team is the technical and export-engineering group at Shenzhen Asia Vision Technology Co., Ltd. (founded in 2021), a direct LED display manufacturer operating a 5,000 m² ISO 9001:2015 facility in Shenzhen with a Class 10,000 cleanroom for COB assembly and 72-hour burn-in aging protocols. Learn more about our <a href="https://asiavisionled.com/factory">Shenzhen manufacturing facility</a> or <a href="https://asiavisionled.com/contact">contact our engineering team</a>.</p>
+<hr/>
+<h2 id="lock-your-sat-specification-before-production">Lock Your SAT Specification Before Production</h2>
+<p>Explore <a href="https://asiavisionled.com/products-v2">Asia Vision's 12 LED Display Product Series</a>—including <a href="https://asiavisionled.com/products/m-pro">M-PRO</a>, <a href="https://asiavisionled.com/products/rh-pro-cob">RH-PRO COB</a>, and <a href="https://asiavisionled.com/products/d-pro">D-PRO</a>—or request a technical specification sheet and Proforma Invoice via our <a href="https://asiavisionled.com/contact">official contact page</a> (<strong>18-day factory dispatch</strong>, excluding sea/air transit and local installation).</p>
+    <div class="cta-box">
+      <h2>Request a Factory Specification and Quote</h2>
+      <p>Send your wall size, pixel pitch, viewing distance, and installation environment to Asia Vision Technology. Standard production at the 5,000 m² Shenzhen factory includes a 72-hour burn-in and 18-day factory dispatch.</p>
+      <div class="cta-actions">
+        <a class="cta-btn" href="https://asiavisionled.com/contact">Request Engineering Quote</a>
+        <a class="cta-btn-sec" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 Asia Vision Technology Co., Ltd. Shenzhen, China. | <a href="https://asiavisionled.com/products-v2">Products</a> &middot; <a href="https://asiavisionled.com/blog/">Blog</a> &middot; <a href="https://asiavisionled.com/contact">Contact</a></p>
+  </footer>
+  <a class="wa-float" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer" aria-label="Chat with Asia Vision on WhatsApp">
+    WhatsApp Engineering Support
+  </a>
+</body>
+</html>

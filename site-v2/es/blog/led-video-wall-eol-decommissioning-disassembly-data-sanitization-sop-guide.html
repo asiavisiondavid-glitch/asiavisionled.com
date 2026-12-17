@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="es" data-locale-code="es" data-public-prefix="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOP de desmantelamiento al final de la vida útil (EOL) de videowalls LED: desmontaje seguro, saneamiento de datos y cadena de custodia</title>
+  <meta name="description" content="Respuesta rápida: retirar un videowall LED corporativo al final de su vida útil (EOL) exige gestionar tres riesgos antes de que salga un solo palé: descarga eléctrica segura">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/es/blog/led-video-wall-eol-decommissioning-disassembly-data-sanitization-sop-guide">
+  <!-- noindex: false | hreflang: en,zh,es,pt-BR,de,x-default | review_status: ready | not_for_indexing: false | human_review_required: false | target_lang: es -->
+  <!-- hreflang: /js/locale-flags.js adds en, zh, x-default, es, pt-BR and de because features.draftLocaleHreflang is true. x-default stays on English. -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Asia Vision Technology">
+  <meta property="og:title" content="SOP de desmantelamiento al final de la vida útil (EOL) de videowalls LED: desmontaje seguro, saneamiento de datos y cadena de custodia">
+  <meta property="og:description" content="Respuesta rápida: retirar un videowall LED corporativo al final de su vida útil (EOL) exige gestionar tres riesgos antes de que salga un solo palé: descarga eléctrica segura">
+  <meta property="og:url" content="https://asiavisionled.com/es/blog/led-video-wall-eol-decommissioning-disassembly-data-sanitization-sop-guide">
+  <meta property="og:image" content="https://asiavisionled.com/images/blog/B30-15_led-video-wall-eol-decommissioning-disassembly-data-sanitization-sop-guide_hero_v1.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SOP de desmantelamiento al final de la vida útil (EOL) de videowalls LED: desmontaje seguro, saneamiento de datos y cadena de custodia">
+  <meta name="twitter:description" content="Respuesta rápida: retirar un videowall LED corporativo al final de su vida útil (EOL) exige gestionar tres riesgos antes de que salga un solo palé: descarga eléctrica segura">
+  <meta name="twitter:image" content="https://asiavisionled.com/images/blog/B30-15_led-video-wall-eol-decommissioning-disassembly-data-sanitization-sop-guide_hero_v1.webp">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script src="/js/locale-flags.js" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "SOP de desmantelamiento al final de la vida útil (EOL) de videowalls LED: desmontaje seguro, saneamiento de datos y cadena de custodia",
+  "description": "Respuesta rápida: retirar un videowall LED corporativo al final de su vida útil (EOL) exige gestionar tres riesgos antes de que salga un solo palé: descarga eléctrica segura",
+  "image": [
+    "https://asiavisionled.com/images/blog/B30-15_led-video-wall-eol-decommissioning-disassembly-data-sanitization-sop-guide_hero_v1.webp"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Asia Vision Technology",
+    "url": "https://asiavisionled.com/es/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Asia Vision Technology",
+    "url": "https://asiavisionled.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://asiavisionled.com/images/logo.png"
+    }
+  },
+  "datePublished": "2026-11-30",
+  "dateModified": "2026-11-30",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://asiavisionled.com/es/blog/led-video-wall-eol-decommissioning-disassembly-data-sanitization-sop-guide"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "1. ¿Almacenan archivos confidenciales las tarjetas receptoras dentro de los gabinetes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No: las tarjetas receptoras estándar (NovaStar) solo guardan el mapeo .rcfgx y la calibración; los archivos confidenciales y credenciales residen en reproductores multimedia, servidores CMS y switches."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "2. ¿Emite Asia Vision certificados NIST SP 800-88 o de destrucción WEEE?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. El saneamiento corresponde al equipo de seguridad TI o a un proveedor ITAD certificado, y el certificado de reciclaje a un gestor local autorizado."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://asiavisionled.com/es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://asiavisionled.com/es/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "SOP de desmantelamiento al final de la vida útil (EOL) de videowalls LED: desmontaje seguro, saneamiento de datos y cadena de custodia",
+      "item": "https://asiavisionled.com/es/blog/led-video-wall-eol-decommissioning-disassembly-data-sanitization-sop-guide"
+    }
+  ]
+}
+  </script>
+  <style>
+
+    :root {
+      --navy: #0A1F44;
+      --navy-light: #143266;
+      --orange: #FF6B35;
+      --orange-dark: #E05520;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --text: #1E293B;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--navy-light); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--orange); }
+    .site-header {
+      background: var(--navy);
+      color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 3px solid var(--orange);
+    }
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.4px;
+      color: #fff;
+      text-decoration: none;
+    }
+    .brand span { color: var(--orange); }
+    .site-nav { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
+    .site-nav a {
+      color: #E2E8F0;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+    .site-nav a:hover { color: var(--orange); }
+    .nav-cta {
+      background: var(--orange);
+      color: #fff !important;
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-weight: 600 !important;
+    }
+    .nav-cta:hover { background: var(--orange-dark); }
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #102B5C 100%);
+      color: #fff;
+      padding: 44px 24px 52px;
+    }
+    .hero-inner {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .breadcrumb {
+      font-size: 0.86rem;
+      color: #CBD5E1;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .breadcrumb a { color: #CBD5E1; text-decoration: none; }
+    .breadcrumb a:hover { color: var(--orange); text-decoration: underline; }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 107, 53, 0.18);
+      color: #FFB090;
+      border: 1px solid rgba(255, 107, 53, 0.45);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(1.75rem, 3.2vw, 2.55rem);
+      line-height: 1.22;
+      font-weight: 800;
+      margin-bottom: 16px;
+      color: #fff;
+    }
+    .hero-meta {
+      font-size: 0.92rem;
+      color: #CBD5E1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 26px;
+    }
+    .hero-media {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.16);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+      background: #06142E;
+    }
+    .hero-media picture, .hero-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+    .article {
+      max-width: 920px;
+      margin: 36px auto 64px;
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 40px 44px;
+      box-shadow: 0 4px 24px rgba(10, 31, 68, 0.06);
+      border: 1px solid var(--border);
+    }
+    .article h2 {
+      color: var(--navy);
+      font-size: 1.55rem;
+      line-height: 1.3;
+      margin: 36px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #EEF2F7;
+    }
+    .article h3 {
+      color: var(--navy-light);
+      font-size: 1.2rem;
+      line-height: 1.35;
+      margin: 26px 0 10px;
+    }
+    .article p { margin-bottom: 16px; }
+    .article ul, .article ol {
+      margin: 0 0 18px 24px;
+    }
+    .article li { margin-bottom: 8px; }
+    .data-box {
+      background: #F1F5F9;
+      border-left: 4px solid var(--orange);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 18px 22px;
+      margin: 24px 0;
+    }
+    .data-box-title {
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+      font-size: 0.98rem;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 24px 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      min-width: 560px;
+    }
+    thead th {
+      background: var(--navy);
+      color: #fff;
+      text-align: left;
+      padding: 12px 14px;
+      font-weight: 600;
+    }
+    tbody td {
+      padding: 11px 14px;
+      border-top: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tbody tr:nth-child(even) { background: #F8FAFC; }
+    .article-img {
+      margin: 28px 0;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .article-img picture, .article-img img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .article-img figcaption {
+      padding: 12px 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: #fff;
+    }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+      background: #FAFBFD;
+    }
+    .faq-q {
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .faq-a {
+      color: var(--text);
+      margin-bottom: 0 !important;
+    }
+    .sources {
+      margin-top: 36px;
+      padding: 22px 24px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+    .sources h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .sources ul { margin-bottom: 0; font-size: 0.92rem; }
+    .related-links {
+      margin-top: 28px;
+      padding: 22px 24px;
+      background: #F1F5F9;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+    .related-links h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .related-links ul { margin-bottom: 0; }
+    .author-bio {
+      margin-top: 32px;
+      padding: 22px 24px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: var(--radius);
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+    }
+    .author-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 800;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .author-bio h3 { margin: 0 0 4px; font-size: 1.04rem; color: var(--navy); }
+    .author-bio p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    .cta-box {
+      margin-top: 32px;
+      background: linear-gradient(135deg, var(--navy) 0%, #17376E 100%);
+      color: #fff;
+      padding: 28px 30px;
+      border-radius: var(--radius);
+    }
+    .cta-box h2 {
+      color: #fff;
+      margin-top: 0;
+      border-bottom: none;
+      padding-bottom: 0;
+      font-size: 1.4rem;
+    }
+    .cta-box p { color: #E2E8F0; }
+    .cta-box a { color: #FFB090; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .cta-btn {
+      display: inline-block;
+      background: var(--orange);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.96rem;
+    }
+    .cta-btn:hover { background: var(--orange-dark); }
+    .cta-btn-sec {
+      display: inline-block;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.35);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.96rem;
+    }
+    .cta-btn-sec:hover { background: rgba(255,255,255,0.22); }
+    .site-footer {
+      background: var(--navy);
+      color: #94A3B8;
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 0.88rem;
+    }
+    .site-footer a { color: #E2E8F0; }
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 999;
+      background: #25D366;
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wa-float:hover { background: #1EBE5D; transform: translateY(-1px); }
+    @media (max-width: 720px) {
+      .article { padding: 24px 18px; margin: 20px 12px 48px; }
+      .hero { padding: 30px 18px 36px; }
+      .author-bio { flex-direction: column; }
+    }
+
+  
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/es/">ASIA <span>VISION</span></a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="/es/products-v2">Productos</a>
+        <a href="/es/cases/">Proyectos</a>
+        <a href="/es/factory/">Fábrica y capacidad</a>
+        <a href="/es/blog/">Blog</a>
+        <a class="nav-cta" href="/es/contact">Solicitar cotización</a>
+      </nav>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="hero-inner">
+      <nav class="breadcrumb" aria-label="Ruta de navegación">
+        <a href="/es/">Inicio</a>
+        <span>/</span>
+        <a href="/es/blog/">Blog</a>
+        <span>/</span>
+        <span>Entrega y posventa del ciclo de vida</span>
+      </nav>
+      <div class="hero-badge">Entrega y posventa del ciclo de vida</div>
+      <h1>SOP de desmantelamiento al final de la vida útil (EOL) de videowalls LED: desmontaje seguro, saneamiento de datos y cadena de custodia</h1>
+      <div class="hero-meta">
+        <span>Por el equipo de ingeniería de Asia Vision</span>
+        <span>Actualizado: 2026-11-30</span>
+        <span>487 palabras</span>
+      </div>
+      <div class="hero-media">
+        <img src="/images/blog/B30-15_led-video-wall-eol-decommissioning-disassembly-data-sanitization-sop-guide_hero_v1.webp" alt="SOP de desmantelamiento al final de la vida útil (EOL) de videowalls LED: desmontaje seguro, saneamiento de datos y cadena de custodia" width="1200" height="675" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+  <main class="article">
+    <div class="data-box">
+      <div class="data-box-title">Resumen técnico y alcance</div>
+      <p style="margin-bottom:0;">Respuesta rápida: retirar un videowall LED corporativo al final de su vida útil (EOL) exige gestionar tres riesgos antes de que salga un solo palé: descarga eléctrica segura</p>
+    </div>
+<p><em>Por el equipo de ingeniería y exportación de Asia Vision | Actualizado: 29 de noviembre de 2026 | Categoría: Entrega y posventa del ciclo de vida</em></p>
+<p><strong>Respuesta rápida:</strong> retirar un videowall LED corporativo al final de su vida útil (EOL) exige gestionar tres riesgos antes de que salga un solo palé: <strong>descarga eléctrica segura (LOTO)</strong> de los capacitores de las fuentes, <strong>saneamiento de datos según NIST SP 800-88 Rev. 2</strong> en reproductores multimedia y servidores CMS, y <strong>documentación de cadena de custodia (CoC)</strong> para auditorías WEEE/RAEE.</p>
+<blockquote>
+<p><em>Descargo de cumplimiento:</em> esta guía sirve únicamente como referencia operativa y de disposición de activos TI. NIST SP 800-88 Rev. 2 se cita como marco de referencia; Asia Vision Technology <strong>no emite certificados de destrucción de datos ni de reciclaje electrónico</strong> y este contenido no constituye asesoramiento legal.</p>
+</blockquote>
+<h2 id="1-mapeo-nist-sp-800-88-rev-2-para-hardware-de-control-led">1. Mapeo NIST SP 800-88 Rev. 2 para hardware de control LED</h2>
+<p>Tras aislar el tablero eléctrico (LOTO) y verificar tensión cero con multímetro en los buses de <code>4.5V/5.0V</code>, aplique <a href="https://csrc.nist.gov/pubs/sp/800/88/r1/final" rel="nofollow">NIST SP 800-88 Rev. 2</a> (<em>Clear</em>, <em>Purge</em> o <em>Destroy</em>) según sensibilidad:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Componente del sistema LED</th>
+<th>Datos almacenados típicos</th>
+<th>Sensibilidad</th>
+<th>Acción recomendada</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Flash tarjeta receptora</strong> (ej. <strong>NovaStar</strong> MRV)</td>
+<td>Solo mapeo <code>.rcfgx</code> y coeficientes de calibración</td>
+<td>Baja</td>
+<td><strong>Clear:</strong> restablecimiento de fábrica si lo exige TI</td>
+</tr>
+<tr>
+<td><strong>Controlador emisor</strong> (ej. <strong>NovaStar</strong> MCTRL/VX; Colorlight/Brompton)</td>
+<td>Ajustes IP, presets EDID y topología</td>
+<td>Baja–Media</td>
+<td><strong>Clear / Purge:</strong> borrado completo de IP y contraseñas</td>
+</tr>
+<tr>
+<td><strong>Reproductor multimedia</strong> (ej. <strong>NovaStar</strong> serie TB eMMC/SSD)</td>
+<td>Credenciales Wi-Fi/VLAN, tokens CMS, videos en caché</td>
+<td>Alta</td>
+<td><strong>Purge / Destroy:</strong> borrado criptográfico o trituración física</td>
+</tr>
+<tr>
+<td><strong>Switch de red / Servidor CMS</strong></td>
+<td>Configuraciones VLAN, programaciones y registros</td>
+<td>Alta</td>
+<td><strong>Purge / Destroy:</strong> retirar discos para trituración certificada</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="article-img"><img alt="Four-phase LED video wall decommissioning labor and timeline model for a 30 m2 indoor wall" loading="lazy" src="/images/blog/B30-15_led-video-wall-eol-decommissioning-disassembly-data-sanitization-sop-guide_chart_01_v1.webp"/><figcaption>Four-phase LED video wall decommissioning labor and timeline model for a 30 m2 indoor wall</figcaption></figure>
+<h2 id="2-desmontaje-frontal-seguro-y-paquete-de-cadena-de-custodia">2. Desmontaje frontal seguro y paquete de cadena de custodia (CoC)</h2>
+<p>Retire primero los módulos frontales con ventosa (COB/GOB) o herramienta magnética (SMD) antes de desatornillar los gabinetes (<a href="/es/products/cob-z">COB Z</a>, <a href="/es/products/e-pro">E-PRO</a>, <a href="/es/products/m-pro">M-PRO</a>) para reducir el peso por izaje. Antes de entregar la carga al gestor RAEE autorizado, recopile: (1) manifiesto serial y de peso, (2) certificado de saneamiento firmado por TI, (3) carta de porte de transferencia de custodia y (4) certificado final de reciclaje (dentro de 30 días para auditorías <a href="https://asiavisionled.com/blog/rohs-compliance-led-displays">RoHS/WEEE</a>).</p>
+<figure class="article-img"><img alt="IT security technician verifying media player storage wipe and controller reset before LED wall teardown" loading="lazy" src="/images/blog/B30-15_led-video-wall-eol-decommissioning-disassembly-data-sanitization-sop-guide_real_01_v1.webp"/><figcaption>IT security technician verifying media player storage wipe and controller reset before LED wall teardown</figcaption></figure>
+<figure class="article-img"><img alt="NIST SP 800-88 Rev. 2 sanitization decision flow for LED display controllers and media players" loading="lazy" src="/images/blog/B30-15_led-video-wall-eol-decommissioning-disassembly-data-sanitization-sop-guide_chart_02_v1.webp"/><figcaption>NIST SP 800-88 Rev. 2 sanitization decision flow for LED display controllers and media players</figcaption></figure>
+<figure class="article-img"><img alt="Serialized pallets of disassembled LED cabinets and sanitized controllers staged for Chain-of-Custody pickup" loading="lazy" src="/images/blog/B30-15_led-video-wall-eol-decommissioning-disassembly-data-sanitization-sop-guide_real_02_v1.webp"/><figcaption>Serialized pallets of disassembled LED cabinets and sanitized controllers staged for Chain-of-Custody pickup</figcaption></figure>
+<h2 id="preguntas-frecuentes">Preguntas frecuentes</h2>
+<div class="faq-item"><div class="faq-q">1. ¿Almacenan archivos confidenciales las tarjetas receptoras dentro de los gabinetes?</div><p class="faq-a">No: las tarjetas receptoras estándar (<strong>NovaStar</strong>) solo guardan el mapeo <code>.rcfgx</code> y la calibración; los archivos confidenciales y credenciales residen en reproductores multimedia, servidores CMS y switches.</p></div>
+<div class="faq-item"><div class="faq-q">2. ¿Emite Asia Vision certificados NIST SP 800-88 o de destrucción WEEE?</div><p class="faq-a">No. El saneamiento corresponde al equipo de seguridad TI o a un proveedor ITAD certificado, y el certificado de reciclaje a un gestor local autorizado.</p></div>
+    <div class="cta-box">
+      <h2>Solicite especificación de fábrica y cotización</h2>
+      <p>Envíenos dimensiones del muro, paso de píxel, distancia de visualización y entorno de instalación. La producción estándar en nuestra planta de 5,000 m² en Shenzhen incluye prueba de envejecimiento de 72 horas y despacho de fábrica en 18 días tras la confirmación del pedido.</p>
+      <div class="cta-actions">
+        <a class="cta-btn" href="/es/contact">Solicitar cotización técnica</a>
+        <a class="cta-btn-sec" href="https://wa.me/8617276665558?text=Hola%20Asia%20Vision%2C%20necesito%20asesoramiento%20t%C3%A9cnico%20sobre%20pantallas%20LED." target="_blank" rel="noopener noreferrer">Chatear por WhatsApp</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>© 2026 Asia Vision Technology Co., Ltd. Shenzhen, China. | <a href="/es/products-v2">Productos</a> &middot; <a href="/es/blog/">Blog</a> &middot; <a href="/es/contact">Contacto</a></p>
+  </footer>
+  <a class="wa-float" href="https://wa.me/8617276665558?text=Hola%20Asia%20Vision%2C%20necesito%20asesoramiento%20t%C3%A9cnico%20sobre%20pantallas%20LED." target="_blank" rel="noopener noreferrer" aria-label="Chatear por WhatsApp">
+    Soporte técnico por WhatsApp
+  </a>
+</body>
+</html>

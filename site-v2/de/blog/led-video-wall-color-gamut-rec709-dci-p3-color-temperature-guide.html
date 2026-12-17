@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="de" data-locale-code="de" data-public-prefix="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farbraum von LED-Videowänden (Rec. 709 vs. DCI-P3 vs. Rec. 2020) &amp; Weißpunkt-Kalibrierung (3.200 K–9.300 K)</title>
+  <meta name="description" content="Veröffentlicht: 29. November 2026 | Von Asia Vision Engineering Team | Kategorie: Broadcast &amp; Kalibrierung">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/de/blog/led-video-wall-color-gamut-rec709-dci-p3-color-temperature-guide">
+  <!-- noindex: false | hreflang: en,zh,es,pt-BR,de,x-default | review_status: ready | not_for_indexing: false | human_review_required: false | target_lang: de -->
+  <!-- hreflang: /js/locale-flags.js adds en, zh, x-default, es, pt-BR and de because features.draftLocaleHreflang is true. x-default stays on English. -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="Asia Vision Technology">
+  <meta property="og:title" content="Farbraum von LED-Videowänden (Rec. 709 vs. DCI-P3 vs. Rec. 2020) &amp; Weißpunkt-Kalibrierung (3.200 K–9.300 K)">
+  <meta property="og:description" content="Veröffentlicht: 29. November 2026 | Von Asia Vision Engineering Team | Kategorie: Broadcast &amp; Kalibrierung">
+  <meta property="og:url" content="https://asiavisionled.com/de/blog/led-video-wall-color-gamut-rec709-dci-p3-color-temperature-guide">
+  <meta property="og:image" content="https://asiavisionled.com/images/blog/led-video-wall-color-gamut-rec709-dci-p3-color-temperature-guide/led-video-wall-color-gamut-rec709-dci-p3-color-temperature-guide-hero.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Farbraum von LED-Videowänden (Rec. 709 vs. DCI-P3 vs. Rec. 2020) &amp; Weißpunkt-Kalibrierung (3.200 K–9.300 K)">
+  <meta name="twitter:description" content="Veröffentlicht: 29. November 2026 | Von Asia Vision Engineering Team | Kategorie: Broadcast &amp; Kalibrierung">
+  <meta name="twitter:image" content="https://asiavisionled.com/images/blog/led-video-wall-color-gamut-rec709-dci-p3-color-temperature-guide/led-video-wall-color-gamut-rec709-dci-p3-color-temperature-guide-hero.webp">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script src="/js/locale-flags.js" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Farbraum von LED-Videowänden (Rec. 709 vs. DCI-P3 vs. Rec. 2020) & Weißpunkt-Kalibrierung (3.200 K–9.300 K)",
+  "description": "Veröffentlicht: 29. November 2026 | Von Asia Vision Engineering Team | Kategorie: Broadcast & Kalibrierung",
+  "image": [
+    "https://asiavisionled.com/images/blog/led-video-wall-color-gamut-rec709-dci-p3-color-temperature-guide/led-video-wall-color-gamut-rec709-dci-p3-color-temperature-guide-hero.webp"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Asia Vision Technology",
+    "url": "https://asiavisionled.com/de/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Asia Vision Technology",
+    "url": "https://asiavisionled.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://asiavisionled.com/images/logo.png"
+    }
+  },
+  "datePublished": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://asiavisionled.com/de/blog/led-video-wall-color-gamut-rec709-dci-p3-color-temperature-guide"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "1. Warum wirken Firmenlogos auf unkalibrierten LED-Wänden übersättigt?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Weil native rote und grüne LEDs außerhalb des Rec.-709-Dreiecks (35,9% CIE 1931) liegen; ohne Rec.-709-Gamut-Clamp in NovaLCT werden 8-Bit-Präsentationen in den nativen Farbraum gestreckt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "2. Kalibriert Asia Vision einen gesamten Auftrag vor dem Versand auf einen festen Kelvin-Wert?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja — geben Sie Ihren Zielweißpunkt (z. B. 6.500 K D65 oder 5.600 K) in der Bestellung an, damit Werkskalibrierung und 72-h-Burn-In vor den 18 Tagen Werksversand exakt darauf abgestimmt werden."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Startseite",
+      "item": "https://asiavisionled.com/de/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://asiavisionled.com/de/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Farbraum von LED-Videowänden (Rec. 709 vs. DCI-P3 vs. Rec. 2020) & Weißpunkt-Kalibrierung (3.200 K–9.300 K)",
+      "item": "https://asiavisionled.com/de/blog/led-video-wall-color-gamut-rec709-dci-p3-color-temperature-guide"
+    }
+  ]
+}
+  </script>
+  <style>
+
+    :root {
+      --navy: #0A1F44;
+      --navy-light: #143266;
+      --orange: #FF6B35;
+      --orange-dark: #E05520;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --text: #1E293B;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--navy-light); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--orange); }
+    .site-header {
+      background: var(--navy);
+      color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 3px solid var(--orange);
+    }
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.4px;
+      color: #fff;
+      text-decoration: none;
+    }
+    .brand span { color: var(--orange); }
+    .site-nav { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
+    .site-nav a {
+      color: #E2E8F0;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+    .site-nav a:hover { color: var(--orange); }
+    .nav-cta {
+      background: var(--orange);
+      color: #fff !important;
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-weight: 600 !important;
+    }
+    .nav-cta:hover { background: var(--orange-dark); }
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #102B5C 100%);
+      color: #fff;
+      padding: 44px 24px 52px;
+    }
+    .hero-inner {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .breadcrumb {
+      font-size: 0.86rem;
+      color: #CBD5E1;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .breadcrumb a { color: #CBD5E1; text-decoration: none; }
+    .breadcrumb a:hover { color: var(--orange); text-decoration: underline; }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 107, 53, 0.18);
+      color: #FFB090;
+      border: 1px solid rgba(255, 107, 53, 0.45);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(1.75rem, 3.2vw, 2.55rem);
+      line-height: 1.22;
+      font-weight: 800;
+      margin-bottom: 16px;
+      color: #fff;
+    }
+    .hero-meta {
+      font-size: 0.92rem;
+      color: #CBD5E1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 26px;
+    }
+    .hero-media {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.16);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+      background: #06142E;
+    }
+    .hero-media picture, .hero-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+    .article {
+      max-width: 920px;
+      margin: 36px auto 64px;
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 40px 44px;
+      box-shadow: 0 4px 24px rgba(10, 31, 68, 0.06);
+      border: 1px solid var(--border);
+    }
+    .article h2 {
+      color: var(--navy);
+      font-size: 1.55rem;
+      line-height: 1.3;
+      margin: 36px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #EEF2F7;
+    }
+    .article h3 {
+      color: var(--navy-light);
+      font-size: 1.2rem;
+      line-height: 1.35;
+      margin: 26px 0 10px;
+    }
+    .article p { margin-bottom: 16px; }
+    .article ul, .article ol {
+      margin: 0 0 18px 24px;
+    }
+    .article li { margin-bottom: 8px; }
+    .data-box {
+      background: #F1F5F9;
+      border-left: 4px solid var(--orange);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 18px 22px;
+      margin: 24px 0;
+    }
+    .data-box-title {
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+      font-size: 0.98rem;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 24px 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      min-width: 560px;
+    }
+    thead th {
+      background: var(--navy);
+      color: #fff;
+      text-align: left;
+      padding: 12px 14px;
+      font-weight: 600;
+    }
+    tbody td {
+      padding: 11px 14px;
+      border-top: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tbody tr:nth-child(even) { background: #F8FAFC; }
+    .article-img {
+      margin: 28px 0;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .article-img picture, .article-img img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .article-img figcaption {
+      padding: 12px 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: #fff;
+    }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+      background: #FAFBFD;
+    }
+    .faq-q {
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .faq-a {
+      color: var(--text);
+      margin-bottom: 0 !important;
+    }
+    .sources {
+      margin-top: 36px;
+      padding: 22px 24px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+    .sources h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .sources ul { margin-bottom: 0; font-size: 0.92rem; }
+    .related-links {
+      margin-top: 28px;
+      padding: 22px 24px;
+      background: #F1F5F9;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+    .related-links h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .related-links ul { margin-bottom: 0; }
+    .author-bio {
+      margin-top: 32px;
+      padding: 22px 24px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: var(--radius);
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+    }
+    .author-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 800;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .author-bio h3 { margin: 0 0 4px; font-size: 1.04rem; color: var(--navy); }
+    .author-bio p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    .cta-box {
+      margin-top: 32px;
+      background: linear-gradient(135deg, var(--navy) 0%, #17376E 100%);
+      color: #fff;
+      padding: 28px 30px;
+      border-radius: var(--radius);
+    }
+    .cta-box h2 {
+      color: #fff;
+      margin-top: 0;
+      border-bottom: none;
+      padding-bottom: 0;
+      font-size: 1.4rem;
+    }
+    .cta-box p { color: #E2E8F0; }
+    .cta-box a { color: #FFB090; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .cta-btn {
+      display: inline-block;
+      background: var(--orange);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.96rem;
+    }
+    .cta-btn:hover { background: var(--orange-dark); }
+    .cta-btn-sec {
+      display: inline-block;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.35);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.96rem;
+    }
+    .cta-btn-sec:hover { background: rgba(255,255,255,0.22); }
+    .site-footer {
+      background: var(--navy);
+      color: #94A3B8;
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 0.88rem;
+    }
+    .site-footer a { color: #E2E8F0; }
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 999;
+      background: #25D366;
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wa-float:hover { background: #1EBE5D; transform: translateY(-1px); }
+    @media (max-width: 720px) {
+      .article { padding: 24px 18px; margin: 20px 12px 48px; }
+      .hero { padding: 30px 18px 36px; }
+      .author-bio { flex-direction: column; }
+    }
+
+  
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/de/">ASIA <span>VISION</span></a>
+      <nav class="site-nav" aria-label="Hauptnavigation">
+        <a href="/de/products-v2">Produkte</a>
+        <a href="/de/cases/">Projekte</a>
+        <a href="/de/factory/">Werk & Kapazität</a>
+        <a href="/de/blog/">Blog</a>
+        <a class="nav-cta" href="/de/contact">Angebot anfordern</a>
+      </nav>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="hero-inner">
+      <nav class="breadcrumb" aria-label="Brotkrümelnavigation">
+        <a href="/de/">Startseite</a>
+        <span>/</span>
+        <a href="/de/blog/">Blog</a>
+        <span>/</span>
+        <span>Broadcast und Kalibrierung</span>
+      </nav>
+      <div class="hero-badge">Broadcast und Kalibrierung</div>
+      <h1>Farbraum von LED-Videowänden (Rec. 709 vs. DCI-P3 vs. Rec. 2020) &amp; Weißpunkt-Kalibrierung (3.200 K–9.300 K)</h1>
+      <div class="hero-meta">
+        <span>Vom Asia Vision Engineering-Team</span>
+        <span>Aktualisiert: 2026-11-29</span>
+        <span>334 Wörter</span>
+      </div>
+      <div class="hero-media">
+        <img src="/images/blog/led-video-wall-color-gamut-rec709-dci-p3-color-temperature-guide/led-video-wall-color-gamut-rec709-dci-p3-color-temperature-guide-hero.webp" alt="Farbraum von LED-Videowänden (Rec. 709 vs. DCI-P3 vs. Rec. 2020) &amp; Weißpunkt-Kalibrierung (3.200 K–9.300 K)" width="1200" height="675" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+  <main class="article">
+    <div class="data-box">
+      <div class="data-box-title">Technischer Überblick & Umfang</div>
+      <p style="margin-bottom:0;">Veröffentlicht: 29. November 2026 | Von Asia Vision Engineering Team | Kategorie: Broadcast &amp; Kalibrierung</p>
+    </div>
+<p><em>Veröffentlicht: 29. November 2026 | Von Asia Vision Engineering Team | Kategorie: Broadcast &amp; Kalibrierung</em></p>
+
+<p><strong>Kurzantwort:</strong> Ohne Farbraum-Mapping und Weißpunktkalibrierung wirken Marken-Rottöne neonorange und Moderatoren vor der Kamera blaustichig. Im <strong>CIE-1931-Spektrum</strong> deckt <strong>Rec. 709</strong> <strong>35,9%</strong> (8-Bit), <strong>DCI-P3</strong> <strong>45,5%</strong> (10-Bit) und <strong>Rec. 2020</strong> <strong>75,8%</strong> (10/12-Bit-Container via 3D-LUT in <strong>NovaStar A8s-N / A8s Pro</strong>) ab. Kalibrieren Sie auf <strong>3.200 K</strong> (Kunstlicht), <strong>5.600 K</strong> (Tageslicht/XR) oder <strong>6.500 K D65</strong> (Corporate) — das Absenken von 7.500 K auf 3.200 K reduziert die Spitzenhelligkeit um ca. <strong>20%–30%</strong>.</p>
+<h2 id="1-cie-1931-abdeckung-kelvin-weipunkte-3-200-k9-300-k">1. CIE-1931-Abdeckung &amp; Kelvin-Weißpunkte (3.200 K–9.300 K)</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Standard / Umgebung</th>
+<th>Abdeckung / Weißpunkt</th>
+<th>Farbtiefe / Technische Hinweise</th>
+<th>Typische Anwendung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Rec. 709 / sRGB</strong></td>
+<td><strong>35,9%</strong> CIE 1931</td>
+<td>8-Bit (<code>650.000 px/Port</code> 1G)</td>
+<td>HD-TV, PowerPoint &amp; Corporate AV</td>
+</tr>
+<tr>
+<td><strong>DCI-P3</strong></td>
+<td><strong>45,5%</strong> (+26,7%)</td>
+<td>10-Bit (<code>~320.000 px/Port</code> 1G, 50% Derating)</td>
+<td>Digital Cinema, XR &amp; HDR10/HLG</td>
+</tr>
+<tr>
+<td><strong>Rec. 2020 (BT.2020)</strong></td>
+<td><strong>75,8%</strong> CIE 1931</td>
+<td>10/12-Bit-Container über 3D-LUT</td>
+<td>4K/8K-UHD-Signalkette</td>
+</tr>
+<tr>
+<td><strong>Kunstlicht- / Tageslicht-Studio</strong></td>
+<td><strong>3.200 K / 5.600 K</strong></td>
+<td>Headroom-Serien nutzen: <a href="/de/products/cob-z">COB Z</a> (<code>1.200 Nits</code>) oder <a href="/de/products/cob-cv-pro">COB CV-PRO</a> (<code>700 cd/m²</code> Basis / <code>1.500 Nits</code> <em>Noch zu bestätigen</em>)</td>
+<td>TV-Studios &amp; XR-Bühnen</td>
+</tr>
+<tr>
+<td><strong>D65 / Handel / Outdoor</strong></td>
+<td><strong>6.500 K / 7.500 K / 8.500–9.300 K</strong></td>
+<td>Gespeicherte Presets in NovaLCT</td>
+<td>Vorstandsräume, Retail &amp; DOOH</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="article-img"><img alt="Technisches Detail für LED-Videowand-Farbraum" src="/images/blog/led-video-wall-color-gamut-rec709-dci-p3-color-temperature-guide/led-video-wall-color-gamut-rec709-dci-p3-color-temperature-guide-real-photo-1.webp" loading="lazy" decoding="async"><figcaption>Technisches Detail für LED-Videowand-Farbraum</figcaption></figure>
+<figure class="article-img"><img alt="Datenvergleich 1 zur CIE-1931-Farbraumabdeckung" src="/images/blog/led-video-wall-color-gamut-rec709-dci-p3-color-temperature-guide/led-video-wall-color-gamut-rec709-dci-p3-color-temperature-guide-data-chart-1.webp" loading="lazy" decoding="async"><figcaption>Datenvergleich 1 zur CIE-1931-Farbraumabdeckung</figcaption></figure>
+<figure class="article-img"><img alt="Datenvergleich 2 zur Kelvin-Farbtemperatur" src="/images/blog/led-video-wall-color-gamut-rec709-dci-p3-color-temperature-guide/led-video-wall-color-gamut-rec709-dci-p3-color-temperature-guide-data-chart-2.webp" loading="lazy" decoding="async"><figcaption>Datenvergleich 2 zur Kelvin-Farbtemperatur</figcaption></figure>
+<h2 id="2-novastar-steuerung-chargengleiche-ersatzteile-werks-qa-in">2. NovaStar-Steuerung, chargengleiche Ersatzteile &amp; Werks-QA in Shenzhen</h2>
+<ul>
+<li><strong>Steuerung &amp; Kalibrierung:</strong> <strong>NovaStar</strong> ist Standard (Colorlight/Brompton gemäß PI optional), inklusive pixelgenauer Helligkeits- und Chromakalibrierung im Empfangskarten-Flash.</li>
+<li><strong>Fertigung in <a href="/de/factory/">Shenzhen</a>:</strong> 5.000 m² Werk mit Reinraum Klasse 10.000, ISO 9001:2015, <strong>72-h-Burn-In</strong>, <strong>18 Tage Werksversand</strong>, <strong>3%–5% bezahlte chargengleiche Ersatzmodule</strong> (<code>CV1.56-PRO+</code> zu <code>$1.511/m²</code> von David bestätigt; übrige Preise <em>Noch zu bestätigen</em>), Komplettsysteme <a href="/de/products/all-in-one">All-in-One 81/108/135"</a> sowie externe Referenzen <a href="https://oaaa.org/" rel="nofollow">OAAA</a> &amp; <a href="https://www.iec.ch/ip-ratings" rel="nofollow">IEC 60529</a>.</li>
+</ul>
+<figure class="article-img"><img alt="Werksseitig aufgebaute LED-Cabinets und rückseitige Strom-/Signalarchitektur" src="/images/blog/led-video-wall-color-gamut-rec709-dci-p3-color-temperature-guide/led-video-wall-color-gamut-rec709-dci-p3-color-temperature-guide-real-photo-2.webp" loading="lazy" decoding="async"><figcaption>Werksseitig aufgebaute LED-Cabinets und rückseitige Strom-/Signalarchitektur</figcaption></figure>
+<h2 id="haufige-fragen">Häufige Fragen</h2>
+<div class="faq-item"><div class="faq-q">1. Warum wirken Firmenlogos auf unkalibrierten LED-Wänden übersättigt?</div><p class="faq-a">Weil native rote und grüne LEDs außerhalb des Rec.-709-Dreiecks (<code>35,9%</code> CIE 1931) liegen; ohne Rec.-709-Gamut-Clamp in NovaLCT werden 8-Bit-Präsentationen in den nativen Farbraum gestreckt.</p></div>
+<div class="faq-item"><div class="faq-q">2. Kalibriert Asia Vision einen gesamten Auftrag vor dem Versand auf einen festen Kelvin-Wert?</div><p class="faq-a">Ja — geben Sie Ihren Zielweißpunkt (z. B. <code>6.500 K D65</code> oder <code>5.600 K</code>) in der Bestellung an, damit Werkskalibrierung und 72-h-Burn-In vor den 18 Tagen Werksversand exakt darauf abgestimmt werden.</p></div>
+    <div class="cta-box">
+      <h2>Werksspezifikation und Angebot anfordern</h2>
+      <p>Senden Sie uns Wandmaße, Pixelpitch, Betrachtungsabstand und Einsatzumgebung. Die Standardfertigung in unserem 5.000 m² Werk in Shenzhen umfasst 72 Stunden Alterungstest und Abgang ab Werk innerhalb von 18 Tagen nach Auftragsbestätigung.</p>
+      <div class="cta-actions">
+        <a class="cta-btn" href="/de/contact">Technisches Angebot anfordern</a>
+        <a class="cta-btn-sec" href="https://wa.me/8617276665558?text=Guten%20Tag%20Asia%20Vision%2C%20ich%20ben%C3%B6tige%20technische%20Beratung%20zu%20LED-Displays." target="_blank" rel="noopener noreferrer">Per WhatsApp schreiben</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>© 2026 Asia Vision Technology Co., Ltd. Shenzhen, China. | <a href="/de/products-v2">Produkte</a> &middot; <a href="/de/blog/">Blog</a> &middot; <a href="/de/contact">Kontakt</a></p>
+  </footer>
+  <a class="wa-float" href="https://wa.me/8617276665558?text=Guten%20Tag%20Asia%20Vision%2C%20ich%20ben%C3%B6tige%20technische%20Beratung%20zu%20LED-Displays." target="_blank" rel="noopener noreferrer" aria-label="Per WhatsApp schreiben">
+    WhatsApp Technik-Support
+  </a>
+</body>
+</html>
