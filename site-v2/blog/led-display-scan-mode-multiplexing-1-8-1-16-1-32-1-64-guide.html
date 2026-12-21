@@ -71,7 +71,7 @@
       "name": "Is a lower scan number (like 1/8S) always better than 1/32S?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only for brightness and camera headroom—not for cost or fine-pitch density. A 1/8S P1.25 wall would need 8× as many driver ICs as 1/64S , making the PCB unaffordable and thermally dense. Match scan mode to your target brightness and pitch."
+        "text": "Only for brightness and camera headroom—not for cost or fine-pitch density. A 1/8S P1.25 wall would need 8× as many driver ICs as 1/64S, making the PCB unaffordable and thermally dense. Match scan mode to your target brightness and pitch."
       }
     },
     {
@@ -79,7 +79,7 @@
       "name": "Why do two P2.6 indoor rental cabinets have different scan modes (EP2.6 at 1/24S vs. E2.60 at 1/32S)?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "EP2.6 ( $914/m² at 500×500) invests in more driver IC channels ( 1/24S ) than value-tier E2.60 ( $761/m² , 1/32S ), giving EP2.6 higher duty cycle (4.17% vs. 3.13%) and extra camera/brightness headroom."
+        "text": "EP2.6 ($850/m² at 500×500) invests in more driver IC channels (1/24S) than value-tier E2.60 ($710/m², 1/32S), giving EP2.6 higher duty cycle (4.17% vs. 3.13%) and extra camera/brightness headroom."
       }
     },
     {
@@ -87,7 +87,7 @@
       "name": "Can a standard receiving card handle 1/64S scanning?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes—NovaStar's MRV208-1 , MRV412 , A5s Plus , A7s Plus , A8s-N , and A8s Pro all support up to 1/64 scan (64 scan lines). Always confirm hub-board and driver-IC compatibility in NovaLCT."
+        "text": "Yes—NovaStar's MRV208-1, MRV412, A5s Plus, A7s Plus, A8s-N, and A8s Pro all support up to 1/64 scan (64 scan lines). Always confirm hub-board and driver-IC compatibility in NovaLCT."
       }
     },
     {
@@ -95,7 +95,7 @@
       "name": "Does higher scan mode increase power consumption?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No—the opposite. Higher scan ratios ( 1/48S–1/64S ) run indoor fine-pitch screens at 500–700 nits with lower peak power ( 200–560 W/m² ) than low-scan outdoor walls ( 620–850 W/m² )."
+        "text": "No—the opposite. Higher scan ratios (1/48S–1/64S) run indoor fine-pitch screens at 500–700 nits with lower peak power (200–560 W/m²) than low-scan outdoor walls (620–850 W/m²)."
       }
     }
   ]
@@ -457,11 +457,11 @@ a:hover { text-decoration: underline; }
 </figure>
 <p>To solve this, LED modules use <strong>row multiplexing (scanning)</strong>:</p>
 <ul>
-<li>In a <strong>1/16S (1/16 scan)</strong> module, each driver IC channel sequentially lights <strong>16 rows of LEDs</strong> in rapid rotation. At any instant, only <strong>1 out of 16 rows</strong> is energized.  </li>
+<li>In a <strong>1/16S (1/16 scan)</strong> module, each driver IC channel sequentially lights <strong>16 rows of LEDs</strong> in rapid rotation. At any instant, only <strong>1 out of 16 rows</strong> is energized. </li>
 <li>In a <strong>1/64S (1/64 scan)</strong> module, each driver IC channel shares <strong>64 rows</strong>, reducing driver IC count by <strong>4×</strong> compared to 1/16S—freeing PCB real estate for dense P1.25–P0.93 pixel routing.</li>
 </ul>
 <h2>Scan Ratio vs. Peak Brightness Across Real Asia Vision Models</h2>
-<p>Because each LED is only energized for a fraction of each frame (<code>1/N</code>), increasing the scan denominator directly lowers average luminous output unless instantaneous pulse current is increased (which is capped by LED die thermal limits). Across Asia Vision's official quotation, this produces a clear engineering ladder:</p>
+<p>Because each LED is only energized for a fraction of each frame (<code>1/N</code>), increasing the scan denominator directly lowers average luminous output unless instantaneous pulse current is increased (which is capped by LED die thermal limits). Across the Asia Vision range, this produces a clear engineering ladder:</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -632,13 +632,13 @@ a:hover { text-decoration: underline; }
 <figcaption>Multi-camera broadcast studio shooting a fine-pitch LED backdrop. Pairing multiplexed scan modes with 3,840-7,680 Hz PWM driver ICs eliminates dark scan lines at fast camera shutter speeds (Asia Vision case library).</figcaption>
 </figure>
 <ol>
-<li><strong>Scan-Line Banding on Broadcast Cameras</strong>: When a camera shoots with a fast shutter speed (e.g., 1/250 s to 1/1000 s) on a high-scan screen, fewer rows are illuminated during the exposure window. Pairing high scan modes with <strong>PWM constant-current driver ICs</strong> (<code>ICN1065S</code>, <code>C8365</code>, <code>C8369</code>) that break each frame into dozens of sub-refreshes (<code>3,840 Hz</code> or <code>7,680 Hz</code>) eliminates visible black scan bars.  </li>
+<li><strong>Scan-Line Banding on Broadcast Cameras</strong>: When a camera shoots with a fast shutter speed (e.g., 1/250 s to 1/1000 s) on a high-scan screen, fewer rows are illuminated during the exposure window. Pairing high scan modes with <strong>PWM constant-current driver ICs</strong> (<code>ICN1065S</code>, <code>C8365</code>, <code>C8369</code>) that break each frame into dozens of sub-refreshes (<code>3,840 Hz</code> or <code>7,680 Hz</code>) eliminates visible black scan bars. </li>
 <li><strong>Upper-Row Ghosting &amp; First-Row Darkening</strong>: Switching 48–64 rows rapidly requires dedicated blanking (ghost-elimination) circuitry inside the driver IC. Always inspect a 5%–10% dark-gray gradient test pattern during factory acceptance testing (FAT) at our <a href="https://asiavisionled.com/factory">Shenzhen factory</a> to confirm zero ghosting.</li>
 </ol>
 <h2>Procurement Rules of Thumb by Application</h2>
 <ul>
-<li><strong>Direct-Sunlight Outdoor Billboards (5,000–6,000+ nits)</strong>: Require <code>1/2S</code> to <code>1/16S</code> depending on pixel pitch (<code>1/2S–1/4S</code> for P8–P10, <code>1/8S–1/10S</code> for P4–P5, <code>1/16S</code> for P3.91).  </li>
-<li><strong>Camera-Critical Rental &amp; Virtual Production</strong>: Prefer <code>1/16S</code> to <code>1/32S</code> paired with <strong>7,680 Hz</strong> driver ICs (e.g., <code>Z1.95</code> at <code>1/16S</code>, <code>EP2.6</code> at <code>1/24S</code>, or <code>E2.60</code>/<code>S2.60</code> at <code>1/32S</code>—all <code>7,680 Hz</code>).  </li>
+<li><strong>Direct-Sunlight Outdoor Billboards (5,000–6,000+ nits)</strong>: Require <code>1/2S</code> to <code>1/16S</code> depending on pixel pitch (<code>1/2S–1/4S</code> for P8–P10, <code>1/8S–1/10S</code> for P4–P5, <code>1/16S</code> for P3.91). </li>
+<li><strong>Camera-Critical Rental &amp; Virtual Production</strong>: Prefer <code>1/16S</code> to <code>1/32S</code> paired with <strong>7,680 Hz</strong> driver ICs (e.g., <code>Z1.95</code> at <code>1/16S</code>, <code>EP2.6</code> at <code>1/24S</code>, or <code>E2.60</code>/<code>S2.60</code> at <code>1/32S</code>—all <code>7,680 Hz</code>). </li>
 <li><strong>Indoor Corporate &amp; Control Rooms (P0.93–P1.87)</strong>: <code>1/40S</code> to <code>1/64S</code> is the industry norm; verify that refresh rate is at least <strong>3,840 Hz</strong> and receiving cards support full-scan calibration (<code>A5s Plus</code>, <code>A7s Plus</code>, <code>A8s-N</code>, or <code>A8s Pro</code>).</li>
 </ul>
     <section class="faq-section" id="faq">
@@ -649,7 +649,7 @@ a:hover { text-decoration: underline; }
 </div>
 <div class="faq-item">
   <div class="faq-q">2. Why do two P2.6 indoor rental cabinets have different scan modes (EP2.6 at 1/24S vs. E2.60 at 1/32S)?</div>
-  <p class="faq-a"><code>EP2.6</code> (<code>$914/m²</code> at 500×500) invests in more driver IC channels (<code>1/24S</code>) than value-tier <code>E2.60</code> (<code>$761/m²</code>, <code>1/32S</code>), giving <code>EP2.6</code> higher duty cycle (4.17% vs. 3.13%) and extra camera/brightness headroom.</p>
+  <p class="faq-a"><code>EP2.6</code> (<code>$850/m²</code> at 500×500) invests in more driver IC channels (<code>1/24S</code>) than value-tier <code>E2.60</code> (<code>$710/m²</code>, <code>1/32S</code>), giving <code>EP2.6</code> higher duty cycle (4.17% vs. 3.13%) and extra camera/brightness headroom.</p>
 </div>
 <div class="faq-item">
   <div class="faq-q">3. Can a standard receiving card handle 1/64S scanning?</div>
