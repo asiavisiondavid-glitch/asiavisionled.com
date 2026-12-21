@@ -388,11 +388,10 @@ a:hover { text-decoration: underline; }
     <p>When electrical engineers and AV buyers compare LED display specification sheets, two panels with the exact same pixel pitch, brightness, and refresh rate can differ by 22% to 64% in peak power consumption (W/m²).</p>
 <p>The reason is not magic—it is semiconductor forward-voltage physics and power-rail architecture:</p>
 <ul>
-<li><strong>Legacy Common-Anode (<code>5.0V</code> Single Rail)</strong>: Feeds a single <code>DC 5.0V</code> bus to all Red, Green, and Blue LED dies together, burning excess voltage as waste heat inside driver ICs and current-limiting resistors.  </li>
+<li><strong>Legacy Common-Anode (<code>5.0V</code> Single Rail)</strong>: Feeds a single <code>DC 5.0V</code> bus to all Red, Green, and Blue LED dies together, burning excess voltage as waste heat inside driver ICs and current-limiting resistors. </li>
 <li><strong>Common-Cathode (<code>4.2V</code> or <code>3.2V + 4.2V</code> Dual-Rail)</strong>: Supplies <strong>3.2V</strong> specifically to low-voltage Red dies and <strong>4.2V</strong> to Green/Blue dies (or a stepped-down <strong>4.2V</strong> rail for indoor/rental arrays), slashing wasted thermal energy before it ever heats the cabinet.</li>
 </ul>
-<p>Drawing directly from Asia Vision's 2026 factory engineering price and specification tables (`</p>
-<p>Asia Vision Quotation Form EN_ZH1.0.8COB<code>), this guide breaks down how common-cathode power rails work across both COB and SMD product lines—from</code>200 W/m²<code>indoor boardrooms to</code>620 W/m²` outdoor front-service billboards—and calculates the real electrical and HVAC savings for your next installation.</p>
+<p>Drawing directly from Asia Vision's 2026 factory engineering price and specification tables, this guide breaks down how common-cathode power rails work across both COB and SMD product lines—from</code>200 W/m²<code>indoor boardrooms to</code>620 W/m²` outdoor front-service billboards—and calculates the real electrical and HVAC savings for your next installation.</p>
 <h2>1. Semiconductor Physics: Why Red LEDs Only Need 3.2V While Blue/Green Need 4.2V</h2>
 <p>Inside every full-color RGB LED pixel (whether discrete SMD or flip-chip COB), the three primary colors are grown on completely different semiconductor materials with different bandgap energies:</p>
 <ol>
@@ -405,12 +404,12 @@ a:hover { text-decoration: underline; }
 <p>Vf<code>) is typically **</code>2.8V to 3.4V`**.</p>
 <p>In a conventional <strong>5.0V Common-Anode</strong> circuit, all three dies share a <code>5.0V</code> anode rail:</p>
 <ul>
-<li>The Blue/Green channels drop \~3.2V across the LED and \~1.8V across the constant-current driver IC.  </li>
+<li>The Blue/Green channels drop \~3.2V across the LED and \~1.8V across the constant-current driver IC. </li>
 <li>The Red channel drops only \~2.0V across the LED and wastes \~3.0V (60% of its electrical power!) purely as heat inside the driver IC or PCB ballast resistor.</li>
 </ul>
 <p>In a Dual-Voltage Common-Cathode (3.2V + 4.2V) circuit—used on Asia Vision's <a href="https://asiavisionled.com/products/d-pro">D-PRO Outdoor Front-Service Series</a> (<code>DH6.67-PRO</code>, <code>DH8-PRO</code>, <code>DH10-PRO</code>) and our outdoor COB <a href="https://asiavisionled.com/products/cob-z">ZH Series / ZH-PRO Series</a>—the cathode is wired as the shared reference, allowing two separate low-voltage DC rails:</p>
 <ul>
-<li><strong>Red Channel Rail (<code>3.2V</code>)</strong>: Delivers <code>~2.0V</code> to the Red die with only <code>~1.2V</code> headroom for the constant-current driver—cutting Red-channel thermal waste by <strong>more than half</strong>.  </li>
+<li><strong>Red Channel Rail (<code>3.2V</code>)</strong>: Delivers <code>~2.0V</code> to the Red die with only <code>~1.2V</code> headroom for the constant-current driver—cutting Red-channel thermal waste by <strong>more than half</strong>. </li>
 <li><strong>Green &amp; Blue Channel Rail (<code>4.2V</code>)</strong>: Delivers <code>~3.2V</code> to the Green/Blue dies with <code>~1.0V</code> headroom—eliminating the <code>0.8V</code> excess drop of a <code>5.0V</code> supply.</li>
 </ul>
 <figure class="article-img">
@@ -541,34 +540,34 @@ a:hover { text-decoration: underline; }
 <h2>3. Why COB CV-PRO+ Drops to 200 W/m² Max While Delivering 700–1,500 Nits</h2>
 <p>Look closely at the <strong>COB CV-PRO+</strong> row in the table above:</p>
 <ul>
-<li>Standard indoor <code>5.0V</code> SMD walls draw <strong><code>560 W/m²</code></strong> maximum (<code>X-Series</code>).  </li>
-<li>Standard <code>4.2V</code> Flip-Chip COB (<code>CV-PRO</code>) draws <strong><code>450 W/m²</code></strong> maximum (<code>5A</code> module rail).  </li>
+<li>Standard indoor <code>5.0V</code> SMD walls draw <strong><code>560 W/m²</code></strong> maximum (<code>X-Series</code>). </li>
+<li>Standard <code>4.2V</code> Flip-Chip COB (<code>CV-PRO</code>) draws <strong><code>450 W/m²</code></strong> maximum (<code>5A</code> module rail). </li>
 <li><strong><code>COB CV-PRO+</code></strong> draws only <strong><code>200 W/m²</code> maximum</strong> (<code>2.5A</code> module rail)—while pushing brightness up to <strong><code>700 / 1,500 cd/m²</code></strong>!</li>
 </ul>
 <p>How does CV-PRO+ achieve higher brightness at less than half the wattage?</p>
 <ol>
-<li><strong>Flip-Chip Electrode Geometry (Zero Gold/Copper Wire)</strong>: Conventional face-up LED chips cast shadow from top bonding wires and trap heat through an insulating sapphire substrate. Flip-chip dies bond directly onto the copper PCB pad, improving <strong>luminous extraction efficiency</strong> and cutting thermal resistance.  </li>
+<li><strong>Flip-Chip Electrode Geometry (Zero Gold/Copper Wire)</strong>: Conventional face-up LED chips cast shadow from top bonding wires and trap heat through an insulating sapphire substrate. Flip-chip dies bond directly onto the copper PCB pad, improving <strong>luminous extraction efficiency</strong> and cutting thermal resistance. </li>
 <li><strong>4.2V Common-Cathode <code>2.5A</code> Current Scaling</strong>: Because flip-chip dies emit more lumens per milliampere, the module achieves <code>700 nits</code> indoor (or <code>1,500 nits</code> in high-ambient lobbies) at half the <code>4.2V</code> rail current (<code>2.5A</code> vs. <code>5.0A</code>).</li>
 </ol>
 <h2>4. Real-World Electrical &amp; HVAC Cooling Calculation: 50 m² Boardroom vs. 100 m² Outdoor Billboard</h2>
 <p>Lower wattage per square meter saves money twice: once on the <strong>wall's direct utility bill</strong>, and a second time on building HVAC air-conditioning (for indoor spaces) or feeder breaker/transformer sizing (for outdoor sites—see our <a href="https://asiavisionled.com/blog/led-power-supply-guide">LED Power Supply Guide</a>).</p>
 <h3>Case A: 20 m² Indoor Corporate Auditorium (<code>10 hrs/day</code>, <code>300 days/yr</code> \= <code>3,000 hrs/yr</code>, <code>$0.15/kWh</code>)</h3>
 <ul>
-<li><strong>Option 1 — <code>5.0V</code> SMD Wall (<code>X-Series</code> at <code>560 W/m²</code> max, <code>~190 W/m²</code> avg video load)</strong>:  </li>
-<li>Peak electrical capacity required: <code>20 m² × 560 W/m² = 11.2 kW</code>.  </li>
-<li>Annual wall electricity (<code>190 W/m²</code> avg): <code>20 × 0.190 kW × 3,000 hrs = 11,400 kWh/yr</code> (<code>$1,710/yr</code>).  </li>
-<li>Added HVAC cooling load (<code>1 Watt heat ≈ 3.412 BTU/hr</code>, assuming <code>COP = 3.0</code>): <code>11,400 ÷ 3.0 = 3,800 kWh/yr</code> (<code>$570/yr</code>).  </li>
-<li><strong>Combined energy cost</strong>: <strong><code>$2,280 / year</code></strong>.  </li>
-<li><strong>Option 2 — <code>4.2V</code> Ultra-Eco Common-Cathode COB (<code>CV-PRO+</code> at <code>200 W/m²</code> max, <code>~75 W/m²</code> avg video load)</strong>:  </li>
-<li>Peak electrical capacity required: <code>20 m² × 200 W/m² = 4.0 kW</code> (<strong><code>64.3%</code> smaller circuit breaker &amp; UPS</strong>).  </li>
-<li>Annual wall electricity (<code>75 W/m²</code> avg): <code>20 × 0.075 kW × 3,000 hrs = 4,500 kWh/yr</code> (<code>$675/yr</code>).  </li>
-<li>Added HVAC cooling load (<code>COP = 3.0</code>): <code>4,500 ÷ 3.0 = 1,500 kWh/yr</code> (<code>$225/yr</code>).  </li>
+<li><strong>Option 1 — <code>5.0V</code> SMD Wall (<code>X-Series</code> at <code>560 W/m²</code> max, <code>~190 W/m²</code> avg video load)</strong>: </li>
+<li>Peak electrical capacity required: <code>20 m² × 560 W/m² = 11.2 kW</code>. </li>
+<li>Annual wall electricity (<code>190 W/m²</code> avg): <code>20 × 0.190 kW × 3,000 hrs = 11,400 kWh/yr</code> (<code>$1,710/yr</code>). </li>
+<li>Added HVAC cooling load (<code>1 Watt heat ≈ 3.412 BTU/hr</code>, assuming <code>COP = 3.0</code>): <code>11,400 ÷ 3.0 = 3,800 kWh/yr</code> (<code>$570/yr</code>). </li>
+<li><strong>Combined energy cost</strong>: <strong><code>$2,280 / year</code></strong>. </li>
+<li><strong>Option 2 — <code>4.2V</code> Ultra-Eco Common-Cathode COB (<code>CV-PRO+</code> at <code>200 W/m²</code> max, <code>~75 W/m²</code> avg video load)</strong>: </li>
+<li>Peak electrical capacity required: <code>20 m² × 200 W/m² = 4.0 kW</code> (<strong><code>64.3%</code> smaller circuit breaker &amp; UPS</strong>). </li>
+<li>Annual wall electricity (<code>75 W/m²</code> avg): <code>20 × 0.075 kW × 3,000 hrs = 4,500 kWh/yr</code> (<code>$675/yr</code>). </li>
+<li>Added HVAC cooling load (<code>COP = 3.0</code>): <code>4,500 ÷ 3.0 = 1,500 kWh/yr</code> (<code>$225/yr</code>). </li>
 <li><strong>Combined energy cost</strong>: <strong><code>$900 / year</code></strong> — saving <strong><code>$1,380/yr</code> (<code>$4,140</code> over the 3-year standard warranty period)</strong> on a compact 20 m² wall alone, while keeping the room noticeably cooler and quieter.</li>
 </ul>
 <h3>Case B: 100 m² Outdoor Highway Billboard (<code>16 hrs/day</code>, <code>365 days/yr</code> \= <code>5,840 hrs/yr</code>, <code>$0.16/kWh</code>)</h3>
 <ul>
-<li><strong>Legacy <code>A-Series AH8</code> (<code>800 W/m²</code> max, <code>~280 W/m²</code> avg)</strong>: <code>100 × 0.280 kW × 5,840 hrs = 163,520 kWh/yr</code> \= <strong><code>$26,163.20 / year</code></strong> (<code>80 kW</code> peak feeder).  </li>
-<li><strong>Common-Cathode <code>D-PRO DH8-PRO</code> (<code>3.2V + 4.2V</code>, <code>620 W/m²</code> max, <code>~210 W/m²</code> avg)</strong>: <code>100 × 0.210 kW × 5,840 hrs = 122,640 kWh/yr</code> \= <strong><code>$19,622.40 / year</code></strong> (<code>62 kW</code> peak feeder).  </li>
+<li><strong>Legacy <code>A-Series AH8</code> (<code>800 W/m²</code> max, <code>~280 W/m²</code> avg)</strong>: <code>100 × 0.280 kW × 5,840 hrs = 163,520 kWh/yr</code> \= <strong><code>$26,163.20 / year</code></strong> (<code>80 kW</code> peak feeder). </li>
+<li><strong>Common-Cathode <code>D-PRO DH8-PRO</code> (<code>3.2V + 4.2V</code>, <code>620 W/m²</code> max, <code>~210 W/m²</code> avg)</strong>: <code>100 × 0.210 kW × 5,840 hrs = 122,640 kWh/yr</code> \= <strong><code>$19,622.40 / year</code></strong> (<code>62 kW</code> peak feeder). </li>
 <li><strong>Net Savings</strong>: <strong><code>$6,540.80 / year</code> saved</strong> (<code>$19,622</code> over 3 years) plus <strong><code>18 kW</code> less peak transformer demand</strong>.</li>
 </ul>
 <figure class="article-img">
@@ -593,8 +592,8 @@ a:hover { text-decoration: underline; }
 <h2>5. Practical Procurement &amp; Power Supply Compatibility Rules</h2>
 <p>Before switching a project spec from <code>5.0V</code> to <code>4.2V</code> or <code>3.2V + 4.2V</code> common-cathode, verify three engineering details with your supplier at Asia Vision's <a href="https://asiavisionled.com/factory">Shenzhen Factory</a>:</p>
 <ol>
-<li><strong>Dual-Output Power Supplies (<code>3.2V + 4.2V</code>) Are Not Interchangeable with <code>5.0V</code> PSUs</strong>: Never plug a spare <code>5.0V</code> power supply into a <code>3.2V + 4.2V</code> common-cathode cabinet (<code>DH6.67-PRO</code> / <code>DH8-PRO</code> / <code>ZH-PRO</code>) or a <code>4.2V</code> cabinet (<code>S-Series</code> / <code>CV-PRO</code>). Always order <strong>2%–3% same-voltage spare power supplies</strong> with your initial shipment (see our <a href="https://asiavisionled.com/blog/how-to-choose-led-display-supplier-china-2026">Spare Parts BOM Guide</a>).  </li>
-<li><strong>Verify Real-Time Screen Surface Temperature</strong>: Because common-cathode walls dissipate <code>22% to 64%</code> less heat at the PCB, touch-screen lobby installations (<a href="https://asiavisionled.com/products/cob-cv-pro">COB CV-PRO</a>) stay closer to room temperature—preventing uncomfortable radiant heat near boardroom seating and reducing thermal color drift (<code>L70</code> lifespan preservation).  </li>
+<li><strong>Dual-Output Power Supplies (<code>3.2V + 4.2V</code>) Are Not Interchangeable with <code>5.0V</code> PSUs</strong>: Never plug a spare <code>5.0V</code> power supply into a <code>3.2V + 4.2V</code> common-cathode cabinet (<code>DH6.67-PRO</code> / <code>DH8-PRO</code> / <code>ZH-PRO</code>) or a <code>4.2V</code> cabinet (<code>S-Series</code> / <code>CV-PRO</code>). Always order <strong>2%–3% same-voltage spare power supplies</strong> with your initial shipment (see our <a href="https://asiavisionled.com/blog/how-to-choose-led-display-supplier-china-2026">Spare Parts BOM Guide</a>). </li>
+<li><strong>Verify Real-Time Screen Surface Temperature</strong>: Because common-cathode walls dissipate <code>22% to 64%</code> less heat at the PCB, touch-screen lobby installations (<a href="https://asiavisionled.com/products/cob-cv-pro">COB CV-PRO</a>) stay closer to room temperature—preventing uncomfortable radiant heat near boardroom seating and reducing thermal color drift (<code>L70</code> lifespan preservation). </li>
 <li><strong>Confirm 3-Year Standard Warranty Coverage</strong>: All Asia Vision common-cathode and common-anode display systems—including <code>S-Series</code>, <code>D-PRO</code>, <code>COB CV-PRO</code>, and <code>COB CV-PRO+</code>—are aged for <strong>72 hours</strong> prior to dispatch and backed by our <strong>3-year standard warranty</strong>.</li>
 </ol>
 <figure class="article-img">

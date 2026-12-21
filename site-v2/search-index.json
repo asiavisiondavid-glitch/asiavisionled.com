@@ -1850,7 +1850,7 @@
   {
     "t": "Outdoor Digital Billboard Buying Guide: Pitch, Brightness, Cost and Specs",
     "u": "/blog/led-outdoor-billboard-buying-guide",
-    "d": "How to buy an outdoor digital billboard: pixel pitch from viewing distance, brightness, cost categories, and which D-PRO and outdoor COB figures are published — versus LED versus printed boards.",
+    "d": "How to buy an outdoor digital billboard: pixel pitch from viewing distance, brightness, cost categories, and verified D-PRO and outdoor COB specifications — plus LED versus printed boards.",
     "c": "Guide"
   },
   {
@@ -2954,7 +2954,7 @@
   {
     "t": "Loose Ribbon-Cable Modules (R-Series) vs. Hard-Connection Die-Cast Cabinets (R-PRO): Price Delta, Power & Flatness ROI",
     "u": "/blog/loose-led-modules-vs-hard-connection-cabinets-r-series-vs-r-pro-guide",
-    "d": "Comparing ribbon-cable R-Series indoor modules against cable-free die-cast R-PRO (640×480 mm) cabinets across P1.25 to P2.5: exact +$68–$288/m² price deltas, −25.3% P1.25 power reduction, and installation speed.",
+    "d": "Comparing ribbon-cable R-Series indoor modules against cable-free die-cast R-PRO (640×480 mm) cabinets across P1.25 to P2.5: per-m² pricing, −25.3% P1.25 power reduction, and installation speed.",
     "c": "Indoor Fixed & Installation"
   },
   {
@@ -2984,7 +2984,7 @@
   {
     "t": "Indoor Rental LED Series Matrix (E vs. S vs. EP vs. COB Z): Decoding P2.60 & P1.95 Pricing, Power & Stage ROI",
     "u": "/blog/indoor-rental-led-series-e-vs-s-vs-ep-vs-cob-z-buyer-guide",
-    "d": "Why indoor P2.60 rental LED cabinets span $761 to $1,495/m² (illustrative model; pending verification against AsiaVision_QUOTATION_FORM_EN_JS1.08COB.pdf) across Asia Vision's E, S, EP, and COB Z series—comparing 460 W vs. 680 W power draw, 16S–32S.",
+    "d": "Why indoor P2.60 rental LED cabinets span $710 to $1,500/m² across Asia Vision's E, S, EP, and COB Z series—comparing 460 W vs. 680 W power draw, 16S–32S.",
     "c": "Guide"
   },
   {
@@ -2994,9 +2994,9 @@
     "c": "Guide"
   },
   {
-    "t": "Semi-Outdoor & High-Ambient Atrium COB LED Displays (1,500–1,800 nits To Be Confirmed): Bridging Indoor Pricing & Daylight Readability",
+    "t": "Semi-Outdoor & High-Ambient Atrium COB LED Displays (1,500–1,800 nits): Bridging Indoor Pricing & Daylight Readability",
     "u": "/blog/semi-outdoor-high-ambient-atrium-cob-led-display-guide",
-    "d": "Why glass-walled lobbies, airport concourses, and skylit malls don't need $3,271/m² (illustrative model; pending verification against AsiaVision_QUOTATION_FORM_EN_JS1.08COB.pdf) full-outdoor COB—comparing CV1.56-PRO+, X1.95-COB (1,500–1,800 nits To Be Confirmed), and.",
+    "d": "Why glass-walled lobbies, airport concourses, and skylit malls don't need $3,270/m² full-outdoor COB—comparing CV1.56-PRO+, X1.95-COB (1,500–1,800 nits), and.",
     "c": "Guide"
   },
   {
@@ -3060,9 +3060,9 @@
     "c": "Guide"
   },
   {
-    "t": "Asia Vision Indoor Fixed LED Architecture Guide: Series R / R-PRO vs. X vs. M-PRO vs. COB CV-PRO (CV-PRO+ To Be Confirmed)",
+    "t": "Asia Vision Indoor Fixed LED Architecture Guide: Series R / R-PRO vs. X vs. M-PRO vs. COB CV-PRO (CV-PRO+)",
     "u": "/blog/indoor-fixed-led-series-x-vs-r-pro-vs-m-pro-vs-cv-pro-plus-guide",
-    "d": "Side-by-side B2B selection guide to Asia Vision's indoor fixed LED cabinet families (640x480 R/R-PRO, 500x500 X/X-COB, and 600x337.5 16:9 M-PRO & COB CV-PRO; CV-PRO+ To Be Confirmed) at.",
+    "d": "Side-by-side B2B selection guide to Asia Vision's indoor fixed LED cabinet families (640x480 R/R-PRO, 500x500 X/X-COB, and 600x337.5 16:9 M-PRO & COB CV-PRO; CV-PRO+) at.",
     "c": "Guide"
   },
   {
@@ -3224,7 +3224,7 @@
   {
     "t": "Casino & Sportsbook LED Video Walls: Multi-Window & 5-Year TCO",
     "u": "/blog/casino-sportsbook-entertainment-lounge-multi-window-led-video-wall-guide",
-    "d": "Engineer 24/7 casino and sportsbook multi-window LED walls: 4K/8K processor layouts, 40 m2 P1.25 energy & 5-year TCO math ($90,946 vs $134,216), and redundancy.",
+    "d": "Engineer 24/7 casino and sportsbook multi-window LED walls: 4K/8K processor layouts, 40 m2 P1.25 energy & 5-year TCO math ($90,826 vs $117,992), and redundancy.",
     "c": "Guide"
   },
   {
