@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mixed-Pixel-Pitch &amp; Multi-Zone LED Video Wall Spec Matching: Aligning Main Canvas, Ticker &amp; Fascia Resolutions | Asia Vision</title>
+  <meta name="description" content="Engineering spec-matching guide for mixed-pixel-pitch LED video walls. Align logical input mapping, aspect-ratio scaling, receiving card profiles, and 1G port budgets across main screens, tickers, and fascia.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/blog/mixed-pixel-pitch-multi-zone-led-video-wall-canvas-scaling-spec-guide">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Asia Vision Technology">
+  <meta property="og:title" content="Mixed-Pixel-Pitch &amp; Multi-Zone LED Video Wall Spec Matching: Aligning Main Canvas, Ticker &amp; Fascia Resolutions | Asia Vision">
+  <meta property="og:description" content="Engineering spec-matching guide for mixed-pixel-pitch LED video walls. Align logical input mapping, aspect-ratio scaling, receiving card profiles, and 1G port budgets across main screens, tickers, and fascia.">
+  <meta property="og:url" content="https://asiavisionled.com/blog/mixed-pixel-pitch-multi-zone-led-video-wall-canvas-scaling-spec-guide">
+  <meta property="og:image" content="https://asiavisionled.com/images/blog/batch26/09_mixed-pixel-pitch-multi-zone-led-video-wall-canvas-scaling-spec-guide_hero_v1.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mixed-Pixel-Pitch &amp; Multi-Zone LED Video Wall Spec Matching: Aligning Main Canvas, Ticker &amp; Fascia Resolutions | Asia Vision">
+  <meta name="twitter:description" content="Engineering spec-matching guide for mixed-pixel-pitch LED video walls. Align logical input mapping, aspect-ratio scaling, receiving card profiles, and 1G port budgets across main screens, tickers, and fascia.">
+  <meta name="twitter:image" content="https://asiavisionled.com/images/blog/batch26/09_mixed-pixel-pitch-multi-zone-led-video-wall-canvas-scaling-spec-guide_hero_v1.webp">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Mixed-Pixel-Pitch & Multi-Zone LED Video Wall Spec Matching: Aligning Main Canvas, Ticker & Fascia Resolutions",
+  "description": "Engineering spec-matching guide for mixed-pixel-pitch LED video walls. Align logical input mapping, aspect-ratio scaling, receiving card profiles, and 1G port budgets across main screens, tickers, and fascia.",
+  "image": [
+    "https://asiavisionled.com/images/blog/batch26/09_mixed-pixel-pitch-multi-zone-led-video-wall-canvas-scaling-spec-guide_hero_v1.webp"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Asia Vision Technology",
+    "url": "https://asiavisionled.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Asia Vision Technology",
+    "url": "https://asiavisionled.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://asiavisionled.com/images/logo.png"
+    }
+  },
+  "datePublished": "2026-11-30",
+  "dateModified": "2026-11-30",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://asiavisionled.com/blog/mixed-pixel-pitch-multi-zone-led-video-wall-canvas-scaling-spec-guide"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can one LED video processor drive two different pixel pitches simultaneously?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, provided the processor has sufficient total pixel capacity, enough Gigabit Ethernet ports to isolate each pitch on separate outputs, and independent scaling/layer windows for each zone's logical resolution."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does a ticker ribbon need multiple Ethernet ports if its total pixel count is low?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Wide, ultra-short ribbons (such as 6144 × 128) often exceed the horizontal pixel width limit or cabinet daisy-chain geometry of a single output port, requiring two or more ports to maintain clean rectangular mapping and frame sync."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should Asia Vision supply NovaStar or Colorlight for a mixed-pitch project?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Both NovaStar and Colorlight are supported depending on your tender specification and integrator preference; confirm the exact controller model and receiving card series in your signed Proforma Invoice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Asia Vision's 18-day factory dispatch include custom media-server programming?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The 18-day factory dispatch covers standard Shenzhen factory hardware manufacturing, 72-hour burn-in aging, and ex-works dispatch; international freight, customs clearance, and on-site media-server programming are scheduled separately."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "5. Can Asia Vision pre-configure the NovaStar processor topology before shipment?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, when a unified NovaStar control architecture and final screen layout are confirmed in the written PI, our engineering team can validate cabinet mapping and .rcfgx profiles during the 72-hour factory burn-in stage prior to our 18-day factory dispatch ."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://asiavisionled.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://asiavisionled.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Mixed-Pixel-Pitch & Multi-Zone LED Video Wall Spec Matching: Aligning Main Canvas, Ticker & Fascia Resolutions",
+      "item": "https://asiavisionled.com/blog/mixed-pixel-pitch-multi-zone-led-video-wall-canvas-scaling-spec-guide"
+    }
+  ]
+}
+  </script>
+  <style>
+
+    :root {
+      --navy: #0A1F44;
+      --navy-light: #143266;
+      --orange: #FF6B35;
+      --orange-dark: #E05520;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --text: #1E293B;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--navy-light); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--orange); }
+    .site-header {
+      background: var(--navy);
+      color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 3px solid var(--orange);
+    }
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.4px;
+      color: #fff;
+      text-decoration: none;
+    }
+    .brand span { color: var(--orange); }
+    .site-nav { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
+    .site-nav a {
+      color: #E2E8F0;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+    .site-nav a:hover { color: var(--orange); }
+    .nav-cta {
+      background: var(--orange);
+      color: #fff !important;
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-weight: 600 !important;
+    }
+    .nav-cta:hover { background: var(--orange-dark); }
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #102B5C 100%);
+      color: #fff;
+      padding: 44px 24px 52px;
+    }
+    .hero-inner {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .breadcrumb {
+      font-size: 0.86rem;
+      color: #CBD5E1;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .breadcrumb a { color: #CBD5E1; text-decoration: none; }
+    .breadcrumb a:hover { color: var(--orange); text-decoration: underline; }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 107, 53, 0.18);
+      color: #FFB090;
+      border: 1px solid rgba(255, 107, 53, 0.45);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(1.75rem, 3.2vw, 2.55rem);
+      line-height: 1.22;
+      font-weight: 800;
+      margin-bottom: 16px;
+      color: #fff;
+    }
+    .hero-meta {
+      font-size: 0.92rem;
+      color: #CBD5E1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 26px;
+    }
+    .hero-media {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.16);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+      background: #06142E;
+    }
+    .hero-media picture, .hero-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+    .article {
+      max-width: 920px;
+      margin: 36px auto 64px;
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 40px 44px;
+      box-shadow: 0 4px 24px rgba(10, 31, 68, 0.06);
+      border: 1px solid var(--border);
+    }
+    .article h2 {
+      color: var(--navy);
+      font-size: 1.55rem;
+      line-height: 1.3;
+      margin: 36px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #EEF2F7;
+    }
+    .article h3 {
+      color: var(--navy-light);
+      font-size: 1.2rem;
+      line-height: 1.35;
+      margin: 26px 0 10px;
+    }
+    .article p { margin-bottom: 16px; }
+    .article ul, .article ol {
+      margin: 0 0 18px 24px;
+    }
+    .article li { margin-bottom: 8px; }
+    .data-box {
+      background: #F1F5F9;
+      border-left: 4px solid var(--orange);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 18px 22px;
+      margin: 24px 0;
+    }
+    .data-box-title {
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+      font-size: 0.98rem;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 24px 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      min-width: 560px;
+    }
+    thead th {
+      background: var(--navy);
+      color: #fff;
+      text-align: left;
+      padding: 12px 14px;
+      font-weight: 600;
+    }
+    tbody td {
+      padding: 11px 14px;
+      border-top: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tbody tr:nth-child(even) { background: #F8FAFC; }
+    .article-img {
+      margin: 28px 0;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .article-img picture, .article-img img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .article-img figcaption {
+      padding: 12px 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: #fff;
+    }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+      background: #FAFBFD;
+    }
+    .faq-q {
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .faq-a {
+      color: var(--text);
+      margin-bottom: 0 !important;
+    }
+    .sources {
+      margin-top: 36px;
+      padding: 22px 24px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+    .sources h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .sources ul { margin-bottom: 0; font-size: 0.92rem; }
+    .related-links {
+      margin-top: 28px;
+      padding: 22px 24px;
+      background: #F1F5F9;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+    .related-links h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .related-links ul { margin-bottom: 0; }
+    .author-bio {
+      margin-top: 32px;
+      padding: 22px 24px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: var(--radius);
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+    }
+    .author-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 800;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .author-bio h3 { margin: 0 0 4px; font-size: 1.04rem; color: var(--navy); }
+    .author-bio p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    .cta-box {
+      margin-top: 32px;
+      background: linear-gradient(135deg, var(--navy) 0%, #17376E 100%);
+      color: #fff;
+      padding: 28px 30px;
+      border-radius: var(--radius);
+    }
+    .cta-box h2 {
+      color: #fff;
+      margin-top: 0;
+      border-bottom: none;
+      padding-bottom: 0;
+      font-size: 1.4rem;
+    }
+    .cta-box p { color: #E2E8F0; }
+    .cta-box a { color: #FFB090; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .cta-btn {
+      display: inline-block;
+      background: var(--orange);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.96rem;
+    }
+    .cta-btn:hover { background: var(--orange-dark); }
+    .cta-btn-sec {
+      display: inline-block;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.35);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.96rem;
+    }
+    .cta-btn-sec:hover { background: rgba(255,255,255,0.22); }
+    .site-footer {
+      background: var(--navy);
+      color: #94A3B8;
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 0.88rem;
+    }
+    .site-footer a { color: #E2E8F0; }
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 999;
+      background: #25D366;
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wa-float:hover { background: #1EBE5D; transform: translateY(-1px); }
+    @media (max-width: 720px) {
+      .article { padding: 24px 18px; margin: 20px 12px 48px; }
+      .hero { padding: 30px 18px 36px; }
+      .author-bio { flex-direction: column; }
+    }
+
+  
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="https://asiavisionled.com/">ASIA <span>VISION</span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="https://asiavisionled.com/products-v2">Products</a>
+        <a href="https://asiavisionled.com/solutions">Solutions</a>
+        <a href="https://asiavisionled.com/cases">Cases</a>
+        <a href="https://asiavisionled.com/blog/">Blog</a>
+        <a class="nav-cta" href="https://asiavisionled.com/contact">Get Quote</a>
+      </nav>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="hero-inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://asiavisionled.com/">Home</a>
+        <span>/</span>
+        <a href="https://asiavisionled.com/blog/">Blog</a>
+        <span>/</span>
+        <span>Spec Matching</span>
+      </nav>
+      <div class="hero-badge">Spec Matching</div>
+      <h1>Mixed-Pixel-Pitch &amp; Multi-Zone LED Video Wall Spec Matching: Aligning Main Canvas, Ticker &amp; Fascia Resolutions</h1>
+      <div class="hero-meta">
+        <span>By David</span>
+        <span>Updated: 2026-11-30</span>
+        <span>1,972 words</span>
+      </div>
+      <div class="hero-media">
+        <img src="https://asiavisionled.com/images/blog/batch26/09_mixed-pixel-pitch-multi-zone-led-video-wall-canvas-scaling-spec-guide_hero_v1.webp" alt="Wide indoor fine-pitch LED video wall in a commercial venue" width="1200" height="675" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+  <main class="article">
+    <div class="data-box">
+      <div class="data-box-title">Engineering Brief &amp; Scope</div>
+      <p style="margin-bottom:0;">Engineering spec-matching guide for mixed-pixel-pitch LED video walls. Align logical input mapping, aspect-ratio scaling, receiving card profiles, and 1G port budgets across main screens, tickers, and fascia.</p>
+    </div>
+<p>2026-11-30 | By David | Spec Matching</p>
+<p><strong>Quick Answer:</strong> When a venue combines a fine-pitch main LED video wall (such as P1.56) with coarser-pitch fascia ribbons or financial tickers (such as P2.5 or P3.91) under one synchronized control architecture, physical dimensions no longer scale linearly with pixel counts. To prevent stretched graphics, cropped text, and unexpected Ethernet port exhaustion, AV design engineers must separate physical surface area from the <strong>logical pixel canvas</strong>, assign distinct receiving-card <code>.rcfgx</code> profiles per pitch zone, and budget Gigabit Ethernet ports at <strong>650,000 pixels per port (8-bit @ 60 Hz)</strong> or <strong>≈325,000 pixels per port (10-bit/120 Hz)</strong> before finalizing the controller BOM.</p>
+<h2 id="why-mixed-pixel-pitch-systems-break-standard-scaling">Why Mixed-Pixel-Pitch Systems Break Standard Scaling</h2>
+<p>In a single-pitch video wall, a 16:9 physical frame maps cleanly to a 16:9 pixel grid. In a multi-zone sportsbook, financial lobby, broadcast studio, or arena concourse, the main canvas might use <a href="https://asiavisionled.com/products/m-pro">M-PRO Series</a> P1.56 (640,000/409,600/284,444 dots/m² across P1.25/P1.56/P1.87; 800 cd/㎡), while an overhead ribbon or concourse fascia uses a coarser P2.5 or P3.91 cabinet—or a <a href="https://asiavisionled.com/products/cob-z">COB Z Series</a> P1.95/P2.6 stage wing alongside a wider backdrop.</p>
+<p>If a media server outputs a single 4K frame (3840 × 2160) scaled by physical meters rather than pixel density, two failures happen immediately:
+1. <strong>Anisotropic Stretching:</strong> A 10-meter-wide P1.56 wall holds ~6,400 horizontal pixels, whereas a 10-meter-wide P3.91 fascia directly above it holds only ~2,560 horizontal pixels. Sending identical horizontal pixel density across both zones stretches typography on the coarser screen or forces severe downscaling on the main wall.
+2. <strong>Receiving-Card Profile Conflicts:</strong> Cabinets with different pixel pitches, scan rates (for example, 1/30 scan on M-PRO P1.56 vs. 1/16 scan on COB Z), and driver ICs require separate <code>.rcfgx</code> configuration files. Pushing the wrong cabinet profile across an Ethernet chain causes garbled scan lines or brightness mismatches.</p>
+<figure class="article-img"><img alt="Control room desk with a multi-zone LED video wall" loading="lazy" src="https://asiavisionled.com/images/blog/batch26/09_mixed-pixel-pitch-multi-zone-led-video-wall-canvas-scaling-spec-guide_photo1_v1.webp"/><figcaption>Control room desk with a multi-zone LED video wall</figcaption></figure>
+<h2 id="logical-input-mapping-vs-physical-cabinet-layout">Logical Input Mapping vs. Physical Cabinet Layout</h2>
+<p>The cleanest way to manage mixed-pixel-pitch walls is <strong>1:1 pixel-accurate input mapping</strong> inside your media server and video processor:
+- <strong>Canvas Partitioning:</strong> Define a dedicated pixel region (Slice / Viewport) for each physical pitch zone inside the processor's input canvas, rather than stretching one unified desktop across unlike pitches.
+- <strong>Native Aspect-Ratio Content Templates:</strong> Deliver separate media templates to the content team matching each zone's exact pixel resolution (e.g., 3840 × 2160 for the main wall, 6144 × 128 for a ticker ribbon), rather than relying on the LED controller to crop and rescale on the fly.
+- <strong>Frame-Sync (Genlock) Across Zones:</strong> When a single live feed spans both a main wall and a side fascia, verify that all sending controllers share a common Genlock or internal sync reference so motion across the pitch boundary does not tear.</p>
+<p><em>Control System Brand Note:</em> Asia Vision Technology's confirmed standard default control system brand is <strong>NovaStar</strong> (with <strong>Colorlight</strong> and <strong>Brompton</strong> also supported upon written client request in the Proforma Invoice). Both ecosystems use standard 1 Gbps RJ45 output ports rated at roughly <strong>650,000 pixels per port at 8-bit @ 60 Hz</strong> (<a href="https://www.novastar.tech/product/detail.html?catid=2&amp;id=27">NovaStar controller specs</a>; <a href="https://www.eagerled.com/colorlight-x8m-led-controller/">Colorlight X8m controller specs</a>).</p>
+<figure class="article-img"><img alt="Gigabit Ethernet port pixel budget by bit depth and frame rate" loading="lazy" src="https://asiavisionled.com/images/blog/batch26/09_mixed-pixel-pitch-multi-zone-led-video-wall-canvas-scaling-spec-guide_chart1_v1.webp"/><figcaption>Gigabit Ethernet port pixel budget by bit depth and frame rate</figcaption></figure>
+<h2 id="port-loading-math-color-depth-derating">Port Loading Math &amp; Color-Depth Derating</h2>
+<p>As documented in our <a href="https://asiavisionled.com/blog/novastar-vx1000-pro-vs-vx16s-ethernet-port-loading-guide">Gigabit Ethernet Port Loading Guide</a>, <a href="https://asiavisionled.com/blog/led-video-wall-processor-buying-guide-2026">Video Wall Processor Buying Guide</a>, and <a href="https://asiavisionled.com/blog/led-display-media-specification-guide">Media Specification Guide</a>, a 1 Gbps RJ45 output port carries <strong>650,000 pixels at 8-bit RGB @ 60 Hz</strong>. Switching to <strong>10-bit or 12-bit HDR</strong>—or doubling the frame rate to <strong>120 Hz</strong>—halves usable port capacity to <strong>≈325,000 pixels per port</strong> (exact non-halving HDR modes, if any, depend on receiving-card and firmware support).</p>
+<p>Crucially, <strong>never mix two different pixel pitches on the same RJ45 daisy-chain port</strong> unless your controller explicitly supports heterogeneous cabinet mapping and your engineer has validated scan-rate synchronization. Keeping each pitch zone on its own dedicated Ethernet ports simplifies <code>.rcfgx</code> management, prevents rectangular bounding-box waste, and isolates troubleshooting.</p>
+<h3>Illustrative Multi-Zone Venue Port Budget (10.62M Total Pixels)</h3>
+<p><em>Illustrative Model:</em> The table and chart below model a hypothetical commercial hall combining three pitch zones. Figures assume non-split cabinets, 1:1 pixel mapping, and exclude redundant loop-backup ports; actual port counts depend on cabinet dimensions and rectangular bounding-box alignment.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Zone</th>
+<th style="text-align: left;">Pixel Pitch (Illustrative)</th>
+<th style="text-align: left;">Logical Resolution (px)</th>
+<th style="text-align: left;">Total Pixels</th>
+<th style="text-align: left;">Min. RJ45 Ports (8-bit @ 60 Hz)</th>
+<th style="text-align: left;">Min. RJ45 Ports (10-bit @ 60 Hz)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Zone A: Main Canvas</strong></td>
+<td style="text-align: left;">P1.56</td>
+<td style="text-align: left;">3840 × 2160</td>
+<td style="text-align: left;">8,294,400</td>
+<td style="text-align: left;">13 ports</td>
+<td style="text-align: left;">26 ports</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Zone B: Side Fascia</strong></td>
+<td style="text-align: left;">P2.5</td>
+<td style="text-align: left;">3200 × 480</td>
+<td style="text-align: left;">1,536,000</td>
+<td style="text-align: left;">3 ports</td>
+<td style="text-align: left;">5 ports</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Zone C: Ticker Ribbon</strong></td>
+<td style="text-align: left;">P3.91</td>
+<td style="text-align: left;">6144 × 128</td>
+<td style="text-align: left;">786,432</td>
+<td style="text-align: left;">2 ports</td>
+<td style="text-align: left;">3 ports</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Combined System</strong></td>
+<td style="text-align: left;">Mixed</td>
+<td style="text-align: left;">Multi-Zone</td>
+<td style="text-align: left;"><strong>10,616,832</strong></td>
+<td style="text-align: left;"><strong>18 ports</strong></td>
+<td style="text-align: left;"><strong>34 ports</strong></td>
+</tr>
+</tbody>
+</table></div>
+<figure class="article-img"><img alt="Illustrative multi-zone venue Ethernet port budget chart" loading="lazy" src="https://asiavisionled.com/images/blog/batch26/09_mixed-pixel-pitch-multi-zone-led-video-wall-canvas-scaling-spec-guide_chart2_v1.webp"/><figcaption>Illustrative multi-zone venue Ethernet port budget chart</figcaption></figure>
+<p>Notice that at 8-bit @ 60 Hz, this 10.62M-pixel multi-zone system requires <strong>18 RJ45 ports</strong>—exceeding a single 16-port controller even before adding primary/loop-backup redundancy. If Zone A runs on a dedicated 16-port processor and Zones B + C run on a synchronized secondary controller, each pitch zone retains clean port boundaries and independent brightness/gamma curves.</p>
+<figure class="article-img"><img alt="Rear of curved LED video wall showing receiving card and data cabling" loading="lazy" src="https://asiavisionled.com/images/blog/batch26/09_mixed-pixel-pitch-multi-zone-led-video-wall-canvas-scaling-spec-guide_photo2_v1.webp"/><figcaption>Rear of curved LED video wall showing receiving card and data cabling</figcaption></figure>
+<h2 id="5-step-spec-matching-checklist-for-procurement-av-designers">5-Step Spec-Matching Checklist for Procurement &amp; AV Designers</h2>
+<ol>
+<li><strong>Lock Physical Dimensions + Native Pixel Grid Together:</strong> Require the supplier to submit a pixel-map CAD drawing showing exact cabinet count, pixel resolution per zone, and Ethernet port boundaries before ordering.</li>
+<li><strong>Confirm Control Brand &amp; Bit-Depth Mode on the PI:</strong> Specify NovaStar or Colorlight explicitly on your Proforma Invoice, along with whether the venue requires 8-bit @ 60 Hz or 10-bit HDR @ 60 Hz.</li>
+<li><strong>Isolate Ethernet Ports by Pitch Zone:</strong> Assign separate RJ45 output ports—and separate <code>.rcfgx</code> cabinet files—for the main wall, fascia, and ticker.</li>
+<li><strong>Budget Redundancy Ports Upfront:</strong> Enabling closed-loop Ethernet backup halves available primary ports on a controller; size hardware accordingly.</li>
+<li><strong>Confirm Production &amp; Dispatch Schedule:</strong> Standard hardware orders from Asia Vision's Shenzhen plant carry an <strong>18-day factory dispatch</strong> (ex-works Shenzhen, excluding international sea/air transit, customs clearance, or site delivery). Optional same-batch spare modules (typically 3%–5% recommended) are quoted as separate paid line items per pitch.</li>
+</ol>
+<h2 id="handling-frame-rate-sync-genlock-color-space-matching-physical-seam-alignment">Handling Frame-Rate Sync (Genlock), Color-Space Matching &amp; Physical Seam Alignment</h2>
+<p>When a sportsbook, broadcast studio, or trading floor pairs a fine-pitch <strong>main LED video wall</strong> (such as <a href="https://asiavisionled.com/products/m-pro">M-PRO</a> P1.56 or <a href="https://asiavisionled.com/products/cob-cv-pro">COB CV-PRO</a>) with a coarser-pitch <strong>ticker ribbon or fascia</strong> (such as <a href="https://asiavisionled.com/products/cob-z">COB Z</a> P2.6 or <a href="https://asiavisionled.com/products/x-series">X Series</a>), pixel-count math is only half the engineering challenge. Three synchronization and optical pitfalls routinely surface during commissioning:</p>
+<ol>
+<li><strong>Genlock &amp; Frame-Rate Synchronization:</strong> If the main wall runs at 60 Hz from a media server while the ticker ribbon receives an asynchronous 59.94 Hz feed on a separate processor output, fast-scrolling text and broadcast cameras will capture visible frame tearing between zones. Lock all sending ports to a unified <strong>Genlock</strong> reference inside your <strong>NovaStar</strong> processor (Asia Vision's confirmed default control system; Colorlight or Brompton supported per project spec).</li>
+<li><strong>Cross-Series White-Point &amp; Gamma Calibration:</strong> Fine-pitch SMD/GOB cabinets (<a href="https://asiavisionled.com/products/m-pro">M-PRO</a>, 800 cd/m²) and flip-chip COB cabinets (<a href="https://asiavisionled.com/products/cob-z">COB Z</a>, 1,200 cd/m²) have different native color gamuts and surface reflections. Calibrate both zones to a shared target luminance (e.g., 500–600 cd/m²) and D65 white point during site commissioning so adjacent zones look visually cohesive.</li>
+<li><strong>10-Bit vs. 8-Bit Ethernet Port Derating:</strong> Switching a zone from 8-bit to 10-bit/12-bit HDR input cuts the maximum pixel capacity per 1G Ethernet port by roughly 25%–50%. Always calculate port budgets using the <em>highest</em> intended bit depth so you do not run out of RJ45 outputs on site.</li>
+</ol>
+<h2 id="common-multi-zone-commissioning-mistakes-to-avoid">Common Multi-Zone Commissioning Mistakes to Avoid</h2>
+<p>Even experienced AV integrators encounter three avoidable issues when bringing mixed-pitch LED walls online:</p>
+<ul>
+<li><strong>Mixed Receiving Card Firmware Versions:</strong> Running different firmware builds across main-wall and ticker receiving cards causes subtle frame-offset tearing; standardize all <strong>NovaStar</strong> receiving cards to a single verified firmware package during factory FAT.</li>
+<li><strong>Asymmetric Scaling Artifacts on Fine Text:</strong> Avoid non-integer fractional scaling on financial tickers or scoreboard clocks—design media-server output canvases to match each zone's exact native pixel matrix.</li>
+<li><strong>Missing Spare Mapping Files:</strong> Archive separate <code>.rcfgx</code> and cabinet-topology backup files on-site for every zone so a failed receiving card can be swapped in minutes.</li>
+</ul>
+<h2 id="pre-po-multi-zone-submittal-18-day-factory-dispatch-alignment">Pre-PO Multi-Zone Submittal &amp; 18-Day Factory Dispatch Alignment</h2>
+<p>Before issuing a purchase order for a multi-zone display package, require an explicit <strong>System Topology &amp; Port-Loading Diagram</strong> attached to your written Proforma Invoice:</p>
+<ul>
+<li><strong>Itemize Separate <code>.rcfgx</code> Profiles:</strong> Confirm that each pixel pitch zone ships with its own factory-verified receiving card configuration file and pre-mapped cabinet topology.</li>
+<li><strong>Lock Optional Paid Spares per Pitch:</strong> Order <code>3%–5%</code> optional paid spare modules, power supplies, and receiving cards <em>separately for each distinct pixel pitch and series</em> in the project.</li>
+<li><strong>Anchor Delivery on 18-Day Factory Dispatch:</strong> Asia Vision's confirmed production lead time is <strong>18-day factory dispatch</strong> from our <a href="https://asiavisionled.com/factory">Shenzhen Factory</a> after order confirmation (including 72-hour burn-in aging), excluding ocean/air transit.</li>
+</ul>
+<hr/>
+<h2 id="frequently-asked-questions-faq">Frequently Asked Questions (FAQ)</h2><div class="faq-item"><div class="faq-q">Can one LED video processor drive two different pixel pitches simultaneously?</div><p class="faq-a">Yes, provided the processor has sufficient total pixel capacity, enough Gigabit Ethernet ports to isolate each pitch on separate outputs, and independent scaling/layer windows for each zone's logical resolution.</p></div><div class="faq-item"><div class="faq-q">Why does a ticker ribbon need multiple Ethernet ports if its total pixel count is low?</div><p class="faq-a">Wide, ultra-short ribbons (such as 6144 × 128) often exceed the horizontal pixel width limit or cabinet daisy-chain geometry of a single output port, requiring two or more ports to maintain clean rectangular mapping and frame sync.</p></div><div class="faq-item"><div class="faq-q">Should Asia Vision supply NovaStar or Colorlight for a mixed-pitch project?</div><p class="faq-a">Both NovaStar and Colorlight are supported depending on your tender specification and integrator preference; confirm the exact controller model and receiving card series in your signed Proforma Invoice.</p></div><div class="faq-item"><div class="faq-q">Does Asia Vision's 18-day factory dispatch include custom media-server programming?</div><p class="faq-a">No. The <strong>18-day factory dispatch</strong> covers standard Shenzhen factory hardware manufacturing, 72-hour burn-in aging, and ex-works dispatch; international freight, customs clearance, and on-site media-server programming are scheduled separately.</p></div><div class="faq-item"><div class="faq-q">5. Can Asia Vision pre-configure the NovaStar processor topology before shipment?</div><p class="faq-a">Yes, when a unified <strong>NovaStar</strong> control architecture and final screen layout are confirmed in the written PI, our engineering team can validate cabinet mapping and <code>.rcfgx</code> profiles during the 72-hour factory burn-in stage prior to our <strong>18-day factory dispatch</strong>.</p></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<h2 id="sources-and-further-reading">Sources and Further Reading</h2>
+<ul>
+<li><a href="https://asiavisionled.com/products/m-pro">Asia Vision — M-PRO 16:9 Indoor Small-Pitch Series</a></li>
+<li><a href="https://asiavisionled.com/products/cob-z">Asia Vision — COB Z Flip-Chip COB Rental Series</a></li>
+<li><a href="https://asiavisionled.com/products/x-series">Asia Vision — X Series Multi-Tech All-Platform</a></li>
+<li><a href="https://asiavisionled.com/factory">Asia Vision — Shenzhen Factory &amp; 72-Hour Burn-In</a></li>
+</ul>
+<h2 id="related-articles">Related Articles</h2>
+<ul>
+<li><a href="https://asiavisionled.com/blog/led-video-wall-processor-buying-guide-2026">LED Video Wall Processor Buying Guide 2026</a></li>
+<li><a href="https://asiavisionled.com/blog/led-display-media-specification-guide">LED Display Media Specification Guide</a></li>
+<li><a href="https://asiavisionled.com/blog/led-display-control-room-operations">LED Display Control Room Operations Guide</a></li>
+</ul>
+<h2 id="about-the-author">About the Author</h2>
+<p><strong>David</strong> is an export compliance and commercial procurement specialist at <a href="https://asiavisionled.com/factory">Asia Vision Technology</a>, a Shenzhen-based LED display manufacturer established in 2021. He reviews factory quotations, Proforma Invoice (PI) terms, technical submittals, and export logistics documentation for B2B buyers and AV system integrators worldwide.</p>
+<h2 id="request-a-project-quotation">Request a Project Quotation</h2>
+<p>Ready to lock technical specifications, factory lead times, and commercial terms for your next LED video wall project? Contact the <a href="https://asiavisionled.com/contact">Asia Vision Engineering &amp; Export Team</a> with your target pixel pitch, screen dimensions, mounting environment, and destination port to receive an itemized factory quotation within 24 hours.</p>
+    <div class="cta-box">
+      <h2>Request a Factory Specification and Quote</h2>
+      <p>Send your wall size, pixel pitch, viewing distance, and installation environment to Asia Vision Technology. Standard production at the 5,000 m² Shenzhen factory includes a 72-hour burn-in and 18-day factory dispatch.</p>
+      <div class="cta-actions">
+        <a class="cta-btn" href="https://asiavisionled.com/contact">Request Engineering Quote</a>
+        <a class="cta-btn-sec" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 Asia Vision Technology Co., Ltd. Shenzhen, China. | <a href="https://asiavisionled.com/products-v2">Products</a> &middot; <a href="https://asiavisionled.com/blog/">Blog</a> &middot; <a href="https://asiavisionled.com/contact">Contact</a></p>
+  </footer>
+  <a class="wa-float" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer" aria-label="Chat with Asia Vision on WhatsApp">
+    WhatsApp Engineering Support
+  </a>
+</body>
+</html>
