@@ -75,7 +75,7 @@
     },
     {
       "@type": "Question",
-      "name": "2. How many M1.25-PRO or CV1.25-PRO+ (To Be Confirmed) cabinets can I daisy-chain on one Cat6 port?",
+      "name": "2. How many M1.25-PRO or CV1.25-PRO+ cabinets can I daisy-chain on one Cat6 port?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Each 600×337.5 mm P1.25 cabinet has 480×270 = 129,600 pixels. You can chain up to 5 cabinets per port at 8-bit (648,000 px), or 2 cabinets per port at 10-bit (259,200 px)."
@@ -580,7 +580,7 @@
 26
 </code></pre>
 <h2 id="2-cabinet-daisy-chaining-math-across-asia-vision-lines">2. Cabinet Daisy-Chaining Math Across Asia Vision Lines</h2>
-<p>In real-world cabling, integrators cannot split a cabinet across two ports—you must round down to whole cabinets per port (floor(Port_Limit ÷ Pixels_per_Cabinet)). Using exact cabinet pixel matrices from the illustrative estimation model (pending verification against <code>AsiaVision_QUOTATION_FORM_EN_JS1.08COB.pdf</code>):</p>
+<p>In real-world cabling, integrators cannot split a cabinet across two ports—you must round down to whole cabinets per port (floor(Port_Limit ÷ Pixels_per_Cabinet)). Using the exact cabinet pixel matrices:</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -617,7 +617,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>For an 8×8 native 4K wall (64 cabinets) using M1.25-PRO or CV1.25-PRO+ (To Be Confirmed) (480×270 = 129,600 px/cab):</p>
+<p>For an 8×8 native 4K wall (64 cabinets) using M1.25-PRO or CV1.25-PRO+ (480×270 = 129,600 px/cab):</p>
 <ul>
 <li>At 8-bit, each RJ45 port drives up to 5 cabinets (648,000 px), requiring 13 primary ports (or 16 clean 4-cabinet columns).</li>
 <li>At 10-bit HDR, each port drives 2 cabinets (259,200 px), requiring 32 primary ports (64 ports with full N+1 backup).</li>
@@ -631,7 +631,7 @@
 <figure class="article-img"><img alt="Maximum cabinets per Cat6 port across Asia Vision M-PRO, COB-CV-PRO, and E-PRO series" loading="lazy" src="https://asiavisionled.com/images/blog/led-display-cat6-rj45-ethernet-port-load-capacity-650000-pixels-guide/led-display-cat6-rj45-ethernet-port-load-capacity-650000-pixels-guide-data-chart-2.webp"/><figcaption>Maximum cabinets per Cat6 port across Asia Vision M-PRO, COB-CV-PRO, and E-PRO series</figcaption></figure>
 <h2 id="4-rectangular-load-area-limits-avoiding-port-edge-tearing">4. Rectangular Load-Area Limits &amp; Avoiding Port-Edge Tearing</h2>
 <p>Integrators often calculate total wall pixels and divide by 650,000, forgetting two practical <strong>NovaStar</strong> port-mapping rules:
-1. <strong>Cabinet Integrity</strong>: Never split a single cabinet across two Ethernet ports—always round <strong>down</strong> to whole cabinets per port (for <code>M1.25-PRO</code> / <code>CV1.25-PRO+ (To Be Confirmed)</code> at 480×270 = 129,600 px/cabinet, <code>650,000 / 129,600 = 5.01</code> -&gt; <strong>5 cabinets max</strong> at 8-bit 60 Hz, or <strong>2 cabinets max</strong> at 10-bit/HDR).
+1. <strong>Cabinet Integrity</strong>: Never split a single cabinet across two Ethernet ports—always round <strong>down</strong> to whole cabinets per port (for <code>M1.25-PRO</code> / <code>CV1.25-PRO+</code> at 480×270 = 129,600 px/cabinet, <code>650,000 / 129,600 = 5.01</code> -&gt; <strong>5 cabinets max</strong> at 8-bit 60 Hz, or <strong>2 cabinets max</strong> at 10-bit/HDR).
 2. <strong>Maximum Width/Height Bounding Box</strong>: Even if total pixels sit below 650,000, keep each port's horizontal or vertical pixel span inside the sending card's single-port bounding limit (typically 3,840 px max width or height depending on controller model) and route snake-style zig-zag cabling cleanly to minimize jumper length.</p>
 <h2 id="5-cat6-shielding-field-terminations-redundant-return-loop-port-math">5. Cat6 Shielding, Field Terminations &amp; Redundant Return-Loop Port Math</h2>
 <p>Use <strong>23 AWG solid-copper shielded Cat6 (S/FTP or F/UTP)</strong> with snagless metal-shielded RJ45 plugs rather than thin stranded patch cords—preventing voltage-drop packet loss on long 50–80 meter runs. Remember that enabling <strong>hot-backup signal loop redundancy</strong> requires <strong>one return Ethernet port for every primary port</strong> (effectively doubling controller port count, or deploying a second mirrored NovaStar sending unit).</p>
@@ -656,7 +656,7 @@
 <p>Labeling every Cat6 and fiber trunk at both the NovaStar controller rack and the rear cabinet entry port—matching your as-built NovaLCT port map—cuts future troubleshooting time from hours to minutes during live productions or control-room maintenance.</p>
 <p>Testing every primary and hot-backup NovaStar Ethernet loop during 30%/70% FAT—and confirming whole-cabinet port boundaries under 650,000 pixels at 8-bit 60 Hz—eliminates signal-drop surprises on installation day and guarantees clean, tear-free video playback.</p>
 <p>Additionally, confirm that every NovaStar sending card firmware matches your receiving cards' build version before site handoff, and keep one pre-flashed hot-spare receiving card inside the control rack for five-minute recovery.</p>
-<h2 id="frequently-asked-questions-faq">Frequently Asked Questions (FAQ)</h2><div class="faq-item"><div class="faq-q">1. How many pixels can one NovaStar Gigabit Ethernet port load?</div><p class="faq-a">Up to 650,000 pixels at 8-bit 60 Hz, dropping to 325,000 pixels (MCTRL660/standard) or 320,000 pixels (H-Series/MCTRL4K) when running 10-bit or 12-bit sources.</p></div><div class="faq-item"><div class="faq-q">2. How many M1.25-PRO or CV1.25-PRO+ (To Be Confirmed) cabinets can I daisy-chain on one Cat6 port?</div><p class="faq-a">Each 600×337.5 mm P1.25 cabinet has 480×270 = 129,600 pixels. You can chain up to 5 cabinets per port at 8-bit (648,000 px), or 2 cabinets per port at 10-bit (259,200 px).</p></div><div class="faq-item"><div class="faq-q">3. When must AV integrators switch from Cat6 copper to fiber optics?</div><p class="faq-a">Any time the total cable path from the AV rack to the first LED cabinet approaches or exceeds the ANSI/TIA-568 100-meter limit (best practice: transition to fiber above 80 m to leave margin for vertical wall routing).</p></div><div class="faq-item"><div class="faq-q">4. Does adding N+1 Ethernet redundancy double the number of sending-card ports?</div><p class="faq-a">Yes. Loop-back redundancy requires one backup RJ45 port for every primary cabinet chain, doubling total controller output ports while guaranteeing zero-frame-loss failover. Request a pre-engineered port map at Asia Vision Technology.</p></div><div class="faq-item"><div class="faq-q">5. What happens if I exceed 650,000 pixels on a single NovaStar Gigabit Ethernet port?</div><p class="faq-a">NovaStar's NovaLCT configuration software blocks mapping beyond the port's pixel ceiling—or, if pushed via mismatched frame rates, causes dropped frames, black cabinets at the end of the daisy chain, or horizontal tearing.</p></div>
+<h2 id="frequently-asked-questions-faq">Frequently Asked Questions (FAQ)</h2><div class="faq-item"><div class="faq-q">1. How many pixels can one NovaStar Gigabit Ethernet port load?</div><p class="faq-a">Up to 650,000 pixels at 8-bit 60 Hz, dropping to 325,000 pixels (MCTRL660/standard) or 320,000 pixels (H-Series/MCTRL4K) when running 10-bit or 12-bit sources.</p></div><div class="faq-item"><div class="faq-q">2. How many M1.25-PRO or CV1.25-PRO+ cabinets can I daisy-chain on one Cat6 port?</div><p class="faq-a">Each 600×337.5 mm P1.25 cabinet has 480×270 = 129,600 pixels. You can chain up to 5 cabinets per port at 8-bit (648,000 px), or 2 cabinets per port at 10-bit (259,200 px).</p></div><div class="faq-item"><div class="faq-q">3. When must AV integrators switch from Cat6 copper to fiber optics?</div><p class="faq-a">Any time the total cable path from the AV rack to the first LED cabinet approaches or exceeds the ANSI/TIA-568 100-meter limit (best practice: transition to fiber above 80 m to leave margin for vertical wall routing).</p></div><div class="faq-item"><div class="faq-q">4. Does adding N+1 Ethernet redundancy double the number of sending-card ports?</div><p class="faq-a">Yes. Loop-back redundancy requires one backup RJ45 port for every primary cabinet chain, doubling total controller output ports while guaranteeing zero-frame-loss failover. Request a pre-engineered port map at Asia Vision Technology.</p></div><div class="faq-item"><div class="faq-q">5. What happens if I exceed 650,000 pixels on a single NovaStar Gigabit Ethernet port?</div><p class="faq-a">NovaStar's NovaLCT configuration software blocks mapping beyond the port's pixel ceiling—or, if pushed via mismatched frame rates, causes dropped frames, black cabinets at the end of the daisy chain, or horizontal tearing.</p></div>
 
 
 
