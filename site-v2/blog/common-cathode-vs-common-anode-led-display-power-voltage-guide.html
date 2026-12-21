@@ -452,7 +452,7 @@ a:hover { text-decoration: underline; }
 <p>In a <strong>common anode</strong> LED circuit, all three RGB anodes share a single positive voltage rail—historically <strong>5.0 V</strong> (or <strong>4.2 V</strong> in newer indoor SMD platforms). Because the green and blue dies need over 3.0 V plus driver IC headroom, the shared rail cannot drop below ~4.2–5.0 V. Consequently, the red channel—which only needs ~2.0 V—must burn off <strong>2.0–3.0 V of excess voltage</strong> across the constant-current driver IC and PCB traces as pure Joule heat.</p>
 <p>In a <strong>common cathode</strong> architecture, the polarity is reversed: the cathodes share a common ground path, and the power supply feeds <strong>two independent positive rails</strong>:</p>
 <ul>
-<li><strong>Low-voltage rail (~2.8–3.2 V)</strong> dedicated exclusively to the red LED dies.  </li>
+<li><strong>Low-voltage rail (~2.8–3.2 V)</strong> dedicated exclusively to the red LED dies. </li>
 <li><strong>Higher-voltage rail (~3.8–4.2 V)</strong> dedicated to the green and blue LED dies.</li>
 </ul>
 <p>By trimming excess voltage headroom on the red channel, common cathode designs slash resistive power loss inside the driver IC, lower PCB surface temperature, and reduce cooling demand.</p>
@@ -535,14 +535,14 @@ a:hover { text-decoration: underline; }
 </figure>
 <p>Notice two key takeaways for procurement engineers:</p>
 <ol>
-<li><strong>Outdoor brightness does not require 850 W/m².</strong> Both <code>AH4</code> (5V common anode) and <code>DH4-PRO</code> (3.2V/4.2V common cathode) deliver outdoor daylight brightness (5,000–6,000 nits) at P4 pitch (<code>62,500 px/m²</code>), yet <code>D-PRO</code> trims peak draw by <strong>230 W/m² (−27.1%)</strong>.  </li>
+<li><strong>Outdoor brightness does not require 850 W/m².</strong> Both <code>AH4</code> (5V common anode) and <code>DH4-PRO</code> (3.2V/4.2V common cathode) deliver outdoor daylight brightness (5,000–6,000 nits) at P4 pitch (<code>62,500 px/m²</code>), yet <code>D-PRO</code> trims peak draw by <strong>230 W/m² (−27.1%)</strong>. </li>
 <li><strong>Indoor COB efficiency compounds with low-voltage rails.</strong> Upgrading from a standard 4.2V common anode <code>M1.25-PRO</code> (<strong>560 W/m²</strong>) to <code>CV1.25-PRO+</code> (<strong>200 W/m²</strong>) cuts peak power by <strong>64.3%</strong>—dramatically reducing HVAC cooling load in 24/7 control rooms and boardrooms.</li>
 </ol>
 <h2>5-Year Electricity Cost Model: 50 m² Outdoor Screen</h2>
 <p>To quantify total cost of ownership (TCO), consider a standard <strong>50 m² outdoor commercial LED wall</strong> operating <strong>16 hours per day, 365 days per year</strong> (29,200 operating hours over 5 years) at a realistic <strong>35% average dynamic video load</strong> (typical mixed commercial content rather than 100% static white):</p>
 <ul>
-<li><strong>A-Series 5V Common Anode (850 W/m² peak)</strong>: 50 × 850 × 0.35 / 1,000 = <strong>14.875 kW</strong> average draw → <strong>434,350 kWh</strong> over 5 years.  </li>
-<li><strong>D-PRO Common Cathode (620 W/m² peak)</strong>: 50 × 620 × 0.35 / 1,000 = <strong>10.850 kW</strong> average draw → <strong>316,820 kWh</strong> over 5 years.  </li>
+<li><strong>A-Series 5V Common Anode (850 W/m² peak)</strong>: 50 × 850 × 0.35 / 1,000 = <strong>14.875 kW</strong> average draw → <strong>434,350 kWh</strong> over 5 years. </li>
+<li><strong>D-PRO Common Cathode (620 W/m² peak)</strong>: 50 × 620 × 0.35 / 1,000 = <strong>10.850 kW</strong> average draw → <strong>316,820 kWh</strong> over 5 years. </li>
 <li><strong>5-Year Energy Reduction</strong>: <strong>117,530 kWh saved</strong> (−27.1%).</li>
 </ul>
 <div class="table-wrap"><table>
@@ -584,8 +584,8 @@ a:hover { text-decoration: underline; }
 </figure>
 <p>Now cross-check the upfront hardware delta on the same 50 m² wall using factory EXW pricing:</p>
 <ul>
-<li><code>AH4</code> (5V): <code>$559/m²</code> × 50 m² = <strong>$27,950</strong> </li>
-<li><code>DH4-PRO</code> (Common Cathode, front-service): <code>$897/m²</code> × 50 m² = <strong>$44,850</strong> (a <code>$16,900</code> upfront delta, which includes front-and-rear maintenance hardware as well as common cathode power).  </li>
+<li><code>AH4</code> (5V): <code>$520/m²</code> × 50 m² = <strong>$26,000</strong> </li>
+<li><code>DH4-PRO</code> (Common Cathode, front-service): <code>$830/m²</code> × 50 m² = <strong>$41,500</strong> (a <code>$16,900</code> upfront delta, which includes front-and-rear maintenance hardware as well as common cathode power). </li>
 <li>At <strong>$0.18/kWh</strong>, electricity savings alone (<strong>$21,155</strong>) fully recover the entire <code>$16,900</code> hardware premium inside <strong>4.0 years</strong>—before even counting reduced HVAC/fan maintenance or longer LED lumen life from cooler junction temperatures.</li>
 </ul>
 <h2>Engineering Trade-Offs &amp; Procurement Checklist</h2>
@@ -597,9 +597,9 @@ a:hover { text-decoration: underline; }
 <figcaption>Mandatory 72-hour continuous burn-in aging test at Asia Vision's 5,000 m2 Shenzhen factory verifying thermal stability and power-rail consistency before dispatch (Asia Vision factory photo).</figcaption>
 </figure>
 <ul>
-<li><strong>Choose Common Cathode (3.2V/4.2V)</strong> when operating hours exceed <strong>10 hours/day</strong>, utility rates exceed <strong>$0.15/kWh</strong>, ambient summer temperatures exceed <strong>35°C</strong>, or electrical feeder capacity on site is constrained.  </li>
-<li><strong>Common Anode (4.2V/5V) remains viable</strong> for intermittent rental touring (e.g., <a href="https://asiavisionled.com/products/e-pro">E-PRO</a> or <code>E-Series</code> stages running 4–8 hours per show) where lowest upfront CapEx per square meter outweighs multi-year utility burn.  </li>
-<li><strong>Verify Dual-Rail PSU Spare Parts</strong>: Common cathode cabinets use dual-output power supplies (3.2V + 4.2V). Confirm that your spare-part kit specifies dual-rail PSUs rather than standard 5V single-output units, as they are not interchangeable.  </li>
+<li><strong>Choose Common Cathode (3.2V/4.2V)</strong> when operating hours exceed <strong>10 hours/day</strong>, utility rates exceed <strong>$0.15/kWh</strong>, ambient summer temperatures exceed <strong>35°C</strong>, or electrical feeder capacity on site is constrained. </li>
+<li><strong>Common Anode (4.2V/5V) remains viable</strong> for intermittent rental touring (e.g., <a href="https://asiavisionled.com/products/e-pro">E-PRO</a> or <code>E-Series</code> stages running 4–8 hours per show) where lowest upfront CapEx per square meter outweighs multi-year utility burn. </li>
+<li><strong>Verify Dual-Rail PSU Spare Parts</strong>: Common cathode cabinets use dual-output power supplies (3.2V + 4.2V). Confirm that your spare-part kit specifies dual-rail PSUs rather than standard 5V single-output units, as they are not interchangeable. </li>
 <li><strong>Confirm Refresh Rate Across SKUs</strong>: On <code>D-PRO</code> quotes, note that <code>DH4-PRO</code> and <code>DH5-PRO</code> list <code>1920 Hz</code> (<code>ICN2049</code>), while <code>DH6.67-PRO</code>, <code>DH8-PRO</code>, and <code>DH10-PRO</code> list <code>7680 Hz 14Bit</code> (<code>ICN1065L</code>). Request high-refresh driver ICs explicitly if camera broadcast shooting is planned.</li>
 </ul>
     <section class="faq-section" id="faq">
