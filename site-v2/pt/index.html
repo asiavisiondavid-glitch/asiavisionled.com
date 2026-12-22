@@ -2497,7 +2497,7 @@ function doSearch() {
   for (var i = 0; i < allProducts.length; i++) {
     var p = allProducts[i];
     if (p.name.toLowerCase().indexOf(q) > -1 || p.desc.toLowerCase().indexOf(q) > -1) {
-      h += '<a href="/pt/products/' + p.id + '"><img loading="lazy" decoding="async" src="/images/products/' + p.id + '.' + p.ext + '" alt="' + p.name + '"><div><strong>' + p.name + '</strong><br><small style="opacity:0.5">' + p.desc + '</small></div></a>';
+      h += '<a href="/pt/products-v2' + p.id + '"><img loading="lazy" decoding="async" src="/images/products/' + p.id + '.' + p.ext + '" alt="' + p.name + '"><div><strong>' + p.name + '</strong><br><small style="opacity:0.5">' + p.desc + '</small></div></a>';
     }
   }
   r.innerHTML = h || '<p style="color:var(--white-50);padding:16px;text-align:center">No products found</p>';
