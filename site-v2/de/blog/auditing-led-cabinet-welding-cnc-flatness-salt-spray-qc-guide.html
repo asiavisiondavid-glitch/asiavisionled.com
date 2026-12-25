@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="de" data-locale-code="de" data-public-prefix="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prüfung von LED-Cabinet-Schweißnähten, Druckguss-CNC-Planheitstoleranzen &amp; Salzsprühnebel-Pulverbeschichtungs-QC im Werk | Asia Vision</title>
+  <meta name="description" content="Wie mechanische QA-Ingenieure die CNC-Passflächenplanheit von LED-Cabinets, Aluminiumlegierungs-Werksprüfzeugnisse (6063-T5 vs. T4), Schweißnahtintegrität und Salzsprühnebel-Protokolle für Außen-Pulverbeschichtungen prüfen.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/de/blog/auditing-led-cabinet-welding-cnc-flatness-salt-spray-qc-guide">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+<meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="Asia Vision Technology">
+  <meta property="og:title" content="Prüfung von LED-Cabinet-Schweißnähten, Druckguss-CNC-Planheitstoleranzen &amp; Salzsprühnebel-Pulverbeschichtungs-QC im Werk | Asia Vision">
+  <meta property="og:description" content="Wie mechanische QA-Ingenieure die CNC-Passflächenplanheit von LED-Cabinets, Aluminiumlegierungs-Werksprüfzeugnisse (6063-T5 vs. T4), Schweißnahtintegrität und Salzsprühnebel-Protokolle für Außen-Pulverbeschichtungen prüfen.">
+  <meta property="og:url" content="https://asiavisionled.com/de/blog/auditing-led-cabinet-welding-cnc-flatness-salt-spray-qc-guide">
+  <meta property="og:image" content="https://asiavisionled.com/images/blog/batch27/11_auditing-led-cabinet-welding-cnc-flatness-salt-spray-qc-guide_hero_v1.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Prüfung von LED-Cabinet-Schweißnähten, Druckguss-CNC-Planheitstoleranzen &amp; Salzsprühnebel-Pulverbeschichtungs-QC im Werk | Asia Vision">
+  <meta name="twitter:description" content="Wie mechanische QA-Ingenieure die CNC-Passflächenplanheit von LED-Cabinets, Aluminiumlegierungs-Werksprüfzeugnisse (6063-T5 vs. T4), Schweißnahtintegrität und Salzsprühnebel-Protokolle für Außen-Pulverbeschichtungen prüfen.">
+  <meta name="twitter:image" content="https://asiavisionled.com/images/blog/batch27/11_auditing-led-cabinet-welding-cnc-flatness-salt-spray-qc-guide_hero_v1.webp">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Prüfung von LED-Cabinet-Schweißnähten, Druckguss-CNC-Planheitstoleranzen & Salzsprühnebel-Pulverbeschichtungs-QC im Werk", "description": "Wie mechanische QA-Ingenieure die CNC-Passflächenplanheit von LED-Cabinets, Aluminiumlegierungs-Werksprüfzeugnisse (6063-T5 vs. T4), Schweißnahtintegrität und Salzsprühnebel-Protokolle für Außen-Pulverbeschichtungen prüfen.", "image": ["https://asiavisionled.com/images/blog/batch27/11_auditing-led-cabinet-welding-cnc-flatness-salt-spray-qc-guide_hero_v1.webp"], "author": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com"}, "publisher": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com", "logo": {"@type": "ImageObject", "url": "https://asiavisionled.com/images/logo.png"}}, "datePublished": "2026-11-30", "dateModified": "2026-11-30", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://asiavisionled.com/de/blog/auditing-led-cabinet-welding-cnc-flatness-salt-spray-qc-guide"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Warum können Monteure mangelhafte Cabinet-Planheit vor Ort nicht einfach mit Unterlegscheiben ausgleichen?", "acceptedAnswer": {"@type": "Answer", "text": "Unterlegscheiben können zwar leichte Unebenheiten der Stahl-Unterkonstruktion korrigieren, jedoch keine verzogene Cabinet-Frontfläche oder eine nicht rechtwinklige CNC-Passkante beheben, ohne die PCB-Module mechanisch zu verspannen und ungleichmäßige Fugen zu erzeugen."}}, {"@type": "Question", "name": "Sind 500-Stunden- oder 1.000-Stunden-Salzsprühnebelberichte automatisch bei jeder Outdoor-LED-Bestellung enthalten?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Standard-Exportaufträge umfassen die werkseitige OQC-Prüfung, während projektspezifische Salzsprühnebel-Prüfdauern, Werksprüfzeugnisse (MTRs) und Zertifizierungen externer Prüflabore schriftlich in der Proforma-Rechnung (PI) bestätigt und einzeln aufgeführt werden müssen."}}, {"@type": "Question", "name": "Bietet Asia Vision Outdoor-Cabinets aus Aluminiumdruckguss für frontseitig wartbare Installationen an?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Unsere D-PRO Serie (P5–P10, 480×320 mm Aluminiumdruckguss-Modul) und die COB EH-PRO Serie (500×500×90 mm Aluminiumdruckguss, IP65) sind für feste Außeninstallationen im Rahmen unseres 18-Tage-Werksversands ab Shenzhen ausgelegt."}}, {"@type": "Question", "name": "Wie lässt sich eine Substitution durch 6063-T4 während eines Audits am schnellsten aufdecken?", "acceptedAnswer": {"@type": "Answer", "text": "Gleichen Sie die auf dem rohen Aluminium-Strangpressbündel aufgedruckte Schmelz- bzw. Chargennummer mit dem unterzeichneten Werksprüfzeugnis (MTR) ab und prüfen Sie die Rockwell- oder Webster-Härtewerte direkt in der Fertigung."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://asiavisionled.com/de/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://asiavisionled.com/de/blog/"}, {"@type": "ListItem", "position": 3, "name": "Prüfung von LED-Cabinet-Schweißnähten, Druckguss-CNC-Planheitstoleranzen & Salzsprühnebel-Pulverbeschichtungs-QC im Werk", "item": "https://asiavisionled.com/de/blog/auditing-led-cabinet-welding-cnc-flatness-salt-spray-qc-guide"}]}</script>
+  <style>
+
+    :root {
+      --navy: #0A1F44;
+      --navy-light: #143266;
+      --orange: #FF6B35;
+      --orange-dark: #E05520;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --text: #1E293B;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--navy-light); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--orange); }
+    .site-header {
+      background: var(--navy);
+      color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 3px solid var(--orange);
+    }
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.4px;
+      color: #fff;
+      text-decoration: none;
+    }
+    .brand span { color: var(--orange); }
+    .site-nav { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
+    .site-nav a {
+      color: #E2E8F0;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+    .site-nav a:hover { color: var(--orange); }
+    .nav-cta {
+      background: var(--orange);
+      color: #fff !important;
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-weight: 600 !important;
+    }
+    .nav-cta:hover { background: var(--orange-dark); }
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #102B5C 100%);
+      color: #fff;
+      padding: 44px 24px 52px;
+    }
+    .hero-inner {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .breadcrumb {
+      font-size: 0.86rem;
+      color: #CBD5E1;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .breadcrumb a { color: #CBD5E1; text-decoration: none; }
+    .breadcrumb a:hover { color: var(--orange); text-decoration: underline; }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 107, 53, 0.18);
+      color: #FFB090;
+      border: 1px solid rgba(255, 107, 53, 0.45);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(1.75rem, 3.2vw, 2.55rem);
+      line-height: 1.22;
+      font-weight: 800;
+      margin-bottom: 16px;
+      color: #fff;
+    }
+    .hero-meta {
+      font-size: 0.92rem;
+      color: #CBD5E1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 26px;
+    }
+    .hero-media {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.16);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+      background: #06142E;
+    }
+    .hero-media picture, .hero-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+    .article {
+      max-width: 920px;
+      margin: 36px auto 64px;
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 40px 44px;
+      box-shadow: 0 4px 24px rgba(10, 31, 68, 0.06);
+      border: 1px solid var(--border);
+    }
+    .article h2 {
+      color: var(--navy);
+      font-size: 1.55rem;
+      line-height: 1.3;
+      margin: 36px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #EEF2F7;
+    }
+    .article h3 {
+      color: var(--navy-light);
+      font-size: 1.2rem;
+      line-height: 1.35;
+      margin: 26px 0 10px;
+    }
+    .article p { margin-bottom: 16px; }
+    .article ul, .article ol {
+      margin: 0 0 18px 24px;
+    }
+    .article li { margin-bottom: 8px; }
+    .data-box {
+      background: #F1F5F9;
+      border-left: 4px solid var(--orange);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 18px 22px;
+      margin: 24px 0;
+    }
+    .data-box-title {
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+      font-size: 0.98rem;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 24px 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      min-width: 560px;
+    }
+    thead th {
+      background: var(--navy);
+      color: #fff;
+      text-align: left;
+      padding: 12px 14px;
+      font-weight: 600;
+    }
+    tbody td {
+      padding: 11px 14px;
+      border-top: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tbody tr:nth-child(even) { background: #F8FAFC; }
+    .article-img {
+      margin: 28px 0;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .article-img picture, .article-img img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .article-img figcaption {
+      padding: 12px 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: #fff;
+    }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+      background: #FAFBFD;
+    }
+    .faq-q {
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .faq-a {
+      color: var(--text);
+      margin-bottom: 0 !important;
+    }
+    .sources {
+      margin-top: 36px;
+      padding: 22px 24px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+    .sources h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .sources ul { margin-bottom: 0; font-size: 0.92rem; }
+    .related-links {
+      margin-top: 28px;
+      padding: 22px 24px;
+      background: #F1F5F9;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+    .related-links h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .related-links ul { margin-bottom: 0; }
+    .author-bio {
+      margin-top: 32px;
+      padding: 22px 24px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: var(--radius);
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+    }
+    .author-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 800;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .author-bio h3 { margin: 0 0 4px; font-size: 1.04rem; color: var(--navy); }
+    .author-bio p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    .cta-box {
+      margin-top: 32px;
+      background: linear-gradient(135deg, var(--navy) 0%, #17376E 100%);
+      color: #fff;
+      padding: 28px 30px;
+      border-radius: var(--radius);
+    }
+    .cta-box h2 {
+      color: #fff;
+      margin-top: 0;
+      border-bottom: none;
+      padding-bottom: 0;
+      font-size: 1.4rem;
+    }
+    .cta-box p { color: #E2E8F0; }
+    .cta-box a { color: #FFB090; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .cta-btn {
+      display: inline-block;
+      background: var(--orange);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.96rem;
+    }
+    .cta-btn:hover { background: var(--orange-dark); }
+    .cta-btn-sec {
+      display: inline-block;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.35);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.96rem;
+    }
+    .cta-btn-sec:hover { background: rgba(255,255,255,0.22); }
+    .site-footer {
+      background: var(--navy);
+      color: #94A3B8;
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 0.88rem;
+    }
+    .site-footer a { color: #E2E8F0; }
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 999;
+      background: #25D366;
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wa-float:hover { background: #1EBE5D; transform: translateY(-1px); }
+    @media (max-width: 720px) {
+      .article { padding: 24px 18px; margin: 20px 12px 48px; }
+      .hero { padding: 30px 18px 36px; }
+      .author-bio { flex-direction: column; }
+    }
+
+  
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/de/">ASIA <span>VISION</span></a>
+      <nav class="site-nav" aria-label="Hauptnavigation">
+        <a href="/de/products-v2">Produkte</a>
+        <a href="/de/cases/">Projekte</a>
+        <a href="/de/factory/">Werk & Kapazität</a>
+        <a href="/de/blog/">Blog</a>
+        <a class="nav-cta" href="/de/contact">Angebot anfordern</a>
+      </nav>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="hero-inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://asiavisionled.com/de/">Startseite</a>
+        <span>/</span>
+        <a href="https://asiavisionled.com/de/blog/">Blog</a>
+        <span>/</span>
+        <span>Lieferanten-Audit</span>
+      </nav>
+      <div class="hero-badge">Lieferanten-Audit</div>
+      <h1>Prüfung von LED-Cabinet-Schweißnähten, Druckguss-CNC-Planheitstoleranzen &amp; Salzsprühnebel-Pulverbeschichtungs-QC im Werk</h1>
+      <div class="hero-meta">
+        <span>Von David</span>
+        <span>Aktualisiert: 2026-11-30</span>
+        <span>2.062 Wörter</span>
+      </div>
+      <div class="hero-media">
+        <img src="/images/blog/batch27/11_auditing-led-cabinet-welding-cnc-flatness-salt-spray-qc-guide_hero_v1.webp" alt="Rückseitige Tragkonstruktion und LED-Cabinet-Rahmenmontage während der Werk- und Baustellen-Qualitätsprüfung" width="1200" height="675" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+  <main class="article">
+    <div class="data-box">
+      <div class="data-box-title">Technischer Überblick &amp; Prüfumfang</div>
+      <p style="margin-bottom:0;">Wie mechanische QA-Ingenieure die CNC-Passflächenplanheit von LED-Cabinets, Aluminiumlegierungs-Werksprüfzeugnisse (6063-T5 vs. T4), Schweißnahtintegrität und Salzsprühnebel-Protokolle für Außen-Pulverbeschichtungen prüfen.</p>
+    </div>
+<p>2026-11-30 | Von David | Lieferanten-Audit</p>
+<p><strong>Kurze Antwort:</strong> Zwei LED-Displays mit exakt denselben LED-Dioden und Treiber-ICs können nach der Montage völlig unterschiedlich wirken – das eine liefert ein nahtloses Bild, während das andere innerhalb von 18 Monaten dunkle Stoßlinien zwischen den Cabinets, verzogene Ecken oder verrostete Schweißnähte aufweist. Bei einem mechanischen Werksaudit sollten Einkäufer vier physische QA-Prüfpunkte verifizieren: <strong>(1) Fühlerlehren- und Granitmessplatten-Prüfungen der CNC-Passflächenplanheit an Druckguss-Cabinets, (2) originale Aluminium-Werksprüfzeugnisse (MTRs), die den Zustand 6063-T5 oder 6061-T6 statt unteraltertem T4 bestätigen, (3) durchgehende Schweißnähte sowie Verzinkungs- und Pulverbeschichtungshaftung an Stahlrahmen und (4) Protokolle zu neutralen Salzsprühnebel- und Gitterschnitt-Haftungsprüfungen für Außen-Gehäuse in Küstenlagen.</strong></p>
+<p>Während unser <a href="https://asiavisionled.com/blog/led-display-die-cast-aluminum-vs-extrusion-vs-steel-cabinet-guide">Leitfaden zu Druckguss-Aluminium vs. Strangpressprofil vs. Stahlblech-Cabinets</a> und der <a href="https://asiavisionled.com/blog/led-display-cabinet-manufacturing-process">Leitfaden zum Herstellungsprozess von LED-Display-Cabinets</a> die Materialarchitekturen vergleichen, beschreibt dieser Leitfaden die konkreten Prüfhandlungen direkt in der Fertigung, die QA-Ingenieure vor der Freigabe der Serienproduktion durchführen.</p>
+<p><em>Kommerzielle &amp; Prüftechnische Abgrenzung:</em> Spezifische neutrale Salzsprühnebel-Prüfstunden (z. B. 500 h oder 1.000 h), kundenspezifische CNC-Planheitstoleranzen sowie zertifizierte Werksprüfzeugnisse (MTRs) sind nicht pauschal in jedem Standard-SKU enthalten – sie müssen je Projektspezifikation angefordert und schriftlich in der Proforma-Rechnung (PI) bestätigt werden. Die Standardfertigung erfolgt nach unserem <strong>18-Tage-Werksversand</strong> (ab Werk Shenzhen).</p>
+<h2 id="1-auditing-die-cast-cnc-flatness-tolerances">1. Prüfung der Druckguss-CNC-Planheitstoleranzen</h2>
+<p>Bei Fine-Pitch-Indoor-LED-Displays (wie den 16:9-Druckguss-Cabinets der <a href="https://asiavisionled.com/de/products/m-pro">M-PRO Serie</a>) oder präzisen Rental-Flotten (<a href="https://asiavisionled.com/de/products/e-pro">E-PRO Serie</a>) erzeugt bereits ein Versatz von 0,3 mm zwischen benachbarten Cabinets eine sichtbare helle oder dunkle Linie über einfarbige Bildinhalte hinweg.</p>
+<figure class="article-img"><img alt="Outdoor-Stahlkonstruktion eines LED-Displays mit Rahmen- und Cabinet-Ausrichtung" loading="lazy" src="/images/blog/batch27/11_auditing-led-cabinet-welding-cnc-flatness-salt-spray-qc-guide_photo1_v1.webp"/><figcaption>Outdoor-Stahlkonstruktion eines LED-Displays mit Rahmen- und Cabinet-Ausrichtung</figcaption></figure>
+<figure class="article-img"><img alt="Audit-Referenzmatrix: Ziel-Planheitstoleranzen der Cabinet-Passflächen nach Pixelpitch" loading="lazy" src="/images/blog/batch27/11_auditing-led-cabinet-welding-cnc-flatness-salt-spray-qc-guide_chart1_v1.webp"/><figcaption>Audit-Referenzmatrix: Ziel-Planheitstoleranzen der Cabinet-Passflächen nach Pixelpitch</figcaption></figure>
+<h3>Planheits- und Bezugsflächenprüfungen in der Fertigung</h3>
+<ul>
+<li><strong>Granitmessplatte + Fühlerlehre:</strong> Legen Sie 3–5 stichprobenartig entnommene fertige Cabinets mit der Frontseite nach unten sowie Kante an Kante auf eine kalibrierte Granitmessplatte. Prüfen Sie die Stoßkanten mit Fühlerlehren von 0,05 mm bis 0,25 mm.</li>
+<li><strong>Nachweis der CNC-Nachbearbeitung:</strong> Rohe Druckgussteile schwinden beim Abkühlen des flüssigen Aluminiums ungleichmäßig. Kontrollieren Sie die vier umlaufenden Passflächen und Passstift-Aufnahmen auf blanke, frisch gefräste CNC-Bearbeitungsspuren – akzeptieren Sie bei Systemen mit ≤P2.6 niemals unbearbeitete Rohgusskanten.</li>
+<li><strong>Wiederholgenauigkeit von Schnellverschlüssen &amp; Passstiften:</strong> Montieren Sie im Werk eine 2×2-Cabinet-Testwand ohne Unterlegscheiben; prüfen Sie, ob die Schnellverschlüsse die Rahmen ohne Verkanten bündig zusammenziehen.</li>
+</ul>
+<h2 id="2-aluminum-alloy-mtr-verification-6063-t5-vs-6061-t6-vs-t4">2. Prüfung von Aluminiumlegierungs-MTRs: 6063-T5 vs. 6061-T6 vs. T4</h2>
+<p>Bei stranggepressten Aluminiumprofilrahmen (wie sie in offenen Outdoor-Gitterdisplays zum Einsatz kommen) und tragenden Rigging-Traversen bestimmt der Werkstoffzustand sowohl die passive Wärmeableitung als auch die strukturelle Streckgrenze. Eine häufige Kosteneinsparung besteht darin, unteraltertes <strong>6063-T4</strong> anstelle von <strong>6063-T5</strong> oder <strong>6061-T6</strong> zu liefern.</p>
+<figure class="article-img"><img alt="Technische Referenz: Prüfung von Aluminiumlegierungen (MTR 6063-T5 vs. 6061-T6 vs. T4)" loading="lazy" src="/images/blog/batch27/11_auditing-led-cabinet-welding-cnc-flatness-salt-spray-qc-guide_chart2_v1.webp"/><figcaption>Technische Referenz: Prüfung von Aluminiumlegierungen (MTR 6063-T5 vs. 6061-T6 vs. T4)</figcaption></figure>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Legierung &amp; Zustand</th>
+<th style="text-align: left;">Primäre mechanische / thermische Funktion</th>
+<th style="text-align: left;">Zentrales Prüfrisiko</th>
+<th style="text-align: left;">Maßnahme des Auditors</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>6063-T5</strong></td>
+<td style="text-align: left;">Stranggepresste Kühlrippen-Schienen &amp; Gitterrahmen (~201 W/m·K)</td>
+<td style="text-align: left;">Substitution durch weicheres T4 reduziert die Festigkeit</td>
+<td style="text-align: left;">Schmelznummer am Strangpressbündel mit dem Werks-MTR abgleichen</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>6061-T6</strong></td>
+<td style="text-align: left;">Tragende Rigging-Traversen &amp; Halterungen (~310 MPa Zugfestigkeit)</td>
+<td style="text-align: left;">Fehlerhafte Wärmebehandlung schwächt die Windlastreserve</td>
+<td style="text-align: left;">Zugfestigkeits- und Streckgrenzenwerte im unterzeichneten MTR prüfen</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>ADC12 / Druckguss</strong></td>
+<td style="text-align: left;">Präzise modulare Gehäuse (<a href="https://asiavisionled.com/de/products/m-pro">M-PRO</a>, <a href="https://asiavisionled.com/de/products/e-pro">E-PRO</a>, <a href="https://asiavisionled.com/de/products/d-pro">D-PRO</a>)</td>
+<td style="text-align: left;">Hohe Porosität führt zu Sprödbruch an Verschlüssen</td>
+<td style="text-align: left;">Röntgen- oder Schliffbildproben bei neuen Gussformen prüfen</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="3-structural-welding-surface-preparation-qc-on-steel-enclosures">3. Qualitätsprüfung von Konstruktionsschweißnähten &amp; Oberflächenvorbehandlung an Stahlgehäusen</h2>
+<p>Bei großen kundenspezifischen Outdoor-Werbetafeln aus gekantetem Stahlblech beginnt Korrosion fast immer an <strong>Schweißnähten, lasergeschnittenen Kanten und rückseitigen Türscharnieren</strong>, an denen die Zink- oder Pulverbeschichtung zu dünn ausfällt.</p>
+<figure class="article-img"><img alt="Rückseitige Struktur eines gebogenen LED-Cabinets mit mechanischer Ausrichtung und Montageverstrebungen" loading="lazy" src="/images/blog/batch27/11_auditing-led-cabinet-welding-cnc-flatness-salt-spray-qc-guide_photo2_v1.webp"/><figcaption>Rückseitige Struktur eines gebogenen LED-Cabinets mit mechanischer Ausrichtung und Montageverstrebungen</figcaption></figure>
+<h3>Prüfschritte für Schweißnähte &amp; Vorbehandlung</h3>
+<ol>
+<li><strong>Durchgehende vs. Heftschweißnähte:</strong> Stellen Sie sicher, dass wetterexponierte Außennähte durchgehend geschweißt und glatt verschliffen sind – unterbrochene Heftschweißnähte schließen Feuchtigkeit ein und führen zu Korrosion von innen nach außen.</li>
+<li><strong>Kontrolle der Vorbehandlungsbäder:</strong> Vor der Pulverbeschichtung müssen Stahl-Cabinets Entfettung, Entrostung und Phosphatierung bzw. eine zinkreiche Grundierung durchlaufen. Prüfen Sie die Rohmetall-Zwischenlager stichprobenartig auf Flugrost vor der Pulverkabine.</li>
+<li><strong>Trockenschichtdicken-Messung (DFT):</strong> Messen Sie mit einem kalibrierten magnetischen/Wirbelstrom-Schichtdickenmessgerät auf ebenen Flächen, Schweißkanten und Türflanschen, um einen gleichmäßigen Außenbeschichtungsaufbau statt dünner Kantenabdeckung nachzuweisen.</li>
+</ol>
+<h2 id="4-salt-spray-cross-hatch-adhesion-test-logs">4. Salzsprühnebel- &amp; Gitterschnitt-Haftungsprotokolle</h2>
+<p>Für Außeninstallationen an der Küste oder in stark schadstoffbelasteten Umgebungen ist optischer Glanz ohne dokumentierte Haftungs- und Korrosionsschutzprüfungen wertlos:</p>
+<ul>
+<li><strong>Gitterschnittprüfung nach ASTM D3359:</strong> Lassen Sie das QC-Labor eine Klebeband-Abreißprüfung im Gitterschnitt an einem beschichteten Produktionsmuster vorführen (Ziel: saubere Quadratkanten ohne Abplatzungen).</li>
+<li><strong>Nachweise zur neutralen Salzsprühnebelprüfung (ASTM B117 / ISO 9227):</strong> Prüfen Sie vorliegende Salzsprühkammer-Protokolle oder externe Laborberichte für exakt den eingesetzten Pulverlacklieferanten und Vorbehandlungsprozess. Falls Ihre Ausschreibung eine bestimmte Prüfdauer (z. B. 500 h oder 1.000 h) vorschreibt, nehmen Sie diese ausdrücklich in Bestellung/PI auf, damit das Werk eine projektbezogene Verifizierung durchführt oder bereitstellt.</li>
+</ul>
+<h2 id="5-mechanical-coating-audit-checklist">5. Checkliste für Mechanik- &amp; Beschichtungs-Audits</h2>
+<ol>
+<li><strong>Fühlerlehren-Stoßprüfung:</strong> Prüfen Sie eine 4-Cabinet-Montage auf einer Granitmessplatte auf ≤0,10–0,25 mm Versatz passend zu Ihrem Pixelpitch.</li>
+<li><strong>MTR-Schmelznummern-Rückverfolgung:</strong> Gleichen Sie Chargenetiketten der Aluminium-Strangpressprofile mit den Werksprüfzeugnissen (6063-T5 / 6061-T6) ab.</li>
+<li><strong>Schweißnaht- &amp; Dichtungsdurchgängigkeit:</strong> Prüfen Sie Außen-Cabinet-Nähte, Entwässerungswege und Dichtungskompression (z. B. bei frontseitig wartbaren Druckgussmodulen der <a href="https://asiavisionled.com/de/products/d-pro">D-PRO Serie</a>).</li>
+<li><strong>DFT- &amp; Haftungsprüfung:</strong> Kontrollieren Sie Schichtdickenmesswerte an Ecken/Schweißnähten und prüfen Sie Gitterschnitt-/Salzsprühnebel-Protokolle gemäß PI.</li>
+<li><strong>Steuerung &amp; Ersatzteile abstimmen:</strong> Bestätigen Sie <strong>NovaStar</strong>-Hardware (oder projektspezifisch Colorlight/Brompton) sowie optional kostenpflichtige 3 %–5 % chargengleiche Ersatz-Cabinets/-Module.</li>
+</ol>
+<h2 id="mechanical-qa-acceptance-criteria-from-die-cast-mating-faces-to-outdoor-corrosio">Mechanische QA-Abnahmekriterien: Von Druckguss-Passflächen bis zum Außen-Korrosionsschutz</h2>
+<p>Wenn mechanische Qualitätsingenieure ein LED-Display-Werk im Auftrag eines kommerziellen Integrators oder Außenwerbebetreibers auditieren, erzählen elektrische Datenblätter nur die halbe Geschichte. Bei Fine-Pitch-Indoor-Wänden wie der <a href="https://asiavisionled.com/de/products/m-pro">M-PRO</a> (600×337,5 mm, 16:9-Aluminiumdruckguss) oder <a href="https://asiavisionled.com/de/products/rh-pro-cob">RH-PRO COB</a> erzeugt bereits eine Durchbiegung von <code>0,3 mm</code> über eine CNC-gefräste Cabinet-Passfläche sichtbare helle oder dunkle Stoßlinien zwischen angrenzenden Modulen. Bei Outdoor-Werbetafeln an der Küste mit <a href="https://asiavisionled.com/de/products/d-pro">D-PRO</a> oder <a href="https://asiavisionled.com/de/products/cob-ef">COB EF</a> führen hingegen Poren in rückseitigen Schweißnähten oder eine zu dünne Pulverbeschichtung innerhalb von 18 Monaten unter Salznebelbelastung zu blasenbildender Korrosion.</p>
+<p>Um eine rigorose OEM-Mechanikfertigung während eines Werksaudits bei <a href="https://asiavisionled.com/de/factory/">Asia Vision Technology</a> oder einem anderen potenziellen Lieferanten klar von einfachen Blechbearbeitungsbetrieben abzugrenzen, prüfen Sie vier messbare Kontrollpunkte:</p>
+<ol>
+<li><strong>KMG- / Granitmessplatten-Planheitsprüfung:</strong> Bestätigen Sie, dass Aluminiumdruckguss-Cabinetrahmen nach dem Gießen an allen vier Passkanten und Modul-Aufnahmepunkten CNC-gefräst werden und die Cabinet-zu-Cabinet-Planheit innerhalb enger Submillimeter-Toleranzen einhalten.</li>
+<li><strong>Legierungs-Werksprüfzeugnisse (MTRs) &amp; Schweißeinbrand:</strong> Prüfen Sie bei tragenden Stahl- oder stranggepressten Aluminium-Außenrahmen die Wareneingangs-MTRs zur Bestätigung der Legierungsgüte (z. B. 6063-T5 gegenüber weicheren, unausgehärteten Profilen) sowie eine durchgehende MIG/TIG-Schweißnahtprüfung ohne Einbrandkerben oder Porosität.</li>
+<li><strong>Neutrale Salzsprühnebel- &amp; Beschichtungshaftungsprüfung:</strong> Verifizieren Sie für Küsten- oder Feuchtraum-Außenanlagen die Pulverbeschichtungsdicke (typischerweise 60–80 µm), Gitterschnitt-Haftungsprotokolle sowie dokumentierte Salzsprühkammer-Prüfnachweise, statt sich auf mündliche „rostfrei“-Zusagen zu verlassen.</li>
+<li><strong>Wiederholgenauigkeit von Schnellverschlüssen &amp; Zentrierstiften:</strong> Testen Sie seitliche Cabinet-Verriegelungen und Zentrierstifte bei Rental-Systemen wie <a href="https://asiavisionled.com/de/products/cob-z">COB Z</a> oder der <a href="https://asiavisionled.com/de/products/s-series">S Serie</a> über mehr als 10 Montagezyklen, um Fressen oder Ausrichtungsdrift auszuschließen.</li>
+</ol>
+<h2 id="common-mechanical-defects-caught-during-pre-shipment-fat">Häufige mechanische Mängel bei der Werksabnahme (FAT) vor dem Versand</h2>
+<p>Bei Live-Video- oder externen mechanischen Inspektionen in Shenzhen beanstanden QA-Ingenieure vor dem Verpacken am häufigsten drei vermeidbare Cabinet-Mängel: (1) Gratbildung oder Eloxal-Übersprühung an CNC-Passkanten, die ein spaltfreies Verriegeln verhindern, (2) ungleichmäßiges Drehmoment an rückseitigen Netzteilbox-Verschlüssen und (3) fehlende Kompression der Silikondichtungen rund um Outdoor-Modulkabeldurchführungen bei <a href="https://asiavisionled.com/de/products/d-pro">D-PRO</a>-Aufbauten. Diese Punkte im Werk zu beheben dauert Minuten – sie erst in 12 Metern Höhe an einer Werbetafel-Tragkonstruktion zu entdecken, kostet Tage an Kranstillstand und hohe Montagekosten. Die Prüfung aller mechanischen Toleranzen vor dem Verpacken schützt sowohl die Montagegeschwindigkeit als auch die mehrjährige strukturelle Haltbarkeit im Außenbereich.</p>
+<h2 id="mechanical-inspection-scorecard-for-factory-audits">Mechanische Prüf-Scorecard für Werksaudits</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Prüfpunkt</th>
+<th style="text-align: left;">Prüfmethode / Messmittel</th>
+<th style="text-align: left;">Ziel-Abnahmekriterium</th>
+<th style="text-align: left;">Warnsignal mit Rückweisungspflicht</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>CNC-Passflächenplanheit</strong></td>
+<td style="text-align: left;">Granitmessplatte &amp; Fühlerlehre</td>
+<td style="text-align: left;">Enge Submillimeter-Passtoleranz über alle Kanten</td>
+<td style="text-align: left;">Sichtbares Kippeln oder verzogene Druckguss-Rahmenecken</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Legierung &amp; Materialstärke</strong></td>
+<td style="text-align: left;">Wareneingangs-MTR &amp; Mikrometer</td>
+<td style="text-align: left;">Verifizierte 6063-T5- / Druckguss-Spezifikation gemäß PI</td>
+<td style="text-align: left;">Ungeprüfte Schrottlegierung oder dünneres Stahlblech</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Outdoor-Schweißnähte</strong></td>
+<td style="text-align: left;">Sicht- &amp; Farbeindringprüfung</td>
+<td style="text-align: left;">Durchgehende gleichmäßige Naht, keine Poren/Einbrandkerben</td>
+<td style="text-align: left;">Unterbrochene Heftschweißungen an tragenden Aufhängungen</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Pulverbeschichtung &amp; Salzsprühnebel</strong></td>
+<td style="text-align: left;">Trockenschichtdickenmesser &amp; Laborprotokoll</td>
+<td style="text-align: left;">60–80 µm Schichtdicke + bestandener Salzsprühnebel-/Haftungstest</td>
+<td style="text-align: left;">Abplatzende Kanten oder dünne Beschichtung &lt;40 µm</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="pre-po-mechanical-specification-18-day-factory-dispatch-alignment">Mechanische Spezifikation vor Bestellauslösung &amp; Abstimmung mit dem 18-Tage-Werksversand</h2>
+<p>Das Festschreiben mechanischer Toleranzen in Ihrer schriftlichen Proforma-Rechnung verhindert die kurzfristige Substitution von Aluminiumdruckguss durch dünneres gestanztes Stahlblech:</p>
+<ul>
+<li><strong>Exaktes Cabinet-Material &amp; Gewicht festlegen:</strong> Dokumentieren Sie Aluminiumdruckguss gegenüber Outdoor-Stahl-/Aluminium-Cabinets, Außenabmessungen und maximales Gewicht pro Cabinet direkt in der unterzeichneten PI.</li>
+<li><strong>Mechanische OQC in den 72-Stunden-Burn-In integrieren:</strong> Fordern Sie vor unserem bestätigten <strong>18-Tage-Werksversand</strong> ab Shenzhen (ohne See-/Luftfracht) OQC-Fotos montierter Mehr-Cabinet-Stöße, den Nachweis der <strong>NovaStar</strong>-Receiving-Card-Bestückung (bestätigte Standard-Steuerungsplattform von Asia Vision; Colorlight oder Brompton projektspezifisch unterstützt) sowie optional kostenpflichtige <code>3 %–5 %</code> Ersatzteil-Kits an.</li>
+</ul>
+<hr/>
+<h2 id="frequently-asked-questions-faq">Häufig gestellte Fragen (FAQ)</h2><div class="faq-item"><div class="faq-q">Warum können Monteure mangelhafte Cabinet-Planheit vor Ort nicht einfach mit Unterlegscheiben ausgleichen?</div><p class="faq-a">Unterlegscheiben können zwar leichte Unebenheiten der Stahl-Unterkonstruktion korrigieren, jedoch keine verzogene Cabinet-Frontfläche oder eine nicht rechtwinklige CNC-Passkante beheben, ohne die PCB-Module mechanisch zu verspannen und ungleichmäßige Fugen zu erzeugen.</p></div><div class="faq-item"><div class="faq-q">Sind 500-Stunden- oder 1.000-Stunden-Salzsprühnebelberichte automatisch bei jeder Outdoor-LED-Bestellung enthalten?</div><p class="faq-a">Nein. Standard-Exportaufträge umfassen die werkseitige OQC-Prüfung, während projektspezifische Salzsprühnebel-Prüfdauern, Werksprüfzeugnisse (MTRs) und Zertifizierungen externer Prüflabore schriftlich in der Proforma-Rechnung (PI) bestätigt und einzeln aufgeführt werden müssen.</p></div><div class="faq-item"><div class="faq-q">Bietet Asia Vision Outdoor-Cabinets aus Aluminiumdruckguss für frontseitig wartbare Installationen an?</div><p class="faq-a">Ja. Unsere D-PRO Serie (P5–P10, 480×320 mm Aluminiumdruckguss-Modul) und die COB EH-PRO Serie (500×500×90 mm Aluminiumdruckguss, IP65) sind für feste Außeninstallationen im Rahmen unseres 18-Tage-Werksversands ab Shenzhen ausgelegt.</p></div><div class="faq-item"><div class="faq-q">Wie lässt sich eine Substitution durch 6063-T4 während eines Audits am schnellsten aufdecken?</div><p class="faq-a">Gleichen Sie die auf dem rohen Aluminium-Strangpressbündel aufgedruckte Schmelz- bzw. Chargennummer mit dem unterzeichneten Werksprüfzeugnis (MTR) ab und prüfen Sie die Rockwell- oder Webster-Härtewerte direkt in der Fertigung.</p></div>
+
+
+
+
+<h2 id="verified-references-engineering-links">Verifizierte Referenzen &amp; Technische Links</h2>
+<ul>
+<li><a href="https://asiavisionled.com/blog/led-display-die-cast-aluminum-vs-extrusion-vs-steel-cabinet-guide">Leitfaden: Druckguss-Aluminium vs. Strangpress-Aluminium vs. Stahlblech-LED-Cabinets</a></li>
+<li><a href="https://asiavisionled.com/blog/led-display-cabinet-manufacturing-process">Leitfaden zum Herstellungsprozess von LED-Display-Cabinets</a></li>
+<li><a href="https://asiavisionled.com/de/products/d-pro">D-PRO Serie</a> | <a href="https://asiavisionled.com/de/products/e-pro">E-PRO Serie</a> | <a href="https://asiavisionled.com/de/products/m-pro">M-PRO Serie</a> | <a href="https://asiavisionled.com/de/products/cob-eh-pro">COB EH-PRO Serie</a></li>
+</ul>
+<hr/>
+<p><strong>Sie auditieren Cabinet-Planheit, Schweißnahtintegrität oder Outdoor-Salzsprühnebel-Spezifikationen?</strong> Teilen Sie Ihre Umgebungsbedingungen und Pixelpitch-Anforderungen mit dem <a href="https://asiavisionled.com/de/products-v2">Asia Vision Engineering Team</a>, um mechanische Zeichnungen und eine formelle PI-Kalkulation für <a href="https://asiavisionled.com/de/products/d-pro">D-PRO</a>, <a href="https://asiavisionled.com/de/products/m-pro">M-PRO</a> oder <a href="https://asiavisionled.com/de/products/cob-eh-pro">COB EH-PRO</a> zu erhalten.</p>
+<h3>5. Wie wirkt sich die Cabinet-Planheit auf Fine-Pitch-LED-Wände bei der Montage vor Ort aus?</h3>
+<p>Mangelhafte CNC-Passflächenplanheit zwingt Monteure zu stundenlangem Nachjustieren einzelner Cabinets mit Unterlegscheiben; selbst dann hinterlassen verzogene Rahmen dauerhafte dunkle oder helle Stoßlinien auf <a href="https://asiavisionled.com/de/products/m-pro">M-PRO</a>- und <a href="https://asiavisionled.com/de/products/rh-pro-cob">RH-PRO COB</a>-Wänden. Das Anfordern von KMG-Planheitsprotokollen, Salzsprühnebel-Nachweisen und Schnellverschluss-Zyklustests während der Werksabnahme (FAT) vor dem Versand bietet Einkäufern eine belastbare mechanische Qualitätssicherung vor dem <strong>18-Tage-Werksversand</strong>.</p>
+<hr/>
+<h2 id="sources-and-further-reading">Quellen und weiterführende Literatur</h2>
+<ul>
+<li><a href="https://asiavisionled.com/de/factory/">Asia Vision — Werk Shenzhen &amp; Mechanische OQC</a></li>
+<li><a href="https://asiavisionled.com/de/products/m-pro">Asia Vision — M-PRO 16:9 Aluminiumdruckguss-Serie</a></li>
+<li><a href="https://asiavisionled.com/de/products/d-pro">Asia Vision — D-PRO Outdoor Front-Service-Serie</a></li>
+<li><a href="https://asiavisionled.com/de/products/cob-z">Asia Vision — COB Z Flip-Chip-COB Rental-Serie</a></li>
+</ul>
+<h2 id="related-articles">Verwandte Artikel</h2>
+<ul>
+<li><a href="https://asiavisionled.com/blog/led-display-factory-audit-guide">Leitfaden für LED-Display-Werksaudits</a></li>
+<li><a href="https://asiavisionled.com/blog/led-display-ip-rating-guide-2026">Leitfaden zur IP65-Wasserschutzart bei LED-Displays</a></li>
+<li><a href="https://asiavisionled.com/blog/led-display-factory-acceptance-test-72h-burn-in-packing-guide">Leitfaden zur Werksabnahme (FAT) von LED-Displays</a></li>
+</ul>
+<h2 id="about-the-author">Über den Autor</h2>
+<p><strong>David</strong> ist Co-Founder sowie Spezialist für Export-Compliance und technische Beschaffung bei <a href="https://asiavisionled.com/de/factory/">Asia Vision Technology</a>, einem 2021 gegründeten Hersteller von LED-Displays mit Sitz in Shenzhen. Er prüft Werksangebote, Proforma-Rechnungen (PI), technische Einreichungsunterlagen und Exportlogistik-Dokumente für B2B-Einkäufer und AV-Systemintegratoren weltweit.</p>
+<h2 id="request-a-project-quotation">Projektangebot anfordern</h2>
+<p>Möchten Sie technische Spezifikationen, Werkslieferzeiten und kommerzielle Konditionen für Ihr nächstes LED-Videowand-Projekt verbindlich festlegen? Kontaktieren Sie das <a href="https://asiavisionled.com/de/contact">Asia Vision Engineering- &amp; Exportteam</a> mit Ihrem Ziel-Pixelpitch, den Bildschirmabmessungen, der Montageumgebung und dem Zielhafen, um innerhalb von 24 Stunden ein detailliertes Werksangebot zu erhalten.</p>
+    
+    <section class="related-guides" aria-label="Verwandte technische Leitfäden" style="background:var(--card,#fff);border:1px solid var(--border,#e2e8f0);border-radius:var(--radius,12px);padding:20px 24px;margin:28px 0;">
+      <h2 style="font-size:1.15rem;margin:0 0 12px;color:var(--navy,#0A1F44);">Verwandte technische Leitfäden</h2>
+      <ul style="margin:0;padding-left:20px;">
+      <li style="margin:6px 0;"><a href="/de/blog/led-display-cabinet-weight-aluminum-die-cast-vs-sheet-metal-load-guide">Aluminiumdruckguss- vs. Stahlblech-LED-Cabinets: CNC-Planheitstoleranz, kg/m²-Traglasteinsparungen &amp; modulare Auswahl</a></li>
+      <li style="margin:6px 0;"><a href="/blog/indoor-module-on-frame-vs-die-cast-cabinet-led-guide">320×160 mm Modul-auf-Rahmen vs. Druckguss-LED-Cabinets: Indoor-Stückliste, Planheit &amp; Thermik-Leitfaden 2026</a></li>
+      <li style="margin:6px 0;"><a href="/blog/cruise-ship-marine-maritime-terminal-led-display-salt-spray-ip65-guide">LED-Displays für Kreuzfahrtschiffe, Häfen &amp; maritime Terminals: Salznebel, IP65 &amp; COB-Versiegelung</a></li>
+      </ul>
+    </section>
+    <div class="cta-box">
+      <h2>Werksspezifikation und Angebot anfordern</h2>
+      <p>Senden Sie Wandgröße, Pixelpitch, Betrachtungsabstand und Installationsumgebung an Asia Vision Technology. Die Standardfertigung in unserem 5.000 m² großen Werk in Shenzhen umfasst einen 72-Stunden-Burn-In sowie 18-Tage-Werksversand.</p>
+      <div class="cta-actions">
+        <a class="cta-btn" href="https://asiavisionled.com/de/contact">Technisches Angebot anfordern</a>
+        <a class="cta-btn-sec" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer">Auf WhatsApp chatten</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>© 2026 Asia Vision Technology Co., Ltd. Shenzhen, China. | <a href="/de/products-v2">Produkte</a> &middot; <a href="/de/blog/">Blog</a> &middot; <a href="/de/contact">Kontakt</a></p>
+  </footer>
+  <a class="wa-float" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer" aria-label="Mit Asia Vision auf WhatsApp chatten">
+    WhatsApp Engineering Support
+  </a>
+</body>
+</html>
