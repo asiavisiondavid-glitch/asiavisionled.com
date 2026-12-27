@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-locale-code="pt-BR" data-public-prefix="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fontes de Alimentação de LED DC 4,5V vs. 5,0V: Eficiência PFC, Derating e Dimensionamento de Disjuntores (2026) | Asia Vision</title>
+  <meta name="description" content="Guia de engenharia elétrica para fontes chaveadas de painéis de LED: comparação DC 4,5V vs. 5,0V, eficiência PFC ativa (>90%), derating térmico e dimensionamento de disjuntores para 2026.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/pt/blog/dc-4-5v-vs-5v-led-power-supply-pfc-sizing-guide">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Asia Vision Technology">
+  <meta property="og:title" content="Fontes de Alimentação de LED DC 4,5V vs. 5,0V: Eficiência PFC, Derating e Dimensionamento de Disjuntores (2026) | Asia Vision">
+  <meta property="og:description" content="Guia de engenharia elétrica para fontes chaveadas de painéis de LED: comparação DC 4,5V vs. 5,0V, eficiência PFC ativa (>90%), derating térmico e dimensionamento de disjuntores para 2026.">
+  <meta property="og:url" content="https://asiavisionled.com/pt/blog/dc-4-5v-vs-5v-led-power-supply-pfc-sizing-guide">
+  <meta property="og:image" content="https://asiavisionled.com/blog/images/dc-4-5v-vs-5v-led-power-supply-pfc-sizing-guide/led-display-power-supply-cabinet-rear-hero.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Fontes de Alimentação de LED DC 4,5V vs. 5,0V: Eficiência PFC, Derating e Dimensionamento de Disjuntores (2026) | Asia Vision">
+  <meta name="twitter:description" content="Guia de engenharia elétrica para fontes chaveadas de painéis de LED: comparação DC 4,5V vs. 5,0V, eficiência PFC ativa (>90%), derating térmico e dimensionamento de disjuntores para 2026.">
+  <meta name="twitter:image" content="https://asiavisionled.com/blog/images/dc-4-5v-vs-5v-led-power-supply-pfc-sizing-guide/led-display-power-supply-cabinet-rear-hero.jpg">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Fontes de Alimentação de LED DC 4,5V vs. 5,0V: Eficiência PFC, Derating e Dimensionamento de Disjuntores (2026)", "description": "Guia de engenharia elétrica para fontes chaveadas de painéis de LED: comparação DC 4,5V vs. 5,0V, eficiência PFC ativa (>90%), derating térmico e dimensionamento de disjuntores para 2026.", "image": ["https://asiavisionled.com/blog/images/dc-4-5v-vs-5v-led-power-supply-pfc-sizing-guide/led-display-power-supply-cabinet-rear-hero.jpg"], "author": {"@type": "Person", "name": "David · Co-Founder", "jobTitle": "Co-Founder", "worksFor": {"@type": "Organization", "name": "Asia Vision Technology"}}, "publisher": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com", "logo": {"@type": "ImageObject", "url": "https://asiavisionled.com/images/logo.png"}}, "datePublished": "2026-11-21", "dateModified": "2026-11-21", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://asiavisionled.com/pt/blog/dc-4-5v-vs-5v-led-power-supply-pfc-sizing-guide"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Posso substituir uma fonte LED DC 4,5V com defeito por uma fonte padrão DC 5,0V em uma emergência?", "acceptedAnswer": {"@type": "Answer", "text": "Não substitua uma fonte de 5,0V em um barramento de módulo de 4,5V sem aprovação da engenharia de fábrica (a menos que você ajuste o potenciômetro V-adj para 4,5V ±0,2V com um multímetro calibrado antes de conectar a carga). Alimentar com 5,0V um módulo projetado para 4,5V aumenta a queda de tensão nos CIs drivers de corrente constante em 0,5V, elevando substancialmente a temperatura de junção e gerando risco de desligamento térmico ou degradação acelerada da solda. Mantenha sempre 2% a 3% de fontes de reposição compatíveis no local."}}, {"@type": "Question", "name": "Por que algumas cotações especificam fontes 100–240 VAC com PFC ativo enquanto outras especificam 200–240 VAC sem PFC?", "acceptedAnswer": {"@type": "Answer", "text": "Fontes de faixa ampla 100–240 VAC com PFC ativo (>90% de eficiência) são exigidas em redes de 110V/120V/208V (América do Norte, Japão, Taiwan), instalações europeias CE/UKCA regidas pelos limites harmônicos IEC 61000-3-2 e frotas de locação (COB Z, E-PRO e Série X) que operam em diferentes países. Fontes 220 VAC sem PFC (>80% de eficiência) são uma opção econômica restrita a redes estáveis de 220–240V sem limite local rígido de harmônicas."}}, {"@type": "Question", "name": "Quantos módulos de LED internos de 320 × 160 mm uma fonte de 200W 5V 40A deve alimentar?", "acceptedAnswer": {"@type": "Answer", "text": "Para módulos SMD fine-pitch internos padrão (como P1.86, P1.87 ou P2.0 classificados em ~800 W/m² de pico de referência), os engenheiros da Asia Vision alocam de 5 a 6 módulos por fonte de 200W 5V 40A (por exemplo, 38 fontes para 196 módulos ativos em 10,035 m²). Nunca encadeie 8 ou 10 módulos fine-pitch em uma única fonte de 200W — isso leva a fonte perto de 100% de carga em fundos brancos e provoca queda de tensão DC ao longo da cadeia."}}, {"@type": "Question", "name": "O que significa redundância de energia N+1 dentro de um gabinete de LED?", "acceptedAnswer": {"@type": "Answer", "text": "Em telas comerciais padrão, cada fonte alimenta seu próprio grupo de módulos; se ela falhar, esses 4 a 6 módulos ficam apagados até a substituição. Em gabinetes redundantes com compartilhamento de corrente N+1 (disponíveis em nossas linhas COB CV-PRO, RH-PRO COB e projetos para aeroportos/salas de controle), duas fontes ficam em um barramento de compartilhamento diodo/MOSFET. Em operação normal, cada uma trabalha abaixo de 45% de carga; se uma falhar, a parceira assume 100% da carga sem apagão."}}, {"@type": "Question", "name": "A garantia de 3 anos da Asia Vision cobre as fontes chaveadas internas?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Todo sistema completo de painel de LED expedido pela Asia Vision Technology conta com garantia padrão de 3 anos que cobre em conjunto as fontes instaladas de fábrica, os módulos de LED e as placas receptoras, com suporte de unidades sobressalentes enviadas no mesmo embarque."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://asiavisionled.com/pt/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://asiavisionled.com/pt/blog/"}, {"@type": "ListItem", "position": 3, "name": "Fontes de Alimentação de LED DC 4,5V vs. 5,0V: Eficiência PFC, Derating e Dimensionamento de Disjuntores (2026)", "item": "https://asiavisionled.com/pt/blog/dc-4-5v-vs-5v-led-power-supply-pfc-sizing-guide"}]}</script>
+  <style>
+    :root {
+      --navy: #0A1F44;
+      --navy-light: #143266;
+      --orange: #FF6B35;
+      --orange-dark: #E05520;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --text: #1E293B;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--navy-light); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--orange); }
+    .site-header {
+      background: var(--navy);
+      color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 3px solid var(--orange);
+    }
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.4px;
+      color: #fff;
+      text-decoration: none;
+    }
+    .brand span { color: var(--orange); }
+    .site-nav { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
+    .site-nav a {
+      color: #E2E8F0;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+    .site-nav a:hover { color: var(--orange); }
+    .nav-cta {
+      background: var(--orange);
+      color: #fff !important;
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-weight: 600 !important;
+    }
+    .nav-cta:hover { background: var(--orange-dark); }
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #102B5C 100%);
+      color: #fff;
+      padding: 44px 24px 52px;
+    }
+    .hero-inner {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .breadcrumb {
+      font-size: 0.86rem;
+      color: #CBD5E1;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .breadcrumb a { color: #CBD5E1; text-decoration: none; }
+    .breadcrumb a:hover { color: var(--orange); text-decoration: underline; }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 107, 53, 0.18);
+      color: #FFB090;
+      border: 1px solid rgba(255, 107, 53, 0.45);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(1.75rem, 3.2vw, 2.55rem);
+      line-height: 1.22;
+      font-weight: 800;
+      margin-bottom: 16px;
+      color: #fff;
+    }
+    .hero-meta {
+      font-size: 0.92rem;
+      color: #CBD5E1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 26px;
+    }
+    .hero-media {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.16);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+      background: #06142E;
+    }
+    .hero-media picture, .hero-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+    .article {
+      max-width: 920px;
+      margin: 36px auto 64px;
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 40px 44px;
+      box-shadow: 0 4px 24px rgba(10, 31, 68, 0.06);
+      border: 1px solid var(--border);
+    }
+    .article h2 {
+      color: var(--navy);
+      font-size: 1.55rem;
+      line-height: 1.3;
+      margin: 36px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #EEF2F7;
+    }
+    .article h3 {
+      color: var(--navy-light);
+      font-size: 1.2rem;
+      line-height: 1.35;
+      margin: 26px 0 10px;
+    }
+    .article p { margin-bottom: 16px; }
+    .article ul, .article ol {
+      margin: 0 0 18px 24px;
+    }
+    .article li { margin-bottom: 8px; }
+    .data-box {
+      background: #F1F5F9;
+      border-left: 4px solid var(--orange);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 18px 22px;
+      margin: 24px 0;
+    }
+    .data-box-title {
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+      font-size: 0.98rem;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 24px 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      min-width: 560px;
+    }
+    thead th {
+      background: var(--navy);
+      color: #fff;
+      text-align: left;
+      padding: 12px 14px;
+      font-weight: 600;
+    }
+    tbody td {
+      padding: 11px 14px;
+      border-top: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tbody tr:nth-child(even) { background: #F8FAFC; }
+    .article-img {
+      margin: 28px 0;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .article-img picture, .article-img img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .article-img figcaption {
+      padding: 12px 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: #fff;
+    }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+      background: #FAFBFD;
+    }
+    .faq-q {
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .faq-a {
+      color: var(--text);
+      margin-bottom: 0 !important;
+    }
+    .sources {
+      margin-top: 36px;
+      padding: 22px 24px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+    .sources h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .sources ul { margin-bottom: 0; font-size: 0.92rem; }
+    .related-links {
+      margin-top: 28px;
+      padding: 22px 24px;
+      background: #F1F5F9;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+    .related-links h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .related-links ul { margin-bottom: 0; }
+    .author-bio {
+      margin-top: 32px;
+      padding: 22px 24px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: var(--radius);
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+    }
+    .author-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 800;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .author-bio h3 { margin: 0 0 4px; font-size: 1.04rem; color: var(--navy); }
+    .author-bio p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    .cta-box {
+      margin-top: 32px;
+      background: linear-gradient(135deg, var(--navy) 0%, #17376E 100%);
+      color: #fff;
+      padding: 28px 30px;
+      border-radius: var(--radius);
+    }
+    .cta-box h2 {
+      color: #fff;
+      margin-top: 0;
+      border-bottom: none;
+      padding-bottom: 0;
+      font-size: 1.4rem;
+    }
+    .cta-box p { color: #E2E8F0; }
+    .cta-box a { color: #FFB090; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .cta-btn {
+      display: inline-block;
+      background: var(--orange);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.96rem;
+    }
+    .cta-btn:hover { background: var(--orange-dark); }
+    .cta-btn-sec {
+      display: inline-block;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.35);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.96rem;
+    }
+    .cta-btn-sec:hover { background: rgba(255,255,255,0.22); }
+    .site-footer {
+      background: var(--navy);
+      color: #94A3B8;
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 0.88rem;
+    }
+    .site-footer a { color: #E2E8F0; }
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 999;
+      background: #25D366;
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wa-float:hover { background: #1EBE5D; transform: translateY(-1px); }
+    @media (max-width: 720px) {
+      .article { padding: 24px 18px; margin: 20px 12px 48px; }
+      .hero { padding: 30px 18px 36px; }
+      .author-bio { flex-direction: column; }
+    }
+
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/pt/">ASIA <span>VISION</span></a>
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a href="/pt/products-v2">Produtos</a>
+        <a href="/pt/cases/">Projetos</a>
+        <a href="/pt/factory/">Fábrica e capacidade</a>
+        <a href="/pt/blog/">Blog</a>
+        <a class="nav-cta" href="/pt/contact">Solicitar orçamento</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://asiavisionled.com/pt/">Início</a>
+        <span>/</span>
+        <a href="https://asiavisionled.com/pt/blog/">Blog</a>
+        <span>/</span>
+        <span>Energia e Engenharia Elétrica</span>
+      </nav>
+      <div class="hero-badge">Energia e Engenharia Elétrica</div>
+      <h1>Fontes de Alimentação de LED DC 4,5V vs. 5,0V: Eficiência PFC, Derating e Dimensionamento de Disjuntores (2026)</h1>
+      <div class="hero-meta">
+        <span>Por David · Co-Founder (Asia Vision Technology)</span>
+        <span>Atualizado em: 21/11/2026</span>
+        <span>2.626 palavras</span>
+      </div>
+      <div class="hero-media">
+        <picture>
+          <source srcset="./images/dc-4-5v-vs-5v-led-power-supply-pfc-sizing-guide/led-display-power-supply-cabinet-rear-hero.webp" type="image/webp">
+          <img src="/blog/images/dc-4-5v-vs-5v-led-power-supply-pfc-sizing-guide/led-display-power-supply-cabinet-rear-hero.jpg" alt="Interior traseiro de um gabinete de painel de LED fundido sob pressão mostrando a fonte chaveada prateada, placa HUB central, placa receptora verde e fiação DC" width="1200" height="675" fetchpriority="high">
+        </picture>
+      </div>
+    </div>
+  </section>
+
+  <main class="article">
+    <p>Quando um engenheiro elétrico ou integrador de AV analisa uma cotação para um painel de LED de visualização direta (dvLED), o item da fonte de alimentação chaveada (SMPS) costuma parecer enganosamente simples: uma contagem de blocos DC de 180W ou 200W alojados dentro de cada gabinete. No entanto, em análises de falhas em campo tanto em telas comerciais internas quanto em fachadas externas de mídia, o estresse térmico da fonte e circuitos AC subdimensionados causam mais paradas não planejadas do que a própria degradação dos diodos LED.</p>
+<p>Duas mudanças de especificação transformaram a arquitetura de energia dos painéis de LED para 2026. Primeiro, séries externas e transparentes de alto brilho substituem cada vez mais o barramento tradicional DC 5,0V por um barramento reduzido DC 4,5V ±0,2V (ou topologias de cátodo comum de duplo barramento como na nossa <a href="https://asiavisionled.com/pt/products/m-pro">Série M-PRO</a>) para cortar a dissipação resistiva de calor nos CIs drivers de corrente constante. Segundo, engenheiros prediais na Europa, América do Norte e Oriente Médio agora exigem rigorosamente Correção Ativa do Fator de Potência (PFC) sob as <a href="https://en.wikipedia.org/wiki/IEC_61000-3-2" target="_blank" rel="noopener noreferrer">regras de corrente harmônica IEC 61000-3-2</a>, separando fontes PFC de faixa ampla 100–240 VAC (mais de 90% de eficiência) das fontes padrão 220 VAC sem PFC (acima de 80% de eficiência).</p>
+<p>Complementando nosso <a href="https://asiavisionled.com/blog/led-power-supply-guide">Guia de Fontes de Alimentação para Painéis de LED</a> e o <a href="https://asiavisionled.com/pt/blog/led-display-cooling-ventilation-guide">Guia de Engenharia de Resfriamento e Ventilação</a>, este artigo apresenta a matemática elétrica exata a partir de dados verificados de fábrica da <a href="https://asiavisionled.com/pt/">Asia Vision Technology</a> — cobrindo física dos barramentos DC 4,5V vs. 5,0V, cálculo de potência aparente PFC (kVA), proporções módulo-fonte de 200W 5V 40A e dimensionamento do disjuntor principal.</p>
+<div class="data-box">
+  <div class="data-box-title">Resumo de Engenharia e Escopo</div>
+  <p style="margin-bottom:0;">Guia de engenharia elétrica para fontes chaveadas de painéis de LED: comparação DC 4,5V vs. 5,0V, eficiência PFC ativa (&gt;90%), derating térmico e dimensionamento de disjuntores para 2026.</p>
+</div>
+<h2 id="quick-engineering-reference-asia-vision-power-supply-archite">Referência Rápida de Engenharia: Arquiteturas de Fonte da Asia Vision</h2>
+<div class="table-wrap">
+<table>
+<thead><tr><th><strong>Arquitetura de Energia</strong></th><th><strong>Barramento de Saída e Corrente</strong></th><th><strong>Entrada AC e Especificação PFC</strong></th><th><strong>Eficiência de Conversão</strong></th><th><strong>Principais Séries Asia Vision</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Barramento Padrão de Tensão Constante 5,0V</strong></td><td>DC 5,0V a 40A (200W nominais por unidade)</td><td>200–240 VAC ou 100–240 VAC (conforme modelo)</td><td>≥82% a 88%</td><td>Kits Internos 320×160 mm, <a href="https://asiavisionled.com/pt/products/r-pro">Série R-PRO</a>, <a href="https://asiavisionled.com/pt/products/s-series">Série S</a></td></tr>
+<tr><td><strong>Barramento Reduzido 4,5V Alta Eficiência (Com PFC Ativo)</strong></td><td>DC 4,5V ±0,2V a 40A (180W nominais por unidade)</td><td>Faixa ampla <strong>100–240 VAC 50/60 Hz</strong> com PFC Ativo</td><td><strong>Acima de 90%</strong></td><td>Transparente Externo P3.91–7.82, <a href="https://asiavisionled.com/pt/products/cob-eh-pro">COB EH-PRO</a>, <a href="https://asiavisionled.com/pt/products/d-pro">D-PRO Externo</a></td></tr>
+<tr><td><strong>Barramento Reduzido 4,5V Padrão (Regional sem PFC)</strong></td><td>DC 4,5V ±0,2V a 40A (180W nominais por unidade)</td><td>Faixa única <strong>220 VAC ±10% 50/60 Hz</strong></td><td><strong>Acima de 80%</strong></td><td>Projetos externos e grelha regionais 220V otimizados em custo (<a href="https://asiavisionled.com/pt/contact">Contatar Engenharia</a>)</td></tr>
+<tr><td><strong>Arquitetura Cátodo Comum de Duplo Barramento</strong></td><td>Barramentos separados para Vermelho (aprox. 2,8–3,3V) e Verde/Azul (aprox. 3,8–4,2V)</td><td>AC faixa ampla com PFC Ativo</td><td>≥88% a 91%</td><td><a href="https://asiavisionled.com/pt/products/m-pro">Série M-PRO 600×337,5 mm 16:9</a>, <a href="https://asiavisionled.com/pt/products/cob-cv-pro">Série COB CV-PRO</a></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="why-led-modules-are-moving-from-dc-5-0v-to-dc-4-5v-and-commo">Por Que os Módulos de LED Estão Migrando de DC 5,0V para DC 4,5V e Cátodo Comum</h2>
+<p>Em um módulo de LED de ânodo comum convencional, um único barramento +5,0V DC alimenta os ânodos dos chips Vermelho, Verde e Azul, enquanto os CIs drivers de corrente constante (como FM6373, ICN2153 ou drivers PWM de alta atualização) ficam no lado do cátodo para regular corrente e escala de cinza.</p>
+<p>A ineficiência física de um barramento de 5,0V resulta da tensão direta dos semicondutores (V_f):</p>
+<ul>
+<li><strong>LEDs Vermelhos AlGaInP</strong> normalmente exigem tensão direta de apenas <strong>1,8V a 2,2V</strong>.</li><li><strong>LEDs Verdes e Azuis InGaN</strong> normalmente exigem de <strong>2,8V a 3,4V</strong>.</li><li><strong>A folga do CI driver de corrente constante</strong> exige cerca de <strong>0,4V a 0,6V</strong> no dreno de corrente para permanecer em regulação linear.</li>
+</ul>
+<p>Quando você aplica 5,0V DC a uma cadeia que precisa apenas de 3,8V a 4,2V (Verde/Azul + CI driver) ou 2,6V (Vermelho + CI driver), a tensão excedente (ΔV = V<sub>fonte</sub> − V<sub>f</sub> − V<sub>IC</sub>) não gera luz. Ela é dissipada diretamente como calor residual dentro da PCB do módulo e nos CIs drivers.</p>
+<h3>1. O Compromisso de Engenharia DC 4,5V ±0,2V</h3>
+<p>Ao reduzir a saída da fonte chaveada de <strong>5,0V a 40A (200W)</strong> para <strong>4,5V ±0,2V a 40A (180W)</strong> — conforme implementado na Série Transparente Externa P3.91–7.82 em alumínio fundido da Asia Vision com fontes dedicadas YuanChi — cada ampère economiza 0,5V de queda desnecessária sobre o CI driver:</p>
+<ul>
+<li><strong>Em saída nominal cheia de 40A por fonte</strong>, reduzir o barramento em 0,5V elimina 0,5 V × 40 A = 20 W de calor puramente resistivo dentro dos módulos alimentados por aquela fonte.</li><li><strong>Em uma fachada externa de 240 m²</strong> equipada com 960 fontes (4 fontes por m²), reduzir o barramento DC de 5,0V para 4,5V remove até <strong>19,2 kW de dissipação térmica de pico</strong> das barras LED seladas e PCBs sem perder um único nit dos <strong>≥7.000 nits</strong> de brilho em branco balanceado.</li><li><strong>A tolerância de regulação importa</strong>: como 4,5V deixa menor margem acima do joelho V<sub>f</sub> do Azul/Verde do que 5,0V, a fonte deve manter janela rígida de <strong>DC 4,5V ±0,2V</strong> (4,3V a 4,7V) e usar chicotes internos curtos de bitola grossa com conectores de aviação à prova d&#x27;água para evitar queda de tensão no módulo mais distante.</li>
+</ul>
+<h3>2. Energia Cátodo Comum de Duplo Barramento (Série Interna M-PRO)</h3>
+<p>Para telas internas de visualização próxima, nas quais a temperatura superficial do gabinete e a carga de HVAC são críticas, nossa <a href="https://asiavisionled.com/pt/products/m-pro">Série M-PRO (600 × 337,5 mm 16:9 em alumínio fundido)</a> leva o casamento de tensão um passo além usando topologia de cátodo comum em P1.25, P1.56 e P1.87. Em vez de enviar 5,0V às três cores, a fonte fornece barramentos distintos ajustados aos LEDs Vermelhos e aos LEDs Verdes/Azuis. Combinado à estrutura sem tampa traseira da M-PRO, isso reduz a temperatura operacional dos módulos e corta o consumo elétrico médio entre 25% e 35% frente aos gabinetes legados de ânodo comum de 5,0V no mesmo brilho calibrado de 800 cd/m².</p>
+<figure class="article-img data-chart">
+  <picture>
+    <source srcset="./images/dc-4-5v-vs-5v-led-power-supply-pfc-sizing-guide/dc-4-5v-vs-5v-led-power-supply-pfc-sizing-guide-data-chart-1-v1.webp" type="image/webp">
+    <img src="/blog/images/dc-4-5v-vs-5v-led-power-supply-pfc-sizing-guide/dc-4-5v-vs-5v-led-power-supply-pfc-sizing-guide-data-chart-1-v1.jpg" alt="Comparação de eficiência de conversão, fator de potência PFC ativo e dissipação térmica entre fontes de painel de LED DC 4,5V e 5,0V." width="1200" height="675" loading="lazy">
+  </picture>
+  <figcaption>Figura: Referência de eficiência e dissipação térmica entre fonte de LED DC 4,5V PFC Ativo e padrão DC 5,0V.</figcaption>
+</figure>
+<figure class="article-img">
+  <picture>
+    <source srcset="./images/dc-4-5v-vs-5v-led-power-supply-pfc-sizing-guide/m-pro-common-cathode-module-pcb-rear.webp" type="image/webp">
+    <img src="/blog/images/dc-4-5v-vs-5v-led-power-supply-pfc-sizing-guide/m-pro-common-cathode-module-pcb-rear.jpg" alt="PCB traseira de módulo de LED fine-pitch interno mostrando CIs drivers de corrente constante e pinos do conector de energia" width="1200" height="675" loading="lazy">
+  </picture>
+  <figcaption>PCB traseira de um módulo de LED interno da Asia Vision exibindo os CIs drivers de corrente constante e o conector DC (foto de produto Asia Vision)</figcaption>
+</figure>
+<h2 id="active-pfc-over-90-efficiency-vs-non-pfc-over-80-efficiency-">PFC Ativo (Mais de 90% de Eficiência) vs. Sem PFC (Mais de 80%): O Que Muda no Seu Quadro AC?</h2>
+<p>Nas fichas de exportação da Asia Vision, os compradores podem escolher entre duas categorias de fonte AC-DC conforme as regras da rede de destino e a escala do projeto:</p>
+<ol>
+<li><strong>Fonte com PFC Ativo de Faixa Ampla</strong>: entrada AC 100–240V 50/60 Hz, eficiência &gt;90%, com PFC Ativo.</li><li><strong>Fonte Padrão de Faixa Única</strong>: entrada AC 220V ±10% 50/60 Hz, eficiência &gt;80%, DC 4,5V 40A.</li>
+</ol>
+<p>Embora uma diferença de 10 pontos percentuais (90% vs. 80%) pareça modesta no papel, seu impacto no dimensionamento de disjuntores AC, aquecimento do neutro e conformidade com a <a href="https://www.szsanyi.com/en/blog/active-vs-passive-pfc-power-supply-80-plus-efficiency-selection-guide" target="_blank" rel="noopener noreferrer">IEC/EN 61000-3-2</a> é substancial.</p>
+<h3>Cálculo Real: Painel Externo de 240 m² (192 kW Pico / 57,6 kW Médio)</h3>
+<p>Considere uma instalação externa de 240 m² (480 gabinetes transparentes de 1.000 × 500 mm ou 240 gabinetes em grelha externa de 1.000 × 1.000 mm) especificada em <strong>800 W/m² de potência máxima (branco total)</strong> e <strong>240 W/m² de potência média (vídeo/animação)</strong>:</p>
+<ul>
+<li><strong>Carga DC Total no Pico de Branco Total</strong>: 240 m² × 800 W/m² = 192.000 W (192 kW).</li><li><strong>Carga DC Total em Vídeo Médio</strong>: 240 m² × 240 W/m² = 57.600 W (57,6 kW).</li>
+</ul>
+<p>Agora compare o que o quadro elétrico AC do edifício deve entregar nas duas opções de fonte:</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th><strong>Parâmetro Elétrico (Exemplo 240 m²)</strong></th><th><strong>Opção A: Fonte PFC Ativo Faixa Ampla (&gt;90% Ef., FP ≥ 0,95)</strong></th><th><strong>Opção B: Fonte Padrão 220V Sem PFC (&gt;80% Ef., FP ≈ 0,65)</strong></th><th><strong>Diferença de Engenharia e Impacto no Local</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Janela de Tensão de Entrada</strong></td><td><strong>100–240 VAC</strong> (funciona em EUA 120/208V, UE 230V e redes instáveis)</td><td><strong>220 VAC ±10%</strong> (apenas 198–242 VAC; desarma em subtensão)</td><td>PFC Ativo evita reinícios por queda de tensão e atende turnês globais</td></tr>
+<tr><td><strong>Potência Ativa AC (kW) a 57,6 kW Médios</strong></td><td>57,6 kW ÷ 0,90 = <strong>64,0 kW</strong></td><td>57,6 kW ÷ 0,80 = <strong>72,0 kW</strong></td><td>PFC Ativo economiza <strong>8,0 kW</strong> por hora (<strong>29.200 kWh/ano</strong> em 10 h/dia)</td></tr>
+<tr><td><strong>Calor Residual nos Gabinetes (Carga Média)</strong></td><td>64,0 − 57,6 = <strong>6,4 kW</strong></td><td>72,0 − 57,6 = <strong>14,4 kW</strong></td><td>Sem PFC gera <strong>2,25× mais calor residual</strong> dentro de gabinetes IP65 selados</td></tr>
+<tr><td><strong>Potência Ativa AC (kW) a 192 kW Pico</strong></td><td>192 kW ÷ 0,90 = <strong>213,3 kW</strong></td><td>192 kW ÷ 0,80 = <strong>240,0 kW</strong></td><td>Demanda de alimentador de pico <strong>26,7 kW</strong> menor</td></tr>
+<tr><td><strong>Potência Aparente (kVA) no Transformador no Pico</strong></td><td>213,3 kW ÷ 0,95 = <strong>224,5 kVA</strong></td><td>240,0 kW ÷ 0,65 = <strong>369,2 kVA</strong></td><td>Sem PFC exige <strong>64,5% mais capacidade em kVA</strong> e cabos mais grossos!</td></tr>
+</tbody>
+</table>
+</div>
+<p>Como a tabela demonstra, uma fonte sem PFC puxa pulsos de corrente não senoidais na crista da onda AC, resultando em fator de potência entre 0,60 e 0,70 e altas correntes de terceira harmônica que retornam pelo condutor neutro trifásico. Para qualquer projeto europeu com marcação CE, instalação comercial norte-americana UL/ETL ou grande painel externo, especificar PFC Ativo (&gt;90% eficiência, 100–240 VAC) é essencial para manter kVA e disjuntores em níveis racionais.</p>
+<figure class="article-img">
+  <picture>
+    <source srcset="./images/dc-4-5v-vs-5v-led-power-supply-pfc-sizing-guide/d-pro-outdoor-cabinet-interior-power-compartment.webp" type="image/webp">
+    <img src="/blog/images/dc-4-5v-vs-5v-led-power-supply-pfc-sizing-guide/d-pro-outdoor-cabinet-interior-power-compartment.jpg" alt="Vista traseira de gabinete externo D-PRO 960×960 mm IP65 branco com portas duplas de manutenção protegendo as fontes internas" width="1200" height="675" loading="lazy">
+  </picture>
+  <figcaption>Portas traseiras de serviço de um gabinete externo D-PRO 960 × 960 mm (IP65; padrão 4.000–5.500 cd/m², até 10.000 cd/m² como teto personalizado). Gabinetes selados se beneficiam de fontes PFC Ativo &gt;90% para reduzir o calor interno (foto de produto Asia Vision)</figcaption>
+</figure>
+<h2 id="case-study-math-how-factory-engineers-size-power-supplies-pe">Cálculo de Estudo de Caso: Como Engenheiros Dimensionam Fontes por Módulo e Gabinete</h2>
+<p>Um erro comum ao ler uma cotação de LED é supor que, se a potência máxima da tela é 800 W/m², basta dividir 800 W por 200 W e instalar 4 fontes carregadas a 100%. Na prática, as fontes chaveadas são dimensionadas considerando o <strong>agrupamento físico dos módulos</strong>, a <strong>capacidade de corrente dos chicotes DC</strong> e o <strong>derating térmico contínuo</strong>.</p>
+<p>Vamos comparar duas configurações verificadas de BOM da nossa <a href="https://asiavisionled.com/pt/factory/">fábrica de 5.000 m² em Shenzhen</a>:</p>
+<h3>Caso 1: Painel Interno P1.86 em Estrutura (10,035 m² / 196 Módulos Ativos)</h3>
+<p>Em uma <a href="https://asiavisionled.com/pt/factory/">tela comercial interna padrão de 10 m²</a> montada com <strong>módulos P1.86 SMD1515 de 320 × 160 mm</strong> (196 módulos ativos em matriz 14 × 14 = 10,0352 m², mais 8 módulos sobressalentes = 204 módulos no total):</p>
+<ul>
+<li><strong>Referência de Potência Publicada</strong>: potência máxima de 800 W/m² (valor de referência); potência média de 300 W/m² (valor de referência).</li><li><strong>Fonte Especificada</strong>: <strong>38 unidades de fontes chaveadas 200W 5V 40A</strong>, acompanhadas de 38 cabos AC 220V em U de 65 cm e chicotes DC 5V.</li><li><strong>Proporção Módulo/Fonte</strong>: 196 módulos ativos ÷ 38 fontes = <strong>5,16 módulos por fonte</strong> (na prática, 32 fontes alimentam 5 módulos cada e 6 fontes alimentam 6 módulos cada).</li><li><strong>Capacidade Nominal Total Instalada</strong>: 38 × 200 W = <strong>7.600 W</strong> (757,3 W/m² de capacidade DC instalada).</li><li><strong>Carga Operacional Real vs. Capacidade Nominal</strong>: no consumo médio de vídeo (300 W/m² × 10,035 m² = 3.011 W), cada fonte de 200W carrega em média apenas <strong>79,2 W (39,6% da capacidade)</strong>. Mesmo em uma apresentação corporativa clara a 70% do branco total (~5.600 W), as fontes operam em <strong>73,7% de carga</strong> — exatamente na faixa ideal de derating térmico de 70%–80% que maximiza a vida útil dos capacitores.</li>
+</ul>
+<h3>Caso 2: Fachadas Externas P3.91–7.82 Transparente e Grelha P10.4 (240 m²)</h3>
+<p>Em nossas cotações de fachadas externas de 240 m²:</p>
+<ul>
+<li><strong>Transparente Externo P3.91–7.82 (gabinete 1.000 × 500 mm = 0,5 m²)</strong>: utiliza <strong>2 fontes YuanChi por gabinete</strong> (DC 4,5V 40A = 180W cada, totalizando 960 fontes para 480 gabinetes / 240 m²). Isso fornece <strong>4 fontes por m²</strong> (720 W/m² de capacidade DC instalada) contra consumo médio de animação de <strong>240 W/m²</strong> (fator de carga médio de 33,3%).</li><li><strong>Grelha Externa P10.4 e P15.625 (gabinete 1.000 × 1.000 mm = 1,0 m²)</strong>: utiliza <strong>4 fontes YuanChi por gabinete de 1,0 m²</strong> (960 fontes para 240 gabinetes / 240 m²), frente a consumo máximo de <strong>≤800 W/m²</strong> e médio de <strong>≤350 W/m²</strong>. Distribuir 4 fontes em cada estrutura de perfil de alumínio mantém os cabos DC 5V/4,5V curtos e assegura que, se uma fonte falhar, apenas um quadrante de 0,25 m² seja afetado.</li>
+</ul>
+<figure class="article-img">
+  <picture>
+    <source srcset="./images/dc-4-5v-vs-5v-led-power-supply-pfc-sizing-guide/eh-pro-outdoor-cob-cabinet-rear-power-box.webp" type="image/webp">
+    <img src="/blog/images/dc-4-5v-vs-5v-led-power-supply-pfc-sizing-guide/eh-pro-outdoor-cob-cabinet-rear-power-box.jpg" alt="Traseira de gabinete de LED COB externo EH-PRO 500×500×90 mm preto exibindo a caixa central de fontes e conectores à prova d'água" width="1200" height="675" loading="lazy">
+  </picture>
+  <figcaption>Traseira de um gabinete COB externo EH-PRO 500 × 500 × 90 mm (IP65, 3.500 cd/m²) com compartimento central de fontes vedado (foto de produto Asia Vision)</figcaption>
+</figure>
+<figure class="article-img data-chart">
+  <picture>
+    <source srcset="./images/dc-4-5v-vs-5v-led-power-supply-pfc-sizing-guide/dc-4-5v-vs-5v-led-power-supply-pfc-sizing-guide-data-chart-2-v1.webp" type="image/webp">
+    <img src="/blog/images/dc-4-5v-vs-5v-led-power-supply-pfc-sizing-guide/dc-4-5v-vs-5v-led-power-supply-pfc-sizing-guide-data-chart-2-v1.jpg" alt="Dimensionamento de disjuntor AC para painel de LED, margem contínua de derating de 80% e cálculo de corrente trifásica por área de tela." width="1200" height="675" loading="lazy">
+  </picture>
+  <figcaption>Figura: Dimensionamento de disjuntores AC e curva de corrente trifásica com margem contínua de derating de 80%.</figcaption>
+</figure>
+<h2 id="inrush-current-phase-balancing-and-main-breaker-sizing-check">Corrente de Partida (Inrush), Balanceamento de Fases e Checklist do Disjuntor Principal</h2>
+<p>Ao repassar especificações elétricas ao instalador predial (veja nosso <a href="https://asiavisionled.com/blog/dvled-wall-preparation-building-requirements">Guia de Preparação e Requisitos Prediais para Painéis dvLED</a>), nunca dimensione disjuntores AC apenas pela potência média por metro quadrado:</p>
+<ul>
+<li><strong>Dimensione Alimentadores para Potência Aparente de Pico (kVA) × Fator Contínuo 1,25</strong>: pela regra contínua de 80% da NEC norte-americana e normas IEC, um disjuntor de circuito terminal não deve conduzir mais de 80% da corrente nominal de forma contínua. Divida a potência máxima da tela por (Eficiência × Fator de Potência) para obter VA de pico, divida pela tensão de linha para obter Ampères de pico e multiplique por <strong>1,25</strong>.</li><li><strong>Considere a Corrente Capacitiva de Partida a Frio (30A–60A por Fonte)</strong>: quando dezenas de fontes chaveadas são energizadas simultaneamente por uma única chave seccionadora, seus capacitores de entrada geram um pico transitório (de 2 a 10 ms) que pode atingir de 10 a 20 vezes a corrente em regime permanente.</li>
+</ul>
+<ul>
+<li><strong>Solução 1</strong>: especifique <strong>disjuntores termomagnéticos (MCBs) Curva C ou Curva D</strong> em vez de disjuntores residenciais Curva B que desarmam indevidamente com a corrente de partida.</li><li><strong>Solução 2</strong>: para painéis acima de 15–20 kW (ou mais de 40–50 fontes), utilize um <strong>quadro de distribuição com acionamento sequencial (sequenciador de relés PLC)</strong> que escalona a energização das fases/ramais em intervalos de 0,5 a 1,0 segundo.</li>
+</ul>
+<ul>
+<li><strong>Equilibre Cargas Trifásicas (380V/400V Y ou 208V Y)</strong>: distribua os gabinetes igualmente entre L1, L2 e L3 e verifique se o condutor neutro está dimensionado em 100% (para fontes PFC Ativo) ou 150%–173% (se fontes sem PFC forem usadas em regiões com altas correntes de terceira harmônica).</li><li><strong>Verifique o Burn-In Térmico de 72 Horas na Fábrica</strong>: na <a href="https://asiavisionled.com/pt/factory/">fábrica da Asia Vision em Shenzhen</a> (sala limpa Class 10,000, 8 linhas IC + 7 linhas SMT, ISO 9001:2015), cada gabinete e fonte montada passa por um teste de envelhecimento de 72 horas antes da embalagem, e todo o sistema completo — incluindo fontes, módulos e placas receptoras — conta com nossa <strong>garantia padrão de 3 anos</strong>.</li>
+</ul>
+<figure class="article-img">
+  <picture>
+    <source srcset="./images/dc-4-5v-vs-5v-led-power-supply-pfc-sizing-guide/aging-test-wall-72h-power-burn-in.webp" type="image/webp">
+    <img src="/blog/images/dc-4-5v-vs-5v-led-power-supply-pfc-sizing-guide/aging-test-wall-72h-power-burn-in.jpg" alt="Gabinetes de painel de LED montados executando teste de burn-in elétrico e térmico de 72 horas em carga total na fábrica da Asia Vision em Shenzhen" width="1206" height="679" loading="lazy">
+  </picture>
+  <figcaption>Teste completo de envelhecimento elétrico e térmico de 72 horas na fábrica de 5.000 m² da Asia Vision em Shenzhen antes do embarque (foto da fábrica Asia Vision)</figcaption>
+</figure>
+<h2 id="frequently-asked-questions-faq">Perguntas Frequentes (FAQ)</h2>
+<div class="faq-item">
+  <div class="faq-q">Q1: Posso substituir uma fonte LED DC 4,5V com defeito por uma fonte padrão DC 5,0V em uma emergência?</div>
+  <p class="faq-a"><strong>Não substitua uma fonte de 5,0V em um barramento de módulo de 4,5V sem aprovação da engenharia de fábrica</strong> (a menos que você ajuste o potenciômetro V-adj para 4,5V ±0,2V com um multímetro calibrado antes de conectar a carga). Alimentar com 5,0V um módulo projetado para 4,5V aumenta a queda de tensão nos CIs drivers de corrente constante em 0,5V, elevando substancialmente a temperatura de junção e gerando risco de desligamento térmico ou degradação acelerada da solda. Mantenha sempre 2% a 3% de fontes de reposição compatíveis no local.</p>
+</div>
+<div class="faq-item">
+  <div class="faq-q">Q2: Por que algumas cotações especificam fontes 100–240 VAC com PFC ativo enquanto outras especificam 200–240 VAC sem PFC?</div>
+  <p class="faq-a">Fontes de faixa ampla 100–240 VAC com PFC ativo (&gt;90% de eficiência) são exigidas em redes de 110V/120V/208V (América do Norte, Japão, Taiwan), instalações europeias CE/UKCA regidas pelos limites harmônicos IEC 61000-3-2 e frotas de locação (<a href="https://asiavisionled.com/pt/products/cob-z">COB Z</a>, <a href="https://asiavisionled.com/pt/products/e-pro">E-PRO</a> e <a href="https://asiavisionled.com/pt/products/x-series">Série X</a>) que operam em diferentes países. Fontes 220 VAC sem PFC (&gt;80% de eficiência) são uma opção econômica restrita a redes estáveis de 220–240V sem limite local rígido de harmônicas.</p>
+</div>
+<div class="faq-item">
+  <div class="faq-q">Q3: Quantos módulos de LED internos de 320 × 160 mm uma fonte de 200W 5V 40A deve alimentar?</div>
+  <p class="faq-a">Para módulos SMD fine-pitch internos padrão (como P1.86, P1.87 ou P2.0 classificados em ~800 W/m² de pico de referência), os engenheiros da Asia Vision alocam de 5 a 6 módulos por fonte de 200W 5V 40A (por exemplo, 38 fontes para 196 módulos ativos em 10,035 m²). Nunca encadeie 8 ou 10 módulos fine-pitch em uma única fonte de 200W — isso leva a fonte perto de 100% de carga em fundos brancos e provoca queda de tensão DC ao longo da cadeia.</p>
+</div>
+<div class="faq-item">
+  <div class="faq-q">Q4: O que significa redundância de energia N+1 dentro de um gabinete de LED?</div>
+  <p class="faq-a">Em telas comerciais padrão, cada fonte alimenta seu próprio grupo de módulos; se ela falhar, esses 4 a 6 módulos ficam apagados até a substituição. Em gabinetes redundantes com compartilhamento de corrente N+1 (disponíveis em nossas linhas <a href="https://asiavisionled.com/pt/products/cob-cv-pro">COB CV-PRO</a>, RH-PRO COB e projetos para aeroportos/salas de controle), duas fontes ficam em um barramento de compartilhamento diodo/MOSFET. Em operação normal, cada uma trabalha abaixo de 45% de carga; se uma falhar, a parceira assume 100% da carga sem apagão.</p>
+</div>
+<div class="faq-item">
+  <div class="faq-q">Q5: A garantia de 3 anos da Asia Vision cobre as fontes chaveadas internas?</div>
+  <p class="faq-a">Sim. Todo sistema completo de painel de LED expedido pela <a href="https://asiavisionled.com/pt/">Asia Vision Technology</a> conta com garantia padrão de 3 anos que cobre em conjunto as fontes instaladas de fábrica, os módulos de LED e as placas receptoras, com suporte de unidades sobressalentes enviadas no mesmo embarque.</p>
+</div>
+    <section class="sources">
+  <h2>Normas Técnicas e Referências Verificadas</h2>
+  <ul><li><a href="https://en.wikipedia.org/wiki/IEC_61000-3-2" target="_blank" rel="noopener noreferrer">Regras de corrente harmônica IEC 61000-3-2</a></li><li><a href="https://www.szsanyi.com/en/blog/active-vs-passive-pfc-power-supply-80-plus-efficiency-selection-guide" target="_blank" rel="noopener noreferrer">IEC/EN 61000-3-2 — Guia PFC Ativo vs. Passivo</a></li></ul>
+</section>
+    <section class="related-links">
+  <h2>Guias de Engenharia Relacionados</h2>
+  <ul><li><a href="/pt/blog/asymmetric-pixel-pitch-led-display-p3-91-7-82-resolution-guide">Guia de Resolução para Painel de LED com Pixel Pitch Assimétrico P3.91–7.82</a></li><li><a href="/blog/led-display-spare-parts-bom-ratio-batch-binning-guide">Guia de Proporção de Peças de Reposição e Binning de Lote para Painéis de LED</a></li><li><a href="/blog/outdoor-led-grille-vs-transparent-vs-solid-facade-guide">Comparativo Externo: Grelha LED vs. Transparente vs. Fachada Sólida</a></li></ul>
+</section>
+    <div class="author-bio">
+  <div class="author-avatar">AV</div>
+  <div>
+    <h3>David · Co-Founder (Asia Vision Technology)</h3>
+    <p>Orientação técnica e de conformidade de exportação da fábrica de 5.000 m² da Asia Vision Technology em Shenzhen — abrangendo COB, SMD, GOB, fachadas transparentes e entregas globais IEC/UL/CE. Contato: +86-172-7666-5558.</p>
+  </div>
+</div>
+    
+    <section class="related-guides" aria-label="Guias Técnicos Relacionados" style="background:var(--card,#fff);border:1px solid var(--border,#e2e8f0);border-radius:var(--radius,12px);padding:20px 24px;margin:28px 0;">
+      <h2 style="font-size:1.15rem;margin:0 0 12px;color:var(--navy,#0A1F44);">Guias Técnicos Relacionados</h2>
+      <ul style="margin:0;padding-left:20px;">
+      <li style="margin:6px 0;"><a href="/blog/led-display-electrical-distribution-breaker-sizing-inrush-current-guide">Guia de Distribuição Elétrica AC, Dimensionamento de Disjuntores e Partida Sequencial para Painéis de LED (2026)</a></li>
+      </ul>
+    </section>
+    <div class="cta-box">
+<h2>Solicite um Quadro de Cargas Verificado e BOM Elétrica</h2>
+<p>Seja projetando uma tela de sala de reunião de 10 m² em um circuito norte-americano de 120V/208V ou uma fachada externa de mídia de 240 m² em alimentador trifásico de 400V, o dimensionamento correto das fontes evita desarmes e estende a vida útil além de 100.000 horas.</p>
+<p>Explore nossas séries <a href="https://asiavisionled.com/pt/products/m-pro">M-PRO Cátodo Comum Interna</a>, <a href="https://asiavisionled.com/pt/products/cob-eh-pro">COB EH-PRO Externa IP65</a> e <a href="https://asiavisionled.com/pt/products/d-pro">D-PRO Externa Fixa</a>, ou <strong><a href="https://asiavisionled.com/pt/contact">entre em contato com a equipe de engenharia da Asia Vision</a></strong> com as dimensões da tela e a tensão da rede local para receber quadro de cargas por gabinete, comparativo PFC e cotação detalhada FOB/DDP em até 24 horas.</p>
+<div class="cta-actions"><a class="cta-btn" href="https://asiavisionled.com/pt/contact">Solicitar Cotação de Engenharia</a><a class="cta-btn-sec" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer">Conversar no WhatsApp</a></div>
+</div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Asia Vision Technology Co., Ltd. Shenzhen, China. | <a href="/pt/products-v2">Produtos</a> &middot; <a href="/pt/blog/">Blog</a> &middot; <a href="/pt/contact">Contato</a></p>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer" aria-label="Falar com a Asia Vision no WhatsApp">
+    Suporte de Engenharia via WhatsApp
+  </a>
+</body>
+</html>
