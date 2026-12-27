@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="es" data-locale-code="es" data-public-prefix="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pantallas LED para hangares de aviación y bahías de mantenimiento MRO de aeronaves: paso de píxeles para líneas de visión en altura, resistencia a neblina de Skydrol y compatibilidad EMI con energía en tierra de 400 Hz | Asia Vision</title>
+  <meta name="description" content="Guía de ingeniería para pantallas LED en hangares MRO de aviación: selección de paso de píxeles para líneas de visión de 20–40 m, protección de PCB frente a neblina hidráulica Skydrol y mitigación EMI de 400 Hz.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/es/blog/aviation-hangar-mro-bay-led-display-sightline-emi-spec-guide">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Asia Vision Technology">
+  <meta property="og:title" content="Pantallas LED para hangares de aviación y bahías de mantenimiento MRO de aeronaves: paso de píxeles para líneas de visión en altura, resistencia a neblina de Skydrol y compatibilidad EMI con energía en tierra de 400 Hz | Asia Vision">
+  <meta property="og:description" content="Guía de ingeniería para pantallas LED en hangares MRO de aviación: selección de paso de píxeles para líneas de visión de 20–40 m, protección de PCB frente a neblina hidráulica Skydrol y mitigación EMI de 400 Hz.">
+  <meta property="og:url" content="https://asiavisionled.com/es/blog/aviation-hangar-mro-bay-led-display-sightline-emi-spec-guide">
+  <meta property="og:image" content="https://asiavisionled.com/images/blog/aviation-hangar-mro-bay-led-display-sightline-emi-spec-guide/B28-07_hero.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pantallas LED para hangares de aviación y bahías de mantenimiento MRO de aeronaves: paso de píxeles para líneas de visión en altura, resistencia a neblina de Skydrol y compatibilidad EMI con energía en tierra de 400 Hz | Asia Vision">
+  <meta name="twitter:description" content="Guía de ingeniería para pantallas LED en hangares MRO de aviación: selección de paso de píxeles para líneas de visión de 20–40 m, protección de PCB frente a neblina hidráulica Skydrol y mitigación EMI de 400 Hz.">
+  <meta name="twitter:image" content="https://asiavisionled.com/images/blog/aviation-hangar-mro-bay-led-display-sightline-emi-spec-guide/B28-07_hero.webp">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Pantallas LED para hangares de aviación y bahías de mantenimiento MRO de aeronaves: paso de píxeles para líneas de visión en altura, resistencia a neblina de Skydrol y compatibilidad EMI con energía en tierra de 400 Hz", "description": "Guía de ingeniería para pantallas LED en hangares MRO de aviación: selección de paso de píxeles para líneas de visión de 20–40 m, protección de PCB frente a neblina hidráulica Skydrol y mitigación EMI de 400 Hz.", "image": ["https://asiavisionled.com/images/blog/aviation-hangar-mro-bay-led-display-sightline-emi-spec-guide/B28-07_hero.webp"], "author": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com"}, "publisher": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com", "logo": {"@type": "ImageObject", "url": "https://asiavisionled.com/images/logo.png"}}, "datePublished": "2026-11-28", "dateModified": "2026-11-28", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://asiavisionled.com/es/blog/aviation-hangar-mro-bay-led-display-sightline-emi-spec-guide"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "P1: ¿Los módulos de pantallas LED de Asia Vision cuentan con certificación de laboratorio para inmersión en Skydrol?", "acceptedAnswer": {"@type": "Answer", "text": "No. Asia Vision no publica certificaciones de laboratorio para inmersión en Skydrol. Los recubrimientos conformados de PCB y el sellado frontal protector para hangares con neblina hidráulica deben especificarse y validarse en la etapa de cotización."}}, {"@type": "Question", "name": "P2: ¿Qué paso de píxeles funciona mejor para un tablero de estado en un hangar MRO instalado a 12 metros de altura?", "acceptedAnswer": {"@type": "Answer", "text": "Para líneas de visión desde el suelo de 20–40 metros, P3.91 (E-PRO) o P5.0 (D-PRO) ofrece una legibilidad de caracteres nítida con aproximadamente la mitad de inversión CapEx que paneles P1.95 sobredimensionados."}}, {"@type": "Question", "name": "P3: ¿Cómo evitamos que los carros de energía en tierra de 400 Hz provoquen parpadeos o caídas de señal en la pantalla LED?", "acceptedAnswer": {"@type": "Answer", "text": "Enrute los datos desde la oficina de control hasta el gabinete en altura mediante fibra óptica junto con conversores de fibra NovaStar e incorpore filtrado EMI dedicado en la línea de alimentación de CA."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://asiavisionled.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://asiavisionled.com/es/blog/"}, {"@type": "ListItem", "position": 3, "name": "Pantallas LED para hangares de aviación y bahías de mantenimiento MRO de aeronaves: paso de píxeles para líneas de visión en altura, resistencia a neblina de Skydrol y compatibilidad EMI con energía en tierra de 400 Hz", "item": "https://asiavisionled.com/es/blog/aviation-hangar-mro-bay-led-display-sightline-emi-spec-guide"}]}</script>
+  <style>
+
+    :root {
+      --navy: #0A1F44;
+      --navy-light: #143266;
+      --orange: #FF6B35;
+      --orange-dark: #E05520;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --text: #1E293B;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--navy-light); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--orange); }
+    .site-header {
+      background: var(--navy);
+      color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 3px solid var(--orange);
+    }
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.4px;
+      color: #fff;
+      text-decoration: none;
+    }
+    .brand span { color: var(--orange); }
+    .site-nav { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
+    .site-nav a {
+      color: #E2E8F0;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+    .site-nav a:hover { color: var(--orange); }
+    .nav-cta {
+      background: var(--orange);
+      color: #fff !important;
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-weight: 600 !important;
+    }
+    .nav-cta:hover { background: var(--orange-dark); }
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #102B5C 100%);
+      color: #fff;
+      padding: 44px 24px 52px;
+    }
+    .hero-inner {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .breadcrumb {
+      font-size: 0.86rem;
+      color: #CBD5E1;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .breadcrumb a { color: #CBD5E1; text-decoration: none; }
+    .breadcrumb a:hover { color: var(--orange); text-decoration: underline; }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 107, 53, 0.18);
+      color: #FFB090;
+      border: 1px solid rgba(255, 107, 53, 0.45);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(1.75rem, 3.2vw, 2.55rem);
+      line-height: 1.22;
+      font-weight: 800;
+      margin-bottom: 16px;
+      color: #fff;
+    }
+    .hero-meta {
+      font-size: 0.92rem;
+      color: #CBD5E1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 26px;
+    }
+    .hero-media {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.16);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+      background: #06142E;
+    }
+    .hero-media picture, .hero-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+    .article {
+      max-width: 920px;
+      margin: 36px auto 64px;
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 40px 44px;
+      box-shadow: 0 4px 24px rgba(10, 31, 68, 0.06);
+      border: 1px solid var(--border);
+    }
+    .article h2 {
+      color: var(--navy);
+      font-size: 1.55rem;
+      line-height: 1.3;
+      margin: 36px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #EEF2F7;
+    }
+    .article h3 {
+      color: var(--navy-light);
+      font-size: 1.2rem;
+      line-height: 1.35;
+      margin: 26px 0 10px;
+    }
+    .article p { margin-bottom: 16px; }
+    .article ul, .article ol {
+      margin: 0 0 18px 24px;
+    }
+    .article li { margin-bottom: 8px; }
+    .data-box {
+      background: #F1F5F9;
+      border-left: 4px solid var(--orange);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 18px 22px;
+      margin: 24px 0;
+    }
+    .data-box-title {
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+      font-size: 0.98rem;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 24px 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      min-width: 560px;
+    }
+    thead th {
+      background: var(--navy);
+      color: #fff;
+      text-align: left;
+      padding: 12px 14px;
+      font-weight: 600;
+    }
+    tbody td {
+      padding: 11px 14px;
+      border-top: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tbody tr:nth-child(even) { background: #F8FAFC; }
+    .article-img {
+      margin: 28px 0;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .article-img picture, .article-img img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .article-img figcaption {
+      padding: 12px 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: #fff;
+    }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+      background: #FAFBFD;
+    }
+    .faq-q {
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .faq-a {
+      color: var(--text);
+      margin-bottom: 0 !important;
+    }
+    .sources {
+      margin-top: 36px;
+      padding: 22px 24px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+    .sources h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .sources ul { margin-bottom: 0; font-size: 0.92rem; }
+    .related-links {
+      margin-top: 28px;
+      padding: 22px 24px;
+      background: #F1F5F9;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+    .related-links h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .related-links ul { margin-bottom: 0; }
+    .author-bio {
+      margin-top: 32px;
+      padding: 22px 24px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: var(--radius);
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+    }
+    .author-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 800;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .author-bio h3 { margin: 0 0 4px; font-size: 1.04rem; color: var(--navy); }
+    .author-bio p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    .cta-box {
+      margin-top: 32px;
+      background: linear-gradient(135deg, var(--navy) 0%, #17376E 100%);
+      color: #fff;
+      padding: 28px 30px;
+      border-radius: var(--radius);
+    }
+    .cta-box h2 {
+      color: #fff;
+      margin-top: 0;
+      border-bottom: none;
+      padding-bottom: 0;
+      font-size: 1.4rem;
+    }
+    .cta-box p { color: #E2E8F0; }
+    .cta-box a { color: #FFB090; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .cta-btn {
+      display: inline-block;
+      background: var(--orange);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.96rem;
+    }
+    .cta-btn:hover { background: var(--orange-dark); }
+    .cta-btn-sec {
+      display: inline-block;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.35);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.96rem;
+    }
+    .cta-btn-sec:hover { background: rgba(255,255,255,0.22); }
+    .site-footer {
+      background: var(--navy);
+      color: #94A3B8;
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 0.88rem;
+    }
+    .site-footer a { color: #E2E8F0; }
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 999;
+      background: #25D366;
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wa-float:hover { background: #1EBE5D; transform: translateY(-1px); }
+    @media (max-width: 720px) {
+      .article { padding: 24px 18px; margin: 20px 12px 48px; }
+      .hero { padding: 30px 18px 36px; }
+      .author-bio { flex-direction: column; }
+    }
+
+  
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/es/">ASIA <span>VISION</span></a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="/es/products-v2">Productos</a>
+        <a href="/es/cases/">Proyectos</a>
+        <a href="/es/factory/">Fábrica y capacidad</a>
+        <a href="/es/blog/">Blog</a>
+        <a class="nav-cta" href="/es/contact">Solicitar cotización</a>
+      </nav>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="hero-inner">
+      <nav class="breadcrumb" aria-label="Ruta de navegación">
+        <a href="https://asiavisionled.com/es/">Inicio</a>
+        <span>/</span>
+        <a href="https://asiavisionled.com/es/blog/">Blog</a>
+        <span>/</span>
+        <span>Ingeniería aeronáutica e industrial</span>
+      </nav>
+      <div class="hero-badge">Ingeniería aeronáutica e industrial</div>
+      <h1>Pantallas LED para hangares de aviación y bahías de mantenimiento MRO de aeronaves: paso de píxeles para líneas de visión en altura, resistencia a neblina de Skydrol y compatibilidad EMI con energía en tierra de 400 Hz</h1>
+      <div class="hero-meta">
+        <span>Por el equipo de ingeniería de Asia Vision</span>
+        <span>Actualizado: 2026-11-28</span>
+        <span>2,057 palabras</span>
+      </div>
+      <div class="hero-media">
+        <img src="/images/blog/aviation-hangar-mro-bay-led-display-sightline-emi-spec-guide/B28-07_hero.webp" alt="Pantalla LED de estado suspendida en altura dentro de un hangar de mantenimiento aeronáutico MRO" width="1200" height="675" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+  <main class="article">
+    <div class="data-box">
+      <div class="data-box-title">Resumen y alcance de ingeniería</div>
+      <p style="margin-bottom:0;">Guía de ingeniería para pantallas LED en hangares MRO de aviación: selección de paso de píxeles para líneas de visión en altura de 20–40 m, protección de placas PCB frente a neblina hidráulica Skydrol y mitigación de interferencias EMI de energía en tierra de 400 Hz.</p>
+    </div>
+<p><strong>Autor:</strong> Equipo de ingeniería de Asia Vision | <strong>Publicado:</strong> 2026-11-28 | <strong>Categoría:</strong> Ingeniería aeronáutica e industrial</p>
+<p>Dentro de los hangares de mantenimiento, reparación y revisión (MRO) de aeronaves de fuselaje ancho, los tableros de pantallas LED de estado de bahía, rotación por matrícula y control de seguridad suelen suspenderse a <strong>10–15 metros de altura</strong> sobre las plataformas de morro y cola, donde los técnicos los consultan a través de <strong>líneas de visión en piso de 20–40 metros</strong>. A diferencia de las pantallas FIDS para pasajeros en terminales aeroportuarias o de las <a href="https://asiavisionled.com/blog/led-display-emc-compliance-guide">guías generales de cumplimiento EMC</a>, las pantallas LED para hangares MRO enfrentan tres exigencias verticales de ingeniería: <strong>la relación costo-beneficio del paso de píxeles en gran altura, la exposición a neblina hidráulica de éster de fosfato Skydrol y la interferencia electromagnética de las unidades de potencia en tierra (GPU) de 400 Hz</strong>.</p>
+<p><strong>Aviso sobre límites de certificación y ensayos químicos:</strong> Asia Vision Technology <strong>no</strong> ha publicado certificaciones de laboratorio de inmersión ni de resistencia química frente a <strong>fluidos hidráulicos Skydrol (éster de fosfato)</strong> en sus páginas de productos comerciales estándar (<a href="https://asiavisionled.com/es/products-v2">/products-v2</a>). Cualquier requisito específico de recubrimiento conformado de PCB, encapsulado epóxico o máscara frontal resistente a agentes químicos debe solicitarse explícitamente y validarse en la etapa de cotización.</p>
+<hr/>
+<h2 id="1-high-bay-sightline-pitch-matching-20-40-m-hangar-floors">1. Selección del paso de píxeles para líneas de visión en gran altura (pisos de hangar de 20–40 m)</h2>
+<p>Una de las formas más habituales de sobredimensionar el presupuesto de un tablero de estado para hangar MRO consiste en especificar gabinetes de paso fino P1.95 o P1.56 para una pantalla LED suspendida a 12 metros sobre el suelo del hangar. Aplicando criterios estándar de agudeza visual (donde la distancia mínima de fusión visual en metros ≈ 1× el paso en mm, y la legibilidad óptima desde el piso del hangar se sitúa en torno a 3× el paso en mm):</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Paso de píxeles y serie</th>
+<th style="text-align: center;">Distancia mínima uniforme</th>
+<th style="text-align: center;">Legibilidad óptima en hangar</th>
+<th style="text-align: center;">Presupuesto orientativo 12 m² (USD)</th>
+<th style="text-align: left;">Veredicto técnico para hangar MRO</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>P1.95 (<a href="https://asiavisionled.com/es/products/cob-z">COB Z</a>)</strong></td>
+<td style="text-align: center;">2.0 m</td>
+<td style="text-align: center;">6.0 m</td>
+<td style="text-align: center;">$20,520</td>
+<td style="text-align: left;">Sobredimensionado para líneas de visión de 20–40 m</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>P2.60 (S2.6-GOB / <a href="https://asiavisionled.com/es/products/e-pro">E-PRO</a>)</strong></td>
+<td style="text-align: center;">2.6 m</td>
+<td style="text-align: center;">7.8 m</td>
+<td style="text-align: center;">$11,640</td>
+<td style="text-align: left;">Adecuado para bahías de inspección cercana (5–15 m)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>P3.91 (<a href="https://asiavisionled.com/es/products/e-pro">E-PRO</a> / S-Series)</strong></td>
+<td style="text-align: center;">3.9 m</td>
+<td style="text-align: center;">11.7 m</td>
+<td style="text-align: center;">$9,400</td>
+<td style="text-align: left;"><strong>Punto óptimo</strong> para bahías MRO de alcance medio (15–25 m)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>P5.0 (<a href="https://asiavisionled.com/es/products/d-pro">D-PRO</a>)</strong></td>
+<td style="text-align: center;">5.0 m</td>
+<td style="text-align: center;">15.0 m</td>
+<td style="text-align: center;">$7,800</td>
+<td style="text-align: left;"><strong>Mejor relación valor-precio</strong> para hangares de 20–40 m y portones soleados</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>P6.67–P10.0 (<a href="https://asiavisionled.com/es/products/d-pro">D-PRO</a>)</strong></td>
+<td style="text-align: center;">6.7–10.0 m</td>
+<td style="text-align: center;">20.0–30.0 m</td>
+<td style="text-align: center;">Según PI formal</td>
+<td style="text-align: left;">Cabeceras superiores de estado para múltiples bahías de gran luz</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Nota: Los valores de P1.95 ($1,710/m²) y P2.60 GOB ($970/m²) provienen de nuestra <a href="https://asiavisionled.com/blog/gob-vs-smd-vs-cob-led-display-same-pitch-price-durability-guide">guía comparativa SMD vs. GOB vs. COB</a>; los totales de P3.91 y P5.0 también representan presupuestos orientativos para 12 m²; verifique el precio exacto mediante factura proforma (PI) formal.</em></p>
+<figure class="article-img"><img alt="Línea de visión en gran altura para hangar MRO de aviación: paso de píxeles frente a distancia legible" loading="lazy" src="/images/blog/aviation-hangar-mro-bay-led-display-sightline-emi-spec-guide/B28-07_chart1.webp"/><figcaption>Línea de visión en gran altura para hangar MRO de aviación: paso de píxeles frente a distancia legible</figcaption></figure>
+<figure class="article-img"><img alt="Presupuesto de tablero de estado para hangar MRO: impacto de la selección de paso en una pantalla LED de 12 m²" loading="lazy" src="/images/blog/aviation-hangar-mro-bay-led-display-sightline-emi-spec-guide/B28-07_chart2.webp"/><figcaption>Presupuesto de tablero de estado para hangar MRO: impacto de la selección de paso en una pantalla LED de 12 m²</figcaption></figure>
+<hr/>
+<h2 id="2-skydrol-hydraulic-mist-solvent-protection">2. Protección frente a neblina hidráulica Skydrol y solventes</h2>
+<p>Las bahías de mantenimiento de trenes de aterrizaje y controles de vuelo generan neblina en suspensión de <strong>Skydrol (éster de fosfato)</strong> y vapores de aceite de turbina que reblandecen los plásticos ABS estándar, hinchan juntas de caucho no clasificadas y atacan los puntos de soldadura expuestos.</p>
+<ul>
+<li><strong>Especifique el recubrimiento conformado en la cotización:</strong> Solicite <strong>recubrimiento conformado de PCB resistente a la humedad y a agentes químicos</strong> (grado silicona, parileno o uretano, validado por ingeniería) sobre circuitos controladores y tarjetas receptoras, y evite placas SMD con soldadura desnuda en bahías con alta concentración de neblina.</li>
+<li><strong> Superficie frontal sellada:</strong> Seleccionar módulos SMD con recubrimiento GOB o módulos COB de la serie <a href="https://asiavisionled.com/es/products/e-pro">E-PRO</a> —o alojar la serie <a href="https://asiavisionled.com/es/products/d-pro">D-PRO</a> detrás de una cubierta de vidrio resistente a químicos— evita que la película de aceite en suspensión contamine las pistas de soldadura de la pantalla LED.</li>
+</ul>
+<figure class="article-img"><img alt="Ensamblaje de gabinete de pantalla LED de formato ancho con estructura truss de suspensión" loading="lazy" src="/images/blog/aviation-hangar-mro-bay-led-display-sightline-emi-spec-guide/B28-07_real1.webp"/><figcaption>Ensamblaje de gabinete de pantalla LED de formato ancho con estructura truss de suspensión</figcaption></figure>
+<hr/>
+<h2 id="3-mitigating-400hz-ground-power-emi-high-bay-cabling">3. Mitigación de EMI de energía en tierra de 400 Hz y cableado en altura</h2>
+<p>Las plataformas de mantenimiento aeronáutico operan <strong>unidades trifásicas de potencia en tierra (GPU) de 400 Hz</strong>, herramientas de remachado de alta frecuencia y variadores VFD de portones de hangar que inyectan ruido conducido y radiado en las líneas de CA cercanas y en cables de cobre Cat6 sin blindaje.</p>
+<ol>
+<li><strong>Tendido de video por fibra óptica:</strong> Utilice <strong>fibra óptica monomodo o multimodo</strong> desde la oficina de control MRO hasta el bastidor de la pantalla LED en altura con conversores de fibra <strong>NovaStar</strong> (NovaStar es el sistema de control predeterminado de Asia Vision; Colorlight o Brompton están disponibles según especificación del proyecto). La fibra óptica es totalmente inmune a la inducción magnética y de radiofrecuencia de 400 Hz.</li>
+<li><strong>Filtrado EMI en línea y puesta a tierra limpia:</strong> Especifique filtros industriales dedicados contra EMI y sobretensiones en el alimentador de CA de la pantalla LED, y conecte el bastidor metálico de montaje a la tierra limpia de instrumentación del hangar en lugar de compartir un embarrado de retorno de soldadura o GPU.</li>
+<li><strong>3%–5% de repuestos opcionales y plazo de despacho:</strong> Incluya un <strong>3%–5% opcional de pago de módulos de repuesto y fuentes de alimentación del mismo lote</strong> en la orden de compra para que cualquier intervención con plataforma elevadora se resuelva en una sola maniobra. El hardware estándar sale bajo un cronograma de <strong>despacho de fábrica en 18 días</strong> desde Shenzhen (<a href="https://asiavisionled.com/es/factory/">resumen de fábrica</a>, envejecimiento de 72 horas), excluyendo tránsito, aduanas y el plazo adicional de cualquier recubrimiento conformado especial.</li>
+</ol>
+<figure class="article-img"><img alt="Vista trasera de gabinete LED de aluminio fundido con cierres rápidos y cableado" loading="lazy" src="/images/blog/aviation-hangar-mro-bay-led-display-sightline-emi-spec-guide/B28-07_real2.webp"/><figcaption>Vista trasera de gabinete LED de aluminio fundido con cierres rápidos y cableado</figcaption></figure>
+<hr/>
+<h2 id="4-frequently-asked-questions-faq">4. Preguntas frecuentes (FAQ)</h2><div class="faq-item"><div class="faq-q">P1: ¿Los módulos de pantallas LED de Asia Vision cuentan con certificación de laboratorio para inmersión en Skydrol?</div><p class="faq-a">No. Asia Vision no publica certificaciones de laboratorio para inmersión en Skydrol. Los recubrimientos conformados de PCB y el sellado frontal protector para hangares con neblina hidráulica deben especificarse y validarse en la etapa de cotización.</p></div><div class="faq-item"><div class="faq-q">P2: ¿Qué paso de píxeles funciona mejor para un tablero de estado en un hangar MRO instalado a 12 metros de altura?</div><p class="faq-a">Para líneas de visión desde el suelo de 20–40 metros, <strong>P3.91</strong> (<a href="https://asiavisionled.com/es/products/e-pro">E-PRO</a>) o <strong>P5.0</strong> (<a href="https://asiavisionled.com/es/products/d-pro">D-PRO</a>) ofrece una legibilidad de caracteres nítida con aproximadamente la mitad de inversión CapEx que paneles P1.95 sobredimensionados.</p></div><div class="faq-item"><div class="faq-q">P3: ¿Cómo evitamos que los carros de energía en tierra de 400 Hz provoquen parpadeos o caídas de señal en la pantalla LED?</div><p class="faq-a">Enrute los datos desde la oficina de control hasta el gabinete en altura mediante <strong>fibra óptica</strong> junto con conversores de fibra <strong>NovaStar</strong> e incorpore filtrado EMI dedicado en la línea de alimentación de CA.</p></div>
+
+
+
+
+
+
+
+<h2 id="high-bay-mro-sightline-math-skydrol-coating-400hz-gpu-emi-checklist">Cálculo de visión en gran altura MRO, recubrimiento frente a Skydrol y lista de control EMI de GPU a 400 Hz</h2>
+<p>Los ingenieros de instalaciones que diseñan una <strong>pantalla LED para hangar de aviación MRO</strong> en bahías de fuselaje ancho enfrentan tres exigencias industriales simultáneas: líneas de visión de 20–40 m entre el suelo y las pasarelas superiores, exposición a neblina hidráulica (incluidos fluidos Skydrol de éster de fosfato) e interferencia electromagnética generada por unidades de potencia en tierra (GPU) de 400 Hz.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Parámetro de ingeniería MRO</th>
+<th style="text-align: left;">Estándar de verificación recomendado</th>
+<th style="text-align: left;">Serie de Asia Vision y límite aplicable</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Paso de píxeles vs. distancia de visión</strong></td>
+<td style="text-align: left;">Ajuste <code>P3.91</code>–<code>P5.0</code> para visualización en hangar de 12–40 m; reserve <code>P1.95</code>–<code>P2.60</code> para estaciones de inspección cercana</td>
+<td style="text-align: left;"><a href="https://asiavisionled.com/es/products/e-pro">E-PRO</a> (<code>P2.6/P3.91/P4.81</code>) o <a href="https://asiavisionled.com/es/products/d-pro">D-PRO</a> (<code>P5–P10</code>, brillo exterior estándar de 4,000–5,500 cd/m²; techo personalizado únicamente de hasta 10,000 cd/m² para bahías con portones abiertos a plena luz diurna)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Skydrol y neblina hidráulica</strong></td>
+<td style="text-align: left;">Asia Vision <strong>no</strong> publica certificaciones de laboratorio para inmersión en Skydrol; solicite evaluación de recubrimiento conformado o acristalamiento protector sellado en la PI</td>
+<td style="text-align: left;">Las PCB comerciales estándar requieren validación específica de recubrimiento protector por proyecto</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Mitigación EMI de GPU a 400 Hz</strong></td>
+<td style="text-align: left;">Enrute el video por fibra óptica en lugar de Cat6 sin blindaje cerca de alimentadores de 400 Hz; conecte el chasis del gabinete a un punto único de tierra del hangar</td>
+<td style="text-align: left;">Los conversores de fibra <strong>NovaStar</strong> aíslan los tendidos largos en altura frente al ruido inductivo de conmutación</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Referencias de precios y presupuesto</strong></td>
+<td style="text-align: left;"><code>Z1.95</code> = <code>$1,710/m²</code> (<code>$20,520</code> / 12 m²); <code>S2.6-GOB</code> = <code>$970/m²</code> (<code>$11,640</code> / 12 m²)</td>
+<td style="text-align: left;">Las cifras de referencia de <code>$9,400</code> / <code>$7,800</code> constituyen estimaciones orientativas de proyecto sujetas a factura proforma (PI) formal</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Cómo evitar la pérdida de contraste y el deslumbramiento cuando se abren los portones del hangar hacia la plataforma</h3>
+<p>Los hangares MRO de aviación abren habitualmente enormes portones corredizos hacia plataformas de hormigón soleadas mientras las bahías interiores permanecen en sombra. Una pantalla LED interior estándar de 600–800 cd/m² pierde visibilidad cuando la luz solar directa incide sobre el piso de la bahía, mientras que una valla exterior de 8,000 cd/m² sin regulación deslumbra a los técnicos durante los turnos nocturnos. Combinar la serie <a href="https://asiavisionled.com/es/products/d-pro">D-PRO</a> o la serie de alto brillo <a href="https://asiavisionled.com/es/products/cob-z">COB Z</a> (<code>1,200 cd/m²</code> en COB interior) con sensores de luz ambiental <strong>NovaStar</strong> ajusta automáticamente la luminancia según el nivel de lux con portones abiertos o cerrados.</p>
+<h3>Control de calidad del hardware para hangares, sala limpia y condiciones de despacho</h3>
+<p>Todos los paneles comerciales de Asia Vision superan un <strong>envejecimiento continuo de 72 horas</strong> en Shenzhen (con ensamblaje COB en <strong>sala limpia Class 10,000</strong>) y salen bajo un cronograma de <strong>despacho de fábrica en 18 días</strong>. La ingeniería de estructuras metálicas truss y la firma colegiada de cargas sísmicas o de viento corresponden al contratista estructural del hangar del comprador; añada un <strong>3%–5% de repuestos del mismo lote</strong> como partida opcional de pago en la PI.</p>
+<h3>P4: ¿Debe un hangar MRO emplear cable de cobre Cat6 o fibra óptica desde el bastidor de control hasta la pantalla LED en altura?</h3>
+<p>Utilice fibra óptica siempre que las bandejas portacables discurran cerca de carros de energía en tierra de 400 Hz, zonas de soldadura o embarrados de puentes grúa de alta corriente para eliminar pérdidas de paquetes por EMI.</p>
+<h3>P5: ¿Son vinculantes las cifras de $9,400 y $7,800 para P3.91 y P5.0?</h3>
+<p>No: los cuatro totales para 12 m² y las referencias por metro cuadrado anteriores (<code>$1,710/m²</code>, <code>$970/m²</code>, <code>$9,400</code> y <code>$7,800</code>) son <strong>estimaciones presupuestarias orientativas</strong>. Únicamente una factura proforma (PI) firmada por Asia Vision representa un precio EXW confirmado de hardware.</p>
+<h2 id="request-an-aviation-mro-hangar-led-spec-sheet">Solicite una hoja de especificaciones LED para hangar MRO de aviación</h2>
+<p>¿Está especificando un tablero de estado para una bahía de mantenimiento aeronáutico o hangar MRO? Comparta su altura de montaje, distancia de visión desde el suelo y requisitos de fibra óptica <strong>NovaStar</strong> en <a href="https://asiavisionled.com/es/products-v2">asiavisionled.com/products-v2</a> para recibir revisión formal de ingeniería y cotización mediante PI.</p>
+<h2 id="site-survey-submittal-package-checklist-for-aviation-hangar-mro-led-display">Lista de verificación de levantamiento en sitio y paquete técnico para pantallas LED de hangares MRO de aviación</h2>
+<p>Antes de emitir una orden de compra vinculante para una <strong>pantalla LED en un hangar MRO de aviación</strong>, los equipos de ingeniería y compras deben reunir un paquete técnico unificado previo a la adjudicación que cubra <code>tablero LED para bahía de mantenimiento aeronáutico resistente a Skydrol, distancia de visión y paso de píxeles en hangar de gran altura, protección EMI de 400 Hz en pantalla LED</code>:</p>
+<ol>
+<li><strong>Planos de interfaz arquitectónica y estructural:</strong> Verifique la elevación exacta del muro o estructura, el ancho y alto de la matriz de gabinetes en milímetros, la masa total suspendida o apoyada en suelo y el espacio libre de mantenimiento (extracción magnética frontal de módulos frente al giro de puertas traseras). Compruebe que todos los cálculos de carga estructural, factores de extracción de anclajes y sellos sísmicos o de viento estén firmados por un ingeniero estructural colegiado localmente, en lugar de asumirlos a partir de folletos comerciales genéricos.</li>
+<li><strong>Cuadro de distribución eléctrica y de señal:</strong> Defina el número de interruptores derivados trifásicos o monofásicos, los márgenes de reducción por carga continua, la protección contra sobretensiones y el tendido de señal desde el procesador <strong>NovaStar</strong> hasta los gabinetes (Cat6A blindado frente a fibra óptica monomodo) antes de instalar las canalizaciones. Verifique si los módulos inalámbricos o de gestión CMS en la nube deben excluirse de la lista de materiales (BOM) de fábrica por políticas de TI o seguridad del recinto.</li>
+<li><strong>Envolvente operativa ambiental y térmica:</strong> Documente la temperatura ambiente máxima, la humedad relativa, la exposición a partículas en suspensión o agentes químicos y los objetivos de luminancia diurna frente a nocturna (<code>cd/m²</code>). Cuando las condiciones del proyecto superen las clasificaciones comerciales estándar de interior o IP65 de exterior, especifique explícitamente en la factura proforma (PI) el recubrimiento conformado, el acristalamiento protector o los cerramientos secundarios de terceros necesarios.</li>
+</ol>
+<h2 id="factory-inspection-receiving-handover-protocol">Protocolo de inspección en fábrica, recepción y entrega</h2>
+<p>Todo pedido de pantallas LED comerciales de Asia Vision sigue un flujo estandarizado de control de calidad en nuestra planta de Shenzhen antes del <strong>despacho de fábrica en 18 días</strong> (excluyendo transporte internacional marítimo o aéreo, despacho aduanero e integración en obra):</p>
+<ul>
+<li><strong>Ensamblaje en sala limpia y envejecimiento de 72 horas:</strong> Los módulos COB de paso fino se producen en nuestra <strong>sala limpia Class 10,000</strong>, y cada gabinete ensamblado completa un ciclo continuo de <strong>envejecimiento de 72 horas</strong> con verificaciones de uniformidad de brillo y color antes del embalaje.</li>
+<li><strong>Verificación previa al embarque de embalaje y repuestos:</strong> Compruebe que la partida opcional de pago del <strong>3%–5% de módulos de repuesto, fuentes de alimentación y tarjetas receptoras NovaStar del mismo lote</strong> proceda de la misma tanda de producción para garantizar la coincidencia futura en longitud de onda y bin de brillo.</li>
+<li><strong>Recepción en obra y comprobación previa al montaje:</strong> Al recibir la mercancía, inspeccione los flight cases o cajas de madera para descartar impactos de tránsito, coteje los números de lote de los módulos con la lista de empaque y pruebe una columna de muestra con su tarjeta emisora <strong>NovaStar</strong> antes de izar los gabinetes a la subestructura principal de acero.</li>
+<li><strong>Puesta en marcha y entrega al usuario final:</strong> Archive los ficheros finales de configuración de gabinete <code>.rcfgx</code> de <strong>NovaStar</strong> NovaLCT, los mapas de calibración de juntas, los cuadros de circuitos eléctricos y los intervalos de mantenimiento preventivo en el manual de operación y mantenimiento (O&amp;M) del proyecto.</li>
+</ul>
+<hr/>
+<h3>Verificación de entrega técnica y cotización para hangares MRO</h3>
+<p>Antes de emitir una orden de compra para un hangar MRO, los ingenieros de instalaciones aeronáuticas deben verificar en la factura proforma firmada los pesos exactos por gabinete de <a href="https://asiavisionled.com/es/products/e-pro">E-PRO</a>, <a href="https://asiavisionled.com/es/products/d-pro">D-PRO</a> o <a href="https://asiavisionled.com/es/products/cob-z">COB Z</a>, la lista de materiales de conversores de fibra óptica <strong>NovaStar</strong> y las opciones específicas de recubrimiento conformado para el proyecto. Todas las cifras presupuestarias orientativas por metro cuadrado y para 12 m² de esta guía son valores de referencia sujetos a cotización formal mediante factura proforma (PI).</p>
+<hr/>
+<h2 id="about-the-author">Sobre el autor</h2>
+<p><strong>Equipo de ingeniería de Asia Vision</strong> — Mesa editorial de ingeniería técnica y compras B2B en Shenzhen Asia Vision Technology Co., Ltd. (fundada en 2021, <a href="https://asiavisionled.com/es/">https://asiavisionled.com</a>). Desde una planta de fabricación en Shenzhen de 5,000 m² certificada bajo ISO 9001:2015, equipada con <strong>sala limpia Class 10,000</strong> para ensamblaje COB flip-chip y pruebas de envejecimiento de 72 horas, nuestro equipo respalda a integradores AV, consultores MEP y compradores comerciales en todo el mundo con especificaciones de hardware de <strong>despacho de fábrica en 18 días</strong> y arquitecturas de control con <strong>NovaStar</strong> por defecto.</p>
+<p><strong>¿Listo para dimensionar su proyecto de pantalla LED para hangar MRO de aviación?</strong> Envíe sus dimensiones, paso de píxeles y requisitos del recinto a través de <a href="https://asiavisionled.com/es/contact">https://asiavisionled.com/contact</a> o explore nuestro catálogo completo en <a href="https://asiavisionled.com/es/products-v2">https://asiavisionled.com/products-v2</a> para obtener una factura proforma formal con <strong>despacho de fábrica en 18 días</strong>.</p>
+    
+    <section class="related-guides" aria-label="Guías técnicas relacionadas" style="background:var(--card,#fff);border:1px solid var(--border,#e2e8f0);border-radius:var(--radius,12px);padding:20px 24px;margin:28px 0;">
+      <h2 style="font-size:1.15rem;margin:0 0 12px;color:var(--navy,#0A1F44);">Guías técnicas relacionadas</h2>
+      <ul style="margin:0;padding-left:20px;">
+      <li style="margin:6px 0;"><a href="/es/blog/led-display-total-cost-of-ownership">Costo total de propiedad de pantallas dvLED: consumo eléctrico, repuestos, mantenimiento y reemplazo</a></li>
+      <li style="margin:6px 0;"><a href="/blog/led-display-emc-compliance-guide">Guía de cumplimiento EMC en pantallas LED para compradores en 2026</a></li>
+      <li style="margin:6px 0;"><a href="/blog/led-display-viewing-distance-guide">Guía de distancia de visualización para pantallas LED: paso de píxeles y tamaño de sala</a></li>
+      <li style="margin:6px 0;"><a href="/blog/dvled-mep-commissioning-ir-thermography-torque-ground-test-guide">Puesta en marcha MEP para pantallas dvLED comerciales: termografía IR, par de apriete y verificación de puesta a tierra</a></li>
+      </ul>
+    </section>
+    <div class="cta-box">
+      <h2>Solicite especificaciones de fábrica y cotización</h2>
+      <p>Envíe las dimensiones de su pantalla, paso de píxeles, distancia de visualización y entorno de instalación a Asia Vision Technology. La producción estándar en la fábrica de 5,000 m² en Shenzhen incluye envejecimiento de 72 horas y despacho de fábrica en 18 días.</p>
+      <div class="cta-actions">
+        <a class="cta-btn" href="https://asiavisionled.com/es/contact">Solicitar cotización de ingeniería</a>
+        <a class="cta-btn-sec" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer">Chatear por WhatsApp</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>© 2026 Asia Vision Technology Co., Ltd. Shenzhen, China. | <a href="/es/products-v2">Productos</a> &middot; <a href="/es/blog/">Blog</a> &middot; <a href="/es/contact">Contacto</a></p>
+  </footer>
+  <a class="wa-float" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer" aria-label="Chatear con Asia Vision por WhatsApp">
+    Soporte de ingeniería por WhatsApp
+  </a>
+</body>
+</html>
