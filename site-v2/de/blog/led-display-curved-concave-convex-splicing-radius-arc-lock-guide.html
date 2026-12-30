@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="de" data-locale-code="de" data-public-prefix="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gebogene LED-Videowände: Konkav vs. Konvex, Radiusberechnung, ±5°-Arc-Locks &amp; Spaltkontrolle (2026) | Asia Vision LED</title>
+  <meta name="description" content="Standard-Flachcabinets lassen sich nicht sauber zu einer Studiokurve oder Säule biegen. Dieser Leitfaden 2026 erklärt Radiusberechnung, ±5°-Arc-Locks und Spaltkontrolle für konkave und konvexe LED-Displays.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/de/blog/led-display-curved-concave-convex-splicing-radius-arc-lock-guide">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+<meta property="og:locale" content="de_DE">
+  <meta property="og:title" content="Gebogene LED-Videowände: Konkav vs. Konvex, Radiusberechnung, ±5°-Arc-Locks &amp; Spaltkontrolle (2026)">
+  <meta property="og:description" content="Standard-Flachcabinets lassen sich nicht sauber zu einer Studiokurve oder Säule biegen. Dieser Leitfaden 2026 erklärt Radiusberechnung, ±5°-Arc-Locks und Spaltkontrolle für konkave und konvexe LED-Displays.">
+  <meta property="og:url" content="https://asiavisionled.com/de/blog/led-display-curved-concave-convex-splicing-radius-arc-lock-guide">
+  <meta property="og:image" content="https://asiavisionled.com/blog/images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-concave-convex-splicing-radius-arc-lock-guide-hero.jpg">
+  <meta property="og:site_name" content="Asia Vision Technology">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Gebogene LED-Videowände: Konkav vs. Konvex, Radiusberechnung, ±5°-Arc-Locks &amp; Spaltkontrolle (2026)">
+  <meta name="twitter:description" content="Standard-Flachcabinets lassen sich nicht sauber zu einer Studiokurve oder Säule biegen. Dieser Leitfaden 2026 erklärt Radiusberechnung, ±5°-Arc-Locks und Spaltkontrolle für konkave und konvexe LED-Displays.">
+  <meta name="twitter:image" content="https://asiavisionled.com/blog/images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-concave-convex-splicing-radius-arc-lock-guide-hero.jpg">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Gebogene LED-Videowände: Konkav vs. Konvex, Radiusberechnung, ±5°-Arc-Locks & Spaltkontrolle (2026)", "description": "Standard-Flachcabinets lassen sich nicht sauber zu einer Studiokurve oder Säule biegen. Dieser Leitfaden 2026 erklärt Radiusberechnung, ±5°-Arc-Locks und Spaltkontrolle für konkave und konvexe LED-Displays.", "image": "https://asiavisionled.com/blog/images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-concave-convex-splicing-radius-arc-lock-guide-hero.jpg", "author": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com/"}, "publisher": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com/", "logo": {"@type": "ImageObject", "url": "https://asiavisionled.com/favicon.ico"}}, "datePublished": "2026-11-20", "dateModified": "2026-11-20", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://asiavisionled.com/de/blog/led-display-curved-concave-convex-splicing-radius-arc-lock-guide"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Kann ich eine LED-Videowand sowohl horizontal als auch vertikal (Welle vom Boden bis zur Decke) krümmen?", "acceptedAnswer": {"@type": "Answer", "text": "Standardmäßige Miet-Arc-Locks (±5°) wirken an den vertikalen Seitenfugen für horizontale konkave oder konvexe Wände. Vertikale Krümmungen vom Boden bis zur Decke erfordern spezielle Neigungsrahmen an Ober- und Unterseite oder flexible Soft-Module mit Gummileiterplatte."}}, {"@type": "Question", "name": "Verändert eine Krümmung meinen NovaStar-Controller oder das Pixel-Mapping?", "acceptedAnswer": {"@type": "Answer", "text": "Nein – die Pixelauflösung bleibt identisch (B × H Cabinets). Stellen Sie lediglich sicher, dass Ihr Content-Team Medien im passenden Breitformat oder kamera-gekoppelten Frustum für die physische Bogenbreite rendert und dass alle Cabinets im Bogen demselben LED-Farb-Bin angehören."}}, {"@type": "Question", "name": "Warum sollten gebogene Verschlüsse vor dem Versand im Werk probeweise montiert werden?", "acceptedAnswer": {"@type": "Answer", "text": "Schon 0,5° Toleranzfehler pro Verschluss summieren sich über 18 Cabinets zu einer strukturellen Abweichung von 9° am Ende eines 90°-Bogens. Fordern Sie daher vor dem Versand stets eine Probe-Montage im Werk von Asia Vision in Shenzhen an."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://asiavisionled.com/de/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://asiavisionled.com/de/blog/"}, {"@type": "ListItem", "position": 3, "name": "Gebogene LED-Videowände: Konkav vs. Konvex, Radiusberechnung, ±5°-Arc-Locks & Spaltkontrolle (2026)", "item": "https://asiavisionled.com/de/blog/led-display-curved-concave-convex-splicing-radius-arc-lock-guide"}]}</script>
+  <style>
+    :root {
+      --navy: #0A1F44;
+      --navy-light: #153166;
+      --orange: #FF6B35;
+      --orange-dark: #E55622;
+      --text: #1E293B;
+      --muted: #526074;
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --border: #E2E8F0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.72;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--navy-light); text-decoration: none; border-bottom: 1px solid rgba(21,49,102,0.28); transition: color 0.15s, border-color 0.15s; }
+    a:hover { color: var(--orange); border-bottom-color: var(--orange); }
+    .site-header {
+      background: var(--navy);
+      color: #fff;
+      padding: 14px 20px;
+      border-bottom: 3px solid var(--orange);
+    }
+    .site-header-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand { font-size: 18px; font-weight: 700; color: #fff; border: none; letter-spacing: 0.3px; }
+    .brand span { color: var(--orange); }
+    .nav-links { display: flex; gap: 18px; font-size: 14px; }
+    .nav-links a { color: #E2E8F0; border: none; }
+    .nav-links a:hover { color: var(--orange); }
+    .hero {
+      background: linear-gradient(135deg, #0A1F44 0%, #143266 100%);
+      color: #fff;
+      padding: 40px 20px 36px;
+    }
+    .hero-inner { max-width: 920px; margin: 0 auto; }
+    .breadcrumb {
+      font-size: 13px;
+      color: #CBD5E1;
+      margin-bottom: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .breadcrumb a { color: #E2E8F0; border: none; }
+    .breadcrumb a:hover { color: var(--orange); }
+    .category-badge {
+      display: inline-block;
+      background: rgba(255,107,53,0.18);
+      color: #FFB08E;
+      border: 1px solid rgba(255,107,53,0.45);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(26px, 3.6vw, 38px);
+      line-height: 1.24;
+      font-weight: 800;
+      margin-bottom: 14px;
+      color: #FFFFFF;
+    }
+    .hero-meta {
+      font-size: 14px;
+      color: #CBD5E1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .article {
+      max-width: 920px;
+      margin: -18px auto 56px;
+      background: var(--surface);
+      border-radius: 12px;
+      box-shadow: 0 8px 28px rgba(10,31,68,0.08);
+      padding: 36px 40px 44px;
+    }
+    @media (max-width: 680px) {
+      .article { padding: 24px 18px 32px; margin-top: 0; border-radius: 0; }
+    }
+    .article h2 {
+      font-size: 23px;
+      color: var(--navy);
+      margin: 34px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #EDF2F7;
+      line-height: 1.32;
+    }
+    .article h3 {
+      font-size: 18px;
+      color: var(--navy-light);
+      margin: 22px 0 10px;
+      line-height: 1.38;
+    }
+    .article p { margin-bottom: 16px; }
+    .article ul, .article ol { margin: 0 0 18px 22px; }
+    .article li { margin-bottom: 8px; }
+    .article code {
+      background: #F1F5F9;
+      color: #0F172A;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.92em;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .data-box {
+      background: #F0F5FF;
+      border-left: 4px solid var(--orange);
+      border-radius: 0 8px 8px 0;
+      padding: 18px 22px;
+      margin: 22px 0 26px;
+      color: #0F172A;
+    }
+    .data-box strong:first-child { color: var(--navy); }
+    .article-img {
+      margin: 26px 0;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .article-img img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .article-img figcaption {
+      font-size: 13.5px;
+      color: var(--muted);
+      padding: 10px 14px;
+      background: #F8FAFC;
+      border-top: 1px solid var(--border);
+      line-height: 1.5;
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 22px 0 26px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    .table-wrap table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14.5px;
+      min-width: 560px;
+    }
+    .table-wrap th {
+      background: var(--navy);
+      color: #FFFFFF;
+      text-align: left;
+      padding: 11px 13px;
+      font-weight: 600;
+    }
+    .table-wrap td {
+      padding: 10px 13px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    .table-wrap tr:nth-child(even) td { background: #F8FAFC; }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 14px;
+      overflow: hidden;
+    }
+    .faq-q {
+      background: #F1F5F9;
+      color: var(--navy);
+      font-weight: 700;
+      padding: 13px 18px;
+      font-size: 16px;
+    }
+    .faq-a {
+      padding: 14px 18px;
+      background: #FFFFFF;
+      color: var(--text);
+    }
+    .faq-a p:last-child { margin-bottom: 0; }
+    .sources {
+      margin-top: 30px;
+      padding: 18px 22px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 14px;
+    }
+    .sources h3 { margin-top: 0; font-size: 16px; color: var(--navy); }
+    .sources ul { margin: 8px 0 0 18px; }
+    .related-links {
+      margin-top: 28px;
+      padding: 20px 22px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    .related-links h3 { margin-top: 0; font-size: 17px; color: var(--navy); margin-bottom: 10px; }
+    .related-links ul { margin: 0 0 0 18px; }
+    .related-links li { margin-bottom: 6px; }
+    .author-bio {
+      margin-top: 28px;
+      padding: 20px 22px;
+      background: #F0F4FA;
+      border-left: 4px solid var(--navy);
+      border-radius: 0 8px 8px 0;
+      font-size: 14.5px;
+    }
+    .author-bio strong { color: var(--navy); font-size: 15.5px; display: block; margin-bottom: 4px; }
+    .cta-box {
+      margin-top: 32px;
+      background: linear-gradient(135deg, #0A1F44 0%, #173A73 100%);
+      color: #FFFFFF;
+      padding: 28px 30px;
+      border-radius: 10px;
+      border-top: 4px solid var(--orange);
+    }
+    .cta-box h2 {
+      color: #FFFFFF;
+      border: none;
+      margin: 0 0 10px;
+      padding: 0;
+      font-size: 22px;
+    }
+    .cta-box p { color: #E2E8F0; margin-bottom: 18px; }
+    .cta-box a.cta-link { color: #FFB08E; border-bottom-color: rgba(255,176,142,0.5); }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .cta-btn {
+      display: inline-block;
+      background: var(--orange);
+      color: #FFFFFF;
+      font-weight: 700;
+      padding: 11px 22px;
+      border-radius: 6px;
+      border: none;
+      font-size: 15px;
+    }
+    .cta-btn:hover { background: var(--orange-dark); color: #FFFFFF; }
+    .cta-btn-outline {
+      display: inline-block;
+      background: transparent;
+      color: #FFFFFF;
+      font-weight: 600;
+      padding: 10px 20px;
+      border-radius: 6px;
+      border: 1.5px solid rgba(255,255,255,0.65);
+      font-size: 15px;
+    }
+    .cta-btn-outline:hover { border-color: var(--orange); color: var(--orange); }
+    .site-footer {
+      background: var(--navy);
+      color: #CBD5E1;
+      text-align: center;
+      padding: 24px 20px;
+      font-size: 13.5px;
+    }
+    .site-footer a { color: #FFFFFF; border: none; }
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 999;
+      background: #25D366;
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.22);
+      border: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wa-float:hover { background: #1EBE5D; color: #FFFFFF; transform: translateY(-1px); }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/de/">ASIA <span>VISION</span></a>
+      <nav class="site-nav" aria-label="Hauptnavigation">
+        <a href="/de/products-v2">Produkte</a>
+        <a href="/de/cases/">Projekte</a>
+        <a href="/de/factory/">Werk &amp; Kapazität</a>
+        <a href="/de/blog/">Blog</a>
+        <a class="nav-cta" href="/de/contact">Angebot anfordern</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://asiavisionled.com/de/">Startseite</a>
+        <span>/</span>
+        <a href="https://asiavisionled.com/de/blog/">Blog</a>
+        <span>/</span>
+        <span>Installation &amp; Tragwerksplanung</span>
+      </nav>
+      <div class="category-badge">Installation &amp; Tragwerksplanung</div>
+      <h1>Gebogene LED-Videowände: Konkav vs. Konvex, Radiusberechnung, ±5°-Arc-Locks &amp; Spaltkontrolle (2026)</h1>
+      <div class="hero-meta">
+        <span>Vom Asia Vision Engineering-Team</span>
+        <span>Aktualisiert: 20. November 2026</span>
+        <span>5 Min. Lesezeit (904 Wörter)</span>
+      </div>
+    </div>
+  </section>
+
+  <main class="article">
+    <figure class="article-img"><picture><source srcset="./images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-concave-convex-splicing-radius-arc-lock-guide-hero.webp" type="image/webp"><img src="/blog/images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-concave-convex-splicing-radius-arc-lock-guide-hero.jpg" alt="Konkav gebogene Broadcast-Studio-LED-Videowand mit präziser Arc-Lock-Verbindungshardware" width="1600" height="900" loading="lazy"></picture><figcaption>Technik gebogener LED-Videowände: ±5°-Arc-Lock-Cabinets (500 mm Breite) bilden mit 72 Cabinets einen Ring mit mindestens 5,73 m Radius (Projekt- &amp; Produktfotos von Asia Vision).</figcaption></figure>
+<div class="data-box"><p style="margin:0;"><strong>Kurzantwort:</strong> Standardmäßige flache LED-Cabinets lassen sich nicht sauber um eine Studiokurve oder runde Säule biegen, ohne die Aluminiumrahmen auseinanderzudrücken. Mit <code>500 × 500 mm</code> großen Arc-Lock-Cabinets für <strong>±5° pro Fuge</strong> (wie der <a href="https://asiavisionled.com/de/products/cob-z">COB-Z-Serie</a> von Asia Vision) liegt der engste echte Polygonradius bei <strong><code>5,73 Metern</code></strong> (entspricht <code>72</code> Cabinets für einen vollen 360°-Ring oder <code>18</code> Cabinets für einen geschwungenen 90°-Viertelkreis). Entscheidend ist: <strong>konkave Kurven</strong> schließen an der vorderen Pixelebene nahtlos ab, während <strong>konvexe Kurven</strong> an der Vorderkante einen kleinen mechanischen Keil öffnen – hier sind Winkelbegrenzung und sorgfältiger Schutz der Pixelkanten erforderlich.</p></div>
+<h2>Die exakte Geometrieformel für gebogene LED-Wände</h2>
+<p>Wenn starre, rechteckige Cabinets eine Kurve bilden, entsteht ein facettiertes Polygon statt einer durchgehend gebogenen Fläche. Bei einer Cabinet-Breite <code>W</code> (in Metern) und einem Arc-Lock-Winkel <code>θ</code> pro Stoßfuge (in Grad) gilt:</p>
+<ul><li><strong>Kurvenradius-Formel:</strong> <code>R = (W / 2) ÷ sin(θ / 2)</code></li><li><strong>Anzahl der Cabinets für einen Vollkreis:</strong> <code>N_360 = 360° ÷ θ</code></li></ul>
+<h3>Rechenbeispiel für <code>500 mm</code> (<code>0,50 m</code>) breite Cabinets</h3>
+<div class="table-wrap"><table><thead><tr><th>Arc-Lock-Winkel pro Fuge (<code>θ</code>)</th><th><code>sin(θ / 2)</code></th><th>Minimaler Kurvenradius (<code>R</code>)</th><th>Voller 360°-Kreis (<code>N</code> Cabinets / Umfang)</th><th>90°-Bogen (<code>N</code> Cabinets / Bogenbreite)</th><th>Typische Anwendung</th></tr></thead><tbody><tr><td><strong>±2,5°</strong></td><td>0,02181</td><td><strong>11,46 m</strong></td><td>144 Cabinets (72,0 m)</td><td>36 Cabinets (18,0 m)</td><td>Große Arenahintergründe &amp; breite XR-Bühnen</td></tr><tr><td><strong>±5,0°</strong> (Standard <code>COB Z</code>)</td><td>0,04362</td><td><strong>5,73 m</strong></td><td><strong>72 Cabinets (36,0 m)</strong></td><td><strong>18 Cabinets (9,0 m)</strong></td><td>Kompakte XR-Studios, Unternehmenslobbys, Bühnenseiten</td></tr><tr><td><em>±10,0° (Sonderanfertigung)</em></td><td>0,08716</td><td>2,87 m</td><td>36 Cabinets (18,0 m)</td><td>9 Cabinets (4,5 m)</td><td>Enge Architektursäulen (erfordert speziellen Gehrungs-/Bogenrahmen)</td></tr></tbody></table></div>
+<p><em>Hinweis:</em> Wenn Ihr Projekt einen engeren Radius als <code>R = 5,73 m</code> mit <code>500 mm</code> breiten Cabinets erfordert, müssen Sie entweder auf schmalere <code>250-mm</code>- oder flexible Soft-Module wechseln, eine <strong>90°-Gehrungsecke</strong> einsetzen (<code>EP1.95/EP2.6 Right-Angle</code> oder <code>COB Z</code>) oder kundenspezifische <code>±10°</code>-Arc-Lock-Hardware mit dem Werk abstimmen.</p>
+<figure class="article-img"><picture><source srcset="./images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-ehpro-arc-lock-hardware.webp" type="image/webp"><img src="/blog/images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-ehpro-arc-lock-hardware.jpg" alt="Präzise schwarze Arc-Lock-Hardware mit mechanischen Klemmverschlüssen für abgewinkelte LED-Cabinet-Verbindungen" width="1200" height="675" loading="lazy"></picture><figcaption>Spezielle Arc-Lock-Hardware hält reproduzierbare Fugenwinkel zwischen benachbarten 500-mm-Cabinets ein, um summierte Maßabweichungen zu vermeiden (Produktfoto von Asia Vision).</figcaption></figure>
+<figure class="article-img"><picture><source srcset="./images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-concave-convex-splicing-radius-arc-lock-guide-data-chart-1.webp" type="image/webp"><img src="/blog/images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-concave-convex-splicing-radius-arc-lock-guide-data-chart-1.jpg" alt="Geometrisches Diagramm zum minimalen Kurvenradius gebogener LED-Videowände in Metern abhängig von Cabinet-Breite und Arc-Lock-Winkel zwischen 2,5 und 10 Grad" width="1200" height="675" loading="lazy"></picture><figcaption>Datenchart 1: Minimaler Kurvenradius (R) gebogener LED-Wände als Funktion der Cabinet-Breite (500 mm vs. 1.000 mm) und des Arc-Lock-Winkels (±2,5° bis ±10°).</figcaption></figure>
+<h2>Konkave vs. konvexe Kurven: Warum sie sich unterschiedlich verhalten</h2>
+<ol><li><strong>Konkave Kurven (nach innen gewölbt – XR-Studios &amp; Kontrollräume):</strong></li></ol>
+<ul><li><strong>Drehpunkt:</strong> Die vorderen Pixelkanten berühren sich sauber an der Scharnierlinie, während die Rückseiten der Cabinets leicht auffächern.</li><li><strong>Ergebnis:</strong> Praktisch <strong>keine sichtbare Fuge auf der Vorderseite</strong>. Damit sind konkave Aufbauten ideal für kamerageträckte XR-Bühnen (etwa mit der <a href="https://asiavisionled.com/de/products/e-pro">E-PRO-Serie</a> und der <a href="https://asiavisionled.com/de/products/cob-z">COB-Z-Serie</a> von Asia Vision) sowie gebogene Broadcast-Desks.</li></ul>
+<ol><li><strong>Konvexe Kurven (nach außen gewölbt – Säulen &amp; Rotunden in Einkaufszentren):</strong></li></ol>
+<ul><li><strong>Drehpunkt:</strong> Die hinteren Cabinet-Rahmen berühren sich, während die <strong>vorderen Pixelkanten leicht auseinanderlaufen</strong>.</li><li><strong>Ergebnis:</strong> Bereits ein Winkel von <code>5°</code> nach außen öffnet auf der Vorderseite einen kleinen geometrischen Spalt (<code>2 × d_pivot × sin(2,5°)</code> abhängig von der Scharniertiefe). Halten Sie konvexe Schritte nach Möglichkeit konservativ (<code>1°–3°</code> pro Fuge) und wählen Sie <strong>Flip-Chip-COB (<code>COB Z</code>) oder GOB-Schutz</strong>, damit freiliegende Modulkanten bei der Montage nicht beschädigt werden.</li><li><strong>Hinterlüftung:</strong> Wie in den <a href="https://www.szlitestar.net/blog/what-are-the-installation-methods-for-a-large-scale-convex-led-screen-6213230.html" target="_blank" rel="noopener noreferrer">Praxishinweisen zur Installation konvexer LED-Screens</a> beschrieben, kann sich hinter eng zusammenlaufenden Cabinet-Rückseiten Wärme stauen – halten Sie daher mindestens <strong>50–75 mm (2–3 Zoll) Freiraum zur Hinterlüftung</strong> rund um den inneren Montagering ein.</li></ul>
+<figure class="article-img"><picture><source srcset="./images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-concave-convex-splicing-radius-arc-lock-guide-data-chart-2.webp" type="image/webp"><img src="/blog/images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-concave-convex-splicing-radius-arc-lock-guide-data-chart-2.jpg" alt="Vergleichsdiagramm konkaver und konvexer LED-Cabinet-Verbindungen mit Darstellung von Frontfuge, rückseitigem Schwenkbereich und Plattformgrenzen von Asia Vision" width="1200" height="675" loading="lazy"></picture><figcaption>Datenchart 2: Toleranzen und Winkelgrenzen beim konkaven und konvexen Splicing über die kurvenfähigen Miet- und COB-Plattformen von Asia Vision.</figcaption></figure>
+<h2>Kurvenfähige Plattformen von Asia Vision</h2>
+<ul><li><a href="https://asiavisionled.com/de/products/cob-z"><strong>COB-Z-Serie</strong></a> <strong>(<code>Z1.95</code> 1.710 USD/m² / <code>Z2.6</code> 1.500 USD/m²):</strong> <code>500 × 500 mm</code> großes Indoor-Flip-Chip-COB-Cabinet für <strong>±5° konkaves/konvexes Splicing und 90°-Ecken</strong>, <code>≥7.680 Hz</code> Bildwiederholrate, <code>1.200 Nits</code>, <code>1/16S</code>-Scan und <code>3,5×</code> höhere Stoßfestigkeit im Vergleich zu SMD (relativer Herstellerwert der Produktseite).</li><li><a href="https://asiavisionled.com/de/products/cob-eh-pro"><strong>COB-EH-PRO-Serie</strong></a> <strong>(<code>EH1.56-PRO</code> / <code>EH1.95-PRO</code>):</strong> <code>500 × 500 × 90 mm</code> großes IP65-Outdoor-COB-System (<code>3.500 cd/m²</code>, <code>≥10.000:1</code> Kontrast) mit spezieller Arc-Lock-Hardware für gebogene Außenbühnen und Fassaden.</li><li><a href="https://asiavisionled.com/de/products/e-pro"><strong>E-PRO-Serie</strong></a><strong>:</strong> Duales COB+SMD-Miet-Ökosystem in <code>500 × 500</code> und <code>500 × 1000 mm</code>, entwickelt für XR-Virtual-Production-Bühnen.</li></ul>
+<figure class="article-img"><picture><source srcset="./images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-cobzh-quick-lock-detail.webp" type="image/webp"><img src="/blog/images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-cobzh-quick-lock-detail.jpg" alt="Nahaufnahme des roten Schnellverschlusshebels und der Passstifte an einem COB-Miet-LED-Cabinet von Asia Vision" width="1200" height="675" loading="lazy"></picture><figcaption>Schnellverschlusshebel und Passstifte an einem COB-Miet-Cabinet von Asia Vision für schnelles, gebogenes oder flaches Bühnen-Rigging durch eine einzelne Fachkraft (Produktfoto von Asia Vision).</figcaption></figure>
+<h2>Häufig gestellte Fragen (FAQ)</h2>
+<div class="faq-item"><div class="faq-q">Kann ich eine LED-Videowand sowohl horizontal als auch vertikal (Welle vom Boden bis zur Decke) krümmen?</div><div class="faq-a"><p>Standardmäßige Miet-Arc-Locks (<code>±5°</code>) wirken an den <strong>vertikalen Seitenfugen</strong> für horizontale konkave oder konvexe Wände. Vertikale Krümmungen vom Boden bis zur Decke erfordern spezielle Neigungsrahmen an Ober- und Unterseite oder flexible Soft-Module mit Gummileiterplatte.</p></div></div>
+<div class="faq-item"><div class="faq-q">Verändert eine Krümmung meinen NovaStar-Controller oder das Pixel-Mapping?</div><div class="faq-a"><p>Nein – die Pixelauflösung bleibt identisch (<code>B × H</code> Cabinets). Stellen Sie lediglich sicher, dass Ihr Content-Team Medien im passenden Breitformat oder kamera-gekoppelten Frustum für die physische Bogenbreite rendert und dass alle Cabinets im Bogen demselben <strong>LED-Farb-Bin</strong> angehören.</p></div></div>
+<div class="faq-item"><div class="faq-q">Warum sollten gebogene Verschlüsse vor dem Versand im Werk probeweise montiert werden?</div><div class="faq-a"><p>Schon <code>0,5°</code> Toleranzfehler pro Verschluss summieren sich über 18 Cabinets zu einer strukturellen Abweichung von <code>9°</code> am Ende eines 90°-Bogens. Fordern Sie daher vor dem Versand stets eine Probe-Montage im <a href="https://asiavisionled.com/de/factory/">Werk von Asia Vision in Shenzhen</a> an.</p></div></div>
+<div class="sources"><h3>Quellen und technische Referenzen</h3><ul><li><a href="https://asiavisionled.com/de/products/cob-z" target="_blank" rel="noopener noreferrer">COB-Z-Serie</a></li><li><a href="https://asiavisionled.com/de/products/e-pro" target="_blank" rel="noopener noreferrer">E-PRO-Serie</a></li><li><a href="https://www.szlitestar.net/blog/what-are-the-installation-methods-for-a-large-scale-convex-led-screen-6213230.html" target="_blank" rel="noopener noreferrer">Praxishinweise zur Installation konvexer LED-Screens</a></li><li><a href="https://asiavisionled.com/de/products/cob-eh-pro" target="_blank" rel="noopener noreferrer">COB-EH-PRO-Serie</a></li><li><a href="https://asiavisionled.com/de/factory/" target="_blank" rel="noopener noreferrer">Werk von Asia Vision in Shenzhen</a></li><li><a href="https://asiavisionled.com/de/" target="_blank" rel="noopener noreferrer">Asia Vision Technology</a></li></ul></div>
+<div class="related-links"><h3>Verwandte Technik- und Beschaffungsleitfäden</h3><ul><li><a href="/blog/led-display-l70-lifetime-lumen-degradation-lm80-tm21-guide">Was &quot;100.000 Stunden LED-Lebensdauer&quot; wirklich bedeutet: L70, LM-80/TM-21 &amp; thermisches Derating (2026)</a></li><li><a href="/blog/led-display-grayscale-13bit-14bit-16bit-low-brightness-gamma-guide">13-Bit vs. 14-Bit vs. 16-Bit Graustufen bei LED-Displays: Banding bei geringer Helligkeit &amp; Gamma (2026)</a></li><li><a href="/blog/outdoor-led-display-fanless-convection-vs-fan-cooling-thermal-guide">Thermomanagement bei Outdoor-LED-Displays: Lüfterlose Konvektion vs. aktive Kühlung (2026)</a></li></ul></div>
+<div class="author-bio"><strong>Asia Vision Engineering- &amp; B2B-Beschaffungsteam</strong>Veröffentlicht von <a href="https://asiavisionled.com/de/">Asia Vision Technology</a> (Shenzhen, China) – Direkthersteller kommerzieller SMD-, COB-, Miet-, transparenter und Outdoor-LED-Display-Systeme mit 72-stündiger Burn-in-Qualitätsprüfung vor dem Versand.</div>
+<p class="price-note" style="font-size:0.85rem;color:#475569;margin-top:12px;"><em>Hinweis zu Richtwerten:</em> Alle Angaben in USD/m², Verpackungskonfigurationen sowie optischen und elektrischen Kennwerte in diesem Leitfaden und den Diagrammen sind unverbindliche FOB-Richtwerte ab Werk Shenzhen auf Basis von Beispielkonfigurationen 2026 und stellen kein verbindliches kommerzielles Angebot dar. Finale Spezifikationen, Verpackungsbedingungen und Preise werden projektbezogen in einer schriftlichen Proforma-Rechnung bestätigt.</p>
+<div class="cta-box"><h2>CAD-Layout für gebogene Wände &amp; Arc-Lock-Angebot anfordern</h2><p>Senden Sie Ihren Zielradius, die Sehnenbreite sowie den geplanten Innen- oder Außeneinsatz an <a class="cta-link" href="https://asiavisionled.com/de/">Asia Vision Technology</a>. Unsere Ingenieure berechnen die exakte Cabinet-Anzahl, die Arc-Lock-Winkel und erstellen Truss- oder Wandmontagezeichnungen innerhalb von 24 Stunden.</p><div class="cta-actions"><a class="cta-btn" href="https://wa.me/8617276665558?text=Hallo%20Asia%20Vision%2C%20bitte%20erstellen%20Sie%20ein%20CAD-Layout%20und%20Angebot%20f%C3%BCr%20meine%20gebogene%20LED-Videowand." target="_blank" rel="noopener noreferrer">Per WhatsApp chatten (+86 172 7666 5558)</a><a class="cta-btn-outline" href="https://asiavisionled.com/de/contact">24-Stunden-Werksangebot anfordern</a></div></div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Asia Vision Technology Co., Ltd. Shenzhen, China. | <a href="/de/products-v2">Produkte</a> &middot; <a href="/de/blog/">Blog</a> &middot; <a href="/de/contact">Kontakt</a></p>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/8617276665558?text=Hallo%20Asia%20Vision%2C%20ich%20ben%C3%B6tige%20ein%20Angebot%20f%C3%BCr%20eine%20gebogene%20LED-Videowand." target="_blank" rel="noopener noreferrer" aria-label="Mit Asia Vision per WhatsApp chatten">
+    <span>&#128172; WhatsApp-Angebot</span>
+  </a>
+</body>
+</html>

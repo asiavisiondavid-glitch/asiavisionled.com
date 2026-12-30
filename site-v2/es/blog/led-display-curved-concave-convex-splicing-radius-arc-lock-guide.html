@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="es" data-locale-code="es" data-public-prefix="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pantallas LED curvas: cálculo de radio cóncavo vs. convexo, cierres de arco ±5° y control de juntas (2026) | Asia Vision LED</title>
+  <meta name="description" content="Cálculo exacto del radio para pantallas LED curvas con gabinetes de 500 × 500 mm y cierres de arco ±5°, diferencias entre montaje cóncavo y convexo y control de juntas.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/es/blog/led-display-curved-concave-convex-splicing-radius-arc-lock-guide">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Pantallas LED curvas: cálculo de radio cóncavo vs. convexo, cierres de arco ±5° y control de juntas (2026)">
+  <meta property="og:description" content="Cálculo exacto del radio para pantallas LED curvas con gabinetes de 500 × 500 mm y cierres de arco ±5°, diferencias entre montaje cóncavo y convexo y control de juntas.">
+  <meta property="og:url" content="https://asiavisionled.com/es/blog/led-display-curved-concave-convex-splicing-radius-arc-lock-guide">
+  <meta property="og:image" content="https://asiavisionled.com/blog/images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-concave-convex-splicing-radius-arc-lock-guide-hero.jpg">
+  <meta property="og:site_name" content="Asia Vision Technology">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pantallas LED curvas: cálculo de radio cóncavo vs. convexo, cierres de arco ±5° y control de juntas (2026)">
+  <meta name="twitter:description" content="Cálculo exacto del radio para pantallas LED curvas con gabinetes de 500 × 500 mm y cierres de arco ±5°, diferencias entre montaje cóncavo y convexo y control de juntas.">
+  <meta name="twitter:image" content="https://asiavisionled.com/blog/images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-concave-convex-splicing-radius-arc-lock-guide-hero.jpg">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Pantallas LED curvas: cálculo de radio cóncavo vs. convexo, cierres de arco ±5° y control de juntas (2026)", "description": "Cálculo exacto del radio para pantallas LED curvas con gabinetes de 500 × 500 mm y cierres de arco ±5°, diferencias entre montaje cóncavo y convexo y control de juntas.", "image": "https://asiavisionled.com/blog/images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-concave-convex-splicing-radius-arc-lock-guide-hero.jpg", "author": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com/"}, "publisher": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com/", "logo": {"@type": "ImageObject", "url": "https://asiavisionled.com/favicon.ico"}}, "datePublished": "2026-11-20", "dateModified": "2026-11-20", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://asiavisionled.com/es/blog/led-display-curved-concave-convex-splicing-radius-arc-lock-guide"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Puedo curvar una pantalla LED en sentido vertical (onda del suelo al techo) además de horizontal?", "acceptedAnswer": {"@type": "Answer", "text": "Los cierres de arco estándar de alquiler (±5°) actúan sobre las juntas laterales verticales para crear pantallas horizontales cóncavas o convexas. Las curvas verticales del suelo al techo requieren marcos especializados con inclinación superior/inferior o módulos blandos flexibles con PCB de caucho."}}, {"@type": "Question", "name": "¿Curvar una pantalla cambia mi controlador NovaStar o el mapeo de píxeles?", "acceptedAnswer": {"@type": "Answer", "text": "No: la resolución en píxeles se mantiene idéntica (gabinetes A × H). Solo asegúrese de que su equipo de contenido renderice material panorámico o equirectangular/ajustado al frustum de cámara acorde con el ancho físico del arco, y mantenga todos los gabinetes de la curva en el mismo bin de color LED."}}, {"@type": "Question", "name": "¿Por qué conviene probar los cierres curvos en fábrica antes del embarque?", "acceptedAnswer": {"@type": "Answer", "text": "Incluso un error de tolerancia de 0,5° por cierre a lo largo de 18 gabinetes se acumula en una desviación estructural de 9° al final de un arco de 90°. Solicite siempre una inspección de prueba de arco en la planta de Asia Vision Technology en Shenzhen antes del envío."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://asiavisionled.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://asiavisionled.com/es/blog/"}, {"@type": "ListItem", "position": 3, "name": "Pantallas LED curvas: cálculo de radio cóncavo vs. convexo, cierres de arco ±5° y control de juntas (2026)", "item": "https://asiavisionled.com/es/blog/led-display-curved-concave-convex-splicing-radius-arc-lock-guide"}]}</script>
+  <style>
+    :root {
+      --navy: #0A1F44;
+      --navy-light: #153166;
+      --orange: #FF6B35;
+      --orange-dark: #E55622;
+      --text: #1E293B;
+      --muted: #526074;
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --border: #E2E8F0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.72;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--navy-light); text-decoration: none; border-bottom: 1px solid rgba(21,49,102,0.28); transition: color 0.15s, border-color 0.15s; }
+    a:hover { color: var(--orange); border-bottom-color: var(--orange); }
+    .site-header {
+      background: var(--navy);
+      color: #fff;
+      padding: 14px 20px;
+      border-bottom: 3px solid var(--orange);
+    }
+    .site-header-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand { font-size: 18px; font-weight: 700; color: #fff; border: none; letter-spacing: 0.3px; }
+    .brand span { color: var(--orange); }
+    .nav-links { display: flex; gap: 18px; font-size: 14px; }
+    .nav-links a { color: #E2E8F0; border: none; }
+    .nav-links a:hover { color: var(--orange); }
+    .hero {
+      background: linear-gradient(135deg, #0A1F44 0%, #143266 100%);
+      color: #fff;
+      padding: 40px 20px 36px;
+    }
+    .hero-inner { max-width: 920px; margin: 0 auto; }
+    .breadcrumb {
+      font-size: 13px;
+      color: #CBD5E1;
+      margin-bottom: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .breadcrumb a { color: #E2E8F0; border: none; }
+    .breadcrumb a:hover { color: var(--orange); }
+    .category-badge {
+      display: inline-block;
+      background: rgba(255,107,53,0.18);
+      color: #FFB08E;
+      border: 1px solid rgba(255,107,53,0.45);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(26px, 3.6vw, 38px);
+      line-height: 1.24;
+      font-weight: 800;
+      margin-bottom: 14px;
+      color: #FFFFFF;
+    }
+    .hero-meta {
+      font-size: 14px;
+      color: #CBD5E1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .article {
+      max-width: 920px;
+      margin: -18px auto 56px;
+      background: var(--surface);
+      border-radius: 12px;
+      box-shadow: 0 8px 28px rgba(10,31,68,0.08);
+      padding: 36px 40px 44px;
+    }
+    @media (max-width: 680px) {
+      .article { padding: 24px 18px 32px; margin-top: 0; border-radius: 0; }
+    }
+    .article h2 {
+      font-size: 23px;
+      color: var(--navy);
+      margin: 34px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #EDF2F7;
+      line-height: 1.32;
+    }
+    .article h3 {
+      font-size: 18px;
+      color: var(--navy-light);
+      margin: 22px 0 10px;
+      line-height: 1.38;
+    }
+    .article p { margin-bottom: 16px; }
+    .article ul, .article ol { margin: 0 0 18px 22px; }
+    .article li { margin-bottom: 8px; }
+    .article code {
+      background: #F1F5F9;
+      color: #0F172A;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.92em;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .data-box {
+      background: #F0F5FF;
+      border-left: 4px solid var(--orange);
+      border-radius: 0 8px 8px 0;
+      padding: 18px 22px;
+      margin: 22px 0 26px;
+      color: #0F172A;
+    }
+    .data-box strong:first-child { color: var(--navy); }
+    .article-img {
+      margin: 26px 0;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .article-img img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .article-img figcaption {
+      font-size: 13.5px;
+      color: var(--muted);
+      padding: 10px 14px;
+      background: #F8FAFC;
+      border-top: 1px solid var(--border);
+      line-height: 1.5;
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 22px 0 26px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    .table-wrap table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14.5px;
+      min-width: 560px;
+    }
+    .table-wrap th {
+      background: var(--navy);
+      color: #FFFFFF;
+      text-align: left;
+      padding: 11px 13px;
+      font-weight: 600;
+    }
+    .table-wrap td {
+      padding: 10px 13px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    .table-wrap tr:nth-child(even) td { background: #F8FAFC; }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 14px;
+      overflow: hidden;
+    }
+    .faq-q {
+      background: #F1F5F9;
+      color: var(--navy);
+      font-weight: 700;
+      padding: 13px 18px;
+      font-size: 16px;
+    }
+    .faq-a {
+      padding: 14px 18px;
+      background: #FFFFFF;
+      color: var(--text);
+    }
+    .faq-a p:last-child { margin-bottom: 0; }
+    .sources {
+      margin-top: 30px;
+      padding: 18px 22px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 14px;
+    }
+    .sources h3 { margin-top: 0; font-size: 16px; color: var(--navy); }
+    .sources ul { margin: 8px 0 0 18px; }
+    .related-links {
+      margin-top: 28px;
+      padding: 20px 22px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    .related-links h3 { margin-top: 0; font-size: 17px; color: var(--navy); margin-bottom: 10px; }
+    .related-links ul { margin: 0 0 0 18px; }
+    .related-links li { margin-bottom: 6px; }
+    .author-bio {
+      margin-top: 28px;
+      padding: 20px 22px;
+      background: #F0F4FA;
+      border-left: 4px solid var(--navy);
+      border-radius: 0 8px 8px 0;
+      font-size: 14.5px;
+    }
+    .author-bio strong { color: var(--navy); font-size: 15.5px; display: block; margin-bottom: 4px; }
+    .cta-box {
+      margin-top: 32px;
+      background: linear-gradient(135deg, #0A1F44 0%, #173A73 100%);
+      color: #FFFFFF;
+      padding: 28px 30px;
+      border-radius: 10px;
+      border-top: 4px solid var(--orange);
+    }
+    .cta-box h2 {
+      color: #FFFFFF;
+      border: none;
+      margin: 0 0 10px;
+      padding: 0;
+      font-size: 22px;
+    }
+    .cta-box p { color: #E2E8F0; margin-bottom: 18px; }
+    .cta-box a.cta-link { color: #FFB08E; border-bottom-color: rgba(255,176,142,0.5); }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .cta-btn {
+      display: inline-block;
+      background: var(--orange);
+      color: #FFFFFF;
+      font-weight: 700;
+      padding: 11px 22px;
+      border-radius: 6px;
+      border: none;
+      font-size: 15px;
+    }
+    .cta-btn:hover { background: var(--orange-dark); color: #FFFFFF; }
+    .cta-btn-outline {
+      display: inline-block;
+      background: transparent;
+      color: #FFFFFF;
+      font-weight: 600;
+      padding: 10px 20px;
+      border-radius: 6px;
+      border: 1.5px solid rgba(255,255,255,0.65);
+      font-size: 15px;
+    }
+    .cta-btn-outline:hover { border-color: var(--orange); color: var(--orange); }
+    .site-footer {
+      background: var(--navy);
+      color: #CBD5E1;
+      text-align: center;
+      padding: 24px 20px;
+      font-size: 13.5px;
+    }
+    .site-footer a { color: #FFFFFF; border: none; }
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 999;
+      background: #25D366;
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.22);
+      border: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wa-float:hover { background: #1EBE5D; color: #FFFFFF; transform: translateY(-1px); }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/es/">ASIA <span>VISION</span></a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="/es/products-v2">Productos</a>
+        <a href="/es/cases/">Proyectos</a>
+        <a href="/es/factory/">Fábrica y capacidad</a>
+        <a href="/es/blog/">Blog</a>
+        <a class="nav-cta" href="/es/contact">Solicitar cotización</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <nav class="breadcrumb" aria-label="Ruta de navegación">
+        <a href="https://asiavisionled.com/es/">Inicio</a>
+        <span>/</span>
+        <a href="https://asiavisionled.com/es/blog/">Blog</a>
+        <span>/</span>
+        <span>Instalación y diseño estructural</span>
+      </nav>
+      <div class="category-badge">Instalación y diseño estructural</div>
+      <h1>Pantallas LED curvas: cálculo de radio cóncavo vs. convexo, cierres de arco ±5° y control de juntas (2026)</h1>
+      <div class="hero-meta">
+        <span>Por el equipo de ingeniería de Asia Vision</span>
+        <span>Actualizado: 20 de noviembre de 2026</span>
+        <span>5 min de lectura (904 palabras)</span>
+      </div>
+    </div>
+  </section>
+
+  <main class="article">
+    <figure class="article-img"><picture><source srcset="./images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-concave-convex-splicing-radius-arc-lock-guide-hero.webp" type="image/webp"><img src="/blog/images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-concave-convex-splicing-radius-arc-lock-guide-hero.jpg" alt="Pantalla LED curva cóncava para estudio de broadcast junto con herrajes de precisión de cierre de arco" width="1600" height="900" loading="lazy"></picture><figcaption>Ingeniería de pantallas LED curvas: los gabinetes con cierre de arco ±5° (500 mm de ancho) forman un anillo de radio mínimo de 5,73 m con 72 gabinetes (fotos de casos y productos de Asia Vision)</figcaption></figure>
+<div class="data-box"><p style="margin:0;"><strong>Respuesta rápida:</strong> Los gabinetes LED planos estándar no pueden curvarse limpiamente alrededor de un plató o una columna circular sin forzar los marcos de aluminio. Usando gabinetes con cierre de arco de <code>500 × 500 mm</code> diseñados para <strong>±5° por junta</strong> (como la <a href="https://asiavisionled.com/es/products/cob-z">serie COB Z</a> de Asia Vision), el radio poligonal real más cerrado es de <strong><code>5.73 meters</code></strong> (necesitando <code>72</code> gabinetes para un anillo completo de 360°, o <code>18</code> gabinetes para un cuarto de círculo de 90°). Fundamentalmente, las <strong>curvas cóncavas</strong> se cierran sin huecos en el plano frontal de píxeles, mientras que las <strong>curvas convexas</strong> abren una pequeña cuña mecánica en la junta frontal, lo que exige limitar el ángulo y proteger los bordes del módulo.</p></div>
+<h2>La fórmula geométrica exacta para pantallas LED curvas</h2>
+<p>Cuando los gabinetes rectangulares rígidos forman una curva, generan un polígono facetado en lugar de una lámina doblada de forma continua. Dado un ancho de gabinete <code>W</code> (en metros) y un ángulo de cierre de arco <code>θ</code> por junta entre gabinetes (en grados):</p>
+<ul><li><strong>Fórmula del radio de curvatura:</strong> <code>R = (W / 2) ÷ sin(θ / 2)</code></li><li><strong>Número de gabinetes para círculo completo:</strong> <code>N_360 = 360° ÷ θ</code></li></ul>
+<h3>Tabla de radios calculados para gabinetes de <code>500 mm</code> (<code>0.50 m</code>) de ancho</h3>
+<div class="table-wrap"><table><thead><tr><th>Ángulo de cierre por junta (<code>θ</code>)</th><th><code>sin(θ / 2)</code></th><th>Radio mínimo de curva (<code>R</code>)</th><th>Círculo completo 360° (<code>N</code> gabinetes / perímetro)</th><th>Arco de 90° (<code>N</code> gabinetes / longitud de arco)</th><th>Aplicación típica</th></tr></thead><tbody><tr><td><strong>±2.5°</strong></td><td>0.02181</td><td><strong>11.46 m</strong></td><td>144 gabinetes (72.0 m)</td><td>36 gabinetes (18.0 m)</td><td>Grandes fondos de arena y escenarios XR amplios</td></tr><tr><td><strong>±5.0°</strong> (Estándar <code>COB Z</code>)</td><td>0.04362</td><td><strong>5.73 m</strong></td><td><strong>72 gabinetes (36.0 m)</strong></td><td><strong>18 gabinetes (9.0 m)</strong></td><td>Estudios XR compactos, vestíbulos corporativos, alas de escenario</td></tr><tr><td><em>±10.0° (Especial alto ángulo)</em></td><td>0.08716</td><td>2.87 m</td><td>36 gabinetes (18.0 m)</td><td>9 gabinetes (4.5 m)</td><td>Columnas arquitectónicas cerradas (requiere marco biselado/curvo especial)</td></tr></tbody></table></div>
+<p><em>Nota:</em> Si su proyecto exige una curva más cerrada que <code>R = 5.73 m</code> con gabinetes de <code>500 mm</code>, debe optar por módulos más estrechos de <code>250 mm</code> / módulos blandos flexibles, usar una <strong>esquina biselada de 90°</strong> (<code>EP1.95/EP2.6 Right-Angle</code> o <code>COB Z</code>) o consultar con fábrica por herrajes de arco personalizados de <code>±10°</code>.</p>
+<figure class="article-img"><picture><source srcset="./images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-ehpro-arc-lock-hardware.webp" type="image/webp"><img src="/blog/images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-ehpro-arc-lock-hardware.jpg" alt="Barra metálica negra de cierre de arco de precisión con pestillos mecánicos para unión angular de gabinetes LED" width="1200" height="675" loading="lazy"></picture><figcaption>El herraje de cierre de arco mantiene ángulos de junta repetibles entre gabinetes adyacentes de 500 mm para evitar desviaciones estructurales acumulativas (foto de producto de Asia Vision)</figcaption></figure>
+<figure class="article-img"><picture><source srcset="./images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-concave-convex-splicing-radius-arc-lock-guide-data-chart-1.webp" type="image/webp"><img src="/blog/images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-concave-convex-splicing-radius-arc-lock-guide-data-chart-1.jpg" alt="Gráfico geométrico de radio de curvatura que traza el radio mínimo de una pantalla LED curva en metros según el ancho del gabinete y el ángulo de cierre de 2,5 a 10 grados" width="1200" height="675" loading="lazy"></picture><figcaption>Gráfico de datos 1: Radio mínimo de una pantalla LED curva (R) en función del ancho del gabinete (500 mm frente a 1000 mm) y el ángulo de cierre entre gabinetes (±2,5° a ±10°).</figcaption></figure>
+<h2>Curvas cóncavas frente a convexas: por qué se comportan distinto</h2>
+<ol><li><strong>Curvas cóncavas (orientadas hacia el interior — estudios XR y salas de control):</strong></li></ol>
+<ul><li><strong>Punto de giro:</strong> Los bordes frontales de los píxeles se tocan con precisión en la línea de bisagra mientras la parte trasera de los gabinetes se abre ligeramente en abanico.</li><li><strong>Resultado:</strong> Prácticamente <strong>cero hueco visible en la junta frontal</strong>, lo que convierte a las estructuras cóncavas en la opción ideal para platós XR con seguimiento de cámara (como las series <a href="https://asiavisionled.com/es/products/e-pro">E-PRO</a> y <a href="https://asiavisionled.com/es/products/cob-z">COB Z</a> de Asia Vision) y mesas de broadcast curvas.</li></ul>
+<ol><li><strong>Curvas convexas (orientadas hacia el exterior — columnas y rotondas comerciales):</strong></li></ol>
+<ul><li><strong>Punto de giro:</strong> Los marcos traseros se tocan mientras los <strong>bordes frontales de píxeles se abren ligeramente hacia fuera</strong>.</li><li><strong>Resultado:</strong> Incluso un ángulo exterior de <code>5°</code> abre una pequeña separación geométrica en la cara frontal (<code>2 × d_pivot × sin(2.5°)</code> según la profundidad de la bisagra). Mantenga pasos convexos conservadores (<code>1°–3°</code> por junta siempre que sea posible) y especifique <strong>COB flip-chip (<code>COB Z</code>) o protección GOB</strong> para que los bordes expuestos del módulo no se astillen durante la instalación.</li><li><strong>Ventilación trasera:</strong> Tal como señalan las <a href="https://www.szlitestar.net/blog/what-are-the-installation-methods-for-a-large-scale-convex-led-screen-6213230.html" target="_blank" rel="noopener noreferrer">buenas prácticas de instalación para pantallas LED convexas</a>, las columnas convexas pueden retener calor detrás de las carcasas traseras convergentes; mantenga al menos <strong>50–75 mm (2–3 pulgadas) de espacio libre de ventilación trasera</strong> alrededor del anillo interno de montaje.</li></ul>
+<figure class="article-img"><picture><source srcset="./images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-concave-convex-splicing-radius-arc-lock-guide-data-chart-2.webp" type="image/webp"><img src="/blog/images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-concave-convex-splicing-radius-arc-lock-guide-data-chart-2.jpg" alt="Diagrama comparativo de ensamblaje de gabinetes LED cóncavos y convexos mostrando la holgura frontal de juntas, el giro de cierre trasero y los límites de las plataformas curvas de Asia Vision" width="1200" height="675" loading="lazy"></picture><figcaption>Gráfico de datos 2: Tolerancia de ensamblaje cóncavo frente a convexo y límites de ajuste angular en las plataformas de alquiler y COB compatibles con curvatura de Asia Vision.</figcaption></figure>
+<h2>Plataformas de Asia Vision compatibles con curvatura</h2>
+<ul><li><a href="https://asiavisionled.com/es/products/cob-z"><strong>Serie COB Z</strong></a> <strong>(<code>Z1.95</code> $1,710/m² / <code>Z2.6</code> $1,500/m²):</strong> Gabinete interior COB flip-chip de <code>500 × 500 mm</code> homologado para <strong>ensamblaje en arco cóncavo/convexo de ±5° y esquinas de 90°</strong>, frecuencia de refresco <code>≥7,680 Hz</code>, <code>1,200 nits</code>, escaneo <code>1/16S</code> y resistencia a impactos <code>3.5×</code> superior frente a SMD (cifra relativa de la página de producto).</li><li><a href="https://asiavisionled.com/es/products/cob-eh-pro"><strong>Serie COB EH-PRO</strong></a> <strong>(<code>EH1.56-PRO</code> / <code>EH1.95-PRO</code>):</strong> COB exterior IP65 de <code>500 × 500 × 90 mm</code> (<code>3,500 cd/m²</code>, contraste <code>≥10,000:1</code>) compatible con herrajes dedicados de cierre de arco para escenarios exteriores y fachadas curvas.</li><li><a href="https://asiavisionled.com/es/products/e-pro"><strong>Serie E-PRO</strong></a><strong>:</strong> Ecosistema de alquiler dual COB+SMD de <code>500×500</code> y <code>500×1000 mm</code> diseñado para estudios de producción virtual XR.</li></ul>
+<figure class="article-img"><picture><source srcset="./images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-cobzh-quick-lock-detail.webp" type="image/webp"><img src="/blog/images/led-display-curved-concave-convex-splicing-radius-arc-lock-guide/led-display-curved-cobzh-quick-lock-detail.jpg" alt="Detalle de la palanca roja de cierre rápido y los pasadores de alineación en esquina de fundición a presión en un gabinete LED de alquiler COB de Asia Vision" width="1200" height="675" loading="lazy"></picture><figcaption>Palanca de bloqueo rápido y pasadores de alineación en un gabinete COB de alquiler de Asia Vision, que permiten el montaje rápido de escenarios curvos o planos por un solo técnico (foto de producto de Asia Vision)</figcaption></figure>
+<h2>Preguntas frecuentes (FAQ)</h2>
+<div class="faq-item"><div class="faq-q">¿Puedo curvar una pantalla LED en sentido vertical (onda del suelo al techo) además de horizontal?</div><div class="faq-a"><p>Los cierres de arco estándar de alquiler (<code>±5°</code>) actúan sobre las <strong>juntas laterales verticales</strong> para crear pantallas horizontales cóncavas o convexas. Las curvas verticales del suelo al techo requieren marcos especializados con inclinación superior/inferior o módulos blandos flexibles con PCB de caucho.</p></div></div>
+<div class="faq-item"><div class="faq-q">¿Curvar una pantalla cambia mi controlador NovaStar o el mapeo de píxeles?</div><div class="faq-a"><p>No: la resolución en píxeles se mantiene idéntica (gabinetes <code>W × H</code>). Solo asegúrese de que su equipo de contenido renderice material panorámico o equirectangular/ajustado al frustum de cámara acorde con el ancho físico del arco, y mantenga todos los gabinetes de la curva en el <strong>mismo bin de color LED</strong>.</p></div></div>
+<div class="faq-item"><div class="faq-q">¿Por qué conviene probar los cierres curvos en fábrica antes del embarque?</div><div class="faq-a"><p>Incluso un error de tolerancia de <code>0.5°</code> por cierre a lo largo de 18 gabinetes se acumula en una desviación estructural de <code>9°</code> al final de un arco de 90°. Solicite siempre una inspección de prueba de arco en la <a href="https://asiavisionled.com/es/factory/">planta de Asia Vision en Shenzhen</a> antes del envío.</p></div></div>
+<div class="sources"><h3>Fuentes y referencias técnicas</h3><ul><li><a href="https://asiavisionled.com/es/products/cob-z" target="_blank" rel="noopener noreferrer">Serie COB Z</a></li><li><a href="https://asiavisionled.com/es/products/e-pro" target="_blank" rel="noopener noreferrer">Serie E-PRO</a></li><li><a href="https://www.szlitestar.net/blog/what-are-the-installation-methods-for-a-large-scale-convex-led-screen-6213230.html" target="_blank" rel="noopener noreferrer">buenas prácticas de instalación para pantallas LED convexas</a></li><li><a href="https://asiavisionled.com/es/products/cob-eh-pro" target="_blank" rel="noopener noreferrer">Serie COB EH-PRO</a></li><li><a href="https://asiavisionled.com/es/factory/" target="_blank" rel="noopener noreferrer">Planta de Asia Vision en Shenzhen</a></li><li><a href="https://asiavisionled.com/es/" target="_blank" rel="noopener noreferrer">Asia Vision Technology</a></li></ul></div>
+<div class="related-links"><h3>Guías técnicas y de adquisición relacionadas</h3><ul><li><a href="/blog/led-display-l70-lifetime-lumen-degradation-lm80-tm21-guide">Qué significa realmente «100.000 horas de vida útil LED»: mantenimiento de lúmenes L70, LM-80/TM-21 y reducción térmica (2026)</a></li><li><a href="/blog/led-display-grayscale-13bit-14bit-16bit-low-brightness-gamma-guide">Escala de grises de 13, 14 y 16 bits en pantallas LED: bandas en bajo brillo y guía gamma (2026)</a></li><li><a href="/blog/outdoor-led-display-fanless-convection-vs-fan-cooling-thermal-guide">Gestión térmica en pantallas LED exteriores: convección natural sin ventilador frente a refrigeración forzada (2026)</a></li></ul></div>
+<div class="author-bio"><strong>Equipo de ingeniería y adquisiciones B2B de Asia Vision</strong>Publicado por <a href="https://asiavisionled.com/es/">Asia Vision Technology</a> (Shenzhen, China) — fabricante directo de sistemas de pantallas LED comerciales SMD, COB, de alquiler, transparentes y exteriores con control de calidad de envejecimiento de 72 horas previo al embarque.</div>
+<p class="price-note" style="font-size:0.85rem;color:#475569;margin-top:12px;"><em>Nota sobre las cifras de referencia:</em> Todos los precios en USD/m², configuraciones de embalaje y valores ópticos o de potencia de esta guía y sus gráficos son referencias indicativas FOB directas de fábrica en Shenzhen basadas en configuraciones de muestra de 2026 y no constituyen una oferta comercial vinculante; las especificaciones finales, condiciones de embalaje y precios se confirman por proyecto en una factura proforma escrita.</p>
+<div class="cta-box"><h2>Obtenga un plano CAD de pantalla curva y cotización de cierres de arco</h2><p>Envíe su radio objetivo, ancho de cuerda de arco y entorno interior o exterior a <a class="cta-link" href="https://asiavisionled.com/es/">Asia Vision Technology</a>. Nuestros ingenieros calcularán la cantidad exacta de gabinetes, los ángulos de cierre de arco y los planos de montaje en truss o pared en un plazo de 24 horas.</p><div class="cta-actions"><a class="cta-btn" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer">Chatear por WhatsApp (+86 172 7666 5558)</a><a class="cta-btn-outline" href="https://asiavisionled.com/es/contact">Solicitar cotización de fábrica en 24 horas</a></div></div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Asia Vision Technology Co., Ltd. Shenzhen, China. | <a href="/es/products-v2">Productos</a> &middot; <a href="/es/blog/">Blog</a> &middot; <a href="/es/contact">Contacto</a></p>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer" aria-label="Chatear con Asia Vision por WhatsApp">
+    <span>&#128172; Cotización WhatsApp</span>
+  </a>
+</body>
+</html>
