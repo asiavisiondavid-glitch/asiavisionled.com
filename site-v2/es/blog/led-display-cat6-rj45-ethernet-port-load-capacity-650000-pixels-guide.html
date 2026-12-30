@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="es" data-locale-code="es" data-public-prefix="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Capacidad de carga de puerto Ethernet Cat6 RJ45 en pantallas LED (650.000 píxeles) y guía de cálculo en cadena | Asia Vision</title>
+  <meta name="description" content="Guía técnica sobre la capacidad de carga de puertos Ethernet Cat6 RJ45 de NovaStar (650.000 píxeles a 8 bits y 60 Hz), reducción para HDR de 10 bits, cálculo en cadena de gabinetes y transición a fibra óptica a 100 m.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/es/blog/led-display-cat6-rj45-ethernet-port-load-capacity-650000-pixels-guide">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Asia Vision Technology">
+  <meta property="og:title" content="Capacidad de carga de puerto Ethernet Cat6 RJ45 en pantallas LED (650.000 píxeles) y guía de cálculo en cadena | Asia Vision">
+  <meta property="og:description" content="Guía técnica sobre la capacidad de carga de puertos Ethernet Cat6 RJ45 de NovaStar (650.000 píxeles a 8 bits y 60 Hz), reducción para HDR de 10 bits, cálculo en cadena de gabinetes y transición a fibra óptica a 100 m.">
+  <meta property="og:url" content="https://asiavisionled.com/es/blog/led-display-cat6-rj45-ethernet-port-load-capacity-650000-pixels-guide">
+  <meta property="og:image" content="https://asiavisionled.com/images/blog/led-display-cat6-rj45-ethernet-port-load-capacity-650000-pixels-guide/led-display-cat6-rj45-ethernet-port-load-capacity-650000-pixels-guide-data-chart-1.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Capacidad de carga de puerto Ethernet Cat6 RJ45 en pantallas LED (650.000 píxeles) y guía de cálculo en cadena | Asia Vision">
+  <meta name="twitter:description" content="Guía técnica sobre la capacidad de carga de puertos Ethernet Cat6 RJ45 de NovaStar (650.000 píxeles a 8 bits y 60 Hz), reducción para HDR de 10 bits, cálculo en cadena de gabinetes y transición a fibra óptica a 100 m.">
+  <meta name="twitter:image" content="https://asiavisionled.com/images/blog/led-display-cat6-rj45-ethernet-port-load-capacity-650000-pixels-guide/led-display-cat6-rj45-ethernet-port-load-capacity-650000-pixels-guide-data-chart-1.webp">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Capacidad de carga de puerto Ethernet Cat6 RJ45 en pantallas LED (650.000 píxeles) y guía de cálculo en cadena", "description": "Guía técnica sobre la capacidad de carga de puertos Ethernet Cat6 RJ45 de NovaStar (650.000 píxeles a 8 bits y 60 Hz), reducción para HDR de 10 bits, cálculo en cadena de gabinetes y transición a fibra óptica a 100 m.", "image": ["https://asiavisionled.com/images/blog/led-display-cat6-rj45-ethernet-port-load-capacity-650000-pixels-guide/led-display-cat6-rj45-ethernet-port-load-capacity-650000-pixels-guide-data-chart-1.webp"], "author": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com"}, "publisher": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com", "logo": {"@type": "ImageObject", "url": "https://asiavisionled.com/images/logo.png"}}, "datePublished": "2026-11-30", "dateModified": "2026-11-30", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://asiavisionled.com/es/blog/led-display-cat6-rj45-ethernet-port-load-capacity-650000-pixels-guide"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "1. ¿Cuántos píxeles puede cargar un puerto Gigabit Ethernet de NovaStar?", "acceptedAnswer": {"@type": "Answer", "text": "Hasta 650.000 píxeles a 8 bits y 60 Hz, bajando a 325.000 píxeles (MCTRL660/estándar) o 320.000 píxeles (H-Series/MCTRL4K) al trabajar con fuentes de 10 o 12 bits."}}, {"@type": "Question", "name": "2. ¿Cuántos gabinetes M1.25-PRO o CV1.25-PRO+ puedo encadenar en un puerto Cat6?", "acceptedAnswer": {"@type": "Answer", "text": "Cada gabinete P1.25 de 600×337,5 mm tiene 480×270 = 129.600 píxeles. Puede encadenar hasta 5 gabinetes por puerto a 8 bits (648.000 px) o 2 gabinetes por puerto a 10 bits (259.200 px)."}}, {"@type": "Question", "name": "3. ¿Cuándo deben los integradores AV pasar de cobre Cat6 a fibra óptica?", "acceptedAnswer": {"@type": "Answer", "text": "Siempre que la trayectoria total del cable desde el rack AV hasta el primer gabinete LED se acerque o supere el límite de 100 metros de ANSI/TIA-568 (como buena práctica, cambie a fibra por encima de 80 m para dejar margen al cableado vertical en pared)."}}, {"@type": "Question", "name": "4. ¿Añadir redundancia Ethernet N+1 duplica el número de puertos de la tarjeta emisora?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. La redundancia en bucle (loop-back) requiere un puerto RJ45 de respaldo por cada cadena principal de gabinetes, duplicando los puertos de salida del controlador y garantizando conmutación sin pérdida de cuadros. Solicite un mapa de puertos precalculado en Asia Vision Technology."}}, {"@type": "Question", "name": "5. ¿Qué ocurre si supero los 650.000 píxeles en un solo puerto Gigabit Ethernet de NovaStar?", "acceptedAnswer": {"@type": "Answer", "text": "El software de configuración NovaLCT de NovaStar bloquea el mapeo por encima del límite de píxeles del puerto o, si se fuerza mediante frecuencias de cuadro incompatibles, provoca pérdida de fotogramas, gabinetes apagados al final de la cadena o desgarro horizontal."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://asiavisionled.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://asiavisionled.com/es/blog/"}, {"@type": "ListItem", "position": 3, "name": "Capacidad de carga de puerto Ethernet Cat6 RJ45 en pantallas LED (650.000 píxeles) y guía de cálculo en cadena", "item": "https://asiavisionled.com/es/blog/led-display-cat6-rj45-ethernet-port-load-capacity-650000-pixels-guide"}]}</script>
+  <style>
+
+    :root {
+      --navy: #0A1F44;
+      --navy-light: #143266;
+      --orange: #FF6B35;
+      --orange-dark: #E05520;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --text: #1E293B;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--navy-light); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--orange); }
+    .site-header {
+      background: var(--navy);
+      color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 3px solid var(--orange);
+    }
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.4px;
+      color: #fff;
+      text-decoration: none;
+    }
+    .brand span { color: var(--orange); }
+    .site-nav { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
+    .site-nav a {
+      color: #E2E8F0;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+    .site-nav a:hover { color: var(--orange); }
+    .nav-cta {
+      background: var(--orange);
+      color: #fff !important;
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-weight: 600 !important;
+    }
+    .nav-cta:hover { background: var(--orange-dark); }
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #102B5C 100%);
+      color: #fff;
+      padding: 44px 24px 52px;
+    }
+    .hero-inner {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .breadcrumb {
+      font-size: 0.86rem;
+      color: #CBD5E1;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .breadcrumb a { color: #CBD5E1; text-decoration: none; }
+    .breadcrumb a:hover { color: var(--orange); text-decoration: underline; }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 107, 53, 0.18);
+      color: #FFB090;
+      border: 1px solid rgba(255, 107, 53, 0.45);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(1.75rem, 3.2vw, 2.55rem);
+      line-height: 1.22;
+      font-weight: 800;
+      margin-bottom: 16px;
+      color: #fff;
+    }
+    .hero-meta {
+      font-size: 0.92rem;
+      color: #CBD5E1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 26px;
+    }
+    .hero-media {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.16);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+      background: #06142E;
+    }
+    .hero-media picture, .hero-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+    .article {
+      max-width: 920px;
+      margin: 36px auto 64px;
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 40px 44px;
+      box-shadow: 0 4px 24px rgba(10, 31, 68, 0.06);
+      border: 1px solid var(--border);
+    }
+    .article h2 {
+      color: var(--navy);
+      font-size: 1.55rem;
+      line-height: 1.3;
+      margin: 36px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #EEF2F7;
+    }
+    .article h3 {
+      color: var(--navy-light);
+      font-size: 1.2rem;
+      line-height: 1.35;
+      margin: 26px 0 10px;
+    }
+    .article p { margin-bottom: 16px; }
+    .article ul, .article ol {
+      margin: 0 0 18px 24px;
+    }
+    .article li { margin-bottom: 8px; }
+    .data-box {
+      background: #F1F5F9;
+      border-left: 4px solid var(--orange);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 18px 22px;
+      margin: 24px 0;
+    }
+    .data-box-title {
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+      font-size: 0.98rem;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 24px 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      min-width: 560px;
+    }
+    thead th {
+      background: var(--navy);
+      color: #fff;
+      text-align: left;
+      padding: 12px 14px;
+      font-weight: 600;
+    }
+    tbody td {
+      padding: 11px 14px;
+      border-top: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tbody tr:nth-child(even) { background: #F8FAFC; }
+    .article-img {
+      margin: 28px 0;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .article-img picture, .article-img img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .article-img figcaption {
+      padding: 12px 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: #fff;
+    }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+      background: #FAFBFD;
+    }
+    .faq-q {
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .faq-a {
+      color: var(--text);
+      margin-bottom: 0 !important;
+    }
+    .sources {
+      margin-top: 36px;
+      padding: 22px 24px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+    .sources h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .sources ul { margin-bottom: 0; font-size: 0.92rem; }
+    .related-links {
+      margin-top: 28px;
+      padding: 22px 24px;
+      background: #F1F5F9;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+    .related-links h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .related-links ul { margin-bottom: 0; }
+    .author-bio {
+      margin-top: 32px;
+      padding: 22px 24px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: var(--radius);
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+    }
+    .author-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 800;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .author-bio h3 { margin: 0 0 4px; font-size: 1.04rem; color: var(--navy); }
+    .author-bio p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    .cta-box {
+      margin-top: 32px;
+      background: linear-gradient(135deg, var(--navy) 0%, #17376E 100%);
+      color: #fff;
+      padding: 28px 30px;
+      border-radius: var(--radius);
+    }
+    .cta-box h2 {
+      color: #fff;
+      margin-top: 0;
+      border-bottom: none;
+      padding-bottom: 0;
+      font-size: 1.4rem;
+    }
+    .cta-box p { color: #E2E8F0; }
+    .cta-box a { color: #FFB090; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .cta-btn {
+      display: inline-block;
+      background: var(--orange);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.96rem;
+    }
+    .cta-btn:hover { background: var(--orange-dark); }
+    .cta-btn-sec {
+      display: inline-block;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.35);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.96rem;
+    }
+    .cta-btn-sec:hover { background: rgba(255,255,255,0.22); }
+    .site-footer {
+      background: var(--navy);
+      color: #94A3B8;
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 0.88rem;
+    }
+    .site-footer a { color: #E2E8F0; }
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 999;
+      background: #25D366;
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wa-float:hover { background: #1EBE5D; transform: translateY(-1px); }
+    @media (max-width: 720px) {
+      .article { padding: 24px 18px; margin: 20px 12px 48px; }
+      .hero { padding: 30px 18px 36px; }
+      .author-bio { flex-direction: column; }
+    }
+
+  
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/es/">ASIA <span>VISION</span></a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="/es/products-v2">Productos</a>
+        <a href="/es/cases/">Proyectos</a>
+        <a href="/es/factory/">Fábrica y capacidad</a>
+        <a href="/es/blog/">Blog</a>
+        <a class="nav-cta" href="/es/contact">Solicitar cotización</a>
+      </nav>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="hero-inner">
+      <nav class="breadcrumb" aria-label="Ruta de navegación">
+        <a href="https://asiavisionled.com/es/">Inicio</a>
+        <span>/</span>
+        <a href="https://asiavisionled.com/es/blog/">Blog</a>
+        <span>/</span>
+        <span>Arquitectura de señal y control AV</span>
+      </nav>
+      <div class="hero-badge">Arquitectura de señal y control AV</div>
+      <h1>Capacidad de carga de puerto Ethernet Cat6 RJ45 en pantallas LED (650.000 píxeles) y guía de cálculo en cadena</h1>
+      <div class="hero-meta">
+        <span>Por el equipo de ingeniería de Asia Vision</span>
+        <span>Actualizado: 2026-11-30</span>
+        <span>2.128 palabras</span>
+      </div>
+      <div class="hero-media">
+        <img src="/images/blog/led-display-cat6-rj45-ethernet-port-load-capacity-650000-pixels-guide/led-display-cat6-rj45-ethernet-port-load-capacity-650000-pixels-guide-data-chart-1.webp" alt="Límite de píxeles por puerto Ethernet 1G de NovaStar: 8 bits 60 Hz frente a reducción de 10 bits HDR y 120 Hz" width="1200" height="675" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+  <main class="article">
+    <div class="data-box">
+      <div class="data-box-title">Resumen técnico y alcance</div>
+      <p style="margin-bottom:0;">Guía técnica sobre la capacidad de carga de puertos Ethernet Cat6 RJ45 de NovaStar (650.000 píxeles a 8 bits y 60 Hz), reducción para HDR de 10 bits, cálculo en cadena de gabinetes y transición a fibra óptica a 100 m.</p>
+    </div>
+<p>Subdimensionar los puertos Ethernet de las tarjetas emisoras LED es uno de los errores más costosos en la puesta en marcha de proyectos AV comerciales. Una pantalla LED que funciona correctamente con un patrón de prueba de 8 bits puede perder gabinetes o sincronización de cuadros en cuanto el cliente cambia su servidor multimedia a HDR10 de 10 bits. Comprender los límites de píxeles de Gigabit Ethernet —en concreto el techo de 650.000 píxeles/puerto a 8 bits 60 Hz, la reducción del 50% en 10/12 bits, el cálculo de conexión en cadena y la transición a fibra a los 100 metros— evita rediseñar el rack en obra.</p>
+<h2 id="1-why-a-single-gigabit-rj45-port-caps-at-650-000-pixels-8-bit-and-halves-at-10-b">1. Por qué un puerto Gigabit RJ45 tiene límite de 650.000 píxeles (8 bits) y se reduce a la mitad en 10/12 bits</h2>
+<p>Según el catálogo de productos y las especificaciones técnicas del NovaStar MCTRL660, una salida Gigabit Ethernet estándar (1 Gbps) transporta hasta 650.000 píxeles a 8 bits @ 60 Hz (24 bits/píxel × 60 fps ≈ 936 Mbps más sobrecarga de protocolo). Al pasar a fuentes de entrada HDR de 10 o 12 bits, el ancho de banda por píxel aumenta y reduce la capacidad de carga por puerto a la mitad:</p>
+<ul>
+<li>8 bits @ 60 Hz: 650.000 píxeles/puerto</li>
+<li>10 bits / 12 bits @ 60 Hz (MCTRL660 / estándar): 325.000 píxeles/puerto</li>
+<li>10 bits @ 60 Hz (NovaStar H5 Splicer / MCTRL4K): 320.000 píxeles/puerto</li>
+</ul>
+<p>La tabla siguiente muestra el mínimo de puertos RJ45 principales requeridos (antes de duplicar puertos para redundancia en bucle N+1) para Full HD (1920×1080 = 2.073.600 px) y 4K UHD (3840×2160 = 8.294.400 px):</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Modo de profundidad de bits</th>
+<th style="text-align: left;">Máx. píxeles por RJ45</th>
+<th style="text-align: left;">Puertos para 1080p</th>
+<th style="text-align: left;">Puertos para 4K</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">8 bits @ 60 Hz (Estándar)</td>
+<td style="text-align: left;">650000</td>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">13</td>
+</tr>
+<tr>
+<td style="text-align: left;">10/12 bits @ 60 Hz (MCTRL660)</td>
+<td style="text-align: left;">325000</td>
+<td style="text-align: left;">7</td>
+<td style="text-align: left;">26</td>
+</tr>
+<tr>
+<td style="text-align: left;">10 bits @ 60 Hz (H-Series / MCTRL4K)</td>
+<td style="text-align: left;">320000</td>
+<td style="text-align: left;">7</td>
+<td style="text-align: left;">26</td>
+</tr>
+</tbody>
+</table></div>
+<pre><code>(H-Series / MCTRL4K)
+320000
+7
+26
+</code></pre>
+<h2 id="2-cabinet-daisy-chaining-math-across-asia-vision-lines">2. Cálculo de conexión en cadena de gabinetes en las líneas de Asia Vision</h2>
+<p>En el cableado real no se puede dividir un gabinete entre dos puertos: siempre se debe redondear hacia abajo a gabinetes completos por puerto (floor(Límite_puerto ÷ Píxeles_por_gabinete)). Con las matrices exactas de píxeles:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Modelo de gabinete</th>
+<th style="text-align: left;">Píxeles por gabinete</th>
+<th style="text-align: left;">Máx. gabinetes 8 bits (650k)</th>
+<th style="text-align: left;">Máx. gabinetes 10 bits (325k)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">R1.25 (640x480 mm)</td>
+<td style="text-align: left;">196608</td>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">1</td>
+</tr>
+<tr>
+<td style="text-align: left;">X1.25 / X1.25-COB (500x500 mm)</td>
+<td style="text-align: left;">160000</td>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">2</td>
+</tr>
+<tr>
+<td style="text-align: left;">M1.25-PRO / CV1.25 (600x337,5 mm)</td>
+<td style="text-align: left;">129600</td>
+<td style="text-align: left;">5</td>
+<td style="text-align: left;">2</td>
+</tr>
+<tr>
+<td style="text-align: left;">Z2.6 COB / EP2.6 (500x500 mm)</td>
+<td style="text-align: left;">36864</td>
+<td style="text-align: left;">17</td>
+<td style="text-align: left;">8</td>
+</tr>
+</tbody>
+</table></div>
+<p>Para una pantalla LED 4K nativa de 8×8 (64 gabinetes) con M1.25-PRO o CV1.25-PRO+ (480×270 = 129.600 px/gab.):</p>
+<ul>
+<li>A 8 bits, cada puerto RJ45 controla hasta 5 gabinetes (648.000 px), lo que exige 13 puertos principales (o 16 columnas simétricas de 4 gabinetes).</li>
+<li>A 10 bits HDR, cada puerto controla 2 gabinetes (259.200 px), lo que exige 32 puertos principales (64 puertos con respaldo completo N+1).</li>
+</ul>
+<figure class="article-img"><img alt="Procesador de vídeo LED NovaStar y distribución de puertos Ethernet Cat6 RJ45 alimentando una pantalla LED 4K" loading="lazy" src="/images/blog/led-display-cat6-rj45-ethernet-port-load-capacity-650000-pixels-guide/led-display-cat6-rj45-ethernet-port-load-capacity-650000-pixels-guide-hero.webp"/><figcaption>Procesador de vídeo LED NovaStar y distribución de puertos Ethernet Cat6 RJ45 alimentando una pantalla LED 4K</figcaption></figure>
+<figure class="article-img"><img alt="Puertos Ethernet RJ45 dobles en la parte trasera de un gabinete LED y cableado de señal Cat6 en cadena" loading="lazy" src="/images/blog/led-display-cat6-rj45-ethernet-port-load-capacity-650000-pixels-guide/led-display-cat6-rj45-ethernet-port-load-capacity-650000-pixels-guide-real-photo-1.webp"/><figcaption>Puertos Ethernet RJ45 dobles en la parte trasera de un gabinete LED y cableado de señal Cat6 en cadena</figcaption></figure>
+<h2 id="3-cat6-100-m-distance-limit-optical-fiber-crossover">3. Límite de distancia de 100 m en Cat6 y cambio a fibra óptica</h2>
+<p>Bajo el estándar de cableado ANSI/TIA-568 (documentado por trueCABLE y Monoprice), los canales Ethernet Cat6 de cobre tienen un límite máximo de 100 metros (90 m de enlace horizontal permanente + 10 m de cables de parcheo). Más allá de 80–100 m —especialmente en estadios, centros de convenciones o racks MDF remotos—, la atenuación del cobre provoca pérdida de paquetes y parpadeos en los gabinetes.</p>
+<p>Regla de ingeniería: siempre que la longitud del cable desde el rack hasta la pantalla supere los 80–100 m, utilice fibra óptica monomodo o multimodo mediante tarjetas emisoras con puertos ópticos OPT integrados (por ejemplo, OPT 1 en NovaStar H-Series transmite los puertos 1–8 por un solo hilo de fibra hasta un convertidor CVT instalado detrás de la pantalla LED).</p>
+<p>Cada envío de Asia Vision desde su fábrica en Shenzhen incluye diagramas de mapeo de gabinetes probados y verificados durante el envejecimiento de 72 horas y la inspección FAT 30%/70%.</p>
+<figure class="article-img"><img alt="Máximo de gabinetes por puerto Cat6 en las series M-PRO, COB-CV-PRO y E-PRO de Asia Vision" loading="lazy" src="/images/blog/led-display-cat6-rj45-ethernet-port-load-capacity-650000-pixels-guide/led-display-cat6-rj45-ethernet-port-load-capacity-650000-pixels-guide-data-chart-2.webp"/><figcaption>Máximo de gabinetes por puerto Cat6 en las series M-PRO, COB-CV-PRO y E-PRO de Asia Vision</figcaption></figure>
+<h2 id="4-rectangular-load-area-limits-avoiding-port-edge-tearing">4. Límites rectangulares de carga y prevención de desgarros en bordes de puerto</h2>
+<p>A menudo los integradores dividen el total de píxeles de la pantalla entre 650.000 y pasan por alto dos reglas prácticas de mapeo de <strong>NovaStar</strong>:
+1. <strong>Integridad del gabinete</strong>: nunca divida un mismo gabinete entre dos puertos Ethernet; redondee siempre <strong>hacia abajo</strong> a gabinetes completos por puerto (para <code>M1.25-PRO</code> / <code>CV1.25-PRO+</code> con 480×270 = 129.600 px/gabinete, <code>650.000 / 129.600 = 5,01</code> -&gt; <strong>5 gabinetes máx.</strong> a 8 bits 60 Hz, o <strong>2 gabinetes máx.</strong> a 10 bits/HDR).
+2. <strong>Límite máximo de ancho y alto del área</strong>: incluso por debajo de 650.000 píxeles totales, mantenga el rango horizontal o vertical de cada puerto dentro del límite de la tarjeta emisora (normalmente 3.840 px de ancho o alto máximo según el modelo de controlador) y trace el cableado en zigzag para acortar los puentes.</p>
+<h2 id="5-cat6-shielding-field-terminations-redundant-return-loop-port-math">5. Blindaje Cat6, terminaciones en campo y cálculo de bucle de retorno redundante</h2>
+<p>Utilice <strong>cable Cat6 apantallado de cobre sólido 23 AWG (S/FTP o F/UTP)</strong> con conectores RJ45 blindados metálicos en lugar de latiguillos delgados trenzados, evitando pérdidas de paquetes por caída de tensión en tiradas largas de 50–80 metros. Recuerde que habilitar <strong>redundancia de señal en bucle (hot-backup)</strong> exige <strong>un puerto Ethernet de retorno por cada puerto principal</strong>, duplicando efectivamente el número de puertos del controlador (o empleando una segunda unidad emisora NovaStar en espejo).</p>
+<p>Cada envío de <a href="https://asiavisionled.com/es/factory/">Asia Vision</a> (sala limpia Class 10,000, envejecimiento de 72 horas y <strong>despacho de fábrica en 18 días</strong>) incluye archivos <code>.rcfgx</code> de tarjeta receptora <strong>NovaStar</strong> preconfigurados y un <strong>3%–5% opcional de módulos de repuesto pagados</strong> ($27–$59/módulo) para completar la puesta en marcha en horas en lugar de días.</p>
+<h2 id="6-designing-clean-snake-routing-avoiding-electromagnetic-interference">6. Diseño limpio de cableado en serpiente y prevención de interferencias electromagnéticas</h2>
+<p>Al encadenar gabinetes en una pantalla 4K u 8K, dirija los puentes <strong>Cat6 apantallados 23 AWG (S/FTP)</strong> por la ruta vertical u horizontal más corta en lugar de cruzar filas en diagonal. Mantenga las líneas de datos separadas físicamente de las acometidas de corriente alterna dentro del bastidor trasero para evitar que el ruido electromagnético genere errores intermitentes de paquetes.</p>
+<p>En instalaciones donde el rack se ubica a más de 80–90 metros —algo frecuente en auditorios, estadios y atrios universitarios—, utilice <strong>convertidores de fibra óptica NovaStar</strong> (la fibra monomodo supera los 10 km sin caída de tensión ni sensibilidad a EMI).</p>
+<h2 id="7-pre-commissioning-novalct-port-verification-checklist">7. Lista de verificación de puertos NovaLCT antes de la puesta en marcha</h2>
+<p>Antes de montar los últimos módulos de servicio frontal, compruebe cuatro puntos de señal <strong>NovaStar</strong>:
+1. <strong>Control de presupuesto 8 bits vs. 10 bits</strong>: confirme que cada puerto se mantiene por debajo de <strong>650.000 píxeles</strong> a 8 bits 60 Hz (o <strong>325.000 píxeles</strong> a 10 bits/HDR/120 Hz) y siempre con gabinetes completos.
+2. <strong>Paridad del bucle hot-backup</strong>: verifique que los puertos principales y de respaldo comparten exactamente la misma topología de gabinetes en sentido inverso.
+3. <strong>Margen de puertos disponibles</strong>: conserve un 15%–20% de puertos libres para futuras reconfiguraciones.
+4. <strong>Envejecimiento y archivo</strong>: guarde los archivos <code>.rcfgx</code> <a href="https://asiavisionled.com/es/factory/">verificados en fábrica por Asia Vision</a> junto con el <strong>3%–5% de módulos de repuesto pagados</strong> ($27–$59/módulo) despachados en <strong>18 días desde fábrica</strong>.</p>
+<h2 id="8-fiber-optic-redundancy-long-run-rack-to-wall-architecture">8. Redundancia por fibra óptica y arquitectura rack-a-pantalla de larga distancia</h2>
+<p>Cuando los racks de equipos se encuentran en un cuarto IDF/MDF central a más de 90 metros de un atrio, marcador deportivo o escenario de auditorio, el cobre Cat6 sufre atenuación e interferencias electromagnéticas. Implemente <strong>convertidores de fibra óptica NovaStar CVT10 / CVT4K</strong> sobre fibra LC dúplex monomodo para extender señales sin compresión más de 10 kilómetros con aislamiento galvánico total entre el rack y la estructura metálica de la pantalla LED.</p>
+<h2 id="9-multi-controller-load-balancing-factory-mapping-handoff">9. Balanceo de carga multicontrolador y entrega del mapeo de fábrica</h2>
+<p>En grandes pantallas LED 4K y 8K que requieren de 14 a más de 60 salidas Ethernet, equilibre las cargas de manera uniforme entre los puertos de las tarjetas emisoras <strong>NovaStar</strong> (apuntando a 500.000–600.000 píxeles por puerto a 8 bits 60 Hz en lugar de apurar 649.000). Deje un 15%–20% de margen para futuras actualizaciones a 10 bits/HDR, incluya <strong>un puerto de retorno por cada puerto principal</strong> para bucles hot-backup y archive los archivos <code>.rcfgx</code> <a href="https://asiavisionled.com/es/factory/">probados en fábrica por Asia Vision</a> junto con el <strong>3%–5% de módulos de repuesto pagados</strong> enviados con <strong>despacho de fábrica en 18 días</strong> (sala limpia Class 10,000, envejecimiento de 72 horas).</p>
+<h2 id="10-troubleshooting-dropped-packets-flicker-port-mapping-errors">10. Resolución de pérdida de paquetes, parpadeo y errores de mapeo de puertos</h2>
+<p>Si una fila instalada muestra desgarro horizontal intermitente, cuadros congelados o paneles oscuros al final de una cadena Cat6, aísle la causa en tres pasos rápidos: (1) revise el crimpado RJ45 y sustituya cualquier latiguillo sin blindaje por <strong>Cat6 apantallado 23 AWG (S/FTP)</strong>; (2) verifique en <strong>NovaLCT</strong> que la carga de píxeles del puerto no supera <strong>650.000 píxeles</strong> a 8 bits 60 Hz (ni <strong>325.000 píxeles</strong> a 10 bits/HDR); y (3) pruebe el bucle de retorno hot-backup de <strong>NovaStar</strong> para identificar si el fallo procede de una tarjeta receptora o de un puente intermedio. Disponer de <strong>3%–5% de módulos de repuesto pagados</strong> y tarjetas receptoras de reserva en sitio resuelve incidencias en minutos.</p>
+<h2 id="11-summary-novastar-ethernet-port-fiber-sizing-checklist">11. Resumen de verificación de puertos Ethernet y fibra NovaStar</h2>
+<p>Aplique cinco reglas de ingeniería de señal antes de aprobar cualquier BOM de controladores LED: (1) limite cada salida 1G RJ45 a <strong>≤650.000 píxeles</strong> a 8 bits 60 Hz (o <strong>≤325.000 píxeles</strong> a 10 bits/HDR/120 Hz); (2) redondee <strong>hacia abajo</strong> a gabinetes completos por puerto sin dividir ninguno; (3) utilice <strong>Cat6 apantallado 23 AWG</strong> por debajo de 80–90 m y pase a <strong>convertidores de fibra óptica NovaStar</strong> más allá de 90 m; (4) duplique los puertos activos al implementar redundancia en bucle hot-backup; y (5) archive los archivos <code>.rcfgx</code> de fábrica junto con el <strong>3%–5% de módulos de repuesto pagados</strong> despachados en <strong>18 días</strong>.</p>
+<p>Etiquetar cada troncal Cat6 y de fibra tanto en el rack del controlador NovaStar como en la entrada trasera del gabinete —siguiendo el mapa real de NovaLCT— reduce los tiempos de diagnóstico de horas a minutos en eventos en directo o salas de control.</p>
+<p>Probar cada bucle principal y de respaldo durante la inspección FAT 30%/70% y confirmar los límites de gabinete completo por debajo de 650.000 píxeles a 8 bits 60 Hz elimina sorpresas de señal el día de la instalación y asegura una reproducción estable sin cortes.</p>
+<p>Además, compruebe antes de la entrega que el firmware de cada tarjeta emisora NovaStar coincide con la versión de las tarjetas receptoras y conserve una tarjeta receptora de reserva preprogramada en el rack para una recuperación en cinco minutos.</p>
+<h2 id="frequently-asked-questions-faq">Preguntas frecuentes (FAQ)</h2><div class="faq-item"><div class="faq-q">1. ¿Cuántos píxeles puede cargar un puerto Gigabit Ethernet de NovaStar?</div><p class="faq-a">Hasta 650.000 píxeles a 8 bits y 60 Hz, bajando a 325.000 píxeles (MCTRL660/estándar) o 320.000 píxeles (H-Series/MCTRL4K) al trabajar con fuentes de 10 o 12 bits.</p></div><div class="faq-item"><div class="faq-q">2. ¿Cuántos gabinetes M1.25-PRO o CV1.25-PRO+ puedo encadenar en un puerto Cat6?</div><p class="faq-a">Cada gabinete P1.25 de 600×337,5 mm tiene 480×270 = 129.600 píxeles. Puede encadenar hasta 5 gabinetes por puerto a 8 bits (648.000 px) o 2 gabinetes por puerto a 10 bits (259.200 px).</p></div><div class="faq-item"><div class="faq-q">3. ¿Cuándo deben los integradores AV pasar de cobre Cat6 a fibra óptica?</div><p class="faq-a">Siempre que la trayectoria total del cable desde el rack AV hasta el primer gabinete LED se acerque o supere el límite de 100 metros de ANSI/TIA-568 (como buena práctica, cambie a fibra por encima de 80 m para dejar margen al cableado vertical en pared).</p></div><div class="faq-item"><div class="faq-q">4. ¿Añadir redundancia Ethernet N+1 duplica el número de puertos de la tarjeta emisora?</div><p class="faq-a">Sí. La redundancia en bucle (loop-back) requiere un puerto RJ45 de respaldo por cada cadena principal de gabinetes, duplicando los puertos de salida del controlador y garantizando conmutación sin pérdida de cuadros. Solicite un mapa de puertos precalculado en Asia Vision Technology.</p></div><div class="faq-item"><div class="faq-q">5. ¿Qué ocurre si supero los 650.000 píxeles en un solo puerto Gigabit Ethernet de NovaStar?</div><p class="faq-a">El software de configuración NovaLCT de NovaStar bloquea el mapeo por encima del límite de píxeles del puerto o, si se fuerza mediante frecuencias de cuadro incompatibles, provoca pérdida de fotogramas, gabinetes apagados al final de la cadena o desgarro horizontal.</p></div>
+
+
+
+
+
+
+
+
+
+
+
+<h2 id="related-articles">Artículos relacionados</h2>
+<ul>
+<li><a href="https://asiavisionled.com/es/blog/led-display-redundancy-dual-power-backup-signal-loop-mission-critical-guide">Redundancia LED para misión crítica: doble alimentación y bucles de señal</a> — Explica la topología de respaldo hot-backup con doble controlador y bucle de retorno.</li>
+<li><a href="https://asiavisionled.com/blog/led-display-pixel-pitch-resolution-4k-8k-wall-size-calculator-guide">Guía de dimensionamiento de pantallas LED 4K y 8K</a> — Relaciona directamente matrices 1080p, 4K y 8K con la cantidad de puertos NovaStar.</li>
+</ul>
+<h2 id="sources-and-further-reading">Fuentes y lecturas complementarias</h2>
+<ul>
+<li><a href="https://www.novastar.tech/accessories/accessories.html?catid=6">NovaStar — Controladores redundantes y convertidores de fibra</a></li>
+<li><a href="https://www.doitvision.com/novastar-led-control-system-hot-backup/">DoitVision — Arquitectura hot-backup de sistemas de control LED NovaStar</a></li>
+<li><a href="https://asiavisionled.com/es/products/m-pro">Asia Vision Technology — Serie M-PRO</a> | <a href="https://asiavisionled.com/es/products/cob-cv-pro">Serie COB-CV-PRO</a> | <a href="https://asiavisionled.com/es/products/e-pro">Serie E-PRO</a> | <a href="https://asiavisionled.com/es/factory/">Control de calidad en fábrica de Shenzhen</a></li>
+</ul>
+<h2 id="about-the-author">Sobre el autor</h2>
+<p>El <strong>equipo de ingeniería de Asia Vision</strong> está formado por los especialistas en ingeniería óptica, estructural y de producción de <a href="https://asiavisionled.com/es/">Asia Vision Technology</a>, fabricante de pantallas LED comerciales con sede en Shenzhen fundado en 2021. Operando desde una planta de 5.000 m² equipada con sala limpia Class 10,000, gestión de calidad ISO 9001:2015 y bastidores de envejecimiento continuo de 72 horas, nuestro equipo respalda a integradores AV, consultores y responsables de compras B2B en proyectos COB de paso fino, SMD/GOB y pantallas LED de alquiler en todo el mundo.</p>
+<h2 id="request-a-project-quotation-engineering-bom">Solicite una cotización de proyecto y BOM de ingeniería</h2>
+<p>¿Listo para finalizar la especificación de su pantalla LED con planos de gabinetes verificados, mapeo de puertos NovaStar y programación de <strong>despacho de fábrica en 18 días</strong> (ex-works Shenzhen)? Revise las especificaciones de <a href="https://asiavisionled.com/es/products/m-pro">M-PRO</a>, <a href="https://asiavisionled.com/es/products/cob-cv-pro">COB-CV-PRO</a> y <a href="https://asiavisionled.com/es/products/e-pro">E-PRO</a> y nuestros <a href="https://asiavisionled.com/es/factory/">estándares de fabricación y sala limpia Class 10,000 en Shenzhen</a>, o envíe las dimensiones de la pared, el paso de píxel objetivo y las condiciones del sitio a través de nuestro <a href="https://asiavisionled.com/es/contact">formulario en línea de consulta de proyecto</a> o escriba a <strong>info@asiavisionled.com</strong> para recibir una lista de materiales (BOM) y cotización FOB/CIF específica.</p>
+    <div class="cta-box">
+      <h2>Solicite especificación de fábrica y cotización</h2>
+      <p>Envíe el tamaño de su pantalla, el paso de píxel, la distancia de visualización y el entorno de instalación a Asia Vision Technology. La producción estándar en la fábrica de 5.000 m² en Shenzhen incluye envejecimiento de 72 horas y despacho de fábrica en 18 días.</p>
+      <div class="cta-actions">
+        <a class="cta-btn" href="https://asiavisionled.com/es/contact">Solicitar cotización de ingeniería</a>
+        <a class="cta-btn-sec" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer">Chatear por WhatsApp</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>© 2026 Asia Vision Technology Co., Ltd. Shenzhen, China. | <a href="/es/products-v2">Productos</a> &middot; <a href="/es/blog/">Blog</a> &middot; <a href="/es/contact">Contacto</a></p>
+  </footer>
+  <a class="wa-float" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer" aria-label="Chatear con Asia Vision por WhatsApp">
+    Soporte técnico por WhatsApp
+  </a>
+</body>
+</html>
