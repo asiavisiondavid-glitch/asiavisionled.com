@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="es" data-locale-code="es" data-public-prefix="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frecuencia de actualización LED explicada: 1,920 Hz vs. 3,840 Hz vs. 7,680 Hz para cámaras en vivo y relaciones de escaneo | Asia Vision</title>
+  <meta name="description" content="Análisis de ingeniería sobre las frecuencias de actualización LED (1,920 Hz, 3,840 Hz y 7,680 Hz) para cámaras en vivo: cálculo de ciclos por obturación, relaciones de escaneo 1/32S vs. 1/24S vs. 1/16S y precios de P2.60.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/es/blog/led-display-refresh-rate-1920hz-3840hz-7680hz-camera-scanline-guide">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Asia Vision Technology">
+  <meta property="og:title" content="Frecuencia de actualización LED explicada: 1,920 Hz vs. 3,840 Hz vs. 7,680 Hz para cámaras en vivo y relaciones de escaneo | Asia Vision">
+  <meta property="og:description" content="Análisis de ingeniería sobre las frecuencias de actualización LED (1,920 Hz, 3,840 Hz y 7,680 Hz) para cámaras en vivo: cálculo de ciclos por obturación, relaciones de escaneo 1/32S vs. 1/24S vs. 1/16S y precios de P2.60.">
+  <meta property="og:url" content="https://asiavisionled.com/es/blog/led-display-refresh-rate-1920hz-3840hz-7680hz-camera-scanline-guide">
+  <meta property="og:image" content="https://asiavisionled.com/images/blog/led-display-refresh-rate-1920hz-3840hz-7680hz-camera-scanline-guide/led-display-refresh-rate-1920hz-3840hz-7680hz-camera-scanline-guide-hero_v2.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Frecuencia de actualización LED explicada: 1,920 Hz vs. 3,840 Hz vs. 7,680 Hz para cámaras en vivo y relaciones de escaneo | Asia Vision">
+  <meta name="twitter:description" content="Análisis de ingeniería sobre las frecuencias de actualización LED (1,920 Hz, 3,840 Hz y 7,680 Hz) para cámaras en vivo: cálculo de ciclos por obturación, relaciones de escaneo 1/32S vs. 1/24S vs. 1/16S y precios de P2.60.">
+  <meta name="twitter:image" content="https://asiavisionled.com/images/blog/led-display-refresh-rate-1920hz-3840hz-7680hz-camera-scanline-guide/led-display-refresh-rate-1920hz-3840hz-7680hz-camera-scanline-guide-hero_v2.webp">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Frecuencia de actualización LED explicada: 1,920 Hz vs. 3,840 Hz vs. 7,680 Hz para cámaras en vivo y relaciones de escaneo", "description": "Análisis de ingeniería sobre las frecuencias de actualización LED (1,920 Hz, 3,840 Hz y 7,680 Hz) para cámaras en vivo: cálculo de ciclos por obturación, relaciones de escaneo 1/32S vs. 1/24S vs. 1/16S y precios de P2.60.", "image": ["https://asiavisionled.com/images/blog/led-display-refresh-rate-1920hz-3840hz-7680hz-camera-scanline-guide/led-display-refresh-rate-1920hz-3840hz-7680hz-camera-scanline-guide-hero_v2.webp"], "author": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com"}, "publisher": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com", "logo": {"@type": "ImageObject", "url": "https://asiavisionled.com/images/logo.png"}}, "datePublished": "2026-11-30", "dateModified": "2026-11-30", "inLanguage": "es", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://asiavisionled.com/es/blog/led-display-refresh-rate-1920hz-3840hz-7680hz-camera-scanline-guide"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "1. ¿Son suficientes 3,840 Hz para transmisiones en vivo estándar de 30 fps o 60 fps?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, con velocidades de obturación de 1/60 s a 1/250 s, una pantalla LED de 3,840 Hz ofrece entre 15.36 y 64.0 ciclos por exposición. Sin embargo, dado que E2.60 ya ofrece 7,680 Hz desde $710/m², actualizar a 7,680 Hz protege los recintos frente a teléfonos inteligentes con obturación rápida y cámaras de cámara lenta."}}, {"@type": "Question", "name": "2. ¿Por qué EP2.6 cuesta $153/m² más que E2.60 si ambos tienen 7,680 Hz?", "acceptedAnswer": {"@type": "Answer", "text": "EP2.6 mejora la multiplexación de escaneo de 1/32S a 1/24S y reduce la potencia máxima de 680 W/m² a 460 W/m², añadiendo mayor densidad de circuitos integrados controladores (IC) para lograr transiciones de bajos grises más limpias ante la cámara."}}, {"@type": "Question", "name": "3. ¿Cuál es la ventaja del escaneo 1/16S en Z2.6 COB para producción virtual XR?", "acceptedAnswer": {"@type": "Answer", "text": "Una relación de escaneo de 1/16S duplica el ciclo de trabajo activo por fila en comparación con 1/32S, lo que reduce el riesgo de líneas oscuras por ángulo de obturación a 1/500 s–1/1,000 s, además de aportar durabilidad COB antigolpes 3.5x y capacidad de curvatura de ±5°."}}, {"@type": "Question", "name": "4. ¿Pueden los ajustes de cámara por sí solos corregir una pantalla LED de 1,920 Hz?", "acceptedAnswer": {"@type": "Answer", "text": "Reducir la velocidad de obturación a 1/60 s o activar genlock ayuda en tomas estáticas, pero genera desenfoque de movimiento en el talento en escena y no puede corregir los teléfonos inteligentes del público que graban con exposición automática. Conozca las capacidades de fabricación de Asia Vision Technology en Shenzhen en asiavisionled.com/es/factory/ o revise las especificaciones completas en asiavisionled.com/es/. Estándar de producción y despacho: todos los pedidos calificados de Asia Vision Technology completan un envejecimiento continuo de 72 horas (burn-in) bajo controles ISO 9001:2015 y sala limpia Class 10,000, con despacho de fábrica en 18 días desde Shenzhen (en fábrica; el transporte marítimo o aéreo y el despacho aduanero se programan por separado), arquitectura de control NovaStar predeterminada y módulos de repuesto del mismo lote opcionales de pago (3%–5%)."}}, {"@type": "Question", "name": "5. ¿Cuál es la diferencia práctica entre 3,840 Hz y 7,680 Hz para eventos corporativos?", "acceptedAnswer": {"@type": "Answer", "text": "Con obturaciones estándar de transmisión en vivo de 1/60 s a 1/125 s, 3,840 Hz funciona de manera limpia. No obstante, subir a 7,680 Hz (disponible desde $710/m² en E2.60 o $850/m² en EP2.6) evita las bandas oscuras cuando los asistentes graban clips con obturación rápida en sus teléfonos o cuando las emisoras capturan tomas B-roll en cámara lenta a 120 fps."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://asiavisionled.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://asiavisionled.com/es/blog/"}, {"@type": "ListItem", "position": 3, "name": "Frecuencia de actualización LED explicada: 1,920 Hz vs. 3,840 Hz vs. 7,680 Hz para cámaras en vivo y relaciones de escaneo", "item": "https://asiavisionled.com/es/blog/led-display-refresh-rate-1920hz-3840hz-7680hz-camera-scanline-guide"}]}</script>
+  <style>
+
+    :root {
+      --navy: #0A1F44;
+      --navy-light: #143266;
+      --orange: #FF6B35;
+      --orange-dark: #E05520;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --text: #1E293B;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--navy-light); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--orange); }
+    .site-header {
+      background: var(--navy);
+      color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 3px solid var(--orange);
+    }
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.4px;
+      color: #fff;
+      text-decoration: none;
+    }
+    .brand span { color: var(--orange); }
+    .site-nav { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
+    .site-nav a {
+      color: #E2E8F0;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+    .site-nav a:hover { color: var(--orange); }
+    .nav-cta {
+      background: var(--orange);
+      color: #fff !important;
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-weight: 600 !important;
+    }
+    .nav-cta:hover { background: var(--orange-dark); }
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #102B5C 100%);
+      color: #fff;
+      padding: 44px 24px 52px;
+    }
+    .hero-inner {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .breadcrumb {
+      font-size: 0.86rem;
+      color: #CBD5E1;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .breadcrumb a { color: #CBD5E1; text-decoration: none; }
+    .breadcrumb a:hover { color: var(--orange); text-decoration: underline; }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 107, 53, 0.18);
+      color: #FFB090;
+      border: 1px solid rgba(255, 107, 53, 0.45);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(1.75rem, 3.2vw, 2.55rem);
+      line-height: 1.22;
+      font-weight: 800;
+      margin-bottom: 16px;
+      color: #fff;
+    }
+    .hero-meta {
+      font-size: 0.92rem;
+      color: #CBD5E1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 26px;
+    }
+    .hero-media {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.16);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+      background: #06142E;
+    }
+    .hero-media picture, .hero-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+    .article {
+      max-width: 920px;
+      margin: 36px auto 64px;
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 40px 44px;
+      box-shadow: 0 4px 24px rgba(10, 31, 68, 0.06);
+      border: 1px solid var(--border);
+    }
+    .article h2 {
+      color: var(--navy);
+      font-size: 1.55rem;
+      line-height: 1.3;
+      margin: 36px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #EEF2F7;
+    }
+    .article h3 {
+      color: var(--navy-light);
+      font-size: 1.2rem;
+      line-height: 1.35;
+      margin: 26px 0 10px;
+    }
+    .article p { margin-bottom: 16px; }
+    .article ul, .article ol {
+      margin: 0 0 18px 24px;
+    }
+    .article li { margin-bottom: 8px; }
+    .data-box {
+      background: #F1F5F9;
+      border-left: 4px solid var(--orange);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 18px 22px;
+      margin: 24px 0;
+    }
+    .data-box-title {
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+      font-size: 0.98rem;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 24px 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      min-width: 560px;
+    }
+    thead th {
+      background: var(--navy);
+      color: #fff;
+      text-align: left;
+      padding: 12px 14px;
+      font-weight: 600;
+    }
+    tbody td {
+      padding: 11px 14px;
+      border-top: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tbody tr:nth-child(even) { background: #F8FAFC; }
+    .article-img {
+      margin: 28px 0;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .article-img picture, .article-img img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .article-img figcaption {
+      padding: 12px 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: #fff;
+    }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+      background: #FAFBFD;
+    }
+    .faq-q {
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .faq-a {
+      color: var(--text);
+      margin-bottom: 0 !important;
+    }
+    .sources {
+      margin-top: 36px;
+      padding: 22px 24px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+    .sources h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .sources ul { margin-bottom: 0; font-size: 0.92rem; }
+    .related-links {
+      margin-top: 28px;
+      padding: 22px 24px;
+      background: #F1F5F9;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+    .related-links h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .related-links ul { margin-bottom: 0; }
+    .author-bio {
+      margin-top: 32px;
+      padding: 22px 24px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: var(--radius);
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+    }
+    .author-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 800;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .author-bio h3 { margin: 0 0 4px; font-size: 1.04rem; color: var(--navy); }
+    .author-bio p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    .cta-box {
+      margin-top: 32px;
+      background: linear-gradient(135deg, var(--navy) 0%, #17376E 100%);
+      color: #fff;
+      padding: 28px 30px;
+      border-radius: var(--radius);
+    }
+    .cta-box h2 {
+      color: #fff;
+      margin-top: 0;
+      border-bottom: none;
+      padding-bottom: 0;
+      font-size: 1.4rem;
+    }
+    .cta-box p { color: #E2E8F0; }
+    .cta-box a { color: #FFB090; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .cta-btn {
+      display: inline-block;
+      background: var(--orange);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.96rem;
+    }
+    .cta-btn:hover { background: var(--orange-dark); }
+    .cta-btn-sec {
+      display: inline-block;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.35);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.96rem;
+    }
+    .cta-btn-sec:hover { background: rgba(255,255,255,0.22); }
+    .site-footer {
+      background: var(--navy);
+      color: #94A3B8;
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 0.88rem;
+    }
+    .site-footer a { color: #E2E8F0; }
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 999;
+      background: #25D366;
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wa-float:hover { background: #1EBE5D; transform: translateY(-1px); }
+    @media (max-width: 720px) {
+      .article { padding: 24px 18px; margin: 20px 12px 48px; }
+      .hero { padding: 30px 18px 36px; }
+      .author-bio { flex-direction: column; }
+    }
+
+  
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/es/">ASIA <span>VISION</span></a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="/es/products-v2">Productos</a>
+        <a href="/es/cases/">Proyectos</a>
+        <a href="/es/factory/">Fábrica y capacidad</a>
+        <a href="/es/blog/">Blog</a>
+        <a class="nav-cta" href="/es/contact">Solicitar cotización</a>
+      </nav>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="hero-inner">
+      <nav class="breadcrumb" aria-label="Ruta de navegación">
+        <a href="https://asiavisionled.com/es/">Inicio</a>
+        <span>/</span>
+        <a href="https://asiavisionled.com/es/blog/">Blog</a>
+        <span>/</span>
+        <span>Análisis técnicos</span>
+      </nav>
+      <div class="hero-badge">Análisis técnicos</div>
+      <h1>Frecuencia de actualización LED explicada: 1,920 Hz vs. 3,840 Hz vs. 7,680 Hz para cámaras en vivo y relaciones de escaneo</h1>
+      <div class="hero-meta">
+        <span>Por el Equipo de Ingeniería de Asia Vision</span>
+        <span>Actualizado: 2026-11-30</span>
+        <span>2,392 palabras</span>
+      </div>
+      <div class="hero-media">
+        <img src="/images/blog/led-display-refresh-rate-1920hz-3840hz-7680hz-camera-scanline-guide/led-display-refresh-rate-1920hz-3840hz-7680hz-camera-scanline-guide-hero_v2.webp" alt="Pantalla LED de estudio de transmisión probada a 7,680 Hz de frecuencia de actualización para captura en vivo sin parpadeo" width="1200" height="675" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+  <main class="article">
+    <div class="data-box">
+      <div class="data-box-title">Resumen técnico y alcance</div>
+      <p style="margin-bottom:0;">Análisis de ingeniería sobre las frecuencias de actualización LED (1,920 Hz, 3,840 Hz y 7,680 Hz) para cámaras en vivo, que abarca el cálculo de ciclos por velocidad de obturación, las relaciones de escaneo 1/32S vs. 1/24S vs. 1/16S y los precios de P2.60.</p>
+    </div>
+<h2 id="refresh-rate-vs-frame-rate-why-cameras-see-dark-scanlines">Frecuencia de actualización vs. tasa de fotogramas: por qué las cámaras ven líneas oscuras de escaneo</h2>
+<p>El ojo humano percibe una luz continua por encima de ~100 Hz, pero las cámaras de cine, los lentes PTZ de transmisión y los teléfonos inteligentes modernos capturan exposiciones en intervalos de 1/60 s a 1/1,000 s. Mientras que la tasa de fotogramas de video (24, 30 o 60 fps) define con qué frecuencia llega contenido nuevo, la frecuencia de actualización de una pantalla LED (1,920 Hz, 3,840 Hz o 7,680 Hz) determina cuántas veces por segundo los circuitos integrados controladores PWM vuelven a dibujar ese fotograma en los diodos LED. Como se explica en el <a href="https://www.unit-led.com/led-display-refresh-rate">análisis de frecuencia de actualización de Unit-LED</a> y en la <a href="https://www.linsnled.com/led-screen-refresh-rate.html">guía de parpadeo en cámara de LinsnLED</a>, aparecen bandas oscuras móviles cada vez que la ventana de obturación de la cámara captura muy pocos ciclos PWM completos (Ciclos = Frecuencia_Hz × Tiempo_de_exposición). Mantener ≥4 ciclos completos por exposición ofrece un margen confiable contra el bandeado por desfase.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Velocidad de obturación</th>
+<th>Tiempo de exposición</th>
+<th>Ciclos @ 1,920 Hz</th>
+<th>Ciclos @ 3,840 Hz</th>
+<th>Ciclos @ 7,680 Hz</th>
+<th>Veredicto en campo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1/60 s (estándar 30 fps)</td>
+<td>16.67 ms</td>
+<td>32.0</td>
+<td>64.0</td>
+<td>128.0</td>
+<td>Todos limpios</td>
+</tr>
+<tr>
+<td>1/125 s (transmisión 60 fps)</td>
+<td>8.00 ms</td>
+<td>15.36</td>
+<td>30.72</td>
+<td>61.44</td>
+<td>Se recomienda 3,840 Hz+</td>
+</tr>
+<tr>
+<td>1/250 s (deportes en vivo / escenario)</td>
+<td>4.00 ms</td>
+<td>7.68</td>
+<td>15.36</td>
+<td>30.72</td>
+<td>Se requiere 3,840 Hz+</td>
+</tr>
+<tr>
+<td>1/500 s (acción rápida / teléfono)</td>
+<td>2.00 ms</td>
+<td>3.84 (riesgo)</td>
+<td>7.68</td>
+<td>15.36</td>
+<td>1,920 Hz no alcanza el mínimo de 4 ciclos</td>
+</tr>
+<tr>
+<td>1/1,000 s (cámara lenta / XR)</td>
+<td>1.00 ms</td>
+<td>1.92 (fallo)</td>
+<td>3.84 (riesgo)</td>
+<td>7.68 (limpio)</td>
+<td>7,680 Hz obligatorio (<a href="https://univiewled.com/knowledge-center/technology-engineering/3840hz-vs-7680hz/">Guía XR de Uniview</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="article-img"><img alt="Ciclos completos de actualización LED capturados por exposición de obturación de cámara (1,920 vs. 3,840 vs. 7,680 Hz)" loading="lazy" src="/images/blog/led-display-refresh-rate-1920hz-3840hz-7680hz-camera-scanline-guide/led-display-refresh-rate-1920hz-3840hz-7680hz-camera-scanline-guide-data-chart-1.webp"/><figcaption>Ciclos completos de actualización LED capturados por exposición de obturación de cámara (1,920 vs. 3,840 vs. 7,680 Hz)</figcaption></figure>
+<h2 id="why-scan-duty-ratio-1-32s-vs-1-24s-vs-1-16s-matters-just-as-much-two">Por qué la relación de escaneo (1/32S vs. 1/24S vs. 1/16S) es igual de importante</h2>
+<p>Dos paneles LED pueden anunciar 7,680 Hz y aun así comportarse de forma muy diferente ante la cámara debido a su relación de multiplexación de escaneo. En un panel 1/32S, los circuitos integrados controladores comparten el tiempo entre 32 filas; en un panel 1/16S, cada IC controlador atiende solo 16 filas, lo que duplica el ciclo de trabajo activo, requiere más ICs controladores por módulo, reduce el grosor de las líneas oscuras bajo obturadores rodantes (rolling shutter) y preserva una mayor fidelidad en bajos niveles de gris.</p>
+<figure class="article-img"><img alt="Estructura de truss escénico y pantalla LED de gira diseñada para producción de conciertos multicámara" loading="lazy" src="/images/blog/led-display-refresh-rate-1920hz-3840hz-7680hz-camera-scanline-guide/led-display-refresh-rate-1920hz-3840hz-7680hz-camera-scanline-guide-real-photo-1.webp"/><figcaption>Estructura de truss escénico y pantalla LED de gira diseñada para producción de conciertos multicámara</figcaption></figure>
+<h2 id="p2-60-7-680-hz-cost-impact-across-asia-vision-s-catalog">Impacto en costos de P2.60 a 7,680 Hz en el catálogo de Asia Vision Technology</h2>
+<p>Con precios FOB Shenzhen verificados, los compradores pueden cuantificar el incremento exacto del precio FOB a medida que la relación de escaneo se ajusta de 1/32S a 1/24S y 1/16S.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Modelo</th>
+<th>Frecuencia de actualización</th>
+<th>Relación de escaneo</th>
+<th>Precio FOB (USD/m²)</th>
+<th>Potencia máx. (W/m²)</th>
+<th>Uso principal con cámara</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>E2.60</td>
+<td>7,680 Hz</td>
+<td>1/32S</td>
+<td>$710</td>
+<td>680</td>
+<td>Eventos corporativos económicos y fondos aptos para teléfonos inteligentes</td>
+</tr>
+<tr>
+<td>S2.60</td>
+<td>7,680 Hz</td>
+<td>1/32S</td>
+<td>$820</td>
+<td>460</td>
+<td>Giras de menor consumo y escenarios de conferencias</td>
+</tr>
+<tr>
+<td><a href="https://asiavisionled.com/es/products/e-pro">EP2.6</a></td>
+<td>7,680 Hz</td>
+<td>1/24S</td>
+<td>$850</td>
+<td>460</td>
+<td>Estudios de transmisión, iglesias y streaming multicámara (+$153/m² vs. E2.60)</td>
+</tr>
+<tr>
+<td><a href="https://asiavisionled.com/es/products/cob-z">Z2.6 COB</a></td>
+<td>≥7,680 Hz</td>
+<td>1/16S</td>
+<td>$1,500</td>
+<td>600</td>
+<td>Escenarios XR de alta velocidad, COB antigolpes 3.5x y sets curvos de transmisión</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="article-img"><img alt="Línea P2.60 de 7,680 Hz de Asia Vision Technology: relación de escaneo e impacto en el costo FOB Shenzhen" loading="lazy" src="/images/blog/led-display-refresh-rate-1920hz-3840hz-7680hz-camera-scanline-guide/led-display-refresh-rate-1920hz-3840hz-7680hz-camera-scanline-guide-data-chart-2_v2.webp"/><figcaption>Línea P2.60 de 7,680 Hz de Asia Vision Technology: relación de escaneo e impacto en el costo FOB Shenzhen</figcaption></figure><p>Cada unidad de grado broadcast se prueba en la <a href="https://asiavisionled.com/es/factory/">planta de Asia Vision Technology en Shenzhen</a> con envejecimiento continuo de 72 horas (burn-in) y verificación con cámara durante la etapa de prueba FAT 30%/70% antes del despacho de fábrica en 18 días.</p>
+<h2 id="5-low-grayscale-pwm-bit-depth-camera-dimming-artifacts">5. Profundidad de bits PWM en bajos grises y artefactos por atenuación en cámara</h2>
+<p>Una alta frecuencia de actualización por sí sola no garantiza un rendimiento apto para transmisión si el estudio atenúa la pantalla LED a 150–250 cd/m² para igualar la iluminación principal del talento. Muchos ICs controladores económicos alcanzan 3,840 Hz o 7,680 Hz solo al 100% de brillo y reducen drásticamente la densidad de pulsos PWM al bajar del 30%, lo que provoca parpadeo irregular en sombras oscuras o saltos de color en cámaras de cine de 10 bits. Combinar ICs controladores PWM de alta profundidad de bits con calibración <strong>NovaStar</strong> y relaciones de escaneo más ajustadas (<strong>1/24S</strong> en <a href="https://asiavisionled.com/es/products/e-pro">EP2.6</a> a <code>$850/m²</code>, o <strong>1/16S</strong> en <a href="https://asiavisionled.com/es/products/cob-z">Z2.6 COB</a> a <code>$1,500/m²</code>) preserva rampas suaves de escala de grises de 14–16 bits incluso al 10%–20% de luminancia en estudio. Para fondos de transmisión en exteriores (donde el estándar de exteriores de Asia Vision es de 4,000–5,500 cd/m²), <a href="https://asiavisionled.com/es/products/cob-eh-pro">COB-EH-PRO</a> (<code>≥3,840 Hz</code>, 3,500 cd/m², IP65) mantiene limpias las cámaras ENG de noticias a plena luz del día.</p>
+<h2 id="6-genlock-shutter-angle-alignment-pre-show-camera-testing-protocol-even-with-7-6">6. Genlock, alineación del ángulo de obturación y protocolo de pruebas de cámara previas al evento</h2>
+<p>Incluso con hardware de <strong>7,680 Hz</strong>, los ingenieros de transmisión deben ejecutar un protocolo estandarizado de revisión con cámara durante las pruebas de aceptación en fábrica (FAT) y la puesta en marcha en estudio: 1. <strong>Bloquear Genlock y tasa de fotogramas</strong>: sincronice el procesador <strong>NovaStar</strong> con el generador de sincronización principal del estudio a 23.976, 29.97 o 59.94 fps. 2. <strong>Probar en distintos ángulos de obturación</strong>: barra la cámara principal desde 180° (1/48 s o 1/120 s) hasta 45° (1/500 s) sobre campos de gris al 10%, 50% y 100% para confirmar la ausencia de barras oscuras móviles. 3. <strong>Verificar el desfase de fase</strong>: ajuste los parámetros de retardo de fase en <strong>NovaStar</strong> en incrementos de 1° si aparece un ligero destello horizontal durante tomas en cámara lenta de alta velocidad. Cada lote de grado broadcast de <a href="https://asiavisionled.com/es/factory/">Asia Vision Technology</a> se fabrica en una <strong>sala limpia Class 10,000</strong> (8 líneas IC + 7 líneas SMT), supera <strong>72 horas continuas de burn-in</strong> y se envía en un <strong>despacho de fábrica de 18 días</strong> desde Shenzhen con opción de <strong>3%–5% de módulos de repuesto de pago</strong>.</p>
+<h2 id="8-smartphone-vs-cinema-camera-shutter-behavior-in-live-venues-many">8. Comportamiento del obturador de teléfonos inteligentes vs. cámaras de cine en recintos en vivo</h2>
+<p>Muchos integradores AV suponen que solo los estudios de televisión necesitan frecuencias de actualización de <strong>7,680 Hz</strong>, hasta que una conferencia corporativa o la transmisión en vivo de una iglesia se viraliza con barras oscuras móviles en los videos grabados con los teléfonos del público. Los obturadores electrónicos rodantes de los teléfonos iPhone y Android actuales se aceleran automáticamente a <strong>1/500 s – 1/2,000 s</strong> bajo reflectores escénicos intensos, dejando en evidencia las pausas del ciclo de trabajo PWM que los paneles de 1,920 Hz ocultan al ojo humano. Dado que <a href="https://asiavisionled.com/es/products/e-pro">E2.60 de Asia Vision Technology</a> ya entrega <strong>7,680 Hz</strong> desde <strong>$710/m²</strong> (mientras que <code>EP2.6</code> eleva el escaneo a <strong>1/24S</strong> por <strong>$850/m²</strong> y <a href="https://asiavisionled.com/es/products/cob-z">Z2.6 COB</a> alcanza <strong>1/16S</strong> por <strong>$1,500/m²</strong>), especificar 7,680 Hz en escenarios corporativos, iglesias y sets de transmisión elimina el riesgo de parpadeo en cámara con una diferencia mínima de costo.</p>
+<h2 id="9-broadcast-event-rfq-clause-for-camera-safe-led-walls">9. Cláusula de licitación (RFQ) para pantallas LED aptas para cámara en transmisión y eventos</h2>
+<p>Incluya estas cuatro líneas en cada licitación de pantallas LED orientadas a cámara: (1) mínimo <strong>≥3,840 Hz</strong> para reuniones corporativas estáticas o <strong>7,680 Hz</strong> para transmisión, XR y eventos en vivo; (2) relación explícita de multiplexación de escaneo (<strong>1/24S</strong> o <strong>1/16S</strong> para cine y volúmenes XR); (3) procesador <strong>NovaStar</strong> compatible con genlock y calibración de tarjetas receptoras; y (4) barrido de obturación con cámara en vivo durante el <strong>FAT 30%/70%</strong> en la <a href="https://asiavisionled.com/es/factory/">fábrica de Asia Vision Technology en Shenzhen</a> (sala limpia Class 10,000, burn-in de 72 horas, <strong>despacho de fábrica en 18 días</strong> y <strong>3%–5% de módulos de repuesto de pago</strong> opcionales).</p>
+<h2 id="10-multi-camera-event-studio-commissioning">10. Lista de verificación para puesta en marcha de eventos y estudios multicámara</h2>
+<p>Antes de salir al aire con mezcladores multicámara, lentes PTZ robóticos o equipos de cine de producción virtual, ejecute en sitio una verificación de sincronización con <strong>NovaStar</strong> de cinco minutos: (1) confirme que todas las cámaras y el procesador <strong>NovaStar</strong> compartan múltiplos idénticos de tasa de fotogramas (23.976/24, 25/50 o 29.97/59.94 fps) mediante genlock cuando esté disponible; (2) pruebe tanto planos generales como primeros planos del presentador para detectar muaré óptico o sutiles líneas de escaneo entre 1/125 s y 1/500 s; (3) verifique la uniformidad en bajos grises al 15%–30% de brillo de estudio; y (4) mantenga en reserva <strong>3%–5% de módulos de repuesto de pago</strong> ($27–$59/módulo) del mismo lote fabricado en <strong>sala limpia Class 10,000</strong> para reemplazos rápidos el día del evento.</p>
+<h2 id="11-common-refresh-rate-camera-sync-procurement-mistakes-to-avoid">11. Errores frecuentes de compra en frecuencia de actualización y sincronización con cámara</h2>
+<p>Los compradores suelen asumir que «3,840 Hz» garantiza una captura limpia en cualquier recinto, pasando por alto tanto los obturadores rápidos de los teléfonos inteligentes (1/500 s–1/1,000 s) como las relaciones de escaneo amplias (<strong>1/32S</strong>) que ensanchan los intervalos de líneas oscuras al atenuar el brillo. Peor aún, omitir un barrido real con cámara durante el <strong>FAT 30%/70%</strong> deja sorpresas de líneas de escaneo para el día del show. Especifique <strong>7,680 Hz</strong> (<code>E2.60</code> <code>$710/m²</code>, <code>EP2.6</code> <strong>1/24S</strong> <code>$850/m²</code> o <code>Z2.6 COB</code> <strong>1/16S</strong> <code>$1,500/m²</code>) con genlock <strong>NovaStar</strong> y pruebe las cámaras antes del envío.</p>
+<h2 id="12-pre-shipment-camera-fat-touring-flight-case">12. Prueba FAT con cámara previa al envío y logística de flight cases para giras</h2>
+<p>Para estudios de transmisión y empresas de alquiler de escenarios, la prueba <strong>FAT 30%/70%</strong> siempre debe incluir un barrido de obturación grabado con teléfono inteligente y cámara de cine (de 1/60 s a 1/1,000 s) sobre la pantalla LED ensamblada y controlada por <strong>NovaStar</strong> después de <strong>72 horas continuas de burn-in</strong>. Una vez aprobada, Asia Vision Technology embala las flotas de alquiler <strong>E-PRO</strong> o <strong>COB-Z</strong> en flight cases reforzados 6 en 1 / 8 en 1 o cajas ISPM-15 para su <strong>despacho de fábrica en 18 días</strong> (en fábrica en Shenzhen) junto con <strong>3%–5% de módulos de repuesto de pago</strong>. Finalmente, archive sus archivos verificados <code>.rcfgx</code> de tarjeta receptora NovaStar y los preajustes de desfase de fase de cámara en una memoria USB dedicada dentro del rack de gira o la sala de control del estudio. Cuando el equipo técnico añade gabinetes extra del mismo lote de 7,680 Hz o intercambia módulos de repuesto el día del evento, la recuperación inmediata de la configuración garantiza un rendimiento uniforme ante cualquier lente y velocidad de obturación. Tanto si especifica E2.60 ($710/m²) para escenarios corporativos, EP2.6 ($850/m², 1/24S) para transmisión en vivo o Z2.6 COB ($1,500/m², 1/16S) para escenarios XR, combinar 7,680 Hz con genlock NovaStar y pruebas FAT 30%/70% elimina el parpadeo en set. Documentar los preajustes exactos de ángulo de obturación, los estados de bloqueo genlock NovaStar y las versiones de firmware de las tarjetas receptoras de repuesto en su archivo de producción garantiza una calidad de transmisión repetible en cada recinto. Probar tanto cámaras principales de transmisión como teléfonos de mano secundarios durante el FAT asegura cero líneas oscuras desde cualquier ángulo el día del evento. Archive siempre sus preajustes verificados de sincronización NovaStar y copias de respaldo antes de abrir puertas.</p>
+<h2 id="frequently-asked-questions-faq">Preguntas frecuentes (FAQ)</h2><div class="faq-item"><div class="faq-q">1. ¿Son suficientes 3,840 Hz para transmisiones en vivo estándar de 30 fps o 60 fps?</div><p class="faq-a">Sí, con velocidades de obturación de 1/60 s a 1/250 s, una pantalla LED de 3,840 Hz ofrece entre 15.36 y 64.0 ciclos por exposición. Sin embargo, dado que E2.60 ya ofrece 7,680 Hz desde $710/m², actualizar a 7,680 Hz protege los recintos frente a teléfonos inteligentes con obturación rápida y cámaras de cámara lenta.</p></div><div class="faq-item"><div class="faq-q">2. ¿Por qué EP2.6 cuesta $153/m² más que E2.60 si ambos tienen 7,680 Hz?</div><p class="faq-a"><a href="https://asiavisionled.com/es/products/e-pro">EP2.6</a> mejora la multiplexación de escaneo de 1/32S a 1/24S y reduce la potencia máxima de 680 W/m² a 460 W/m², añadiendo mayor densidad de circuitos integrados controladores (IC) para lograr transiciones de bajos grises más limpias ante la cámara.</p></div><div class="faq-item"><div class="faq-q">3. ¿Cuál es la ventaja del escaneo 1/16S en Z2.6 COB para producción virtual XR?</div><p class="faq-a">Una relación de escaneo de 1/16S duplica el ciclo de trabajo activo por fila en comparación con 1/32S, lo que reduce el riesgo de líneas oscuras por ángulo de obturación a 1/500 s–1/1,000 s, además de aportar durabilidad COB antigolpes 3.5x y capacidad de curvatura de ±5°.</p></div><div class="faq-item"><div class="faq-q">4. ¿Pueden los ajustes de cámara por sí solos corregir una pantalla LED de 1,920 Hz?</div><p class="faq-a">Reducir la velocidad de obturación a 1/60 s o activar genlock ayuda en tomas estáticas, pero genera desenfoque de movimiento en el talento en escena y no puede corregir los teléfonos inteligentes del público que graban con exposición automática. Conozca las capacidades de fabricación de Asia Vision Technology en Shenzhen en <a href="https://asiavisionled.com/es/factory/">asiavisionled.com/es/factory/</a> o revise las especificaciones completas en <a href="https://asiavisionled.com/es/">asiavisionled.com/es/</a>. Estándar de producción y despacho: todos los pedidos calificados de Asia Vision Technology completan un envejecimiento continuo de 72 horas (burn-in) bajo controles ISO 9001:2015 y sala limpia Class 10,000, con despacho de fábrica en 18 días desde Shenzhen (en fábrica; el transporte marítimo o aéreo y el despacho aduanero se programan por separado), arquitectura de control NovaStar predeterminada y módulos de repuesto del mismo lote opcionales de pago (3%–5%).</p></div><div class="faq-item"><div class="faq-q">5. ¿Cuál es la diferencia práctica entre 3,840 Hz y 7,680 Hz para eventos corporativos?</div><p class="faq-a">Con obturaciones estándar de transmisión en vivo de 1/60 s a 1/125 s, 3,840 Hz funciona de manera limpia. No obstante, subir a 7,680 Hz (disponible desde $710/m² en E2.60 o $850/m² en EP2.6) evita las bandas oscuras cuando los asistentes graban clips con obturación rápida en sus teléfonos o cuando las emisoras capturan tomas B-roll en cámara lenta a 120 fps.</p></div>
+
+<h2 id="related-articles-hdr-hlg-and-pq-specification-for-broadcast-and-xr-led-walls">Artículos relacionados</h2>
+<p><a href="https://asiavisionled.com/blog/led-wall-hdr-hlg-pq-guide">Especificación HDR, HLG y PQ para pantallas LED de transmisión y XR</a> — Explica las canalizaciones de color y las funciones de transferencia HLG/PQ una vez que se fijan la frecuencia de actualización y la sincronización del obturador. <a href="https://asiavisionled.com/es/blog/broadcast-studio-led-wall-buying-guide">Guía de compra de pantallas LED para estudios de transmisión</a> — Cubre la supresión del muaré en estudio, los filtros ópticos de paso bajo y la integración de la iluminación de set.</p>
+<h2 id="sources-and-further-reading-uniview-3-840-hz-vs-7-680-hz-refresh-rate-for-camera">Fuentes y lecturas complementarias</h2>
+<p><a href="https://univiewled.com/knowledge-center/technology-engineering/3840hz-vs-7680hz/">Uniview — Frecuencia de actualización de 3,840 Hz vs. 7,680 Hz para cámaras y XR</a> | <a href="https://www.unit-led.com/led-display-refresh-rate">Unit-LED — Guía de frecuencia de actualización LED 1,920 Hz vs. 3,840 Hz vs. 7,680 Hz</a> | <a href="https://www.linsnled.com/led-screen-refresh-rate.html">LinsnLED — Guía de frecuencia de actualización LED y parpadeo en cámara</a> | <a href="https://asiavisionled.com/es/products/cob-z">Asia Vision Technology — Serie COB-Z</a> | <a href="https://asiavisionled.com/es/products/e-pro">Serie E-PRO</a> | <a href="https://asiavisionled.com/es/products/cob-eh-pro">Serie COB-EH-PRO</a> | <a href="https://asiavisionled.com/es/products/m-pro">Todos los productos</a> | <a href="https://asiavisionled.com/es/factory/">Control de calidad en fábrica de Shenzhen</a></p>
+<h2 id="about-the-author-the-asia-vision-engineering">Sobre el autor</h2>
+<p>El <strong>Equipo de Ingeniería de Asia Vision</strong> reúne a los especialistas en óptica, estructura y producción de <a href="https://asiavisionled.com/es/">Asia Vision Technology</a>, fabricante comercial de pantallas LED con sede en Shenzhen fundado en 2021. Operando desde una planta de 5,000 m² equipada con sala limpia Class 10,000, gestión de calidad ISO 9001:2015, <strong>8 líneas IC + 7 líneas SMT</strong> y bancos de prueba de envejecimiento continuo (burn-in) de 72 horas, nuestro equipo asesora a integradores AV, consultores y responsables de compras B2B en proyectos de pantallas LED COB de paso fino, SMD/GOB y de alquiler en todo el mundo. Contacto directo: <strong>David · Co-Founder</strong> (<code>+86-172-7666-5558</code>).</p>
+<h2 id="request-a-project-quotation-engineering-bom">Solicite una cotización de proyecto y lista de materiales (BOM) de ingeniería</h2>
+<p>¿Listo para finalizar la especificación de su pantalla LED con planos verificados de gabinetes, mapeo de puertos de controlador NovaStar y programación de <strong>despacho de fábrica en 18 días</strong> desde Shenzhen? Revise nuestras especificaciones de <a href="https://asiavisionled.com/es/products/cob-z">COB-Z</a>, <a href="https://asiavisionled.com/es/products/e-pro">E-PRO</a> y <a href="https://asiavisionled.com/es/products/cob-eh-pro">COB-EH-PRO</a>, así como nuestros <a href="https://asiavisionled.com/es/factory/">estándares de fabricación en Shenzhen y control de calidad en sala limpia Class 10,000</a>, o envíe las dimensiones de su pantalla, el paso de píxel objetivo y las condiciones del sitio a través de nuestro <a href="https://asiavisionled.com/es/contact">formulario en línea de consulta de proyectos</a> o por correo electrónico a <strong>info@asiavisionled.com</strong> para recibir una lista de materiales (BOM) y cotización FOB/CIF específica para su proyecto.</p>
+    
+    <section class="related-guides" aria-label="Guías técnicas relacionadas" style="background:var(--card,#fff);border:1px solid var(--border,#e2e8f0);border-radius:var(--radius,12px);padding:20px 24px;margin:28px 0;">
+      <h2 style="font-size:1.15rem;margin:0 0 12px;color:var(--navy,#0A1F44);">Guías técnicas relacionadas</h2>
+      <ul style="margin:0;padding-left:20px;">
+      <li style="margin:6px 0;"><a href="/es/blog/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide">Pantallas LED de 1,920 Hz vs. 3,840 Hz vs. 7,680 Hz: niveles de actualización, BOM de ICs controladores y guía de precios (2026)</a></li>
+      <li style="margin:6px 0;"><a href="/blog/led-display-scan-mode-1-16-vs-1-32-vs-1-64-brightness-refresh-guide">Modos de escaneo en pantallas LED (1/16 vs. 1/32 vs. 1/64): cómo el ciclo de trabajo de multiplexación rige el brillo, la frecuencia de 7,680 Hz y el conteo de ICs en 2026</a></li>
+      </ul>
+    </section>
+    <div class="cta-box">
+      <h2>Solicite una especificación de fábrica y cotización</h2>
+      <p>Envíe el tamaño de su pantalla LED, paso de píxel, distancia de visualización y entorno de instalación a Asia Vision Technology. La producción estándar en la fábrica de 5,000 m² en Shenzhen incluye prueba burn-in de 72 horas y despacho de fábrica en 18 días.</p>
+      <div class="cta-actions">
+        <a class="cta-btn" href="https://asiavisionled.com/es/contact">Solicitar cotización de ingeniería</a>
+        <a class="cta-btn-sec" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer">Chatear por WhatsApp</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>© 2026 Asia Vision Technology Co., Ltd. Shenzhen, China. | <a href="/es/products-v2">Productos</a> &middot; <a href="/es/blog/">Blog</a> &middot; <a href="/es/contact">Contacto</a></p>
+  </footer>
+  <a class="wa-float" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer" aria-label="Chatear con Asia Vision Technology por WhatsApp">
+    Soporte de ingeniería por WhatsApp
+  </a>
+</body>
+</html>
