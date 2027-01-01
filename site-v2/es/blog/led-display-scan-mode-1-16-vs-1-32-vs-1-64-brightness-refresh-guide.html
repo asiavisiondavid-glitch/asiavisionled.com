@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="es" data-locale-code="es" data-public-prefix="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modos de escaneo en pantallas LED: Guía 1/16 vs. 1/32 vs. 1/64 (2026) | Asia Vision LED</title>
+  <meta name="description" content="Comprenda los modos de escaneo en pantallas LED (1/2S a 1/64S) en la gama 2026 de Asia Vision: cómo el ciclo de trabajo de multiplexación rige el brillo, el refresco de 7,680 Hz y la cantidad de driver ICs.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/es/blog/led-display-scan-mode-1-16-vs-1-32-vs-1-64-brightness-refresh-guide">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Asia Vision LED">
+  <meta property="og:title" content="Modos de escaneo en pantallas LED: Guía 1/16 vs. 1/32 vs. 1/64 (2026)">
+  <meta property="og:description" content="Comprenda los modos de escaneo en pantallas LED (1/2S a 1/64S) en la gama 2026 de Asia Vision: cómo el ciclo de trabajo de multiplexación rige el brillo, el refresco de 7,680 Hz y la cantidad de driver ICs.">
+  <meta property="og:url" content="https://asiavisionled.com/es/blog/led-display-scan-mode-1-16-vs-1-32-vs-1-64-brightness-refresh-guide">
+  <meta property="og:image" content="https://asiavisionled.com/blog/images/led-display-scan-mode-1-16-vs-1-32-vs-1-64-brightness-refresh-guide/led-scan-mode-broadcast-studio-refresh-hero.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Modos de escaneo en pantallas LED: Guía 1/16 vs. 1/32 vs. 1/64 (2026)">
+  <meta name="twitter:description" content="Comprenda los modos de escaneo en pantallas LED (1/2S a 1/64S) en la gama 2026 de Asia Vision: cómo el ciclo de trabajo de multiplexación rige el brillo, el refresco de 7,680 Hz y la cantidad de driver ICs.">
+  <meta name="twitter:image" content="https://asiavisionled.com/blog/images/led-display-scan-mode-1-16-vs-1-32-vs-1-64-brightness-refresh-guide/led-scan-mode-broadcast-studio-refresh-hero.jpg">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Modos de escaneo en pantallas LED (1/16 vs. 1/32 vs. 1/64): cómo el ciclo de trabajo de multiplexación rige el brillo, el refresco de 7,680 Hz y los driver ICs en 2026", "description": "Comprenda los modos de escaneo en pantallas LED (1/2S a 1/64S) en la gama 2026 de Asia Vision: cómo el ciclo de trabajo de multiplexación rige el brillo, el refresco de 7,680 Hz y la cantidad de driver ICs.", "image": "https://asiavisionled.com/blog/images/led-display-scan-mode-1-16-vs-1-32-vs-1-64-brightness-refresh-guide/led-scan-mode-broadcast-studio-refresh-hero.jpg", "datePublished": "2026-11-21", "dateModified": "2026-11-21", "author": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com/"}, "publisher": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com/", "logo": {"@type": "ImageObject", "url": "https://asiavisionled.com/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://asiavisionled.com/es/blog/led-display-scan-mode-1-16-vs-1-32-vs-1-64-brightness-refresh-guide"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "P1: ¿Un número de escaneo más bajo (como 1/16S) es siempre mejor que uno más alto (como 1/32S)?", "acceptedAnswer": {"@type": "Answer", "text": "Ópticamente y para captación con cámara, sí: un denominador menor (1/16S frente a 1/32S) da a cada fila de LEDs el doble de ciclo de trabajo encendido, mayor margen de brillo y una temporización más sencilla a 7,680 Hz. Sin embargo, requiere el doble de driver ICs en la PCB, lo que eleva el coste del hardware. Para salas de juntas interiores sin emisión broadcast (P1.25–P1.875), 1/45S–1/64S a 3,840 Hz es el estándar probado de la industria."}}, {"@type": "Question", "name": "P2: ¿Por qué dos gabinetes interiores P1.25 (X1.25 vs. M1.25-PRO vs. R1.25-PRO) tienen modos de escaneo distintos (1/50S vs. 1/60S vs. 1/64S)?", "acceptedAnswer": {"@type": "Answer", "text": "El modo de escaneo depende del número físico de filas de píxeles del módulo (250 mm ÷ 1.25 = 200 filas en X1.25, 337.5 mm ÷ 1.25 = 270 filas en M1.25-PRO y 160 mm ÷ 1.25 = 128 filas en R1.25-PRO). Dividir entre 4 o 4.5 bancos de CI produce relaciones de escaneo enteras exactas (200 ÷ 4 = 1/50S, 270 ÷ 4.5 = 1/60S, 128 ÷ 2 = 1/64S)."}}, {"@type": "Question", "name": "P3: ¿Qué ocurre si un proveedor sustituye por un módulo 1/64S cuando su solicitud especificaba 1/32S?", "acceptedAnswer": {"@type": "Answer", "text": "Con el mismo pixel pitch, duplicar el denominador de escaneo de 1/32S a 1/64S reduce a la mitad el número de driver ICs, abaratando el coste de fábrica pero reduciendo el margen de brillo pico, aumentando el riesgo de parpadeo en cámara y pudiendo provocar degradación prematura de los LEDs si se sobreexcitan. Especifique siempre el modo de escaneo exacto (1/16S, 1/24S, 1/32S) y el driver IC (ICN1065S / C8365 / C8369) en su factura proforma."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://asiavisionled.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://asiavisionled.com/es/blog/"}, {"@type": "ListItem", "position": 3, "name": "Modos de escaneo en pantallas LED: Guía 1/16 vs. 1/32 vs. 1/64 (2026)", "item": "https://asiavisionled.com/es/blog/led-display-scan-mode-1-16-vs-1-32-vs-1-64-brightness-refresh-guide"}]}</script>
+  <style>
+:root {
+  --navy: #0A1F44;
+  --navy-dark: #061530;
+  --orange: #FF6B35;
+  --orange-dark: #E55A2B;
+  --text: #1E293B;
+  --muted: #475569;
+  --bg: #FFFFFF;
+  --bg-soft: #F8FAFC;
+  --border: #E2E8F0;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.72;
+  font-size: 16.5px;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--orange-dark); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.site-header {
+  background: var(--navy);
+  color: #fff;
+  padding: 14px 24px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(10,31,68,0.18);
+}
+.site-header-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.brand {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 0.02em;
+}
+.brand span { color: var(--orange); }
+.nav-links { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+.nav-links a { color: #E2E8F0; font-size: 0.92rem; font-weight: 500; }
+.nav-links a:hover { color: #fff; text-decoration: none; }
+.nav-cta {
+  background: var(--orange);
+  color: #fff !important;
+  padding: 7px 14px;
+  border-radius: 6px;
+  font-weight: 600 !important;
+}
+.nav-cta:hover { background: var(--orange-dark); }
+.breadcrumb {
+  max-width: 880px;
+  margin: 22px auto 0;
+  padding: 0 20px;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+.breadcrumb a { color: var(--navy); font-weight: 500; }
+.breadcrumb span.sep { margin: 0 8px; color: #94A3B8; }
+.hero {
+  max-width: 880px;
+  margin: 16px auto 28px;
+  padding: 28px 20px 10px;
+}
+.hero-badge {
+  display: inline-block;
+  background: rgba(255,107,53,0.12);
+  color: var(--orange-dark);
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+.hero h1 {
+  font-size: clamp(1.75rem, 3.2vw, 2.35rem);
+  line-height: 1.24;
+  color: var(--navy);
+  margin-bottom: 14px;
+  font-weight: 800;
+}
+.hero-meta {
+  font-size: 0.9rem;
+  color: var(--muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 22px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+.article {
+  max-width: 880px;
+  margin: 0 auto 64px;
+  padding: 0 20px;
+}
+.article h2 {
+  font-size: 1.48rem;
+  color: var(--navy);
+  margin: 36px 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--orange);
+  line-height: 1.32;
+}
+.article h3 {
+  font-size: 1.18rem;
+  color: var(--navy);
+  margin: 24px 0 10px;
+  line-height: 1.38;
+}
+.article p { margin: 0 0 16px; }
+.article ul, .article ol { margin: 0 0 18px 24px; }
+.article li { margin-bottom: 8px; }
+.article code {
+  background: #F1F5F9;
+  color: var(--navy);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.92em;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 22px 0 26px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(10,31,68,0.05);
+}
+.table-wrap table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.93rem;
+  min-width: 560px;
+}
+.table-wrap thead th {
+  background: var(--navy);
+  color: #fff;
+  text-align: left;
+  padding: 12px 14px;
+  font-weight: 600;
+}
+.table-wrap tbody td {
+  padding: 11px 14px;
+  border-top: 1px solid var(--border);
+  vertical-align: top;
+}
+.table-wrap tbody tr:nth-child(even) { background: var(--bg-soft); }
+.data-box {
+  background: linear-gradient(135deg, #F8FAFC 0%, #EFF6FF 100%);
+  border-left: 4px solid var(--orange);
+  border-radius: 8px;
+  padding: 18px 20px;
+  margin: 26px 0;
+}
+.data-box-title {
+  font-weight: 700;
+  color: var(--navy);
+  font-size: 0.96rem;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+.article-img {
+  margin: 24px 0;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.article-img img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.article-img figcaption {
+  padding: 10px 16px;
+  font-size: 0.87rem;
+  color: var(--muted);
+  background: #F8FAFC;
+  border-top: 1px solid var(--border);
+  line-height: 1.5;
+}
+.faq-item {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  margin-bottom: 14px;
+  overflow: hidden;
+  background: #fff;
+}
+.faq-q {
+  background: var(--bg-soft);
+  color: var(--navy);
+  font-weight: 700;
+  padding: 14px 18px;
+  font-size: 1.03rem;
+  border-bottom: 1px solid var(--border);
+}
+.faq-a {
+  padding: 14px 18px;
+  color: var(--text);
+}
+.faq-a p:last-child { margin-bottom: 0; }
+.sources {
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 18px 20px;
+  margin: 30px 0;
+  font-size: 0.92rem;
+}
+.sources h3 { margin-top: 0; color: var(--navy); font-size: 1.05rem; }
+.related-links {
+  margin: 28px 0;
+  padding: 18px 20px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #fff;
+}
+.related-links h3 { margin-top: 0; color: var(--navy); font-size: 1.05rem; }
+.related-links ul { margin-bottom: 0; }
+.author-bio {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--navy);
+  border-radius: 8px;
+  padding: 18px 20px;
+  margin: 28px 0;
+  font-size: 0.93rem;
+}
+.author-bio strong { color: var(--navy); }
+.cta-box {
+  background: linear-gradient(135deg, var(--navy) 0%, #14336B 100%);
+  color: #fff;
+  border-radius: 12px;
+  padding: 28px 26px;
+  margin: 36px 0 12px;
+}
+.cta-box h2 {
+  color: #fff;
+  border-bottom: none;
+  margin: 0 0 10px;
+  padding: 0;
+  font-size: 1.4rem;
+}
+.cta-box p { color: #E2E8F0; margin-bottom: 18px; }
+.cta-box a { color: #FFD2BF; text-decoration: underline; }
+.cta-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn-primary {
+  display: inline-block;
+  background: var(--orange);
+  color: #fff !important;
+  padding: 11px 20px;
+  border-radius: 7px;
+  font-weight: 700;
+  text-decoration: none !important;
+}
+.btn-primary:hover { background: var(--orange-dark); }
+.btn-secondary {
+  display: inline-block;
+  background: rgba(255,255,255,0.14);
+  color: #fff !important;
+  border: 1px solid rgba(255,255,255,0.35);
+  padding: 11px 20px;
+  border-radius: 7px;
+  font-weight: 600;
+  text-decoration: none !important;
+}
+.btn-secondary:hover { background: rgba(255,255,255,0.24); }
+.site-footer {
+  background: var(--navy-dark);
+  color: #CBD5E1;
+  padding: 28px 20px;
+  font-size: 0.88rem;
+  text-align: center;
+}
+.site-footer a { color: #FFA27B; }
+.wa-float {
+  position: fixed;
+  right: 20px;
+  bottom: 22px;
+  background: #25D366;
+  color: #fff !important;
+  padding: 12px 18px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.92rem;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.22);
+  z-index: 999;
+  text-decoration: none !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.wa-float:hover { background: #1EBE5D; transform: translateY(-1px); }
+@media (max-width: 640px) {
+  .hero { padding: 18px 16px 6px; }
+  .article { padding: 0 16px; }
+  .cta-box { padding: 22px 18px; }
+  .wa-float { right: 14px; bottom: 16px; padding: 10px 14px; font-size: 0.85rem; }
+}
+</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/es/">ASIA <span>VISION</span></a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="/es/products-v2">Productos</a>
+        <a href="/es/cases/">Proyectos</a>
+        <a href="/es/factory/">Fábrica y capacidad</a>
+        <a href="/es/blog/">Blog</a>
+        <a class="nav-cta" href="/es/contact">Solicitar cotización</a>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="breadcrumb" aria-label="Ruta de navegación">
+    <a href="https://asiavisionled.com/es/">Inicio</a><span class="sep">/</span>
+    <a href="https://asiavisionled.com/es/blog/">Blog</a><span class="sep">/</span>
+    <span>Modos de escaneo en pantallas LED: Guía 1/16 vs. 1/32 vs. 1/64 (2026)</span>
+  </nav>
+
+  <section class="hero">
+    <span class="hero-badge">Ingeniería de pantallas LED</span>
+    <h1>Modos de escaneo en pantallas LED (1/16 vs. 1/32 vs. 1/64): cómo el ciclo de trabajo de multiplexación rige el brillo, el refresco de 7,680 Hz y los driver ICs en 2026</h1>
+    <div class="hero-meta">
+      <span>Publicado: 2026-11-21</span>
+      <span>Por el equipo de ingeniería de Asia Vision</span>
+      <span>Lectura de 7 min · 1,507 palabras</span>
+    </div>
+    <figure class="article-img">
+  <picture>
+    <source srcset="./images/led-display-scan-mode-1-16-vs-1-32-vs-1-64-brightness-refresh-guide/led-scan-mode-broadcast-studio-refresh-hero.webp" type="image/webp">
+    <img src="/blog/images/led-display-scan-mode-1-16-vs-1-32-vs-1-64-brightness-refresh-guide/led-scan-mode-broadcast-studio-refresh-hero.jpg" alt="Estudio de transmisión televisiva con un gran videowall LED detrás de la mesa de presentadores y cámaras de estudio en primer plano" width="1600" height="900" fetchpriority="high">
+  </picture>
+  <figcaption>Videowall LED en estudio de transmisión. Las pantallas de estudio requieren alto refresco y escala de grises estable a bajo brillo, que es precisamente lo que deciden el modo de escaneo y la selección de driver IC (biblioteca de casos de Asia Vision).</figcaption>
+</figure>
+  </section>
+
+  <main class="article">
+    <p>Toda hoja de especificaciones de un módulo LED incluye una fracción críptica bajo «Modo de escaneo» (Scan Mode): 1/4S, 1/16S, 1/24S, 1/32S, 1/48S o 1/64S.</p>
+<p>Aunque la mayoría de los compradores se centra únicamente en el pixel pitch y el brillo en nits, <strong>el modo de escaneo es el multiplicador eléctrico oculto que dicta cuánto deben trabajar los driver ICs, qué brillo máximo puede alcanzar la pantalla y si el videowall logra un refresco apto para cámara de <code>7,680 Hz</code> o cae a <code>3,840 Hz</code></strong>.</p>
+<p>Basándose directamente en las tablas de ingeniería de fábrica de 2026 de Asia Vision, esta guía explica la matemática de multiplexación detrás de las relaciones de escaneo de 1/2S a 1/64S en nuestras series <a href="https://asiavisionled.com/es/products/d-pro">D-PRO, Serie S, M-PRO</a>, <a href="https://asiavisionled.com/es/products/r-pro">R-PRO</a> y <a href="https://asiavisionled.com/es/products/cob-z">COB Z.</a></p>
+<h2><a href="https://asiavisionled.com/es/products/cob-z"><strong>1. ¿Qué significa «escaneo 1/16» frente a «escaneo 1/32» en la PCB de un módulo LED?</strong></a></h2>
+<p><a href="https://asiavisionled.com/es/products/cob-z">Controlar cada</a> píxel LED con su propio pin dedicado de driver de corriente constante (<code>accionamiento estático</code>, o <code>escaneo 1/1</code>) exigiría 16,384 × 3 = 49,152 pines de salida de CI en un solo módulo P1.95 de <code>250 × 250 mm</code>, algo físicamente imposible de enrutar en una PCB.</p>
+<p>En su lugar, los ingenieros LED emplean <strong>multiplexación por división de tiempo por filas (<code>escaneo 1/N</code>)</strong>:</p>
+<ul>
+<li>En un módulo de <strong><code>escaneo 1/16</code> (<code>1/16S</code>)</strong> (como nuestro <code>Z1.95</code> COB de alquiler interior o <code>EH3.91</code> de alquiler exterior), cada pin del driver IC atiende <strong>16 filas secuencialmente</strong>, dedicando <strong><code>1/16</code> (<code>6.25%</code>)</strong> del tiempo de cuadro a iluminar cada fila.</li>
+<li>En un módulo de <strong><code>escaneo 1/32</code> (<code>1/32S</code>)</strong> (como nuestro <code>S2.60</code> o <code>X1.95</code>), cada pin del driver IC atiende <strong>32 filas secuencialmente</strong>, lo que reduce a la mitad la cantidad de driver ICs, pero baja el ciclo de trabajo de iluminación por fila a <strong><code>1/32</code> (<code>3.125%</code>)</strong>.</li>
+<li>En un módulo de paso ultrafino de <strong><code>escaneo 1/64</code> (<code>1/64S</code>)</strong> (como <code>R1.25-PRO</code>), cada pin de CI atiende <strong>64 filas secuencialmente</strong>, dejando solo un ciclo de trabajo de <strong><code>1/64</code> (<code>1.5625%</code>)</strong> por fila.</li>
+</ul>
+<figure class="article-img">
+  <picture>
+    <source srcset="./images/led-display-scan-mode-1-16-vs-1-32-vs-1-64-brightness-refresh-guide/module-pcb-back-driver-ic-and-magnetic-mounts.webp" type="image/webp">
+    <img src="/blog/images/led-display-scan-mode-1-16-vs-1-32-vs-1-64-brightness-refresh-guide/module-pcb-back-driver-ic-and-magnetic-mounts.jpg" alt="Parte trasera de un módulo de pantalla LED mostrando la PCB, los driver ICs, el conector HUB75 y los puntos de fijación magnéticos" width="1200" height="675" loading="lazy">
+  </picture>
+  <figcaption>Parte trasera de un módulo LED interior de Asia Vision con los driver ICs y el conector HUB. El driver IC fija el techo de refresco para un modo de escaneo dado (foto de producto de Asia Vision).</figcaption>
+</figure>
+
+<h2>2. Modos de escaneo verificados en la gama de productos 2026 de Asia Vision</h2>
+<p>La tabla siguiente recoge los modos de escaneo reales de producción de 2026 de Asia Vision, desde vallas exteriores de <code>1/2S</code> hasta pantallas interiores P1.25 de <code>1/64S</code>, demostrando cómo <strong>la relación de escaneo sigue directamente la densidad de píxeles, el brillo objetivo y la tasa de refresco alcanzable</strong>:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Entorno y aplicación</th>
+<th style="text-align: left;">Modelo Asia Vision</th>
+<th style="text-align: left;">Pixel pitch y densidad (puntos/m²)</th>
+<th style="text-align: left;">Modo de escaneo verificado</th>
+<th style="text-align: left;">Ciclo de trabajo por fila</th>
+<th style="text-align: left;">Driver IC</th>
+<th style="text-align: left;">Refresco verificado</th>
+<th style="text-align: left;">Brillo verificado (nits)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Exterior fijo en autopista</strong></td>
+<td style="text-align: left;"><code>AH10</code> (<code>960×960 mm</code>)</td>
+<td style="text-align: left;"><code>P10</code> (<code>10,000</code>)</td>
+<td style="text-align: left;"><strong><code>Escaneo 1/2</code></strong></td>
+<td style="text-align: left;"><code>50.00%</code></td>
+<td style="text-align: left;"><code>ICN1065L / C8365</code></td>
+<td style="text-align: left;"><strong><code>7,680 Hz</code></strong></td>
+<td style="text-align: left;"><strong><code>5,500–6,000 nits</code></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Exterior servicio frontal</strong></td>
+<td style="text-align: left;"><a href="https://asiavisionled.com/es/products/d-pro">D-PRO <code>DH10-PRO</code></a></td>
+<td style="text-align: left;"><code>P10</code> (<code>10,000</code>)</td>
+<td style="text-align: left;"><strong><code>Escaneo 1/4</code></strong></td>
+<td style="text-align: left;"><code>25.00%</code></td>
+<td style="text-align: left;"><code>ICN1065L</code></td>
+<td style="text-align: left;"><strong><code>7,680 Hz</code></strong></td>
+<td style="text-align: left;"><strong><code>5,500–6,000 nits</code></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Exterior servicio frontal</strong></td>
+<td style="text-align: left;"><a href="https://asiavisionled.com/es/products/d-pro">D-PRO <code>DH8-PRO</code></a></td>
+<td style="text-align: left;"><code>P8</code> (<code>15,625</code>)</td>
+<td style="text-align: left;"><strong><code>Escaneo 1/5</code></strong></td>
+<td style="text-align: left;"><code>20.00%</code></td>
+<td style="text-align: left;"><code>ICN1065L</code></td>
+<td style="text-align: left;"><strong><code>7,680 Hz</code></strong></td>
+<td style="text-align: left;"><strong><code>5,500–6,000 nits</code></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Exterior servicio frontal</strong></td>
+<td style="text-align: left;"><a href="https://asiavisionled.com/es/products/d-pro">D-PRO <code>DH6.67-PRO</code></a></td>
+<td style="text-align: left;"><code>P6.67</code> (<code>22,477</code>)</td>
+<td style="text-align: left;"><strong><code>Escaneo 1/6</code></strong></td>
+<td style="text-align: left;"><code>16.67%</code></td>
+<td style="text-align: left;"><code>ICN1065L</code></td>
+<td style="text-align: left;"><strong><code>7,680 Hz</code></strong></td>
+<td style="text-align: left;"><strong><code>5,500–6,000 nits</code></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Alquiler exterior</strong></td>
+<td style="text-align: left;"><code>ZH2.6</code> / <code>ZH2.6-PRO</code> (COB)</td>
+<td style="text-align: left;"><code>P2.6</code> (<code>147,456</code>)</td>
+<td style="text-align: left;"><strong><code>Escaneo 1/8</code></strong></td>
+<td style="text-align: left;"><code>12.50%</code></td>
+<td style="text-align: left;"><code>C8369</code></td>
+<td style="text-align: left;"><strong><code>7,680 Hz</code></strong></td>
+<td style="text-align: left;"><strong><code>3,000–4,000 nits</code></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Alquiler exterior SMD</strong></td>
+<td style="text-align: left;"><code>EPH3.91</code> / <code>SH3.91</code> / <code>EH3.91</code></td>
+<td style="text-align: left;"><code>P3.91</code> (<code>65,536</code>)</td>
+<td style="text-align: left;"><strong><code>Escaneo 1/16</code></strong></td>
+<td style="text-align: left;"><code>6.25%</code></td>
+<td style="text-align: left;"><code>ICN1065S</code></td>
+<td style="text-align: left;"><strong><code>7,680 Hz</code></strong></td>
+<td style="text-align: left;"><strong><code>5,000–5,500 nits</code></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Escenario COB interior</strong></td>
+<td style="text-align: left;"><a href="https://asiavisionled.com/es/products/cob-z">Serie COB Z <code>Z1.95</code></a></td>
+<td style="text-align: left;"><code>P1.95</code> (<code>262,144</code>)</td>
+<td style="text-align: left;"><strong><code>Escaneo 1/16</code></strong></td>
+<td style="text-align: left;"><code>6.25%</code></td>
+<td style="text-align: left;"><code>ICN1065S / C8365</code></td>
+<td style="text-align: left;"><strong><code>7,680 Hz</code></strong></td>
+<td style="text-align: left;"><strong><code>1,200 nits</code></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Alquiler escenario interior</strong></td>
+<td style="text-align: left;"><code>EP2.6</code> / <code>ER2.6</code> (mód. <code>250×250</code>)</td>
+<td style="text-align: left;"><code>P2.6</code> (<code>147,456</code>)</td>
+<td style="text-align: left;"><strong><code>Escaneo 1/24</code></strong></td>
+<td style="text-align: left;"><code>4.17%</code></td>
+<td style="text-align: left;"><code>ICN1065S</code></td>
+<td style="text-align: left;"><strong><code>7,680 Hz</code></strong></td>
+<td style="text-align: left;"><strong><code>700 nits</code></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Alquiler escenario interior</strong></td>
+<td style="text-align: left;"><a href="https://asiavisionled.com/es/products/s-series">Serie S <code>S2.60</code></a> / <code>E2.60</code></td>
+<td style="text-align: left;"><code>P2.6</code> (<code>147,456</code>)</td>
+<td style="text-align: left;"><strong><code>Escaneo 1/32</code></strong></td>
+<td style="text-align: left;"><code>3.13%</code></td>
+<td style="text-align: left;"><code>ICN1065S</code></td>
+<td style="text-align: left;"><strong><code>7,680 Hz</code></strong></td>
+<td style="text-align: left;"><strong><code>500–700 nits</code></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Fijo interior SMD</strong></td>
+<td style="text-align: left;"><a href="https://asiavisionled.com/es/products/m-pro">M-PRO <code>M1.87-PRO</code></a></td>
+<td style="text-align: left;"><code>P1.875</code> (<code>284,444</code>)</td>
+<td style="text-align: left;"><strong><code>Escaneo 1/45</code></strong></td>
+<td style="text-align: left;"><code>2.22%</code></td>
+<td style="text-align: left;"><code>ICN1065S / C8365</code></td>
+<td style="text-align: left;"><code>3,840 Hz</code></td>
+<td style="text-align: left;"><code>500–600 nits</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Fijo interior SMD/COB</strong></td>
+<td style="text-align: left;"><a href="https://asiavisionled.com/es/products/m-pro">M-PRO <code>M1.56-PRO</code></a> / <code>CV1.56</code></td>
+<td style="text-align: left;"><code>P1.5625</code> (<code>409,600</code>)</td>
+<td style="text-align: left;"><strong><code>Escaneo 1/48</code></strong></td>
+<td style="text-align: left;"><code>2.08%</code></td>
+<td style="text-align: left;"><code>ICN1065S / C8365</code></td>
+<td style="text-align: left;"><code>3,840 Hz</code></td>
+<td style="text-align: left;"><code>500–600 nits</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Fijo interior SMD/COB</strong></td>
+<td style="text-align: left;"><code>M1.25-PRO</code> / <code>CV1.25-PRO</code></td>
+<td style="text-align: left;"><code>P1.25</code> (<code>640,000</code>)</td>
+<td style="text-align: left;"><strong><code>Escaneo 1/60</code></strong></td>
+<td style="text-align: left;"><code>1.67%</code></td>
+<td style="text-align: left;"><code>ICN1065S / C8365</code></td>
+<td style="text-align: left;"><code>3,840 Hz</code></td>
+<td style="text-align: left;"><code>500–600 nits</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Fijo interior SMD</strong></td>
+<td style="text-align: left;"><a href="https://asiavisionled.com/es/products/r-pro">R-PRO <code>R1.25-PRO</code></a></td>
+<td style="text-align: left;"><code>P1.25</code> (<code>640,000</code>)</td>
+<td style="text-align: left;"><strong><code>Escaneo 1/64</code></strong></td>
+<td style="text-align: left;"><code>1.56%</code></td>
+<td style="text-align: left;"><code>ICN1065S / C8365</code></td>
+<td style="text-align: left;"><code>3,840 Hz</code></td>
+<td style="text-align: left;"><code>600–700 nits</code></td>
+</tr>
+</tbody>
+</table></div>
+<figure class="article-img">
+  <picture>
+    <source srcset="./images/led-display-scan-mode-1-16-vs-1-32-vs-1-64-brightness-refresh-guide/cob-z-stage-rental-1-16-scan-hero.webp" type="image/webp">
+    <img src="/blog/images/led-display-scan-mode-1-16-vs-1-32-vs-1-64-brightness-refresh-guide/cob-z-stage-rental-1-16-scan-hero.jpg" alt="Tres pantallas LED curvas mostrando un horizonte urbano en un escenario moderno de lanzamiento de producto con iluminación azul y filas de asientos" width="800" height="450" loading="lazy">
+  </picture>
+  <figcaption>Telón de fondo multipanel curvo en un lanzamiento de producto. Las pantallas de alquiler para escenario como la Serie COB Z funcionan a escaneo 1/16, el ciclo de trabajo más rápido de la comparativa del artículo (biblioteca de casos de Asia Vision).</figcaption>
+</figure>
+
+<div class="data-box">
+  <div class="data-box-title">Gráfico de datos de ingeniería 1</div>
+  <figure class="article-img">
+  <picture>
+    <source srcset="./images/led-display-scan-mode-1-16-vs-1-32-vs-1-64-brightness-refresh-guide/led-display-scan-mode-1-16-vs-1-32-vs-1-64-brightness-refresh-guide-data-chart-1-v1.webp" type="image/webp">
+    <img src="/blog/images/led-display-scan-mode-1-16-vs-1-32-vs-1-64-brightness-refresh-guide/led-display-scan-mode-1-16-vs-1-32-vs-1-64-brightness-refresh-guide-data-chart-1-v1.jpg" alt="Gráfico de datos que compara los modos de escaneo LED de 1/2S a 1/64S frente al brillo alcanzable y la tasa de refresco en la gama 2026 de Asia Vision" width="1200" height="675" loading="lazy">
+  </picture>
+  <figcaption>Gráfico 1: Espectro de modos de escaneo por multiplexación (1/2S a 1/64S) frente al brillo calibrado (nits) y la tasa de refresco (3,840 Hz frente a 7,680 Hz) en la gama 2026 de Asia Vision.</figcaption>
+</figure>
+</div>
+
+<h2>3. Tres formas en que el modo de escaneo afecta directamente la calidad visual y el rendimiento en cámara</h2>
+<h3>1. Brillo máximo alcanzable (<code>5,500–6,000 nits</code> frente a <code>500–700 nits</code>)</h3>
+<p>Como cada fila solo permanece encendida durante <code>1/N</code> del período de cuadro, una valla exterior que busca <code>5,500–6,000 cd/m²</code> bajo luz solar directa no puede usar escaneo 1/32 o 1/48: no hay tiempo suficiente por cuadro para inyectar el flujo luminoso necesario sin quemar los chips LED. Por eso el AH10 exterior de Asia Vision usa escaneo 1/2 (50% de ciclo de trabajo), el DH8-PRO usa escaneo 1/5 y el COB de alquiler exterior ZH2.6-PRO usa <strong><code>escaneo 1/8</code></strong> para alcanzar <code>4,000 nits</code>.</p>
+<h3>2. Por qué <code>1/16S–1/32S</code> alcanza <code>7,680 Hz</code> mientras que <code>1/45S–1/64S</code> suele operar a <code>3,840 Hz</code></h3>
+<p>Observe la columna <strong>Refresco verificado</strong> en la tabla anterior:</p>
+<ul>
+<li>Cada modelo desde <code>1/2S</code> hasta <code>1/32S</code> que utiliza driver ICs PWM <code>ICN1065S / C8365 / C8369</code> alcanza una tasa de refresco de <strong><code>7,680 Hz</code></strong>.</li>
+<li>Cuando el pixel pitch se reduce a <code>P1.875 / P1.56 / P1.25</code> (<code>1/45S</code> a <code>1/64S</code>), el driver IC debe multiplexar de 45 a 64 filas dentro de la misma ventana de cuadro de <code>16.67 ms</code> (60 Hz), por lo que las pantallas comerciales interiores estándar (<code>M-PRO</code>, <code>R-PRO</code>, <code>CV-PRO</code>) se calibran a <strong><code>3,840 Hz</code></strong>, lo que ya elimina el parpadeo visible para el ojo humano y para obturadores de cámara estándar de <code>1/50s–1/250s</code> (consulte nuestra <a href="https://asiavisionled.com/es/blog/led-display-camera-flicker-guide">Guía de parpadeo en cámara para pantallas LED</a>).</li>
+</ul>
+<h3>3. Ejemplo de equilibrio de escaneo con el mismo pitch: <code>EP2.6 (1/24S)</code> frente a <code>S2.60 (1/32S)</code></h3>
+<p>Incluso con exactamente el mismo pixel pitch <code>P2.6</code> (<code>147,456 puntos/m²</code>, <code>700 nits</code>, <code>7,680 Hz</code>), Asia Vision fabrica dos arquitecturas de escaneo distintas según las prioridades del comprador:</p>
+<ul>
+<li><strong><code>S2.60</code> (<code>escaneo 1/32</code>, módulo <code>250 × 500 mm</code>)</strong>: <code>$820/m²</code> (<code>500×500</code>) / <code>$740/m²</code> (<code>500×1000</code>). Utiliza menos driver ICs por metro cuadrado, optimizando el retorno de inversión para conciertos, galas corporativas y empresas de alquiler en gira.</li>
+<li><strong><code>EP2.6</code> (<code>escaneo 1/24</code>, módulo <code>250 × 250 mm</code>)</strong>: <code>$850/m²</code> (<code>500×500</code>). Añade más driver ICs para pasar de <code>1/32S</code> a <strong><code>1/24S</code></strong>, aumentando el ciclo de trabajo óptico por fila en <strong><code>+33.3%</code></strong> para una atenuación de estudio más suave a bajo brillo y mayor tolerancia con obturadores de cámara rápidos.</li>
+</ul>
+<figure class="article-img">
+  <picture>
+    <source srcset="./images/led-display-scan-mode-1-16-vs-1-32-vs-1-64-brightness-refresh-guide/m-pro-smd-indoor-cabinet-front-pixel-face.webp" type="image/webp">
+    <img src="/blog/images/led-display-scan-mode-1-16-vs-1-32-vs-1-64-brightness-refresh-guide/m-pro-smd-indoor-cabinet-front-pixel-face.jpg" alt="Parte frontal de un gabinete LED SMD interior de paso fino mostrando una superficie de píxeles oscura uniforme sobre fondo blanco" width="1200" height="675" loading="lazy">
+  </picture>
+  <figcaption>Cara frontal de píxeles de un gabinete interior de paso fino M-PRO. Los pasos más finos utilizan relaciones de escaneo más altas, por lo que el brillo por píxel debe comprobarse frente a la tabla medida del artículo en lugar de la cifra titular (foto de producto de Asia Vision).</figcaption>
+</figure>
+
+<div class="data-box">
+  <div class="data-box-title">Gráfico de datos de ingeniería 2</div>
+  <figure class="article-img">
+  <picture>
+    <source srcset="./images/led-display-scan-mode-1-16-vs-1-32-vs-1-64-brightness-refresh-guide/led-display-scan-mode-1-16-vs-1-32-vs-1-64-brightness-refresh-guide-data-chart-2-v1.webp" type="image/webp">
+    <img src="/blog/images/led-display-scan-mode-1-16-vs-1-32-vs-1-64-brightness-refresh-guide/led-display-scan-mode-1-16-vs-1-32-vs-1-64-brightness-refresh-guide-data-chart-2-v1.jpg" alt="Gráfico de datos que muestra la densidad de driver ICs y la inmunidad al parpadeo del obturador de cámara entre los modos de escaneo 1/16, 1/24, 1/32 y 1/64" width="1200" height="675" loading="lazy">
+  </picture>
+  <figcaption>Gráfico 2: Comparativa de ciclo de trabajo entre 1/16S, 1/24S, 1/32S y 1/64S en inmunidad al parpadeo en cámaras broadcast y cantidad de driver ICs (datos de ingeniería 2026 de Asia Vision).</figcaption>
+</figure>
+</div>
+
+<h2>4. Regla práctica del comprador: adaptar el modo de escaneo a su aplicación</h2>
+<ol>
+<li><strong>Vallas exteriores bajo sol directo (<code>5,000–6,000 nits</code>)</strong>: Exigen <strong><code>1/2S</code> a <code>1/10S</code></strong> (<code>Serie A</code> / <code>D-PRO</code>), o <strong><code>1/8S–1/16S</code></strong> para alquiler exterior de alta densidad <code>P2.6–P3.91</code> (<code>ZH-PRO</code> / <code>EPH3.91</code>).</li>
+<li><strong>Estudios broadcast, volúmenes XR y fondos para transmisión en directo</strong>: Especifique <strong><code>1/16S</code> (<code>Z1.95</code> / <code>X1.95-COB</code>) o <code>1/24S</code> (<code>EP2.6</code>)</strong> a <strong><code>7,680 Hz</code></strong> para que las cámaras de alta velocidad (obturador <code>1/500s–1/1000s</code>) nunca capturen artefactos oscuros de barrido por filas.</li>
+<li><strong>Salas de juntas corporativas, comercio minorista y centros de control (<code>3,840 Hz</code>)</strong>: <strong><code>1/40S</code> a <code>1/64S</code></strong> (<code>M-PRO</code>, <code>R-PRO</code>, <code>COB CV-PRO</code>) ofrece una resolución nítida <code>P1.25–P1.875</code> a <code>500–700 nits</code> con eficiencia de costes óptima y una <strong>garantía estándar de 3 años</strong>.</li>
+</ol>
+<figure class="article-img">
+  <picture>
+    <source srcset="./images/led-display-scan-mode-1-16-vs-1-32-vs-1-64-brightness-refresh-guide/cob-assembly-line-shenzhen-factory.webp" type="image/webp">
+    <img src="/blog/images/led-display-scan-mode-1-16-vs-1-32-vs-1-64-brightness-refresh-guide/cob-assembly-line-shenzhen-factory.jpg" alt="Técnico con vestimenta de sala limpia operando una máquina de unión COB en la planta de fábrica en Shenzhen" width="800" height="450" loading="lazy">
+  </picture>
+  <figcaption>Unión flip-chip COB en la sala limpia Class 10,000 de Asia Vision en Shenzhen. Los valores de modo de escaneo y brillo se verifican en la pared de envejecimiento de 72 horas antes del envío bajo la garantía estándar de 3 años (foto de fábrica de Asia Vision).</figcaption>
+</figure>
+    <section id="faq">
+<h2>Preguntas frecuentes (FAQ)</h2>
+<div class="faq-item">
+  <div class="faq-q">P1: ¿Un número de escaneo más bajo (como 1/16S) es siempre mejor que uno más alto (como 1/32S)?</div>
+  <div class="faq-a"><p>Ópticamente y para captación con cámara, sí: un denominador menor (<code>1/16S</code> frente a <code>1/32S</code>) da a cada fila de LEDs el doble de ciclo de trabajo encendido, mayor margen de brillo y una temporización más sencilla a 7,680 Hz. Sin embargo, requiere el doble de driver ICs en la PCB, lo que eleva el coste del hardware. Para salas de juntas interiores sin emisión broadcast (<code>P1.25–P1.875</code>), <code>1/45S–1/64S</code> a 3,840 Hz es el estándar probado de la industria.</p></div>
+</div>
+<div class="faq-item">
+  <div class="faq-q">P2: ¿Por qué dos gabinetes interiores P1.25 (X1.25 vs. M1.25-PRO vs. R1.25-PRO) tienen modos de escaneo distintos (1/50S vs. 1/60S vs. 1/64S)?</div>
+  <div class="faq-a"><p>El modo de escaneo depende del <strong>número físico de filas de píxeles del módulo</strong> (<code>250 mm ÷ 1.25 = 200 filas</code> en <code>X1.25</code>, <code>337.5 mm ÷ 1.25 = 270 filas</code> en <code>M1.25-PRO</code> y <code>160 mm ÷ 1.25 = 128 filas</code> en <code>R1.25-PRO</code>). Dividir entre <code>4</code> o <code>4.5</code> bancos de CI produce relaciones de escaneo enteras exactas (<code>200 ÷ 4 = 1/50S</code>, <code>270 ÷ 4.5 = 1/60S</code>, <code>128 ÷ 2 = 1/64S</code>).</p></div>
+</div>
+<div class="faq-item">
+  <div class="faq-q">P3: ¿Qué ocurre si un proveedor sustituye por un módulo 1/64S cuando su solicitud especificaba 1/32S?</div>
+  <div class="faq-a"><p>Con el mismo pixel pitch, duplicar el denominador de escaneo de <code>1/32S</code> a <code>1/64S</code> reduce a la mitad el número de driver ICs, abaratando el coste de fábrica pero reduciendo el margen de brillo pico, aumentando el riesgo de parpadeo en cámara y pudiendo provocar degradación prematura de los LEDs si se sobreexcitan. Especifique siempre el <strong>modo de escaneo exacto (<code>1/16S</code>, <code>1/24S</code>, <code>1/32S</code>)</strong> y el <strong>driver IC (<code>ICN1065S / C8365 / C8369</code>)</strong> en su factura proforma.</p></div>
+</div>
+</section>
+    <section class="sources">
+  <h3>Fuentes de ingeniería y estándares de verificación</h3>
+  <ul>
+    <li>Listas de materiales (BOM) de ingeniería 2026 de Asia Vision Technology, facturas proforma y registros de control de calidad de la fábrica de 5,000 m² en Shenzhen (<a href="https://asiavisionled.com/es/factory/">Resumen de fábrica</a>).</li>
+    <li>Protocolo de envejecimiento continuo de 72 horas y calibración de balance de blancos (garantía estándar de 3 años).</li>
+    <li>Documentación de referencia de controladores y componentes de socios: especificaciones verificadas de NovaStar y NationStar.</li>
+  </ul>
+</section>
+    <section class="related-links">
+  <h3>Productos y guías de ingeniería relacionados de Asia Vision</h3>
+  <ul>
+    <li><a href="https://asiavisionled.com/es/products/d-pro">D-PRO, Serie S, M-PRO</a></li>
+    <li><a href="https://asiavisionled.com/es/products/r-pro">R-PRO</a></li>
+    <li><a href="https://asiavisionled.com/es/products/cob-z">Serie COB Z</a></li>
+    <li><a href="https://asiavisionled.com/es/products/s-series">Serie S S2.60</a></li>
+    <li><a href="https://asiavisionled.com/es/products/m-pro">M-PRO M1.87-PRO</a></li>
+    <li><a href="https://asiavisionled.com/es/blog/led-display-camera-flicker-guide">Guía de parpadeo en cámara para pantallas LED</a></li>
+  </ul>
+</section>
+    <section class="author-bio">
+  <div>
+    <strong>Equipo de ingeniería y soluciones de Asia Vision LED</strong> — Publicado por nuestro equipo de fabricación en Shenzhen e ingeniería preventa (instalación de 5,000 m², 7 líneas SMT automatizadas, sala limpia COB Class 10,000). Todas las especificaciones, presupuestos de potencia y ratios de embalaje proceden de listas de materiales de fábrica verificadas de 2026 respaldadas por nuestra garantía estándar de 3 años.
+  </div>
+</section>
+    <p class="price-note" style="font-size:0.85rem;color:#475569;margin-top:12px;"><em>Nota sobre las cifras de referencia:</em> Todos los precios en USD/m², configuraciones de embalaje y cifras ópticas o de potencia de esta guía y sus gráficos son referencias orientativas FOB directas de fábrica en Shenzhen basadas en configuraciones de muestra de 2026 y no constituyen una oferta comercial vinculante; las especificaciones finales, condiciones de embalaje y precios se confirman por proyecto en una factura proforma por escrito.</p>
+<section class="cta-box">
+  <h2>Solicite una hoja técnica verificada de modo de escaneo y driver IC</h2>
+  <p>¿Está especificando una pantalla LED para un estudio broadcast, una gira de conciertos o una sala de control 24/7? <a href="https://asiavisionled.com/es/contact">Contacte con el equipo de ingeniería de Asia Vision</a> indicando los requisitos de obturación de su cámara y el pixel pitch objetivo. Le facilitaremos una BOM transparente con la relación de escaneo exacta, el modelo de driver IC, la tasa de refresco y nuestra <strong>garantía estándar de 3 años</strong>.</p>
+  <div class="cta-actions">
+    <a class="btn-primary" href="https://asiavisionled.com/es/contact">Solicitar cotización de ingeniería</a>
+    <a class="btn-secondary" href="https://wa.me/8617276665558" target="_blank" rel="noopener">Chatear por WhatsApp</a>
+  </div>
+</section>
+  
+    <section class="related-guides" aria-label="Guías técnicas relacionadas" style="background:var(--card,#fff);border:1px solid var(--border,#e2e8f0);border-radius:var(--radius,12px);padding:20px 24px;margin:28px 0;">
+      <h2 style="font-size:1.15rem;margin:0 0 12px;color:var(--navy,#0A1F44);">Guías técnicas relacionadas</h2>
+      <ul style="margin:0;padding-left:20px;">
+      <li style="margin:6px 0;"><a href="/es/blog/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide">Pantallas LED de 1,920 Hz vs. 3,840 Hz vs. 7,680 Hz: niveles de refresco, BOM de driver IC y guía de precios (2026)</a></li>
+      <li style="margin:6px 0;"><a href="/es/blog/led-display-scan-mode-multiplexing-1-8-1-16-1-32-1-64-guide">Modo de escaneo de pantallas LED explicado (1/2S a 1/64S): ciclo de trabajo de multiplexación, brillo y compromisos del driver IC</a></li>
+      <li style="margin:6px 0;"><a href="/es/blog/led-display-refresh-rate-1920hz-3840hz-7680hz-camera-scanline-guide">Tasa de refresco LED explicada: 1,920 Hz vs. 3,840 Hz vs. 7,680 Hz para cámaras en directo y relaciones de escaneo</a></li>
+      </ul>
+    </section>
+</main>
+
+  <footer class="site-footer">
+    <p>© 2026 Asia Vision Technology Co., Ltd. Shenzhen, China. | <a href="/es/products-v2">Productos</a> &middot; <a href="/es/blog/">Blog</a> &middot; <a href="/es/contact">Contacto</a></p>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/8617276665558" target="_blank" rel="noopener" aria-label="Chatear por WhatsApp">
+    Ingeniería por WhatsApp
+  </a>
+</body>
+</html>

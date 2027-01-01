@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-locale-code="pt-BR" data-public-prefix="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modo de Varredura em Painel de LED Explicado (1/2S a 1/64S): Ciclo de Trabalho da Multiplexação, Brilho e Compromissos de CI Driver | Asia Vision LED</title>
+  <meta name="description" content="Guia de engenharia sobre razões de varredura de painéis de LED, de outdoors 1/2S a painéis de passo fino 1/64S, explicando a matemática do ciclo de trabalho, limites de brilho máximo e densidade de CIs driver.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/pt/blog/led-display-scan-mode-multiplexing-1-8-1-16-1-32-1-64-guide">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Asia Vision Technology">
+  <meta property="og:title" content="Modo de Varredura em Painel de LED Explicado (1/2S a 1/64S): Ciclo de Trabalho da Multiplexação, Brilho e Compromissos de CI Driver">
+  <meta property="og:description" content="Guia de engenharia sobre razões de varredura de painéis de LED, de outdoors 1/2S a painéis de passo fino 1/64S, explicando a matemática do ciclo de trabalho, limites de brilho máximo e densidade de CIs driver.">
+  <meta property="og:url" content="https://asiavisionled.com/pt/blog/led-display-scan-mode-multiplexing-1-8-1-16-1-32-1-64-guide">
+  <meta property="og:image" content="https://asiavisionled.com/blog/images/led-display-scan-mode-multiplexing-1-8-1-16-1-32-1-64-guide/led-display-scan-mode-multiplexing-1-8-1-16-1-32-1-64-guide-hero_v1.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Modo de Varredura em Painel de LED Explicado (1/2S a 1/64S): Ciclo de Trabalho da Multiplexação, Brilho e Compromissos de CI Driver">
+  <meta name="twitter:description" content="Guia de engenharia sobre razões de varredura de painéis de LED, de outdoors 1/2S a painéis de passo fino 1/64S, explicando a matemática do ciclo de trabalho, limites de brilho máximo e densidade de CIs driver.">
+  <meta name="twitter:image" content="https://asiavisionled.com/blog/images/led-display-scan-mode-multiplexing-1-8-1-16-1-32-1-64-guide/led-display-scan-mode-multiplexing-1-8-1-16-1-32-1-64-guide-hero_v1.jpg">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Modo de Varredura em Painel de LED Explicado (1/2S a 1/64S): Ciclo de Trabalho da Multiplexação, Brilho e Compromissos de CI Driver", "description": "Guia de engenharia sobre razões de varredura de painéis de LED, de outdoors 1/2S a painéis de passo fino 1/64S, explicando a matemática do ciclo de trabalho, limites de brilho máximo e densidade de CIs driver.", "image": ["https://asiavisionled.com/blog/images/led-display-scan-mode-multiplexing-1-8-1-16-1-32-1-64-guide/led-display-scan-mode-multiplexing-1-8-1-16-1-32-1-64-guide-hero_v1.jpg"], "datePublished": "2026-11-19", "dateModified": "2026-11-19", "author": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com/"}, "publisher": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com/", "logo": {"@type": "ImageObject", "url": "https://asiavisionled.com/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://asiavisionled.com/pt/blog/led-display-scan-mode-multiplexing-1-8-1-16-1-32-1-64-guide"}, "articleSection": "Engenharia e Óptica"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Um número de varredura menor (como 1/8S) é sempre melhor do que 1/32S?", "acceptedAnswer": {"@type": "Answer", "text": "Apenas para brilho e margem de câmera — não para custo ou densidade de passo fino. Uma tela P1.25 em 1/8S exigiria 8× mais CIs driver do que 1/64S, tornando a PCB inviável em custo e muito densa termicamente. Combine o modo de varredura ao brilho-alvo e ao pitch."}}, {"@type": "Question", "name": "Por que dois gabinetes indoor de locação P2.6 têm modos de varredura diferentes (EP2.6 em 1/24S vs. E2.60 em 1/32S)?", "acceptedAnswer": {"@type": "Answer", "text": "O EP2.6 ($850/m² em 500×500) investe em mais canais de CI driver (1/24S) do que o E2.60 de linha econômica ($710/m², 1/32S), proporcionando ao EP2.6 maior ciclo de trabalho (4,17% vs. 3,13%) e margem extra de câmera e brilho."}}, {"@type": "Question", "name": "Uma placa receptora padrão suporta varredura 1/64S?", "acceptedAnswer": {"@type": "Answer", "text": "Sim — as placas MRV208-1, MRV412, A5s Plus, A7s Plus, A8s-N e A8s Pro da NovaStar suportam até varredura 1/64 (64 linhas de varredura). Confirme sempre a compatibilidade entre placa HUB e CI driver no NovaLCT."}}, {"@type": "Question", "name": "Um modo de varredura mais alto aumenta o consumo de energia?", "acceptedAnswer": {"@type": "Answer", "text": "Não — pelo contrário. Razões de varredura mais altas (1/48S–1/64S) operam telas indoor de passo fino entre 500 e 700 nits com potência de pico menor (200–560 W/m²) do que painéis outdoor de baixa varredura (620–850 W/m²)."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://asiavisionled.com/pt/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://asiavisionled.com/pt/blog/"}, {"@type": "ListItem", "position": 3, "name": "Modo de Varredura em Painel de LED Explicado (1/2S a 1/64S): Ciclo de Trabalho da Multiplexação, Brilho e Compromissos de CI Driver", "item": "https://asiavisionled.com/pt/blog/led-display-scan-mode-multiplexing-1-8-1-16-1-32-1-64-guide"}]}</script>
+  <style>
+:root {
+  --navy: #0A1F44;
+  --navy-dark: #06152E;
+  --orange: #FF6B35;
+  --orange-hover: #E55A2B;
+  --bg: #F8FAFC;
+  --surface: #FFFFFF;
+  --text: #1E293B;
+  --muted: #64748B;
+  --border: #E2E8F0;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.75;
+  font-size: 16px;
+}
+a { color: var(--orange); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.site-header {
+  background: var(--navy);
+  color: #fff;
+  padding: 14px 24px;
+  border-bottom: 3px solid var(--orange);
+}
+.site-header-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.brand { font-weight: 800; font-size: 1.15rem; color: #fff; letter-spacing: 0.4px; }
+.brand span { color: var(--orange); }
+.nav-links { display: flex; gap: 20px; font-size: 0.92rem; }
+.nav-links a { color: #E2E8F0; font-weight: 500; }
+.nav-links a:hover { color: var(--orange); text-decoration: none; }
+.hero {
+  background: linear-gradient(135deg, var(--navy) 0%, #132F61 100%);
+  color: #fff;
+  padding: 44px 24px 36px;
+}
+.hero-inner { max-width: 920px; margin: 0 auto; }
+.breadcrumb {
+  font-size: 0.85rem;
+  color: #CBD5E1;
+  margin-bottom: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+.breadcrumb a { color: #93C5FD; }
+.breadcrumb span.sep { color: #64748B; }
+.cat-badge {
+  display: inline-block;
+  background: var(--orange);
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  padding: 4px 10px;
+  border-radius: 4px;
+  margin-bottom: 14px;
+}
+.hero h1 {
+  font-size: clamp(1.65rem, 3vw, 2.35rem);
+  line-height: 1.25;
+  font-weight: 800;
+  margin-bottom: 14px;
+  color: #fff;
+}
+.hero-meta {
+  font-size: 0.9rem;
+  color: #CBD5E1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+.article {
+  max-width: 920px;
+  margin: 0 auto;
+  background: var(--surface);
+  padding: 36px 40px 48px;
+  box-shadow: 0 2px 16px rgba(10, 31, 68, 0.06);
+}
+@media (max-width: 720px) {
+  .article { padding: 24px 18px 36px; }
+}
+.article h2 {
+  color: var(--navy);
+  font-size: 1.45rem;
+  font-weight: 700;
+  margin: 34px 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--border);
+}
+.article h3 {
+  color: var(--navy);
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin: 22px 0 10px;
+}
+.article p { margin-bottom: 16px; }
+.article ul, .article ol { margin: 0 0 18px 22px; }
+.article li { margin-bottom: 8px; }
+.article code {
+  background: #F1F5F9;
+  color: var(--navy);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.9em;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+.article-img {
+  margin: 24px 0;
+  background: #F8FAFC;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.article-img picture, .article-img img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.article-img figcaption {
+  font-size: 0.88rem;
+  color: var(--muted);
+  padding: 10px 14px;
+  background: #F8FAFC;
+  border-top: 1px solid var(--border);
+}
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 22px 0;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.table-wrap table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  min-width: 540px;
+}
+.table-wrap th {
+  background: var(--navy);
+  color: #fff;
+  text-align: left;
+  padding: 11px 14px;
+  font-weight: 600;
+}
+.table-wrap td {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border);
+}
+.table-wrap tr:nth-child(even) td { background: #F8FAFC; }
+.data-box {
+  background: #F1F5F9;
+  border-left: 4px solid var(--orange);
+  padding: 16px 20px;
+  margin: 20px 0;
+  border-radius: 0 8px 8px 0;
+  font-size: 0.96rem;
+}
+.data-box .formula {
+  font-family: "Cambria Math", Georgia, serif;
+  font-size: 1.08rem;
+  color: var(--navy);
+  font-weight: 600;
+  text-align: center;
+  padding: 6px 0;
+}
+.faq-section { margin-top: 32px; }
+.faq-item {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin-bottom: 14px;
+  background: #FAFCFF;
+}
+.faq-q {
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 8px;
+  font-size: 1.02rem;
+}
+.faq-a { color: var(--text); margin: 0; }
+.sources {
+  margin-top: 34px;
+  padding: 20px 22px;
+  background: #F8FAFC;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.sources h3 { margin-top: 0; font-size: 1.05rem; color: var(--navy); }
+.sources ul { margin: 10px 0 0 20px; font-size: 0.9rem; }
+.related-links {
+  margin-top: 28px;
+  padding: 20px 22px;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--navy);
+  border-radius: 8px;
+}
+.related-links h3 { margin-top: 0; font-size: 1.05rem; color: var(--navy); }
+.related-links ul { margin: 10px 0 0 20px; }
+.author-bio {
+  margin-top: 28px;
+  padding: 20px 22px;
+  background: #F8FAFC;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--navy);
+  border-radius: 8px;
+  font-size: 0.93rem;
+}
+.author-bio strong { color: var(--navy); }
+.cta-box {
+  margin-top: 32px;
+  background: linear-gradient(135deg, var(--navy) 0%, #15346A 100%);
+  color: #fff;
+  padding: 28px 26px;
+  border-radius: 10px;
+  text-align: center;
+}
+.cta-box h3 { color: #fff; margin: 0 0 10px; font-size: 1.3rem; }
+.cta-box p { color: #E2E8F0; margin: 0 0 18px; }
+.cta-btn {
+  display: inline-block;
+  background: var(--orange);
+  color: #fff !important;
+  font-weight: 700;
+  padding: 12px 24px;
+  border-radius: 6px;
+  margin: 4px 8px;
+  text-decoration: none !important;
+}
+.cta-btn:hover { background: var(--orange-hover); }
+.cta-btn.secondary {
+  background: transparent;
+  border: 2px solid #fff;
+}
+.site-footer {
+  background: var(--navy-dark);
+  color: #94A3B8;
+  text-align: center;
+  padding: 24px;
+  font-size: 0.88rem;
+  margin-top: 36px;
+}
+.site-footer a { color: #CBD5E1; }
+.whatsapp-float {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  background: #25D366;
+  color: #fff !important;
+  font-weight: 700;
+  font-size: 0.92rem;
+  padding: 12px 18px;
+  border-radius: 999px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+  z-index: 999;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none !important;
+}
+.whatsapp-float:hover { background: #1EBE5D; transform: translateY(-1px); }
+</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/pt/">ASIA <span>VISION</span></a>
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a href="/pt/products-v2">Produtos</a>
+        <a href="/pt/cases/">Projetos</a>
+        <a href="/pt/factory/">Fábrica e capacidade</a>
+        <a href="/pt/blog/">Blog</a>
+        <a class="nav-cta" href="/pt/contact">Solicitar orçamento</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://asiavisionled.com/pt/">Início</a>
+        <span class="sep">/</span>
+        <a href="https://asiavisionled.com/pt/blog/">Blog</a>
+        <span class="sep">/</span>
+        <span>Engenharia e Óptica</span>
+      </nav>
+      <div class="cat-badge">Engenharia e Óptica</div>
+      <h1>Modo de Varredura em Painel de LED Explicado (1/2S a 1/64S): Ciclo de Trabalho da Multiplexação, Brilho e Compromissos de CI Driver</h1>
+      <div class="hero-meta">
+        <span>Publicado: 2026-11-19</span>
+        <span>Por Equipe de Engenharia Asia Vision</span>
+        <span>Leitura de 5 min (1.117 palavras)</span>
+      </div>
+    </div>
+  </section>
+
+  <main class="article">
+    <figure class="article-img">
+  <picture>
+    <source srcset="./images/led-display-scan-mode-multiplexing-1-8-1-16-1-32-1-64-guide/led-display-scan-mode-multiplexing-1-8-1-16-1-32-1-64-guide-hero_v1.webp" type="image/webp">
+    <img src="/blog/images/led-display-scan-mode-multiplexing-1-8-1-16-1-32-1-64-guide/led-display-scan-mode-multiplexing-1-8-1-16-1-32-1-64-guide-hero_v1.jpg" alt="Imagem principal do guia de modo de varredura de painel de LED mostrando a PCB traseira do módulo com matriz de CIs driver PWM ao lado das especificações de ciclo de trabalho de 1/2S a 1/64S" width="1600" height="900" loading="lazy">
+  </picture>
+  <figcaption>A razão de varredura do painel de LED (1/2S a 1/64S) equilibra o ciclo de trabalho de multiplexação por fileira (50,0% até 1,56%), o brilho máximo e a densidade de CIs driver de corrente constante na PCB traseira (foto de produto Asia Vision).</figcaption>
+</figure>
+    <p>Abra qualquer cotação B2B de painel de LED e você verá uma coluna de especificação chamada <strong>Modo de Varredura (Scan Mode)</strong> — listando valores como <code>1/2S</code>, <code>1/8S</code>, <code>1/16S</code>, <code>1/32S</code>, <code>1/48S</code> ou <code>1/64S</code>. Embora os compradores costumem focar no pixel pitch e na taxa de atualização, <strong>a razão de varredura (multiplexação por divisão de tempo)</strong> é a variável elétrica oculta que governa o brilho máximo, a viabilidade de layout da PCB e o custo dos CIs driver.</p>
+<p>Com base em dados de fábrica dos portfólios indoor e outdoor da <a href="https://asiavisionled.com/pt/">Asia Vision Technology</a>, este guia explica como funcionam as razões de varredura, por que telas outdoor permanecem em <code>1/2S–1/16S</code> enquanto telas indoor de passo fino avançam para <code>1/48S–1/64S</code>, e o que os engenheiros de compras devem verificar antes de assinar uma ficha técnica.</p>
+<h2>O Que Realmente Significa uma Razão de Varredura 1/N?</h2>
+<p>Em um painel de LED <strong>estático (1/1S)</strong>, cada subpixel de LED possui seu próprio canal dedicado de CI driver de corrente constante e permanece aceso 100% do tempo. O acionamento estático entrega brilho máximo, mas em uma tela de passo fino P1.25 (<code>640.000 pixels/m²</code> = <code>1.920.000 subpixels RGB/m²</code>), dedicar um canal de driver por subpixel exigiria dezenas de milhares de CIs driver por metro quadrado — fisicamente impossível de acomodar na parte traseira da PCB e proibitivo em custo.</p><figure class="article-img">
+<picture>
+<source srcset="./images/led-display-scan-mode-multiplexing-1-8-1-16-1-32-1-64-guide/led-module-rear-pcb-pwm-driver-ic-array_v1.webp" type="image/webp"/>
+<img alt="Detalhe da PCB traseira de um módulo de painel de LED indoor da Asia Vision mostrando fileiras de CIs driver de corrente constante PWM e interface HUB75" height="675" loading="lazy" src="/blog/images/led-display-scan-mode-multiplexing-1-8-1-16-1-32-1-64-guide/led-module-rear-pcb-pwm-driver-ic-array_v1.jpg" width="1200"/>
+</picture>
+<figcaption>PCB traseira de um módulo de LED indoor da Asia Vision: a multiplexação de fileiras por divisão de tempo (1/32S a 1/64S) permite roteamento denso de pixels de passo fino sem sobrecarregar a placa com CIs driver (foto de produto Asia Vision).</figcaption>
+</figure>
+<p>Para resolver isso, os módulos de LED utilizam <strong>multiplexação de fileiras (varredura)</strong>:</p>
+<ul>
+<li>Em um módulo <strong>1/16S (varredura 1/16)</strong>, cada canal do CI driver acende sequencialmente <strong>16 fileiras de LEDs</strong> em rotação rápida. A qualquer instante, apenas <strong>1 em cada 16 fileiras</strong> está energizada. </li>
+<li>Em um módulo <strong>1/64S (varredura 1/64)</strong>, cada canal do CI driver compartilha <strong>64 fileiras</strong>, reduzindo a contagem de CIs driver em <strong>4×</strong> na comparação com 1/16S — liberando área na PCB para o roteamento denso de pixels P1.25–P0.93.</li>
+</ul>
+<h2>Razão de Varredura vs. Brilho Máximo em Modelos Reais da Asia Vision</h2>
+<p>Como cada LED é energizado apenas por uma fração de cada quadro (<code>1/N</code>), aumentar o denominador da varredura reduz diretamente a emissão luminosa média, a menos que a corrente de pulso instantânea seja elevada (o que é limitado pelos limites térmicos do chip de LED). Na linha Asia Vision, isso gera uma escala de engenharia clara:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Modelo</th>
+<th style="text-align: left;">Aplicação e Tecnologia</th>
+<th style="text-align: left;">Modo de Varredura</th>
+<th style="text-align: left;">Brilho Nominal Superior (nits)</th>
+<th style="text-align: left;">Taxa de Atualização</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>AH10</strong></td>
+<td style="text-align: left;">Outdoor Fixo SMD (P10)</td>
+<td style="text-align: left;"><strong>1/2S</strong></td>
+<td style="text-align: left;">6.000 nits (5.500–6.000)</td>
+<td style="text-align: left;">7.680 Hz</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>BH6 / DH10-PRO</strong></td>
+<td style="text-align: left;">Outdoor Fixo SMD (P6/P10)</td>
+<td style="text-align: left;"><strong>1/4S</strong></td>
+<td style="text-align: left;">6.000 nits (5.500–6.000)</td>
+<td style="text-align: left;">7.680 Hz</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>AH5 / DH5-PRO</strong></td>
+<td style="text-align: left;">Outdoor Fixo SMD (P5)</td>
+<td style="text-align: left;"><strong>1/8S</strong></td>
+<td style="text-align: left;">5.500 nits (5.000–5.500)</td>
+<td style="text-align: left;">7.680 / 1.920 Hz</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>EH3.91</strong></td>
+<td style="text-align: left;">Outdoor Locação SMD (P3.91)</td>
+<td style="text-align: left;"><strong>1/16S</strong></td>
+<td style="text-align: left;">5.500 nits (5.000–5.500)</td>
+<td style="text-align: left;">7.680 Hz</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>ZH2.6-PRO</strong></td>
+<td style="text-align: left;">Outdoor Locação COB (P2.6)</td>
+<td style="text-align: left;"><strong>1/8S</strong></td>
+<td style="text-align: left;">4.000 nits</td>
+<td style="text-align: left;">7.680 Hz</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://asiavisionled.com/pt/products/cob-z"><strong>Z1.95</strong></a></td>
+<td style="text-align: left;">Indoor Locação COB (P1.95)</td>
+<td style="text-align: left;"><strong>1/16S</strong></td>
+<td style="text-align: left;">1.200 nits</td>
+<td style="text-align: left;">7.680 Hz</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>E3.91</strong></td>
+<td style="text-align: left;">Indoor Locação SMD (P3.91)</td>
+<td style="text-align: left;"><strong>1/16S</strong></td>
+<td style="text-align: left;">1.000 nits (800–1.000)</td>
+<td style="text-align: left;">7.680 Hz</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>S2.60</strong></td>
+<td style="text-align: left;">Indoor Locação SMD (P2.60)</td>
+<td style="text-align: left;"><strong>1/32S</strong></td>
+<td style="text-align: left;">700 nits</td>
+<td style="text-align: left;">7.680 Hz</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://asiavisionled.com/pt/products/m-pro"><strong>M1.56-PRO</strong></a></td>
+<td style="text-align: left;">Indoor Fixo SMD (P1.56)</td>
+<td style="text-align: left;"><strong>1/48S</strong></td>
+<td style="text-align: left;">600 nits (500–600)</td>
+<td style="text-align: left;">3.840 Hz</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>R1.25-PRO</strong></td>
+<td style="text-align: left;">Indoor Fixo SMD (P1.25)</td>
+<td style="text-align: left;"><strong>1/64S</strong></td>
+<td style="text-align: left;">700 nits (600–700)</td>
+<td style="text-align: left;">3.840 Hz</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="article-img">
+<picture>
+<source srcset="./images/led-display-scan-mode-multiplexing-1-8-1-16-1-32-1-64-guide/led-display-scan-mode-multiplexing-1-8-1-16-1-32-1-64-guide-data-chart-1_v1.webp" type="image/webp"/>
+<img alt="Razão de Varredura vs. Brilho Nominal Superior nas Séries LED Asia Vision — gráfico de dados de engenharia 1 Asia Vision" height="675" loading="lazy" src="/blog/images/led-display-scan-mode-multiplexing-1-8-1-16-1-32-1-64-guide/led-display-scan-mode-multiplexing-1-8-1-16-1-32-1-64-guide-data-chart-1_v1.jpg" width="1200"/>
+</picture>
+<figcaption>Gráfico de Dados 1: Razão de Varredura vs. Brilho Nominal Superior nas Séries LED Asia Vision.</figcaption>
+</figure>
+<h2>A Matemática do Ciclo de Trabalho (1/2S = 50,00% vs. 1/64S = 1,56%)</h2>
+<p>A relação matemática entre o denominador de varredura (<em>N</em>) e o tempo ativo de LED aceso (ciclo de trabalho / duty cycle) é determinística:</p>
+<div class="data-box"><div class="formula">Ciclo de Trabalho (%) = 100% / <em>N</em></div></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Modo de Varredura</th>
+<th style="text-align: left;">Denominador (<em>N</em>)</th>
+<th style="text-align: left;">Ciclo de Trabalho Ativo do LED</th>
+<th style="text-align: left;">Modelos Representativos Asia Vision</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>1/2S</strong></td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;"><strong>50,00%</strong></td>
+<td style="text-align: left;">AH10</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>1/4S</strong></td>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;"><strong>25,00%</strong></td>
+<td style="text-align: left;">BH6, DH10-PRO</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>1/8S</strong></td>
+<td style="text-align: left;">8</td>
+<td style="text-align: left;"><strong>12,50%</strong></td>
+<td style="text-align: left;">AH5, DH5-PRO, ZH2.6, ZH2.6-PRO</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>1/16S</strong></td>
+<td style="text-align: left;">16</td>
+<td style="text-align: left;"><strong>6,25%</strong></td>
+<td style="text-align: left;">E3.91, EH3.91, Z1.95, ZH1.95, X3.91</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>1/32S</strong></td>
+<td style="text-align: left;">32</td>
+<td style="text-align: left;"><strong>3,13%</strong></td>
+<td style="text-align: left;">E2.60, S1.95, S2.60, X2.6, R2.5-PRO</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>1/48S</strong></td>
+<td style="text-align: left;">48</td>
+<td style="text-align: left;"><strong>2,08%</strong></td>
+<td style="text-align: left;">M1.56-PRO, CV1.56</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>1/60S</strong></td>
+<td style="text-align: left;">60</td>
+<td style="text-align: left;"><strong>1,67%</strong></td>
+<td style="text-align: left;">M1.25-PRO, CV0.93-PRO, CV1.25-PRO</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>1/64S</strong></td>
+<td style="text-align: left;">64</td>
+<td style="text-align: left;"><strong>1,56%</strong></td>
+<td style="text-align: left;">R1.25-PRO, R1.25</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="article-img">
+<picture>
+<source srcset="./images/led-display-scan-mode-multiplexing-1-8-1-16-1-32-1-64-guide/led-display-scan-mode-multiplexing-1-8-1-16-1-32-1-64-guide-data-chart-2_v1.webp" type="image/webp"/>
+<img alt="Ciclo de Trabalho de Multiplexação de LED (%) por Denominador de Varredura (1/2S a 1/64S) — gráfico de dados de engenharia 2 Asia Vision" height="675" loading="lazy" src="/blog/images/led-display-scan-mode-multiplexing-1-8-1-16-1-32-1-64-guide/led-display-scan-mode-multiplexing-1-8-1-16-1-32-1-64-guide-data-chart-2_v1.jpg" width="1200"/>
+</picture>
+<figcaption>Gráfico de Dados 2: Ciclo de Trabalho de Multiplexação de LED (%) por Denominador de Varredura (1/2S a 1/64S).</figcaption>
+</figure>
+<p>Em <strong>1/64S</strong>, cada LED fica aceso por apenas <strong>1,56%</strong> do quadro — <strong>32× menos tempo aceso</strong> do que um outdoor <code>1/2S</code> (<code>50,00%</code>). Isso funciona perfeitamente em ambientes indoor porque salas corporativas de passo fino precisam apenas de <strong>500–700 nits</strong> e concentram <strong>640.000 pixels/m²</strong> (<code>P1.25</code>), mantendo a densidade luminosa agregada brilhante e uniforme sem sobrecarregar os chips individuais.</p>
+<h2>Como o Modo de Varredura Interage com o Obturador da Câmera e a Taxa de Atualização</h2>
+<p>Denominadores de varredura altos (<code>1/48S–1/64S</code>) criam dois desafios práticos se forem combinados com CIs driver econômicos:</p><figure class="article-img">
+<picture>
+<source srcset="./images/led-display-scan-mode-multiplexing-1-8-1-16-1-32-1-64-guide/broadcast-studio-7680hz-camera-scan-free-wall_v1.webp" type="image/webp"/>
+<img alt="Estúdio de transmissão de televisão com várias câmeras filmando um painel de LED curvo de passo fino livre de faixas de linha de varredura" height="675" loading="lazy" src="/blog/images/led-display-scan-mode-multiplexing-1-8-1-16-1-32-1-64-guide/broadcast-studio-7680hz-camera-scan-free-wall_v1.jpg" width="1200"/>
+</picture>
+<figcaption>Estúdio de transmissão multicâmera filmando um cenário de LED de passo fino. Combinar modos de varredura multiplexados com CIs driver PWM de 3.840–7.680 Hz elimina linhas escuras de varredura em velocidades rápidas de obturador (banco de projetos Asia Vision).</figcaption>
+</figure>
+<ol>
+<li><strong>Faixas de Linha de Varredura em Câmeras de Transmissão</strong>: Quando uma câmera filma com velocidade de obturador rápida (ex.: 1/250 s a 1/1000 s) em uma tela de varredura alta, menos fileiras ficam iluminadas durante a janela de exposição. Combinar modos de varredura altos com <strong>CIs driver de corrente constante PWM</strong> (<code>ICN1065S</code>, <code>C8365</code>, <code>C8369</code>) que dividem cada quadro em dezenas de subatualizações (<code>3.840 Hz</code> ou <code>7.680 Hz</code>) elimina barras pretas visíveis de varredura. </li>
+<li><strong>Efeito Fantasma na Fileira Superior (Ghosting) e Escurecimento da Primeira Fileira</strong>: Chavear de 48 a 64 fileiras rapidamente exige circuito dedicado de apagamento (eliminação de fantasma) dentro do CI driver. Inspecione sempre um padrão de teste em degradê cinza-escuro de 5%–10% durante o teste de aceitação em fábrica (FAT) em nossa <a href="https://asiavisionled.com/pt/factory/">fábrica em Shenzhen</a> para confirmar ausência de efeito fantasma.</li>
+</ol>
+<h2>Regras Práticas de Compra por Aplicação</h2>
+<ul>
+<li><strong>Outdoors sob Luz Solar Direta (5.000–6.000+ nits)</strong>: Exigem <code>1/2S</code> a <code>1/16S</code> dependendo do pixel pitch (<code>1/2S–1/4S</code> para P8–P10, <code>1/8S–1/10S</code> para P4–P5, <code>1/16S</code> para P3.91). </li>
+<li><strong>Locação Crítica para Câmeras e Produção Virtual</strong>: Prefira <code>1/16S</code> a <code>1/32S</code> combinados com CIs driver de <strong>7.680 Hz</strong> (ex.: <code>Z1.95</code> em <code>1/16S</code>, <code>EP2.6</code> em <code>1/24S</code> ou <code>E2.60</code>/<code>S2.60</code> em <code>1/32S</code> — todos a <code>7.680 Hz</code>). </li>
+<li><strong>Salas Corporativas Indoor e Salas de Controle (P0.93–P1.87)</strong>: <code>1/40S</code> a <code>1/64S</code> é o padrão do setor; verifique se a taxa de atualização é de pelo menos <strong>3.840 Hz</strong> e se as placas receptoras suportam calibração de varredura completa (<code>A5s Plus</code>, <code>A7s Plus</code>, <code>A8s-N</code> ou <code>A8s Pro</code>).</li>
+</ul>
+    <section class="faq-section" id="faq">
+  <h2>Perguntas Frequentes (FAQ)</h2>
+<div class="faq-item">
+  <div class="faq-q">1. Um número de varredura menor (como 1/8S) é sempre melhor do que 1/32S?</div>
+  <p class="faq-a">Apenas para brilho e margem de câmera — não para custo ou densidade de passo fino. Uma tela P1.25 em <code>1/8S</code> exigiria 8× mais CIs driver do que <code>1/64S</code>, tornando a PCB inviável em custo e muito densa termicamente. Combine o modo de varredura ao brilho-alvo e ao pitch.</p>
+</div>
+<div class="faq-item">
+  <div class="faq-q">2. Por que dois gabinetes indoor de locação P2.6 têm modos de varredura diferentes (EP2.6 em 1/24S vs. E2.60 em 1/32S)?</div>
+  <p class="faq-a">O <code>EP2.6</code> (<code>$850/m²</code> em 500×500) investe em mais canais de CI driver (<code>1/24S</code>) do que o <code>E2.60</code> de linha econômica (<code>$710/m²</code>, <code>1/32S</code>), proporcionando ao <code>EP2.6</code> maior ciclo de trabalho (4,17% vs. 3,13%) e margem extra de câmera e brilho.</p>
+</div>
+<div class="faq-item">
+  <div class="faq-q">3. Uma placa receptora padrão suporta varredura 1/64S?</div>
+  <p class="faq-a">Sim — as placas <code>MRV208-1</code>, <code>MRV412</code>, <code>A5s Plus</code>, <code>A7s Plus</code>, <code>A8s-N</code> e <code>A8s Pro</code> da NovaStar suportam até <strong>varredura 1/64</strong> (64 linhas de varredura). Confirme sempre a compatibilidade entre placa HUB e CI driver no NovaLCT.</p>
+</div>
+<div class="faq-item">
+  <div class="faq-q">4. Um modo de varredura mais alto aumenta o consumo de energia?</div>
+  <p class="faq-a">Não — pelo contrário. Razões de varredura mais altas (<code>1/48S–1/64S</code>) operam telas indoor de passo fino entre 500 e 700 nits com potência de pico menor (<code>200–560 W/m²</code>) do que painéis outdoor de baixa varredura (<code>620–850 W/m²</code>).</p>
+</div>
+</section>
+    <section class="sources">
+  <h3>Referências de Engenharia e Fontes Primárias</h3>
+  <ul>
+    <li><a href="https://asiavisionled.com/pt/" target="_blank" rel="noopener noreferrer">Asia Vision Technology</a> (https://asiavisionled.com/)</li>
+    <li><a href="https://asiavisionled.com/pt/products/cob-z" target="_blank" rel="noopener noreferrer">Z1.95</a> (https://asiavisionled.com/products/cob-z)</li>
+    <li><a href="https://asiavisionled.com/pt/products/m-pro" target="_blank" rel="noopener noreferrer">M1.56-PRO</a> (https://asiavisionled.com/products/m-pro)</li>
+    <li><a href="https://asiavisionled.com/pt/factory/" target="_blank" rel="noopener noreferrer">Fábrica em Shenzhen</a> (https://asiavisionled.com/factory)</li>
+  </ul>
+</section>
+    <section class="related-links">
+  <h3>Guias Técnicos Relacionados</h3>
+  <ul>
+    <li><a href="/pt/blog/16-9-vs-4-3-vs-1-1-led-cabinet-aspect-ratio-4k-sizing-guide">Gabinetes de LED 16:9 (600×337,5 mm) vs. 4:3 (640×480 mm) vs. 1:1 (500×500 mm): Dimensionamento Exato 4K e Orçamento Total</a></li>
+    <li><a href="/blog/led-poster-digital-signage-kiosk-500x2000-vs-640x1920-vs-600x2025-guide">Totens e Pôsteres de LED All-in-One para Sinalização Digital (500×2000 vs. 640×1920 vs. 600×2025 mm): Preços, Energia e Cascateamento</a></li>
+    <li><a href="/blog/led-receiving-card-pixel-loading-novastar-a5s-a7s-a8s-mrv-guide">Arquitetura de Placas Receptoras de LED e Cálculo de Carga de Pixels: NovaStar MRV208-1, MRV412, A5s Plus, A7s Plus, A8s-N e A8s Pro</a></li>
+  </ul>
+</section>
+    <section class="author-bio">
+  <strong>Sobre o Autor — Equipe de Engenharia Asia Vision Technology</strong><br>
+  Escrito pela equipe de engenharia de sistemas B2B da <a href="https://asiavisionled.com/pt/">Asia Vision Technology</a> (fábrica de painéis de LED de 5.000 m&sup2; em Shenzhen, sala limpa COB Class 10,000, controle de qualidade com envelhecimento de 72 horas). Todas as densidades de potência, geometrias de gabinete, razões de varredura e preços de referência EXW são derivados de especificações verificadas de produção fabril.
+</section>
+    <p class="price-note" style="font-size:0.85rem;color:#475569;margin-top:12px;"><em>Nota sobre Valores de Referência:</em> Todos os preços em USD/m², configurações de embalagem e valores ópticos/elétricos neste guia e em seus gráficos são referências indicativas FOB direto da fábrica em Shenzhen com base em configurações de amostra de 2026 e não constituem oferta comercial vinculante; especificações finais, condições de embalagem e preços são confirmados por projeto em Proforma Invoice por escrito.</p>
+<section class="cta-box">
+  <h3>Solicite Desenhos de Engenharia e Cotação EXW de Fábrica</h3>
+  <p>Comparando cotações de LED concorrentes com modos de varredura diferentes? Visite asiavisionled.com para conferir razões de varredura completas de módulos, CIs driver e especificações de taxa de atualização nas linhas indoor e outdoor da Asia Vision.</p>
+  <a class="cta-btn" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer">Conversar no WhatsApp (+86 172 7666 5558)</a>
+  <a class="cta-btn secondary" href="https://asiavisionled.com/pt/contact">Solicitar Orçamento de Projeto</a>
+</section>
+  
+    
+</main>
+
+  <footer class="site-footer">
+    <p>© 2026 Asia Vision Technology Co., Ltd. Shenzhen, China. | <a href="/pt/products-v2">Produtos</a> &middot; <a href="/pt/blog/">Blog</a> &middot; <a href="/pt/contact">Contato</a></p>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer" aria-label="Conversar com a Asia Vision no WhatsApp">
+    <span>Cotação WhatsApp</span>
+  </a>
+</body>
+</html>
