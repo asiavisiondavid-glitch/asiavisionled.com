@@ -577,3 +577,6 @@
 
 # --- 404 ---
 /*                             /404.html              404
+/es/* /site-v2/es/:splat 200
+/pt/* /site-v2/pt/:splat 200
+/de/* /site-v2/de/:splat 200
