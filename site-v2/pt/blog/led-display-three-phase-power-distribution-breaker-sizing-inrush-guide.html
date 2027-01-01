@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-locale-code="pt-BR" data-public-prefix="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Distribuição Elétrica Trifásica para Painel de LED: Dimensionamento de Disjuntores NEC 80% e Sequenciamento de Inrush | Asia Vision</title>
+  <meta name="description" content="Como dimensionar circuitos trifásicos e disjuntores para painéis de LED indoor e outdoor sob a regra de carga contínua NEC 80%/125%, comparando a capacidade em 208 V vs. 400 V/415 V.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/pt/blog/led-display-three-phase-power-distribution-breaker-sizing-inrush-guide">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Asia Vision Technology">
+  <meta property="og:title" content="Distribuição Elétrica Trifásica para Painel de LED: Dimensionamento de Disjuntores NEC 80% e Sequenciamento de Inrush | Asia Vision">
+  <meta property="og:description" content="Como dimensionar circuitos trifásicos e disjuntores para painéis de LED indoor e outdoor sob a regra de carga contínua NEC 80%/125%, comparando a capacidade em 208 V vs. 400 V/415 V.">
+  <meta property="og:url" content="https://asiavisionled.com/pt/blog/led-display-three-phase-power-distribution-breaker-sizing-inrush-guide">
+  <meta property="og:image" content="https://asiavisionled.com/images/blog/led-display-three-phase-power-distribution-breaker-sizing-inrush-guide/led-display-three-phase-power-distribution-breaker-sizing-inrush-guide-hero.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Distribuição Elétrica Trifásica para Painel de LED: Dimensionamento de Disjuntores NEC 80% e Sequenciamento de Inrush | Asia Vision">
+  <meta name="twitter:description" content="Como dimensionar circuitos trifásicos e disjuntores para painéis de LED indoor e outdoor sob a regra de carga contínua NEC 80%/125%, comparando a capacidade em 208 V vs. 400 V/415 V.">
+  <meta name="twitter:image" content="https://asiavisionled.com/images/blog/led-display-three-phase-power-distribution-breaker-sizing-inrush-guide/led-display-three-phase-power-distribution-breaker-sizing-inrush-guide-hero.webp">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Distribuição Elétrica Trifásica para Painel de LED: Dimensionamento de Disjuntores NEC 80% e Sequenciamento de Inrush", "description": "Como dimensionar circuitos trifásicos e disjuntores para painéis de LED indoor e outdoor sob a regra de carga contínua NEC 80%/125%, comparando a capacidade em 208 V vs. 400 V/415 V.", "image": ["https://asiavisionled.com/images/blog/led-display-three-phase-power-distribution-breaker-sizing-inrush-guide/led-display-three-phase-power-distribution-breaker-sizing-inrush-guide-hero.webp"], "author": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com"}, "publisher": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com", "logo": {"@type": "ImageObject", "url": "https://asiavisionled.com/images/logo.png"}}, "datePublished": "2026-11-29", "dateModified": "2026-11-29", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://asiavisionled.com/pt/blog/led-display-three-phase-power-distribution-breaker-sizing-inrush-guide"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Por que os disjuntores de um painel de LED devem ser dimensionados em 125% da carga máxima?", "acceptedAnswer": {"@type": "Answer", "text": "Pelo Artigo 100 da NEC, cargas que operam por 3 horas ou mais são cargas contínuas; dimensionar os disjuntores em 125% (a regra de carga contínua de 80%) evita superaquecimento do quadro e disparos térmicos indesejados."}}, {"@type": "Question", "name": "Quanta potência contínua um circuito trifásico de 30 A e 208 V pode fornecer?", "acceptedAnswer": {"@type": "Answer", "text": "Com carregamento contínuo de 80% (24 A), um circuito trifásico de 30 A a 208 V fornece 8,6 kVA, enquanto o mesmo circuito de 30 A a 415 V fornece 17,3 kVA."}}, {"@type": "Question", "name": "Qual disjuntor é necessário para um painel CV1.25-PRO de 20 m²?", "acceptedAnswer": {"@type": "Answer", "text": "A 200 W/m² (4,0 kW de pico, FP 0,95), a corrente mínima de 125% pela NEC é de 14,6 A em 208 V trifásico (atendida por um disjuntor de 20 A) ou 7,6 A em 400 V trifásico."}}, {"@type": "Question", "name": "Como evitar que um painel de LED desarme os disjuntores na partida?", "acceptedAnswer": {"@type": "Answer", "text": "Utilize um quadro de distribuição de energia com CLP multicanal que escalone os contatores dos ramais em intervalos de 3 a 5 segundos entre as fases L1/L2/L3 para que os picos de inrush das fontes nunca se somem simultaneamente."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://asiavisionled.com/pt/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://asiavisionled.com/pt/blog/"}, {"@type": "ListItem", "position": 3, "name": "Distribuição Elétrica Trifásica para Painel de LED: Dimensionamento de Disjuntores NEC 80% e Sequenciamento de Inrush", "item": "https://asiavisionled.com/pt/blog/led-display-three-phase-power-distribution-breaker-sizing-inrush-guide"}]}</script>
+  <style>
+
+    :root {
+      --navy: #0A1F44;
+      --navy-light: #143266;
+      --orange: #FF6B35;
+      --orange-dark: #E05520;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --text: #1E293B;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--navy-light); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--orange); }
+    .site-header {
+      background: var(--navy);
+      color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 3px solid var(--orange);
+    }
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.4px;
+      color: #fff;
+      text-decoration: none;
+    }
+    .brand span { color: var(--orange); }
+    .site-nav { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
+    .site-nav a {
+      color: #E2E8F0;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+    .site-nav a:hover { color: var(--orange); }
+    .nav-cta {
+      background: var(--orange);
+      color: #fff !important;
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-weight: 600 !important;
+    }
+    .nav-cta:hover { background: var(--orange-dark); }
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #102B5C 100%);
+      color: #fff;
+      padding: 44px 24px 52px;
+    }
+    .hero-inner {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .breadcrumb {
+      font-size: 0.86rem;
+      color: #CBD5E1;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .breadcrumb a { color: #CBD5E1; text-decoration: none; }
+    .breadcrumb a:hover { color: var(--orange); text-decoration: underline; }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 107, 53, 0.18);
+      color: #FFB090;
+      border: 1px solid rgba(255, 107, 53, 0.45);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(1.75rem, 3.2vw, 2.55rem);
+      line-height: 1.22;
+      font-weight: 800;
+      margin-bottom: 16px;
+      color: #fff;
+    }
+    .hero-meta {
+      font-size: 0.92rem;
+      color: #CBD5E1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 26px;
+    }
+    .hero-media {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.16);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+      background: #06142E;
+    }
+    .hero-media picture, .hero-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+    .article {
+      max-width: 920px;
+      margin: 36px auto 64px;
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 40px 44px;
+      box-shadow: 0 4px 24px rgba(10, 31, 68, 0.06);
+      border: 1px solid var(--border);
+    }
+    .article h2 {
+      color: var(--navy);
+      font-size: 1.55rem;
+      line-height: 1.3;
+      margin: 36px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #EEF2F7;
+    }
+    .article h3 {
+      color: var(--navy-light);
+      font-size: 1.2rem;
+      line-height: 1.35;
+      margin: 26px 0 10px;
+    }
+    .article p { margin-bottom: 16px; }
+    .article ul, .article ol {
+      margin: 0 0 18px 24px;
+    }
+    .article li { margin-bottom: 8px; }
+    .data-box {
+      background: #F1F5F9;
+      border-left: 4px solid var(--orange);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 18px 22px;
+      margin: 24px 0;
+    }
+    .data-box-title {
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+      font-size: 0.98rem;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 24px 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      min-width: 560px;
+    }
+    thead th {
+      background: var(--navy);
+      color: #fff;
+      text-align: left;
+      padding: 12px 14px;
+      font-weight: 600;
+    }
+    tbody td {
+      padding: 11px 14px;
+      border-top: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tbody tr:nth-child(even) { background: #F8FAFC; }
+    .article-img {
+      margin: 28px 0;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .article-img picture, .article-img img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .article-img figcaption {
+      padding: 12px 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: #fff;
+    }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+      background: #FAFBFD;
+    }
+    .faq-q {
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .faq-a {
+      color: var(--text);
+      margin-bottom: 0 !important;
+    }
+    .sources {
+      margin-top: 36px;
+      padding: 22px 24px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+    .sources h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .sources ul { margin-bottom: 0; font-size: 0.92rem; }
+    .related-links {
+      margin-top: 28px;
+      padding: 22px 24px;
+      background: #F1F5F9;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+    .related-links h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .related-links ul { margin-bottom: 0; }
+    .author-bio {
+      margin-top: 32px;
+      padding: 22px 24px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: var(--radius);
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+    }
+    .author-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 800;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .author-bio h3 { margin: 0 0 4px; font-size: 1.04rem; color: var(--navy); }
+    .author-bio p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    .cta-box {
+      margin-top: 32px;
+      background: linear-gradient(135deg, var(--navy) 0%, #17376E 100%);
+      color: #fff;
+      padding: 28px 30px;
+      border-radius: var(--radius);
+    }
+    .cta-box h2 {
+      color: #fff;
+      margin-top: 0;
+      border-bottom: none;
+      padding-bottom: 0;
+      font-size: 1.4rem;
+    }
+    .cta-box p { color: #E2E8F0; }
+    .cta-box a { color: #FFB090; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .cta-btn {
+      display: inline-block;
+      background: var(--orange);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.96rem;
+    }
+    .cta-btn:hover { background: var(--orange-dark); }
+    .cta-btn-sec {
+      display: inline-block;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.35);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.96rem;
+    }
+    .cta-btn-sec:hover { background: rgba(255,255,255,0.22); }
+    .site-footer {
+      background: var(--navy);
+      color: #94A3B8;
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 0.88rem;
+    }
+    .site-footer a { color: #E2E8F0; }
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 999;
+      background: #25D366;
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wa-float:hover { background: #1EBE5D; transform: translateY(-1px); }
+    @media (max-width: 720px) {
+      .article { padding: 24px 18px; margin: 20px 12px 48px; }
+      .hero { padding: 30px 18px 36px; }
+      .author-bio { flex-direction: column; }
+    }
+
+  
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/pt/">ASIA <span>VISION</span></a>
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a href="/pt/products-v2">Produtos</a>
+        <a href="/pt/cases/">Projetos</a>
+        <a href="/pt/factory/">Fábrica e capacidade</a>
+        <a href="/pt/blog/">Blog</a>
+        <a class="nav-cta" href="/pt/contact">Solicitar orçamento</a>
+      </nav>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="hero-inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://asiavisionled.com/pt/">Início</a>
+        <span>/</span>
+        <a href="https://asiavisionled.com/pt/blog/">Blog</a>
+        <span>/</span>
+        <span>Engenharia Elétrica e de Potência</span>
+      </nav>
+      <div class="hero-badge">Engenharia Elétrica e de Potência</div>
+      <h1>Distribuição Elétrica Trifásica para Painel de LED: Dimensionamento de Disjuntores NEC 80% e Sequenciamento de Inrush</h1>
+      <div class="hero-meta">
+        <span>Por Equipe de Engenharia da Asia Vision</span>
+        <span>Atualizado em: 29/11/2026</span>
+        <span>2.010 palavras</span>
+      </div>
+      <div class="hero-media">
+        <img src="/images/blog/led-display-three-phase-power-distribution-breaker-sizing-inrush-guide/led-display-three-phase-power-distribution-breaker-sizing-inrush-guide-hero.webp" alt="Distribuição Elétrica Trifásica para Painel de LED: Dimensionamento de Disjuntores NEC 80% e Sequenciamento de Inrush" width="1200" height="675" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+  <main class="article">
+    <div class="data-box">
+      <div class="data-box-title">Resumo de Engenharia e Escopo</div>
+      <p style="margin-bottom:0;">Como dimensionar circuitos trifásicos e disjuntores para painéis de LED indoor e outdoor sob a regra de carga contínua NEC 80%/125%, comparando a capacidade em 208 V vs. 400 V/415 V.</p>
+    </div>
+<p>Disparos indesejados de disjuntores durante uma palestra ao vivo ou um lançamento de produto raramente significam um gabinete de LED defeituoso — geralmente decorrem de ignorar a margem de carga contínua de 125% da NEC (regra dos 80%) ou de energizar dezenas de fontes chaveadas simultaneamente sem sequenciamento escalonado por CLP.</p>
+<p>Este guia de engenharia elétrica detalha o dimensionamento de disjuntores trifásicos em 208 V (América do Norte) e 400 V / 415 V (Europa/IEC) usando cargas verificadas de painéis indoor da Asia Vision de 20 m².</p>
+<h2 id="applying-the-nec-80-125-continuous-load-rule">Aplicando a Regra de Carga Contínua NEC 80% / 125%</h2>
+<p>Pelo Artigo 100 da NEC (documentado por Voltfield e ECalPro), qualquer carga elétrica prevista para operar na corrente máxima por 3 horas ou mais é uma carga contínua. Como painéis de LED comerciais operam rotineiramente de 8 a 24 horas por dia, os dispositivos de proteção contra sobrecorrente (disjuntores) e os condutores padrão devem ser dimensionados em 125% da corrente contínua — o que significa que um disjuntor padrão não pode conduzir mais de 80% de sua amperagem nominal de forma contínua (1 ÷ 1,25 = 0,80).</p>
+<blockquote>
+<p><strong>Escopo de Planejamento e Modelagem:</strong> Todas as comparações de energia, frete, TCO, dimensionamento de disjuntores e ROI neste guia são modelos ilustrativos de planejamento de engenharia elaborados a partir das especificações de fábrica publicadas da Asia Vision e de premissas operacionais declaradas — não constituem auditorias de concessionária medidas em campo nem cotações comerciais vinculantes.</p>
+</blockquote>
+<p>Para um circuito trifásico equilibrado com fator de potência FP = 0,95: I_linha = (Watts_Pico) ÷ (√3 × V_linha × 0,95) e Amperagem_Mín_Disjuntor = I_linha × 1,25</p>
+<h2 id="minimum-nec-125-breaker-rating-for-a-20-m-indoor-led-wall">Capacidade Mínima de Disjuntor NEC 125% para um Painel de LED Indoor de 20 m²</h2>
+<p>Aplicando exatamente essa fórmula a quatro painéis P1.25 de 20 m² verificados:</p>
+<p>Painel Indoor 20 m²
+Carga de Pico (kW)
+Disjuntor Mín. @ 208 V Trifásico (125%)
+Disjuntor Mín. @ 400 V Trifásico (125%)
+R1.25 (750 W/m²)
+15,0 kW
+54,8 A (selecionar 60 A)
+28,5 A (selecionar 32 A)
+M1.25-PRO (<a href="https://asiavisionled.com/pt/products/m-pro">M-PRO</a> brilho nominal de 800 cd/m²) (560 W/m²)
+11,2 kW
+40,9 A (selecionar 50 A)
+21,3 A (selecionar 25 A)
+CV1.25-PRO (450 W/m²)
+9,0 kW
+32,9 A (selecionar 40 A)
+17,1 A (selecionar 20 A)
+CV1.25-PRO (200 W/m²)
+4,0 kW
+14,6 A (selecionar 20 A)
+7,6 A (selecionar 10 A–16 A)</p>
+<p>Especificar o CV1.25-PRO de cátodo comum (4,0 kW de pico em 20 m²) reduz o dimensionamento mínimo do disjuntor em 208 V de 54,8 A (R1.25) para apenas 14,6 A — permitindo que um painel principal de 20 m² opere com segurança em um circuito trifásico padrão de 20 A com ampla folga térmica.</p>
+<h2 id="usable-continuous-capacity-kva-on-standard-3-phase-circuits">Capacidade Contínua Útil (kVA) em Circuitos Trifásicos Padrão</h2>
+<p>Conforme a referência da regra dos 80% da Voltfield, passar de 208 V para 415 V praticamente dobra a capacidade contínua útil em kVA por circuito (kVA = √3 × V × I_cont ÷ 1.000):</p>
+<p>Capacidade Nominal do Disjuntor
+Corrente Contínua Máx. (80%)
+Capacidade Útil @ 208 V Trifásico
+Capacidade Útil @ 415 V Trifásico
+Disjuntor 20 A
+16 A
+5,8 kVA
+11,5 kVA
+Disjuntor 30 A
+24 A
+8,6 kVA
+17,3 kVA
+Disjuntor 60 A
+48 A
+17,3 kVA
+34,5 kVA
+Disjuntor 100 A
+80 A
+28,8 kVA
+57,5 kVA</p>
+<p>Controlando a Corrente de Inrush das Fontes com Sequenciamento Escalonado
+Mesmo quando a corrente em regime permanente permanece com segurança abaixo de 80%, as fontes chaveadas drenam um breve pico capacitivo de inrush na energização que pode desarmar disjuntores magnéticos instantâneos. Boas práticas para painéis acima de 8–10 kW:</p>
+<ol>
+<li>Implantar um Sequenciador de Energia CLP: Divida o painel em 3 a 6 circuitos ramais equilibrados entre as fases L1, L2 e L3, energizando cada contator com um atraso de 3 a 5 segundos.</li>
+<li>Usar Disjuntores Curva C / Curva D (IEC) ou Disjuntores Temporizados: Selecione curvas de disparo magnético classificadas para cargas capacitivas de fontes chaveadas (SMPS).</li>
+<li>Verificar Aterramento e Burn-In: Todos os gabinetes da fábrica da Asia Vision em Shenzhen passam por 72 horas de envelhecimento sob carga contínua antes do despacho para verificar a estabilidade das fontes.</li>
+</ol>
+<figure class="article-img"><img alt="Detalhe de engenharia para alimentação elétrica trifásica de painel de LED" loading="lazy" src="/images/blog/led-display-three-phase-power-distribution-breaker-sizing-inrush-guide/led-display-three-phase-power-distribution-breaker-sizing-inrush-guide-real-photo-1.webp"/><figcaption>Detalhe de engenharia para alimentação elétrica trifásica de painel de LED</figcaption></figure>
+<figure class="article-img"><img alt="Gráfico comparativo de dados de alimentação trifásica para painel de LED 1" loading="lazy" src="/images/blog/led-display-three-phase-power-distribution-breaker-sizing-inrush-guide/led-display-three-phase-power-distribution-breaker-sizing-inrush-guide-data-chart-1.webp"/><figcaption>Gráfico comparativo de dados de alimentação trifásica para painel de LED 1</figcaption></figure>
+<figure class="article-img"><img alt="Gráfico comparativo de dados de alimentação trifásica para painel de LED 2" loading="lazy" src="/images/blog/led-display-three-phase-power-distribution-breaker-sizing-inrush-guide/led-display-three-phase-power-distribution-breaker-sizing-inrush-guide-data-chart-2.webp"/><figcaption>Gráfico comparativo de dados de alimentação trifásica para painel de LED 2</figcaption></figure>
+<h2 id="frequently-asked-questions-faq">Perguntas Frequentes (FAQ)</h2><div class="faq-item"><div class="faq-q">Por que os disjuntores de um painel de LED devem ser dimensionados em 125% da carga máxima?</div><p class="faq-a">Pelo Artigo 100 da NEC, cargas que operam por 3 horas ou mais são cargas contínuas; dimensionar os disjuntores em 125% (a regra de carga contínua de 80%) evita superaquecimento do quadro e disparos térmicos indesejados.</p></div><div class="faq-item"><div class="faq-q">Quanta potência contínua um circuito trifásico de 30 A e 208 V pode fornecer?</div><p class="faq-a">Com carregamento contínuo de 80% (24 A), um circuito trifásico de 30 A a 208 V fornece 8,6 kVA, enquanto o mesmo circuito de 30 A a 415 V fornece 17,3 kVA.</p></div><div class="faq-item"><div class="faq-q">Qual disjuntor é necessário para um painel CV1.25-PRO de 20 m²?</div><p class="faq-a">A 200 W/m² (4,0 kW de pico, FP 0,95), a corrente mínima de 125% pela NEC é de 14,6 A em 208 V trifásico (atendida por um disjuntor de 20 A) ou 7,6 A em 400 V trifásico.</p></div><div class="faq-item"><div class="faq-q">Como evitar que um painel de LED desarme os disjuntores na partida?</div><p class="faq-a">Utilize um quadro de distribuição de energia com CLP multicanal que escalone os contatores dos ramais em intervalos de 3 a 5 segundos entre as fases L1/L2/L3 para que os picos de inrush das fontes nunca se somem simultaneamente.</p></div>
+
+<hr/>
+<h2 id="engineering-procurement-specification-checklist-for-led-display-three-phase-powe">Lista de Verificação de Engenharia e Especificação de Aquisição para Alimentação Trifásica de Painel de LED</h2>
+<p>Quando integradores audiovisuais, gerentes de projeto e compradores comerciais avaliam a <strong>alimentação trifásica de painel de LED</strong>, fichas técnicas isoladas raramente evitam aditivos caros na obra. Um pacote completo de pedido de compra (PO) e fatura proforma (PI) deve travar tolerâncias ópticas, elétricas, mecânicas e de sistema de controle antes do início da produção na fábrica em Shenzhen. Usando os referenciais de <strong>dimensionamento de disjuntor NEC 80%</strong> e <strong>partida sequencial para corrente de inrush de LED</strong> como base, as equipes de compras devem verificar cinco pontos de controle de engenharia inegociáveis durante a qualificação do fornecedor:</p>
+<ol>
+<li><strong>Padronização do Sistema de Controle e Placa Receptora</strong>: A Asia Vision Technology especifica <strong>NovaStar</strong> como sua arquitetura padrão de sistema de controle (com Colorlight ou Brompton suportados conforme especificação do projeto ou PI). Confirme por escrito o modelo exato da placa receptora (como A5s Plus, A8s-N ou A8s Pro) e a capacidade do processador de envio para que cargas de porta Ethernet de 8 bits vs. 10 bits, metadados HDR10/HLG e curvas de escala de cinza em baixo brilho sejam travados antes da montagem dos gabinetes.</li>
+<li><strong>Arquitetura de Energia e Folga Térmica</strong>: Compare a densidade de potência de pico (<code>W/m²</code>) com a carga média típica de operação (normalmente 30%–35% para vídeo comercial misto, modelada para fins de planejamento e não garantida como consumo medido em campo). Sempre verifique se o projeto requer SMD/GOB padrão (por exemplo, <a href="https://asiavisionled.com/pt/products/m-pro">Série M-PRO</a>, <a href="https://asiavisionled.com/pt/products/x-series">Série X</a>, <a href="https://asiavisionled.com/pt/products/e-pro">Série E-PRO</a> ou <a href="https://asiavisionled.com/pt/products/d-pro">Série D-PRO</a>) ou COB flip-chip (<a href="https://asiavisionled.com/pt/products/cob-cv-pro">Série COB CV-PRO</a>, <a href="https://asiavisionled.com/pt/products/cob-z">Série COB Z</a>, <a href="https://asiavisionled.com/pt/products/cob-eh-pro">Série COB EH-PRO</a>) para compatibilizar com a capacidade de climatização (HVAC) da sala e o dimensionamento dos disjuntores trifásicos.</li>
+<li><strong>Geometria do Gabinete, Pitch e Acesso para Manutenção</strong>: Confirme as dimensões exatas do gabinete (<code>500 × 500 mm</code>, <code>500 × 1000 mm</code>, <code>640 × 480 mm</code>, <code>600 × 337,5 mm</code> ou <code>960 × 960 mm</code>), a folga para manutenção frontal vs. traseira e se é necessário escalonamento nativo 16:9 pixel a pixel. Para salas de reunião turnkey, os <a href="https://asiavisionled.com/pt/products/all-in-one">Painéis de LED All-in-One</a> da Asia Vision estão disponíveis em <strong>81, 108 e 135 polegadas</strong>.</li>
+<li><strong>Peças de Reposição do Mesmo Lote e Binning de Pixels</strong>: A uniformidade óptica ao longo de uma vida útil de 5 a 10 anos depende do pedido de <strong>3%–5% de módulos, fontes e placas receptoras de reposição</strong> exatamente do mesmo lote de wafer/bin de brilho de LED na compra inicial (faturados como item opcional a preço de custo na PI, e não como inclusão gratuita padrão).</li>
+<li><strong>Controle de Qualidade de Fábrica, Burn-In e Prazo de Despacho</strong>: A produção padrão na <strong>fábrica de 5.000 m² em Shenzhen</strong> da Asia Vision (com <strong>sala limpa Class 10,000</strong> sob gestão de qualidade <strong>ISO 9001:2015</strong>) inclui um <strong>teste contínuo de envelhecimento (burn-in) de 72 horas</strong> antes do <strong>despacho de fábrica em 18 dias</strong> (EXW Shenzhen após a confirmação do pedido). Solicite registros fotográficos/em vídeo do Teste de Aceitação em Fábrica (FAT) antes do pagamento do saldo.</li>
+</ol>
+<h2 id="pre-shipment-commercial-risk-mitigation-matrix">Matriz Comercial e de Mitigação de Riscos Pré-Embarque</h2>
+<p>Alinhe as equipes de engenharia e logística em torno desta matriz pré-embarque para <strong>alimentação trifásica de painel de LED</strong> e <strong>alimentação de LED 208V vs 400V</strong> antes de liberar o sinal de 30%:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Ponto de Verificação</th>
+<th style="text-align: left;">Parâmetro-Chave a Travar na PI</th>
+<th style="text-align: left;">Tolerância / Padrão Recomendado</th>
+<th style="text-align: left;">Impacto Operacional se Omitido</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Óptico e Brilho</strong></td>
+<td style="text-align: left;">Nits nominais (<code>cd/m²</code>), temperatura de cor (<code>6.500 K</code> / D65), atualização (<code>≥3.840 Hz</code> / <code>7.680 Hz</code>)</td>
+<td style="text-align: left;">Ajustar à iluminância ambiente; calibrar painéis indoor para 250–450 nits</td>
+<td style="text-align: left;">Lavagem de imagem diurna, ofuscamento noturno ou linhas de varredura na câmera</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Controle e Processamento</strong></td>
+<td style="text-align: left;">Ecossistema padrão <strong>NovaStar</strong>, profundidade de bits (8 bits vs. 10 bits), redundância</td>
+<td style="text-align: left;">Máx. 650 mil px/porta @ 8 bits; redução de 50% por porta @ 10 bits</td>
+<td style="text-align: left;">Perda de quadros, gradientes com banding ou subdimensionamento do processador</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Elétrico e Térmico</strong></td>
+<td style="text-align: left;"><code>W/m²</code> máx., tensão (<code>208V</code>/<code>400V</code> trifásico), regra de disjuntor contínuo NEC 80%</td>
+<td style="text-align: left;">Dimensionar disjuntores para 125% da carga de pico; verificar BTU/h do HVAC</td>
+<td style="text-align: left;">Disparos indesejados de disjuntor na partida em tela branca ou desligamento térmico</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Mecânico e Rigging</strong></td>
+<td style="text-align: left;">Peso do gabinete, carga de vento/sísmica, acesso frontal/traseiro, ângulos de trava curva</td>
+<td style="text-align: left;">Fator de segurança de rigging mínimo de 5:1–10:1 conforme norma local</td>
+<td style="text-align: left;">Reprovação estrutural pelo engenheiro do local ou carga aérea insegura</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Sobressalentes e Garantia</strong></td>
+<td style="text-align: left;">3%–5% de módulos sobressalentes do mesmo bin, garantia de fábrica de 3 anos, log de burn-in de 72h</td>
+<td style="text-align: left;">Mesmo código de bin de LED e lote de PCB carimbados nas caixas de reposição</td>
+<td style="text-align: left;">Diferença visível de mancha de cor ao substituir módulos com falha no futuro</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="article-img"><img alt="Gabinetes de painel de LED preparados na fábrica e arquitetura traseira de energia e sinal para alimentação trifásica de painel de LED" loading="lazy" src="/images/blog/led-display-three-phase-power-distribution-breaker-sizing-inrush-guide/led-display-three-phase-power-distribution-breaker-sizing-inrush-guide-real-photo-2.webp"/><figcaption>Gabinetes de painel de LED preparados na fábrica e arquitetura traseira de energia e sinal para alimentação trifásica de painel de LED</figcaption></figure>
+<h2 id="installation-commissioning-lifecycle-maintenance-sop">POP de Instalação, Comissionamento e Manutenção do Ciclo de Vida</h2>
+<p>Mesmo o hardware de gabinete de mais alta categoria perde desempenho se o comissionamento em campo for apressado. Para projetos que implantam a <strong><a href="https://asiavisionled.com/pt/products/d-pro">Série D-PRO</a></strong> ou séries complementares da Asia Vision, os engenheiros de campo devem seguir um fluxo de comissionamento em quatro etapas:</p>
+<ul>
+<li><strong>Etapa 1 — Auditoria de Planicidade da Subestrutura e Aterramento</strong>: Verifique as estruturas metálicas de aço ou alumínio dentro de <code>≤1,5 mm</code> de planicidade entre emendas adjacentes de gabinetes antes de pendurar os módulos, e conecte todas as estruturas de gabinetes a um aterramento verificado da instalação (<code>&lt;4 Ω</code> quando especificado pela norma elétrica local) para eliminar zumbido de loop de terra e interferência EMI.</li>
+<li><strong>Etapa 2 — Redundância de Sinal e Mapeamento no NovaLCT</strong>: Passe os troncos principais e de backup Cat6 / fibra óptica por caminhos físicos opostos. Carregue os arquivos <code>.rcfgx</code> / coeficientes de calibração de fábrica no NovaLCT, confirme que todas as placas receptoras possuem a mesma versão de firmware e execute uma varredura de estresse de 2 horas em branco total/RGB no local.</li>
+<li><strong>Etapa 3 — Perfis Ambientais e de Brilho</strong>: Configure sensores de luz ambiente (para painéis outdoor ou átrios envidraçados) ou perfis predefinidos de dia/noite (para salas de controle 24/7 e templos) para que o painel nunca opere sob estresse térmico desnecessário.</li>
+<li><strong>Etapa 4 — Armazenamento do Kit de Reposição e Inspeção Preventiva</strong>: Armazene os módulos sobressalentes do mesmo bin em estojos antiestáticos climatizados (<code>18°C–28°C</code>, <code>&lt;60% UR</code>) e agende inspeções semestrais de filtros de poeira, ventiladores e barramentos de alimentação para maximizar a retenção de fluxo luminoso dos diodos ao longo de mais de 100.000 horas de operação.</li>
+</ul>
+<h3>Notas Adicionais de Aquisição e Documentação de Licitação para Alimentação Trifásica de Painel de LED</h3>
+<p>Para licitações do setor público, broadcast e projetos comerciais multi-site envolvendo <strong>alimentação trifásica de painel de LED</strong>, os responsáveis pelas aquisições também devem solicitar desenhos CAD dimensionais carimbados pela fábrica, planilhas de dissipação de potência/calor por gabinete e confirmação por escrito da compatibilidade de firmware da placa receptora antes de finalizar o cronograma de embarque. Alinhar o rigging mecânico, a distribuição elétrica e as metas de calibração óptica em um único anexo técnico assinado evita aditivos caros na entrega da obra e garante desempenho previsível durante todo o ciclo de vida útil do painel.</p>
+<h2 id="sources-and-further-reading">Fontes e Leitura Adicional</h2>
+<ul>
+<li><a href="https://asiavisionled.com/pt/products/d-pro">Catálogo Oficial de Produtos e Especificações de Engenharia da Asia Vision Technology</a></li>
+<li><a href="https://asiavisionled.com/pt/products/cob-cv-pro">Especificações de Produto e Série COB CV-PRO da Asia Vision</a></li>
+<li><a href="https://asiavisionled.com/pt/factory/">Visão Geral de Fabricação e Controle de Qualidade da Asia Vision em Shenzhen</a></li>
+<li><a href="https://oaaa.org/">Diretrizes da OAAA para Brilho de Outdoors Digitais e 0,3 Footcandle</a> (Referência externa do setor; verifique o zoneamento municipal local)</li>
+<li><a href="https://www.iec.ch/ip-ratings">IEC 60529 Graus de Proteção Providos por Invólucros (Código IP)</a> (Norma internacional externa)</li>
+</ul>
+<h2 id="related-articles">Artigos Relacionados</h2>
+<ul>
+<li><a href="https://asiavisionled.com/pt/blog/led-display-hvac-cooling-load-btu-tons-indoor-thermal-guide">Guia de Carga Térmica de HVAC (BTU e TR) para Painel de LED</a></li>
+<li><a href="https://asiavisionled.com/blog/outdoor-dooh-billboard-wind-load-ip65-lightning-surge-protection-guide">Guia de Carga de Vento, IP65 e Proteção contra Surtos para DOOH Outdoor</a></li>
+</ul>
+<h2 id="about-the-author">Sobre o Autor</h2>
+<p><strong>Equipe de Engenharia da Asia Vision</strong> — Especialistas técnicos e em aquisições B2B da <strong>Shenzhen Asia Vision Technology Co., Ltd.</strong> (fundada em 2021, operando uma fábrica de 5.000 m² em Shenzhen com sala limpa Class 10,000 e gestão de qualidade ISO 9001:2015). Cada guia é fundamentado nas tolerâncias de produção em fábrica da Asia Vision, nos protocolos de burn-in de 72 horas e em fluxos reais de integração audiovisual.</p>
+<hr/>
+<p><strong>Pronto para especificar ou cotar seu próximo projeto de painel de LED?</strong> Compare as especificações mecânicas e ópticas completas na página da <strong><a href="https://asiavisionled.com/pt/products/d-pro">Série D-PRO</a></strong> ou <strong><a href="https://asiavisionled.com/pt/contact">entre em contato com a equipe de engenharia da Asia Vision</a></strong> informando as dimensões do painel, a distância de visualização e o cronograma de entrega desejado para receber uma lista de materiais (BOM) direta de fábrica, layout CAD e cotação EXW/FOB em até 24 horas (<strong>despacho padrão de fábrica em 18 dias</strong> a partir de Shenzhen).</p>
+    
+    <section class="related-guides" aria-label="Guias Técnicos Relacionados" style="background:var(--card,#fff);border:1px solid var(--border,#e2e8f0);border-radius:var(--radius,12px);padding:20px 24px;margin:28px 0;">
+      <h2 style="font-size:1.15rem;margin:0 0 12px;color:var(--navy,#0A1F44);">Guias Técnicos Relacionados</h2>
+      <ul style="margin:0;padding-left:20px;">
+      <li style="margin:6px 0;"><a href="/pt/blog/led-display-electrical-distribution-breaker-sizing-inrush-current-guide">Guia de Distribuição Elétrica CA, Dimensionamento de Disjuntores e Partida Sequencial para Painéis de LED (2026)</a></li>
+      </ul>
+    </section>
+    <div class="cta-box">
+      <h2>Solicite Uma Especificação de Fábrica e Cotação</h2>
+      <p>Envie o tamanho do seu painel, pixel pitch, distância de visualização e ambiente de instalação para a Asia Vision Technology. A produção padrão na fábrica de 5.000 m² em Shenzhen inclui burn-in de 72 horas e despacho em 18 dias.</p>
+      <div class="cta-actions">
+        <a class="cta-btn" href="https://asiavisionled.com/pt/contact">Solicitar Cotação de Engenharia</a>
+        <a class="cta-btn-sec" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer">Conversar no WhatsApp</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>© 2026 Asia Vision Technology Co., Ltd. Shenzhen, China. | <a href="/pt/products-v2">Produtos</a> &middot; <a href="/pt/blog/">Blog</a> &middot; <a href="/pt/contact">Contato</a></p>
+  </footer>
+  <a class="wa-float" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer" aria-label="Conversar com a Asia Vision no WhatsApp">
+    Suporte de Engenharia via WhatsApp
+  </a>
+</body>
+</html>
