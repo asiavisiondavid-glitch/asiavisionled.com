@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="es" data-locale-code="es" data-public-prefix="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pantallas LED de cátodo común 4.2V/3.2V vs. 5V: guía 2026 | Asia Vision LED</title>
+  <meta name="description" content="Compare pantallas LED de cátodo común 4.2V/3.2V frente a ánodo común 5V: serie E (680 W/m²), serie S (460 W/m²), D-PRO (620 W/m²) y COB CV-PRO+ (200 W/m²).">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/es/blog/led-display-common-cathode-4-2v-vs-5v-power-consumption-guide">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Asia Vision LED">
+  <meta property="og:title" content="Pantallas LED de cátodo común 4.2V/3.2V vs. 5V: guía 2026">
+  <meta property="og:description" content="Compare pantallas LED de cátodo común 4.2V/3.2V frente a ánodo común 5V: serie E (680 W/m²), serie S (460 W/m²), D-PRO (620 W/m²) y COB CV-PRO+ (200 W/m²).">
+  <meta property="og:url" content="https://asiavisionled.com/es/blog/led-display-common-cathode-4-2v-vs-5v-power-consumption-guide">
+  <meta property="og:image" content="https://asiavisionled.com/blog/images/led-display-common-cathode-4-2v-vs-5v-power-consumption-guide/common-cathode-vs-5v-led-wall-conference-hero.jpg">
+  <meta property="og:image:width" content="771">
+  <meta property="og:image:height" content="434">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pantallas LED de cátodo común 4.2V/3.2V vs. 5V: guía 2026">
+  <meta name="twitter:description" content="Compare pantallas LED de cátodo común 4.2V/3.2V frente a ánodo común 5V: serie E (680 W/m²), serie S (460 W/m²), D-PRO (620 W/m²) y COB CV-PRO+ (200 W/m²).">
+  <meta name="twitter:image" content="https://asiavisionled.com/blog/images/led-display-common-cathode-4-2v-vs-5v-power-consumption-guide/common-cathode-vs-5v-led-wall-conference-hero.jpg">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Pantallas LED de cátodo común 4.2V/3.2V vs. ánodo común 5V: carriles de doble voltaje, caída térmica y ahorro en W/m² (guía 2026)", "description": "Compare pantallas LED de cátodo común 4.2V/3.2V frente a ánodo común 5V: serie E (680 W/m²), serie S (460 W/m²), D-PRO (620 W/m²) y COB CV-PRO+ (200 W/m²).", "image": "https://asiavisionled.com/blog/images/led-display-common-cathode-4-2v-vs-5v-power-consumption-guide/common-cathode-vs-5v-led-wall-conference-hero.jpg", "datePublished": "2026-11-21", "dateModified": "2026-11-21", "author": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com/"}, "publisher": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com/", "logo": {"@type": "ImageObject", "url": "https://asiavisionled.com/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://asiavisionled.com/es/blog/led-display-common-cathode-4-2v-vs-5v-power-consumption-guide"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "P1: ¿La tecnología de cátodo común solo existe en pantallas LED COB o Asia Vision también la ofrece en SMD?", "acceptedAnswer": {"@type": "Answer", "text": "Asia Vision ofrece carriles de alimentación de cátodo común tanto en COB como en SMD. En SMD interior, nuestras series de alquiler para escenarios S-Series y EP-Series operan a 4.2V (460 W/m² máx. frente a 680 W/m² en la serie E de 5.0V), y nuestros paneles fijos interiores M-PRO / R-PRO también emplean carriles de 4.2V (560 W/m²). En SMD exterior, los modelos D-PRO DH6.67-PRO, DH8-PRO y DH10-PRO usan alimentación de cátodo común de doble voltaje 3.2V + 4.2V (620 W/m² máx. frente a 800–850 W/m²)."}}, {"@type": "Question", "name": "P2: ¿Por qué el D-PRO DH6.67-PRO utiliza 3.2V 9A + 4.2V 13A mientras el CV-PRO+ usa un único carril de 4.2V 2.5A?", "acceptedAnswer": {"@type": "Answer", "text": "Las pantallas LED exteriores de alto brillo (5,500–6,000 nits) manejan corrientes mucho más altas en el canal rojo (9A por módulo) que las pantallas interiores de 700 nits (2.5A en total). Separar el bus exterior en carriles dedicados de 3.2V (rojo) y 4.2V (verde/azul) maximiza el ahorro energético a 6,000 nits, mientras que el COB flip-chip interior de muy baja corriente (CV-PRO+ a 2.5A) ya alcanza 200 W/m² máx. con un carril simplificado de 4.2V."}}, {"@type": "Question", "name": "P3: ¿El cátodo común reduce los costos de aire acondicionado y de interruptores eléctricos en mi instalación?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Cada vatio ahorrado en el muro LED (200 W/m² en COB CV-PRO+ frente a 560 W/m² en SMD de 5.0V) reduce directamente tanto la capacidad requerida de disyuntores de CA (permitiendo alimentadores y respaldo UPS un 64% más pequeños) como la carga térmica del sistema HVAC del edificio."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://asiavisionled.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://asiavisionled.com/es/blog/"}, {"@type": "ListItem", "position": 3, "name": "Pantallas LED de cátodo común 4.2V/3.2V vs. 5V: guía 2026", "item": "https://asiavisionled.com/es/blog/led-display-common-cathode-4-2v-vs-5v-power-consumption-guide"}]}</script>
+  <style>
+:root {
+  --navy: #0A1F44;
+  --navy-dark: #061530;
+  --orange: #FF6B35;
+  --orange-dark: #E55A2B;
+  --text: #1E293B;
+  --muted: #475569;
+  --bg: #FFFFFF;
+  --bg-soft: #F8FAFC;
+  --border: #E2E8F0;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.72;
+  font-size: 16.5px;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--orange-dark); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.site-header {
+  background: var(--navy);
+  color: #fff;
+  padding: 14px 24px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(10,31,68,0.18);
+}
+.site-header-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.brand {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 0.02em;
+}
+.brand span { color: var(--orange); }
+.nav-links { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+.nav-links a { color: #E2E8F0; font-size: 0.92rem; font-weight: 500; }
+.nav-links a:hover { color: #fff; text-decoration: none; }
+.nav-cta {
+  background: var(--orange);
+  color: #fff !important;
+  padding: 7px 14px;
+  border-radius: 6px;
+  font-weight: 600 !important;
+}
+.nav-cta:hover { background: var(--orange-dark); }
+.breadcrumb {
+  max-width: 880px;
+  margin: 22px auto 0;
+  padding: 0 20px;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+.breadcrumb a { color: var(--navy); font-weight: 500; }
+.breadcrumb span.sep { margin: 0 8px; color: #94A3B8; }
+.hero {
+  max-width: 880px;
+  margin: 16px auto 28px;
+  padding: 28px 20px 10px;
+}
+.hero-badge {
+  display: inline-block;
+  background: rgba(255,107,53,0.12);
+  color: var(--orange-dark);
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+.hero h1 {
+  font-size: clamp(1.75rem, 3.2vw, 2.35rem);
+  line-height: 1.24;
+  color: var(--navy);
+  margin-bottom: 14px;
+  font-weight: 800;
+}
+.hero-meta {
+  font-size: 0.9rem;
+  color: var(--muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 22px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+.article {
+  max-width: 880px;
+  margin: 0 auto 64px;
+  padding: 0 20px;
+}
+.article h2 {
+  font-size: 1.48rem;
+  color: var(--navy);
+  margin: 36px 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--orange);
+  line-height: 1.32;
+}
+.article h3 {
+  font-size: 1.18rem;
+  color: var(--navy);
+  margin: 24px 0 10px;
+  line-height: 1.38;
+}
+.article p { margin: 0 0 16px; }
+.article ul, .article ol { margin: 0 0 18px 24px; }
+.article li { margin-bottom: 8px; }
+.article code {
+  background: #F1F5F9;
+  color: var(--navy);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.92em;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 22px 0 26px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(10,31,68,0.05);
+}
+.table-wrap table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.93rem;
+  min-width: 560px;
+}
+.table-wrap thead th {
+  background: var(--navy);
+  color: #fff;
+  text-align: left;
+  padding: 12px 14px;
+  font-weight: 600;
+}
+.table-wrap tbody td {
+  padding: 11px 14px;
+  border-top: 1px solid var(--border);
+  vertical-align: top;
+}
+.table-wrap tbody tr:nth-child(even) { background: var(--bg-soft); }
+.data-box {
+  background: linear-gradient(135deg, #F8FAFC 0%, #EFF6FF 100%);
+  border-left: 4px solid var(--orange);
+  border-radius: 8px;
+  padding: 18px 20px;
+  margin: 26px 0;
+}
+.data-box-title {
+  font-weight: 700;
+  color: var(--navy);
+  font-size: 0.96rem;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+.article-img {
+  margin: 24px 0;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.article-img img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.article-img figcaption {
+  padding: 10px 16px;
+  font-size: 0.87rem;
+  color: var(--muted);
+  background: #F8FAFC;
+  border-top: 1px solid var(--border);
+  line-height: 1.5;
+}
+.faq-item {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  margin-bottom: 14px;
+  overflow: hidden;
+  background: #fff;
+}
+.faq-q {
+  background: var(--bg-soft);
+  color: var(--navy);
+  font-weight: 700;
+  padding: 14px 18px;
+  font-size: 1.03rem;
+  border-bottom: 1px solid var(--border);
+}
+.faq-a {
+  padding: 14px 18px;
+  color: var(--text);
+}
+.faq-a p:last-child { margin-bottom: 0; }
+.sources {
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 18px 20px;
+  margin: 30px 0;
+  font-size: 0.92rem;
+}
+.sources h3 { margin-top: 0; color: var(--navy); font-size: 1.05rem; }
+.related-links {
+  margin: 28px 0;
+  padding: 18px 20px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #fff;
+}
+.related-links h3 { margin-top: 0; color: var(--navy); font-size: 1.05rem; }
+.related-links ul { margin-bottom: 0; }
+.author-bio {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--navy);
+  border-radius: 8px;
+  padding: 18px 20px;
+  margin: 28px 0;
+  font-size: 0.93rem;
+}
+.author-bio strong { color: var(--navy); }
+.cta-box {
+  background: linear-gradient(135deg, var(--navy) 0%, #14336B 100%);
+  color: #fff;
+  border-radius: 12px;
+  padding: 28px 26px;
+  margin: 36px 0 12px;
+}
+.cta-box h2 {
+  color: #fff;
+  border-bottom: none;
+  margin: 0 0 10px;
+  padding: 0;
+  font-size: 1.4rem;
+}
+.cta-box p { color: #E2E8F0; margin-bottom: 18px; }
+.cta-box a { color: #FFD2BF; text-decoration: underline; }
+.cta-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn-primary {
+  display: inline-block;
+  background: var(--orange);
+  color: #fff !important;
+  padding: 11px 20px;
+  border-radius: 7px;
+  font-weight: 700;
+  text-decoration: none !important;
+}
+.btn-primary:hover { background: var(--orange-dark); }
+.btn-secondary {
+  display: inline-block;
+  background: rgba(255,255,255,0.14);
+  color: #fff !important;
+  border: 1px solid rgba(255,255,255,0.35);
+  padding: 11px 20px;
+  border-radius: 7px;
+  font-weight: 600;
+  text-decoration: none !important;
+}
+.btn-secondary:hover { background: rgba(255,255,255,0.24); }
+.site-footer {
+  background: var(--navy-dark);
+  color: #CBD5E1;
+  padding: 28px 20px;
+  font-size: 0.88rem;
+  text-align: center;
+}
+.site-footer a { color: #FFA27B; }
+.wa-float {
+  position: fixed;
+  right: 20px;
+  bottom: 22px;
+  background: #25D366;
+  color: #fff !important;
+  padding: 12px 18px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.92rem;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.22);
+  z-index: 999;
+  text-decoration: none !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.wa-float:hover { background: #1EBE5D; transform: translateY(-1px); }
+@media (max-width: 640px) {
+  .hero { padding: 18px 16px 6px; }
+  .article { padding: 0 16px; }
+  .cta-box { padding: 22px 18px; }
+  .wa-float { right: 14px; bottom: 16px; padding: 10px 14px; font-size: 0.85rem; }
+}
+</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/es/">ASIA <span>VISION</span></a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="/es/products-v2">Productos</a>
+        <a href="/es/cases/">Proyectos</a>
+        <a href="/es/factory/">Fábrica y capacidad</a>
+        <a href="/es/blog/">Blog</a>
+        <a class="nav-cta" href="/es/contact">Solicitar cotización</a>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="breadcrumb" aria-label="Ruta de navegación">
+    <a href="https://asiavisionled.com/es/">Inicio</a><span class="sep">/</span>
+    <a href="https://asiavisionled.com/es/blog/">Blog</a><span class="sep">/</span>
+    <span>Pantallas LED de cátodo común 4.2V/3.2V vs. 5V: guía 2026</span>
+  </nav>
+
+  <section class="hero">
+    <span class="hero-badge">Ingeniería eléctrica y térmica</span>
+    <h1>Pantallas LED de cátodo común 4.2V/3.2V vs. ánodo común 5V: carriles de doble voltaje, caída térmica y ahorro en W/m² (guía 2026)</h1>
+    <div class="hero-meta">
+      <span>Publicado: 2026-11-21</span>
+      <span>Por el equipo de ingeniería de Asia Vision</span>
+      <span>9 min de lectura · 1,925 palabras</span>
+    </div>
+    <figure class="article-img">
+  <picture>
+    <source srcset="./images/led-display-common-cathode-4-2v-vs-5v-power-consumption-guide/common-cathode-vs-5v-led-wall-conference-hero.webp" type="image/webp">
+    <img src="/blog/images/led-display-common-cathode-4-2v-vs-5v-power-consumption-guide/common-cathode-vs-5v-led-wall-conference-hero.jpg" alt="Gran videowall LED interior instalado en un vestíbulo corporativo mostrando un paisaje" width="771" height="434" fetchpriority="high">
+  </picture>
+  <figcaption>Videowall LED interior en un vestíbulo corporativo. La arquitectura de alimentación de cátodo común de 4.2 V reduce el calor desperdiciado frente a los diseños tradicionales de ánodo común de 5 V, disminuyendo el consumo medio por metro cuadrado (biblioteca de casos de Asia Vision).</figcaption>
+</figure>
+  </section>
+
+  <main class="article">
+    <p>Cuando los ingenieros eléctricos y compradores AV comparan fichas técnicas de pantallas LED, dos paneles con idéntico paso de píxel, brillo y frecuencia de actualización pueden variar entre un 22% y un 64% en consumo pico (W/m²).</p>
+<p>La razón no es magia: es física de voltaje directo en semiconductores y arquitectura de carriles de alimentación:</p>
+<ul>
+<li><strong>Ánodo común tradicional (carril único de <code>5.0V</code>)</strong>: alimenta con un solo bus de <code>DC 5.0V</code> a los diodos LED rojo, verde y azul juntos, disipando el exceso de voltaje como calor residual dentro de los circuitos integrados (IC) controladores y resistencias limitadoras.</li>
+<li><strong>Cátodo común (<code>4.2V</code> o doble carril <code>3.2V + 4.2V</code>)</strong>: suministra <strong>3.2V</strong> específicamente a los diodos rojos de menor voltaje y <strong>4.2V</strong> a los verdes/azules (o un carril reducido de <strong>4.2V</strong> en equipos interiores y de alquiler), eliminando el desperdicio térmico antes de que caliente el gabinete.</li>
+</ul>
+<p>Basada directamente en las tablas de ingeniería y especificaciones técnicas de fábrica de Asia Vision de 2026, esta guía analiza cómo funcionan los carriles de cátodo común tanto en líneas COB como SMD —desde salas de juntas interiores de <code>200 W/m²</code> hasta vallas exteriores de servicio frontal de <code>620 W/m²</code>— y calcula el ahorro eléctrico y de HVAC real para su próxima instalación.</p>
+<h2>1. Física de semiconductores: por qué los LED rojos solo necesitan 3.2V mientras verde y azul requieren 4.2V</h2>
+<p>Dentro de cada píxel LED RGB a todo color (ya sea SMD discreto o COB flip-chip), los tres colores primarios se fabrican con materiales semiconductores distintos y diferentes energías de banda prohibida:</p>
+<ol>
+<li><strong>Diodo LED rojo (<code>AlGaInP</code>)</strong>: la caída de voltaje directo (<code>Vf</code>) suele situarse entre <strong><code>1.8V y 2.2V</code></strong>.</li>
+<li><strong>Diodos LED verde y azul (<code>InGaN</code>)</strong>: la caída de voltaje directo (<code>Vf</code>) suele situarse entre <strong><code>2.8V y 3.4V</code></strong>.</li>
+</ol>
+<p>En un circuito convencional de <strong>ánodo común de 5.0V</strong>, los tres diodos comparten un carril de ánodo de <code>5.0V</code>:</p>
+<ul>
+<li>Los canales azul y verde caen ~3.2V en el LED y ~1.8V en el IC controlador de corriente constante.</li>
+<li>El canal rojo cae solo ~2.0V en el LED y desperdicia ~3.0V (¡el 60% de su potencia eléctrica!) únicamente como calor en el IC controlador o en la resistencia balasto de la PCB.</li>
+</ul>
+<p>En un circuito de cátodo común de doble voltaje (3.2V + 4.2V) —utilizado en la <a href="https://asiavisionled.com/es/products/d-pro">serie exterior de servicio frontal D-PRO</a> de Asia Vision (<code>DH6.67-PRO</code>, <code>DH8-PRO</code>, <code>DH10-PRO</code>) y en nuestra serie COB exterior <a href="https://asiavisionled.com/es/products/cob-z">ZH / ZH-PRO</a>— el cátodo actúa como referencia común, permitiendo dos carriles de CC de bajo voltaje independientes:</p>
+<ul>
+<li><strong>Carril del canal rojo (<code>3.2V</code>)</strong>: entrega <code>~2.0V</code> al diodo rojo con solo <code>~1.2V</code> de margen para el controlador de corriente constante, reduciendo las pérdidas térmicas del canal rojo en <strong>más de la mitad</strong>.</li>
+<li><strong>Carril de los canales verde y azul (<code>4.2V</code>)</strong>: entrega <code>~3.2V</code> a los diodos verde/azul con <code>~1.0V</code> de margen, eliminando la caída sobrante de <code>0.8V</code> de una fuente de <code>5.0V</code>.</li>
+</ul>
+<figure class="article-img">
+  <picture>
+    <source srcset="./images/led-display-common-cathode-4-2v-vs-5v-power-consumption-guide/d-pro-outdoor-cabinet-interior-power-compartment.webp" type="image/webp">
+    <img src="/blog/images/led-display-common-cathode-4-2v-vs-5v-power-consumption-guide/d-pro-outdoor-cabinet-interior-power-compartment.jpg" alt="Interior de un gabinete LED exterior blanco con el compartimento eléctrico abierto, mostrando dos fuentes de poder, una tarjeta HUB verde y cableado codificado por color" width="1200" height="675" loading="lazy">
+  </picture>
+  <figcaption>Interior de un gabinete exterior D-PRO: el compartimento de potencia abierto aloja las fuentes de alimentación, la tarjeta HUB y el cableado de energía y señal. Separar los carriles rojo, verde y azul permite que el diseño de cátodo común funcione a 4.2 V en lugar de 5 V (foto de producto de Asia Vision).</figcaption>
+</figure>
+
+<h2>2. Comparativa verificada de consumo (W/m²) en la matriz de productos 2026 de Asia Vision</h2>
+<p>La eficiencia del cátodo común no se limita a los videowalls COB interiores. Tal como muestran las tablas de ingeniería verificadas de 2026 de Asia Vision, pasar de <code>5.0V</code> a 4.2V o a 3.2V + 4.2V reduce la potencia pico en pantallas interiores de alquiler, fijas interiores y fijas exteriores:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Nivel de aplicación</th>
+<th style="text-align: left;">Serie y modelo de Asia Vision</th>
+<th style="text-align: left;">Tamaño de gabinete / módulo</th>
+<th style="text-align: left;">Carril de voltaje y corriente máx. por módulo</th>
+<th style="text-align: left;">Brillo (cd/m²)</th>
+<th style="text-align: left;">Potencia máx. (W/m²)</th>
+<th style="text-align: left;">Reducción frente a base de 5V</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Alquiler interior para escenarios (5.0V)</strong></td>
+<td style="text-align: left;"><a href="https://asiavisionled.com/es/products/e-pro">E-Series</a> (<code>E2.60 / E2.97 / E3.91</code>)</td>
+<td style="text-align: left;"><code>500×500 / 500×1000 mm</code> (módulo <code>250×250</code>)</td>
+<td style="text-align: left;"><code>5.0V</code>, <code>8.5A</code> (<code>ICN1065S</code>)</td>
+<td style="text-align: left;"><code>500–1,000 nits</code></td>
+<td style="text-align: left;"><strong><code>680 W/m²</code></strong></td>
+<td style="text-align: left;">Base (<code>100%</code>)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Alquiler interior para escenarios (4.2V)</strong></td>
+<td style="text-align: left;"><a href="https://asiavisionled.com/es/products/s-series">S-Series</a> (<code>S1.95 / S2.60 / S2.97 / S3.91</code>)</td>
+<td style="text-align: left;"><code>500×500 / 500×1000 mm</code> (módulo <code>250×500</code>)</td>
+<td style="text-align: left;"><strong><code>4.2V</code></strong>, <code>12A</code> (<code>ICN1065S</code>)</td>
+<td style="text-align: left;"><code>700 nits</code></td>
+<td style="text-align: left;"><strong><code>460 W/m²</code></strong></td>
+<td style="text-align: left;"><strong><code>−32.4%</code> (<code>−220 W/m²</code>)</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Alquiler interior para escenarios (4.2V)</strong></td>
+<td style="text-align: left;"><code>EP-Series</code> (<code>EP1.95 / EP2.6 / ER2.6</code>)</td>
+<td style="text-align: left;"><code>500×500 / 500×1000 mm</code> (módulo <code>250×250</code>)</td>
+<td style="text-align: left;"><strong><code>4.2V</code></strong>, <code>6A</code> (<code>ICN1065S</code>)</td>
+<td style="text-align: left;"><code>700 nits</code></td>
+<td style="text-align: left;"><strong><code>460 W/m²</code></strong></td>
+<td style="text-align: left;"><strong><code>−32.4%</code> (<code>−220 W/m²</code>)</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>SMD fija interior (5.0V)</strong></td>
+<td style="text-align: left;"><a href="https://asiavisionled.com/es/products/x-series">X-Series</a> (<code>X1.25 / X1.56 / X1.95 / X2.6</code>)</td>
+<td style="text-align: left;"><code>500×500 mm</code> (módulo <code>250×250</code>)</td>
+<td style="text-align: left;"><code>5.0V</code>, <code>6A</code> (<code>ICN1065S/C8365</code>)</td>
+<td style="text-align: left;"><code>600–800 nits</code></td>
+<td style="text-align: left;"><strong><code>560 W/m²</code></strong></td>
+<td style="text-align: left;">Base (<code>100%</code>)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>COB fija interior (4.2V)</strong></td>
+<td style="text-align: left;"><a href="https://asiavisionled.com/es/products/cob-cv-pro">COB CV-PRO</a> (<code>CV0.93 / CV1.25 / CV1.56</code>)</td>
+<td style="text-align: left;"><code>600×337.5 mm</code> (módulo <code>150×337.5</code>)</td>
+<td style="text-align: left;"><strong><code>4.2V</code></strong>, <code>5A</code> (<code>ICN1065S/C8365</code>)</td>
+<td style="text-align: left;"><code>500–600 nits</code></td>
+<td style="text-align: left;"><strong><code>450 W/m²</code></strong></td>
+<td style="text-align: left;"><strong><code>−19.6%</code> (<code>−110 W/m²</code>)</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>COB ultra-eco interior (4.2V)</strong></td>
+<td style="text-align: left;"><code>COB CV-PRO+</code> (<code>CV0.93 / CV1.25 / CV1.56-PRO+</code>)</td>
+<td style="text-align: left;"><code>600×337.5 mm</code> (módulo <code>150×337.5</code>)</td>
+<td style="text-align: left;"><strong><code>4.2V</code></strong>, <strong><code>2.5A</code></strong> (<code>ICN1065S/C8365</code>)</td>
+<td style="text-align: left;"><code>700 / 1,500 nits</code></td>
+<td style="text-align: left;"><strong><code>200 W/m²</code></strong></td>
+<td style="text-align: left;"><strong><code>−64.3%</code> (<code>−360 W/m²</code>)</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Fija exterior (clase 5.0V)</strong></td>
+<td style="text-align: left;"><code>A-Series</code> (<code>AH4 / AH5 / AH8 / AH10</code>)</td>
+<td style="text-align: left;"><code>960×960 mm</code> (módulo <code>320×160</code>)</td>
+<td style="text-align: left;">Clase <code>5V</code>, <code>8.5A</code> (<code>ICN1065L/C8365</code>)</td>
+<td style="text-align: left;"><code>5,000–6,000 nits</code></td>
+<td style="text-align: left;"><strong><code>800–850 W/m²</code></strong></td>
+<td style="text-align: left;">Base (<code>100%</code>)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Exterior cátodo común</strong></td>
+<td style="text-align: left;"><a href="https://asiavisionled.com/es/products/d-pro">D-PRO</a> (<code>DH6.67-PRO / DH8-PRO / DH10-PRO</code>)</td>
+<td style="text-align: left;"><code>960×960 mm</code> (módulo <code>480×320</code>)</td>
+<td style="text-align: left;"><strong><code>3.2V 9A</code> + <code>4.2V 13A</code></strong> (<code>ICN1065L</code>)</td>
+<td style="text-align: left;"><code>5,500–6,000 nits</code></td>
+<td style="text-align: left;"><strong><code>620 W/m²</code></strong></td>
+<td style="text-align: left;"><strong><code>−22.5% a −27.1%</code></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>COB exterior de alquiler</strong></td>
+<td style="text-align: left;"><code>ZH-PRO</code> (<code>ZH1.25–ZH2.6-PRO</code>, <code>4,000 nits</code>)</td>
+<td style="text-align: left;"><code>500×500 / 500×1000 mm</code></td>
+<td style="text-align: left;"><strong><code>3.2V 3A</code> + <code>4.2V 5A</code></strong> (<code>C8369</code>)</td>
+<td style="text-align: left;"><code>4,000 nits</code></td>
+<td style="text-align: left;"><strong><code>680 W/m²</code></strong></td>
+<td style="text-align: left;">COB exterior de alto brillo bajo <code>700 W/m²</code></td>
+</tr>
+</tbody>
+</table></div>
+<figure class="article-img">
+  <picture>
+    <source srcset="./images/led-display-common-cathode-4-2v-vs-5v-power-consumption-guide/cob-cv-pro-module-front-smooth-face.webp" type="image/webp">
+    <img src="/blog/images/led-display-common-cathode-4-2v-vs-5v-power-consumption-guide/cob-cv-pro-module-front-smooth-face.jpg" alt="Cara frontal de un módulo LED COB de paso fino con superficie mate oscura continua sin encapsulados SMD expuestos" width="1200" height="675" loading="lazy">
+  </picture>
+  <figcaption>Cara frontal de un módulo COB CV-PRO. Los módulos COB CV-PRO+ con fuente de cátodo común de 4.2 V registran 200 W/m² máximos en la tabla comparativa del artículo (foto de producto de Asia Vision).</figcaption>
+</figure>
+
+<div class="data-box">
+  <div class="data-box-title">Gráfico de datos de ingeniería 1</div>
+  <figure class="article-img">
+  <picture>
+    <source srcset="./images/led-display-common-cathode-4-2v-vs-5v-power-consumption-guide/led-display-common-cathode-4-2v-vs-5v-power-consumption-guide-data-chart-1-v1.webp" type="image/webp">
+    <img src="/blog/images/led-display-common-cathode-4-2v-vs-5v-power-consumption-guide/led-display-common-cathode-4-2v-vs-5v-power-consumption-guide-data-chart-1-v1.jpg" alt="Gráfico comparativo de consumo eléctrico máximo y promedio en W/m² entre series LED de ánodo común 5V y cátodo común 4.2V/3.2V" width="1200" height="675" loading="lazy">
+  </picture>
+  <figcaption>Gráfico 1: consumo verificado máximo y promedio en W/m² en la línea 2026 de Asia Vision, comparando ánodo común de 5.0V (E-Series) frente a cátodo común de 4.2V/3.2V (S-Series, D-PRO y COB CV-PRO+).</figcaption>
+</figure>
+</div>
+
+<h2>3. Por qué COB CV-PRO+ baja a 200 W/m² máx. entregando 700–1,500 nits</h2>
+<p>Observe con atención la fila de <strong>COB CV-PRO+</strong> en la tabla anterior:</p>
+<ul>
+<li>Las pantallas LED interiores estándar SMD de <code>5.0V</code> consumen <strong><code>560 W/m²</code></strong> máximos (<code>X-Series</code>).</li>
+<li>La serie COB flip-chip estándar de <code>4.2V</code> (<code>CV-PRO</code>) consume <strong><code>450 W/m²</code></strong> máximos (carril de <code>5A</code> por módulo).</li>
+<li><strong><code>COB CV-PRO+</code></strong> consume apenas <strong><code>200 W/m²</code> máximos</strong> (carril de <code>2.5A</code> por módulo), ¡mientras eleva el brillo hasta <strong><code>700 / 1,500 cd/m²</code></strong>!</li>
+</ul>
+<p>¿Cómo logra CV-PRO+ mayor brillo con menos de la mitad del vataje?</p>
+<ol>
+<li><strong>Geometría de electrodo flip-chip (sin hilos de oro ni cobre)</strong>: los chips LED convencionales generan sombra por los hilos de unión superiores y retienen calor a través del sustrato de zafiro aislante. Los diodos flip-chip se unen directamente a la pista de cobre de la PCB, mejorando la <strong>eficiencia de extracción luminosa</strong> y reduciendo la resistencia térmica.</li>
+<li><strong>Escalamiento de corriente a <code>2.5A</code> en cátodo común de 4.2V</strong>: dado que los diodos flip-chip emiten más lúmenes por miliamperio, el módulo alcanza <code>700 nits</code> en interiores (o <code>1,500 nits</code> en vestíbulos muy iluminados) con la mitad de corriente en el carril de <code>4.2V</code> (<code>2.5A</code> frente a <code>5.0A</code>).</li>
+</ol>
+<h2>4. Cálculo real de electricidad y climatización HVAC: sala de 20 m² / 50 m² vs. valla exterior de 100 m²</h2>
+<p>Un menor consumo por metro cuadrado ahorra dinero dos veces: primero en la <strong>factura eléctrica directa de la pantalla LED</strong> y, segundo, en la climatización HVAC del edificio (en interiores) o en el dimensionamiento de disyuntores y transformadores (en exteriores; consulte nuestra <a href="https://asiavisionled.com/blog/led-power-supply-guide">guía de fuentes de alimentación LED</a>).</p>
+<h3>Caso A: auditorio corporativo interior de 20 m² (<code>10 h/día</code>, <code>300 días/año</code> = <code>3,000 h/año</code>, <code>$0.15/kWh</code>)</h3>
+<ul>
+<li><strong>Opción 1 — Muro SMD de <code>5.0V</code> (<code>X-Series</code> a <code>560 W/m²</code> máx., <code>~190 W/m²</code> de carga media en video)</strong>:</li>
+<li>Capacidad eléctrica pico requerida: <code>20 m² × 560 W/m² = 11.2 kW</code>.</li>
+<li>Electricidad anual del muro (<code>190 W/m²</code> promedio): <code>20 × 0.190 kW × 3,000 h = 11,400 kWh/año</code> (<code>$1,710/año</code>).</li>
+<li>Carga adicional de enfriamiento HVAC (<code>1 W de calor ≈ 3.412 BTU/h</code>, asumiendo <code>COP = 3.0</code>): <code>11,400 ÷ 3.0 = 3,800 kWh/año</code> (<code>$570/año</code>).</li>
+<li><strong>Costo energético combinado</strong>: <strong><code>$2,280 / año</code></strong>.</li>
+<li><strong>Opción 2 — COB ultra-eco de cátodo común de <code>4.2V</code> (<code>CV-PRO+</code> a <code>200 W/m²</code> máx., <code>~75 W/m²</code> de carga media en video)</strong>:</li>
+<li>Capacidad eléctrica pico requerida: <code>20 m² × 200 W/m² = 4.0 kW</code> (<strong>disyuntor y UPS un <code>64.3%</code> más pequeños</strong>).</li>
+<li>Electricidad anual del muro (<code>75 W/m²</code> promedio): <code>20 × 0.075 kW × 3,000 h = 4,500 kWh/año</code> (<code>$675/año</code>).</li>
+<li>Carga adicional de enfriamiento HVAC (<code>COP = 3.0</code>): <code>4,500 ÷ 3.0 = 1,500 kWh/año</code> (<code>$225/año</code>).</li>
+<li><strong>Costo energético combinado</strong>: <strong><code>$900 / año</code></strong> — un ahorro de <strong><code>$1,380/año</code> (<code>$4,140</code> durante los 3 años de garantía estándar)</strong> solo en un muro compacto de 20 m², manteniendo la sala notablemente más fresca y silenciosa.</li>
+</ul>
+<h3>Caso B: valla exterior de autopista de 100 m² (<code>16 h/día</code>, <code>365 días/año</code> = <code>5,840 h/año</code>, <code>$0.16/kWh</code>)</h3>
+<ul>
+<li><strong>Serie anterior <code>A-Series AH8</code> (<code>800 W/m²</code> máx., <code>~280 W/m²</code> promedio)</strong>: <code>100 × 0.280 kW × 5,840 h = 163,520 kWh/año</code> = <strong><code>$26,163.20 / año</code></strong> (acometida pico de <code>80 kW</code>).</li>
+<li><strong>Cátodo común <code>D-PRO DH8-PRO</code> (<code>3.2V + 4.2V</code>, <code>620 W/m²</code> máx., <code>~210 W/m²</code> promedio)</strong>: <code>100 × 0.210 kW × 5,840 h = 122,640 kWh/año</code> = <strong><code>$19,622.40 / año</code></strong> (acometida pico de <code>62 kW</code>).</li>
+<li><strong>Ahorro neto</strong>: <strong><code>$6,540.80 / año</code></strong> (<code>$19,622</code> en 3 años) además de <strong><code>18 kW</code> menos de demanda pico en el transformador</strong>.</li>
+</ul>
+<figure class="article-img">
+  <picture>
+    <source srcset="./images/led-display-common-cathode-4-2v-vs-5v-power-consumption-guide/eh-pro-cob-outdoor-cabinet-side-profile-90mm.webp" type="image/webp">
+    <img src="/blog/images/led-display-common-cathode-4-2v-vs-5v-power-consumption-guide/eh-pro-cob-outdoor-cabinet-side-profile-90mm.jpg" alt="Gabinete LED COB exterior negro visto de perfil en ángulo con cuerpo delgado de aluminio fundido a presión" width="1200" height="675" loading="lazy">
+  </picture>
+  <figcaption>Perfil lateral de un gabinete COB exterior EH-PRO. Los gabinetes exteriores D-PRO con alimentación de cátodo común alcanzan 620 W/m² máximos en la comparativa medida del artículo (foto de producto de Asia Vision).</figcaption>
+</figure>
+
+<div class="data-box">
+  <div class="data-box-title">Gráfico de datos de ingeniería 2</div>
+  <figure class="article-img">
+  <picture>
+    <source srcset="./images/led-display-common-cathode-4-2v-vs-5v-power-consumption-guide/led-display-common-cathode-4-2v-vs-5v-power-consumption-guide-data-chart-2-v1.webp" type="image/webp">
+    <img src="/blog/images/led-display-common-cathode-4-2v-vs-5v-power-consumption-guide/led-display-common-cathode-4-2v-vs-5v-power-consumption-guide-data-chart-2-v1.jpg" alt="Gráfico que muestra el ahorro en carga eléctrica y capacidad de enfriamiento HVAC para una sala de juntas interior de 50 m² y una valla exterior de 100 m²" width="1200" height="675" loading="lazy">
+  </picture>
+  <figcaption>Gráfico 2: ahorro en carga eléctrica y disipación térmica HVAC para una sala de juntas interior de 50 m² y un muro DOOH exterior de 100 m² usando carriles de cátodo común (datos 2026 de Asia Vision).</figcaption>
+</figure>
+</div>
+
+<h2>5. Reglas prácticas de compra y compatibilidad de fuentes de poder</h2>
+<p>Antes de cambiar la especificación de un proyecto de <code>5.0V</code> a <code>4.2V</code> o <code>3.2V + 4.2V</code> de cátodo común, confirme tres detalles de ingeniería con la <a href="https://asiavisionled.com/es/factory/">fábrica de Asia Vision en Shenzhen</a>:</p>
+<ol>
+<li><strong>Las fuentes de doble salida (<code>3.2V + 4.2V</code>) no son intercambiables con fuentes de <code>5.0V</code></strong>: nunca instale una fuente de repuesto de <code>5.0V</code> en un gabinete de cátodo común de <code>3.2V + 4.2V</code> (<code>DH6.67-PRO</code> / <code>DH8-PRO</code> / <code>ZH-PRO</code>) ni en un gabinete de <code>4.2V</code> (<code>S-Series</code> / <code>CV-PRO</code>). Pida siempre entre un <strong>2% y un 3% de fuentes de repuesto del mismo voltaje</strong> en el envío inicial (consulte nuestra <a href="https://asiavisionled.com/es/blog/how-to-choose-led-display-supplier-china-2026">guía de lista de repuestos BOM</a>).</li>
+<li><strong>Verifique la temperatura superficial real de la pantalla LED</strong>: como los muros de cátodo común disipan entre un <code>22% y un 64%</code> menos calor en la PCB, las instalaciones cercanas al público (<a href="https://asiavisionled.com/es/products/cob-cv-pro">COB CV-PRO</a>) se mantienen más próximas a la temperatura ambiente, evitando calor radiante incómodo junto a la mesa y reduciendo la deriva térmica de color (conservación de vida útil <code>L70</code>).</li>
+<li><strong>Confirme la cobertura de la garantía estándar de 3 años</strong>: todos los sistemas LED de cátodo común y ánodo común de Asia Vision —incluidos <code>S-Series</code>, <code>D-PRO</code>, <code>COB CV-PRO</code> y <code>COB CV-PRO+</code>— se someten a un envejecimiento de <strong>72 horas</strong> antes del despacho y cuentan con nuestra <strong>garantía estándar de 3 años</strong>.</li>
+</ol>
+<figure class="article-img">
+  <picture>
+    <source srcset="./images/led-display-common-cathode-4-2v-vs-5v-power-consumption-guide/aging-test-wall-72h.webp" type="image/webp">
+    <img src="/blog/images/led-display-common-cathode-4-2v-vs-5v-power-consumption-guide/aging-test-wall-72h.jpg" alt="Paneles de pantalla LED ejecutando una prueba de envejecimiento verde de 72 horas en la fábrica de Asia Vision en Shenzhen" width="1206" height="679" loading="lazy">
+  </picture>
+  <figcaption>Muro de prueba de envejecimiento de 72 horas en la fábrica de Asia Vision en Shenzhen. Cada lote de producción completa un ciclo de quemado y verificación de uniformidad antes del envío bajo la garantía estándar de 3 años (foto de fábrica de Asia Vision).</figcaption>
+</figure>
+    <section id="faq">
+<h2>Preguntas frecuentes (FAQ)</h2>
+<div class="faq-item">
+  <div class="faq-q">P1: ¿La tecnología de cátodo común solo existe en pantallas LED COB o Asia Vision también la ofrece en SMD?</div>
+  <div class="faq-a"><p>Asia Vision ofrece carriles de alimentación de cátodo común <strong>tanto en COB como en SMD</strong>. En SMD interior, nuestras series de alquiler para escenarios <a href="https://asiavisionled.com/es/products/s-series">S-Series</a> y <code>EP-Series</code> operan a <code>4.2V</code> (<code>460 W/m²</code> máx. frente a <code>680 W/m²</code> en la serie <code>E-Series</code> de <code>5.0V</code>), y nuestros paneles fijos interiores <code>M-PRO</code> / <code>R-PRO</code> también emplean carriles de 4.2V (560 W/m²). En SMD exterior, los modelos <a href="https://asiavisionled.com/es/products/d-pro">D-PRO</a> <code>DH6.67-PRO</code>, <code>DH8-PRO</code> y <code>DH10-PRO</code> usan alimentación de cátodo común de doble voltaje 3.2V + 4.2V (620 W/m² máx. frente a <code>800–850 W/m²</code>).</p></div>
+</div>
+<div class="faq-item">
+  <div class="faq-q">P2: ¿Por qué el D-PRO DH6.67-PRO utiliza 3.2V 9A + 4.2V 13A mientras el CV-PRO+ usa un único carril de 4.2V 2.5A?</div>
+  <div class="faq-a"><p>Las pantallas LED exteriores de alto brillo (<code>5,500–6,000 nits</code>) manejan corrientes mucho más altas en el canal rojo (9A por módulo) que las pantallas interiores de 700 nits (2.5A en total). Separar el bus exterior en carriles dedicados de 3.2V (rojo) y <code>4.2V</code> (verde/azul) maximiza el ahorro energético a <code>6,000 nits</code>, mientras que el COB flip-chip interior de muy baja corriente (CV-PRO+ a 2.5A) ya alcanza 200 W/m² máx. con un carril simplificado de 4.2V.</p></div>
+</div>
+<div class="faq-item">
+  <div class="faq-q">P3: ¿El cátodo común reduce los costos de aire acondicionado y de interruptores eléctricos en mi instalación?</div>
+  <div class="faq-a"><p>Sí. Cada vatio ahorrado en el muro LED (200 W/m² en COB CV-PRO+ frente a 560 W/m² en SMD de 5.0V) reduce directamente tanto la capacidad requerida de disyuntores de CA (permitiendo alimentadores y respaldo UPS un <code>64%</code> más pequeños) como la carga térmica del sistema HVAC del edificio.</p></div>
+</div>
+</section>
+    <section class="sources">
+  <h3>Fuentes de ingeniería y estándares de verificación</h3>
+  <ul>
+    <li>Listas de materiales (BOM) de ingeniería 2026 de Asia Vision Technology, facturas proforma y registros de control de calidad de la fábrica de 5,000 m² en Shenzhen (<a href="https://asiavisionled.com/es/factory/">Resumen de fábrica</a>).</li>
+    <li>Protocolo de envejecimiento continuo de 72 horas y calibración de balance de blancos (garantía estándar de 3 años).</li>
+    <li>Documentación de referencia de controladores y componentes asociados: especificaciones verificadas de NovaStar y NationStar.</li>
+  </ul>
+</section>
+    <section class="related-links">
+  <h3>Productos y guías de ingeniería relacionados de Asia Vision</h3>
+  <ul>
+    <li><a href="https://asiavisionled.com/es/products/d-pro">Serie exterior de servicio frontal D-PRO</a></li>
+    <li><a href="https://asiavisionled.com/es/products/cob-z">Serie ZH / ZH-PRO</a></li>
+    <li><a href="https://asiavisionled.com/es/products/e-pro">Serie E</a></li>
+    <li><a href="https://asiavisionled.com/es/products/s-series">Serie S</a></li>
+    <li><a href="https://asiavisionled.com/es/products/x-series">Serie X</a></li>
+    <li><a href="https://asiavisionled.com/es/products/cob-cv-pro">COB CV-PRO</a></li>
+  </ul>
+</section>
+    <section class="author-bio">
+  <div>
+    <strong>Equipo de ingeniería y soluciones de Asia Vision LED</strong> — Publicado por nuestro equipo de fabricación e ingeniería preventa en Shenzhen (planta de 5,000 m², 8 líneas IC + 7 líneas SMT, sala limpia COB Class 10,000). Todas las especificaciones, consumos y relaciones de embalaje proceden de listas de materiales verificadas de fábrica 2026 respaldadas por nuestra garantía estándar de 3 años.
+  </div>
+</section>
+    <p class="price-note" style="font-size:0.85rem;color:#475569;margin-top:12px;"><em>Nota sobre las cifras de referencia:</em> todos los valores indicativos en USD/m², configuraciones de embalaje y cifras ópticas o eléctricas de esta guía y sus gráficos son referencias orientativas FOB directas de fábrica en Shenzhen basadas en configuraciones de muestra 2026 y no constituyen una oferta comercial vinculante; las especificaciones finales, condiciones de embalaje y precios se confirman por proyecto mediante una factura proforma escrita.</p>
+<section class="cta-box">
+  <h2>Solicite una comparativa de consumo y ROI de cátodo común para su proyecto</h2>
+  <p>¿Está evaluando pantallas LED de cátodo común 4.2V / 3.2V frente a 5.0V para una sala de juntas, una flota de alquiler o una valla exterior? <a href="https://asiavisionled.com/es/contact">Contacte con el equipo de ingeniería de Asia Vision</a> indicando el tamaño objetivo, el paso de píxel y las horas diarias de uso. Prepararemos un cuadro comparativo de carga en kW, costo anual en kWh y cotización directa de fábrica respaldada por nuestra garantía estándar de 3 años.</p>
+  <div class="cta-actions">
+    <a class="btn-primary" href="https://asiavisionled.com/es/contact">Solicitar cotización técnica</a>
+    <a class="btn-secondary" href="https://wa.me/8617276665558" target="_blank" rel="noopener">Chatear por WhatsApp</a>
+  </div>
+</section>
+  
+    <section class="related-guides" aria-label="Guías técnicas relacionadas" style="background:var(--card,#fff);border:1px solid var(--border,#e2e8f0);border-radius:var(--radius,12px);padding:20px 24px;margin:28px 0;">
+      <h2 style="font-size:1.15rem;margin:0 0 12px;color:var(--navy,#0A1F44);">Guías técnicas relacionadas</h2>
+      <ul style="margin:0;padding-left:20px;">
+      <li style="margin:6px 0;"><a href="/es/blog/led-display-common-cathode-vs-common-anode-energy-savings-thermal-guide">LED de cátodo común vs. ánodo común: ahorro de energía y HVAC</a></li>
+      <li style="margin:6px 0;"><a href="/es/blog/common-cathode-vs-common-anode-led-display-power-voltage-guide">Pantallas LED de cátodo común vs. ánodo común: física de doble voltaje, potencia pico y cálculo energético a 5 años</a></li>
+      </ul>
+    </section>
+</main>
+
+  <footer class="site-footer">
+    <p>© 2026 Asia Vision Technology Co., Ltd. Shenzhen, China. | <a href="/es/products-v2">Productos</a> &middot; <a href="/es/blog/">Blog</a> &middot; <a href="/es/contact">Contacto</a></p>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/8617276665558" target="_blank" rel="noopener" aria-label="Chatear por WhatsApp">
+    WhatsApp Ingeniería
+  </a>
+</body>
+</html>

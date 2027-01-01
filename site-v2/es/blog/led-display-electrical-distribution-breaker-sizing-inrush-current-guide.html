@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="es" data-locale-code="es" data-public-prefix="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guía de distribución eléctrica CA, dimensionamiento de interruptores y arranque secuencial para pantallas LED (2026) | Asia Vision Technology</title>
+  <meta name="description" content="Aprenda a dimensionar interruptores termomagnéticos (regla 125%/80% NEC e IEC), elegir curvas Tipo C/D frente a la corriente de irrupción y diseñar cuadros de arranque secuencial PLC para pantallas LED.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/es/blog/led-display-electrical-distribution-breaker-sizing-inrush-current-guide">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Asia Vision Technology">
+  <meta property="og:title" content="Guía de distribución eléctrica CA, dimensionamiento de interruptores y arranque secuencial para pantallas LED (2026)">
+  <meta property="og:description" content="Aprenda a dimensionar interruptores termomagnéticos (regla 125%/80% NEC e IEC), elegir curvas Tipo C/D frente a la corriente de irrupción y diseñar cuadros de arranque secuencial PLC para pantallas LED.">
+  <meta property="og:url" content="https://asiavisionled.com/es/blog/led-display-electrical-distribution-breaker-sizing-inrush-current-guide">
+  <meta property="og:image" content="https://asiavisionled.com/blog/images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/led-wall-electrical-distribution-breaker-sizing-hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Guía de distribución eléctrica CA, dimensionamiento de interruptores y arranque secuencial para pantallas LED (2026)">
+  <meta name="twitter:description" content="Aprenda a dimensionar interruptores termomagnéticos (regla 125%/80% NEC e IEC), elegir curvas Tipo C/D frente a la corriente de irrupción y diseñar cuadros de arranque secuencial PLC para pantallas LED.">
+  <meta name="twitter:image" content="https://asiavisionled.com/blog/images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/led-wall-electrical-distribution-breaker-sizing-hero.jpg">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Guía de distribución eléctrica CA, dimensionamiento de interruptores y arranque secuencial para pantallas LED (2026)", "description": "Aprenda a dimensionar interruptores termomagnéticos (regla 125%/80% NEC e IEC), elegir curvas Tipo C/D frente a la corriente de irrupción y diseñar cuadros de arranque secuencial PLC para pantallas LED.", "image": "https://asiavisionled.com/blog/images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/led-wall-electrical-distribution-breaker-sizing-hero.jpg", "author": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com/"}, "publisher": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com/", "logo": {"@type": "ImageObject", "url": "https://asiavisionled.com/favicon.ico"}}, "datePublished": "2026-11-20", "dateModified": "2026-11-20", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://asiavisionled.com/es/blog/led-display-electrical-distribution-breaker-sizing-inrush-current-guide"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Puedo dimensionar los interruptores según la «potencia promedio» en lugar de la «potencia máxima»?", "acceptedAnswer": {"@type": "Answer", "text": "No. Dimensione siempre los circuitos derivados, alimentadores y cables para el 100 % de la potencia máxima nominal (más el margen continuo del 125 %). Un fallo de software, un patrón de prueba totalmente blanco durante la calibración o un anuncio diurno brillante pueden llevar la pantalla LED a carga blanca completa durante periodos prolongados."}}, {"@type": "Question", "name": "¿Por qué se recomienda un cuadro de distribución PLC por encima de 10 kW?", "acceptedAnswer": {"@type": "Answer", "text": "Un cuadro de distribución eléctrica PLC automatiza la secuencia escalonada de encendido y apagado, integra el control remoto mediante la tarjeta multifunción NovaStar o el sistema de gestión del edificio e incluye protección integrada contra sobretensión, subtensión y pérdida de fase."}}, {"@type": "Question", "name": "¿Asia Vision suministra cuadros de distribución CA precableados?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Asia Vision Technology suministra armarios de distribución PLC trifásicos y monofásicos a medida adaptados al voltaje de su región (120/208 V en Norteamérica o 230/400 V en UE/APAC/Oriente Medio), junto con diagramas eléctricos; tenga en cuenta que la aprobación eléctrica final en obra debe realizarla siempre un electricista local autorizado conforme a la normativa vigente."}}, {"@type": "Question", "name": "¿Cuánta infraestructura eléctrica ahorra CV-PRO+ frente a un SMD interior estándar?", "acceptedAnswer": {"@type": "Answer", "text": "Con 200 W/m² frente a 560 W/m² (M-PRO/R-PRO), una pantalla LED CV-PRO+ de 12 m² cabe en un solo circuito de 230 V / 16 A (2.400 W pico), mientras que una pantalla LED de 12 m² y 560 W/m² (6.720 W pico) requiere tres circuitos dedicados de 16 A (límite de 2.650 W cada uno)."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://asiavisionled.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://asiavisionled.com/es/blog/"}, {"@type": "ListItem", "position": 3, "name": "Guía de distribución eléctrica CA, dimensionamiento de interruptores y arranque secuencial para pantallas LED (2026)", "item": "https://asiavisionled.com/es/blog/led-display-electrical-distribution-breaker-sizing-inrush-current-guide"}]}</script>
+  <style>
+:root {
+  --navy: #0A1F44;
+  --navy-light: #132F63;
+  --orange: #FF6B35;
+  --orange-dark: #E55A2B;
+  --bg: #F8FAFC;
+  --card: #FFFFFF;
+  --text: #1E293B;
+  --muted: #64748B;
+  --border: #E2E8F0;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.72;
+  font-size: 16px;
+}
+a { color: var(--orange); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.site-header {
+  background: var(--navy);
+  color: #fff;
+  padding: 16px 24px;
+  border-bottom: 3px solid var(--orange);
+}
+.site-header-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.brand { font-size: 1.25rem; font-weight: 700; color: #fff; letter-spacing: 0.3px; }
+.brand span { color: var(--orange); }
+.nav-links { display: flex; gap: 20px; font-size: 0.95rem; }
+.nav-links a { color: #E2E8F0; font-weight: 500; }
+.nav-links a:hover { color: var(--orange); text-decoration: none; }
+.breadcrumb {
+  max-width: 960px;
+  margin: 20px auto 0;
+  padding: 0 20px;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+.breadcrumb a { color: var(--navy-light); font-weight: 500; }
+.breadcrumb span.sep { margin: 0 8px; color: #94A3B8; }
+.hero {
+  max-width: 960px;
+  margin: 16px auto 24px;
+  padding: 32px 28px;
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+  color: #fff;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(10, 31, 68, 0.14);
+}
+.hero-badge {
+  display: inline-block;
+  background: var(--orange);
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+.hero h1 {
+  font-size: clamp(1.65rem, 3vw, 2.25rem);
+  line-height: 1.25;
+  margin-bottom: 14px;
+  font-weight: 800;
+}
+.hero-meta {
+  font-size: 0.9rem;
+  color: #CBD5E1;
+  margin-bottom: 22px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.hero-media {
+  margin-top: 12px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #071530;
+  border: 1px solid rgba(255,255,255,0.12);
+}
+.hero-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.hero-caption {
+  padding: 10px 14px;
+  font-size: 0.85rem;
+  color: #CBD5E1;
+  background: rgba(7, 21, 48, 0.85);
+}
+.article {
+  max-width: 960px;
+  margin: 0 auto 56px;
+  padding: 36px 32px;
+  background: var(--card);
+  border-radius: 14px;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+  border: 1px solid var(--border);
+}
+.article h2 {
+  color: var(--navy);
+  font-size: 1.48rem;
+  margin: 34px 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #F1F5F9;
+  line-height: 1.3;
+}
+.article h3 {
+  color: var(--navy-light);
+  font-size: 1.15rem;
+  margin: 22px 0 10px;
+}
+.article p { margin-bottom: 14px; }
+.article ul, .article ol { margin: 0 0 16px 24px; }
+.article li { margin-bottom: 8px; }
+.article code {
+  background: #F1F5F9;
+  color: var(--navy);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.9em;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+.data-box {
+  background: #F0F6FF;
+  border-left: 4px solid var(--orange);
+  padding: 18px 22px;
+  border-radius: 0 10px 10px 0;
+  margin: 0 0 26px;
+  color: var(--navy);
+}
+.data-box strong { color: var(--navy); }
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 20px 0 24px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+.table-wrap table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  min-width: 600px;
+}
+.table-wrap th {
+  background: var(--navy);
+  color: #fff;
+  text-align: left;
+  padding: 11px 14px;
+  font-weight: 600;
+}
+.table-wrap td {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+.table-wrap tr:nth-child(even) td { background: #F8FAFC; }
+.article-img {
+  margin: 24px 0;
+  background: #F8FAFC;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.article-img img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.article-img figcaption {
+  padding: 10px 16px;
+  font-size: 0.87rem;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+  background: #fff;
+}
+.faq-item {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin-bottom: 14px;
+  background: #FAFCFF;
+}
+.faq-q {
+  color: var(--navy);
+  font-weight: 700;
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+}
+.faq-a { color: var(--text); margin-bottom: 0; }
+.sources {
+  margin-top: 32px;
+  padding: 20px 22px;
+  background: #F8FAFC;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+.sources h2 { margin-top: 0; font-size: 1.18rem; border-bottom: none; padding-bottom: 4px; }
+.sources ul { margin-bottom: 0; font-size: 0.92rem; }
+.related-links {
+  margin-top: 28px;
+  padding: 20px 22px;
+  background: #F0F6FF;
+  border-radius: 10px;
+  border: 1px solid #DBEAFE;
+}
+.related-links h2 { margin-top: 0; font-size: 1.18rem; border-bottom: none; padding-bottom: 4px; }
+.related-links ul { margin-bottom: 0; }
+.author-bio {
+  margin-top: 28px;
+  padding: 20px 22px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.author-bio-title { font-weight: 700; color: var(--navy); font-size: 1rem; }
+.author-bio p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+.cta-box {
+  margin-top: 32px;
+  padding: 28px 26px;
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+  color: #fff;
+  border-radius: 12px;
+  border-left: 5px solid var(--orange);
+}
+.cta-box h2 { color: #fff; margin: 0 0 10px; border: none; padding: 0; font-size: 1.35rem; }
+.cta-box p { color: #E2E8F0; margin-bottom: 18px; }
+.cta-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.cta-btn {
+  display: inline-block;
+  background: var(--orange);
+  color: #fff !important;
+  font-weight: 700;
+  padding: 11px 22px;
+  border-radius: 8px;
+  text-decoration: none !important;
+}
+.cta-btn:hover { background: var(--orange-dark); }
+.cta-btn-outline {
+  display: inline-block;
+  background: transparent;
+  color: #fff !important;
+  border: 1.5px solid rgba(255,255,255,0.65);
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none !important;
+}
+.cta-btn-outline:hover { border-color: #fff; background: rgba(255,255,255,0.1); }
+.site-footer {
+  background: var(--navy);
+  color: #CBD5E1;
+  text-align: center;
+  padding: 26px 20px;
+  font-size: 0.88rem;
+}
+.site-footer a { color: var(--orange); }
+.wa-float {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 999;
+  background: #25D366;
+  color: #fff !important;
+  font-weight: 700;
+  font-size: 0.92rem;
+  padding: 12px 18px;
+  border-radius: 999px;
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.38);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none !important;
+}
+.wa-float:hover { background: #1EBE5D; }
+@media (max-width: 720px) {
+  .hero { margin: 12px 12px 18px; padding: 22px 18px; }
+  .article { margin: 0 12px 40px; padding: 22px 18px; }
+}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/es/">ASIA <span>VISION</span></a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="/es/products-v2">Productos</a>
+        <a href="/es/cases/">Proyectos</a>
+        <a href="/es/factory/">Fábrica y capacidad</a>
+        <a href="/es/blog/">Blog</a>
+        <a class="nav-cta" href="/es/contact">Solicitar cotización</a>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="breadcrumb" aria-label="Ruta de navegación">
+    <a href="https://asiavisionled.com/es/">Inicio</a>
+    <span class="sep">/</span>
+    <a href="https://asiavisionled.com/es/blog/">Blog</a>
+    <span class="sep">/</span>
+    <span>Guía de distribución eléctrica CA, dimensionamiento de interruptores y arranque secuencial para pantallas LED (2026)</span>
+  </nav>
+
+  <header class="hero">
+    <span class="hero-badge">Ingeniería eléctrica y MEP</span>
+    <h1>Guía de distribución eléctrica CA, dimensionamiento de interruptores y arranque secuencial para pantallas LED (2026)</h1>
+    <div class="hero-meta">
+      <span>Publicado: 20 de noviembre de 2026</span>
+      <span>Tiempo de lectura: 6 min (1.349 palabras)</span>
+      <span>Por el equipo de ingeniería de Asia Vision</span>
+    </div>
+    <figure class="hero-media"><picture><source srcset="./images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/led-wall-electrical-distribution-breaker-sizing-hero.webp" type="image/webp"><img src="/blog/images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/led-wall-electrical-distribution-breaker-sizing-hero.jpg" alt="Parte trasera de una gran pantalla LED de concierto durante el montaje: técnicos trabajando en el cableado de señal y alimentación detrás de los gabinetes montados bajo iluminación de escenario" loading="eager"></picture><figcaption class="hero-caption">Parte trasera de una pantalla LED de concierto durante el montaje: el cableado de señal y alimentación, la parte del sistema que decide si la pantalla dispara sus interruptores al encenderse. Esta guía dimensiona los interruptores y secuencia el arranque para evitarlo (biblioteca de casos de Asia Vision).</figcaption></figure>
+  </header>
+
+  <main class="article">
+    <div class="data-box"><p><strong>Respuesta rápida:</strong> Incluso cuando la potencia operativa de una pantalla LED está cómodamente por debajo del amperaje nominal de un interruptor termomagnético, accionar un solo interruptor principal puede disparar el tablero al instante debido a la <strong>corriente capacitiva de irrupción de las fuentes conmutadas (SMPS)</strong>. Una distribución de CA correcta sigue tres reglas: (1) aplicar la <strong>regla de carga continua NEC del 125 % / 80 %</strong> (o el factor práctico IEC de 0,8) para que la corriente continua nunca supere el 80 % de la capacidad nominal del interruptor; (2) elegir interruptores automáticos en miniatura <strong>IEC 60898-1 Tipo C (5–10×In) o Tipo D (10–20×In)</strong> en lugar del Tipo B residencial; y (3) instalar un <strong>cuadro PLC de encendido secuencial por etapas</strong> en pantallas LED que superen los ~10 kW de carga pico.</p></div><section><h2>Por qué las pantallas LED disparan interruptores subdimensionados</h2><p>Una pantalla LED no es un calentador resistivo: es una matriz de decenas o cientos de fuentes de alimentación conmutadas (SMPS). Dos comportamientos eléctricos suelen tomar por sorpresa a los electricistas generales:</p>
+<ol>
+<li><strong>Calentamiento por carga continua (≥3 horas):</strong> Las pantallas comerciales suelen funcionar de 8 a 24 horas al día. Según el estándar de carga continua del <strong>National Electrical Code (NEC)</strong> explicado en la <a href="https://library.e.abb.com/public/dfd81f0d5f1f4f09b89a42b4b67d1fc4/61914333_circuit_breaker_ratings3-5.pdf">guía de aplicación de interruptores de ABB</a> y en las <a href="https://industrialmonitordirect.com/blogs/knowledgebase/nec-panel-sizing-80-vs-125-continuous-load-rule-explained">referencias de dimensionamiento NEC 80 % frente a 125 %</a>, un interruptor estándar clasificado al 80 % debe dimensionarse al menos al <strong>125 % de la corriente continua</strong> (matemáticamente equivalente a limitar la carga continua al <strong>80 % de la capacidad nominal del interruptor</strong>). Del mismo modo, las <a href="https://industrialmonitordirect.com/blogs/knowledgebase/mcb-sizing-and-trip-curve-selection-iec-60898-reference-guide">directrices de dimensionamiento IEC 60898-1</a> recomiendan un <strong>factor de reducción práctico de 0,80</strong> dentro de tableros de distribución cerrados.</li>
+<li><strong>Corriente capacitiva de irrupción en arranque en frío:</strong> En el milisegundo en que se conecta la alimentación, todos los condensadores principales de las SMPS se cargan simultáneamente, generando un breve pico de corriente varias veces superior a la corriente de régimen permanente. Según la norma <strong>IEC 60898-1</strong> —tal como resumen <a href="https://blog.se.com/energy-management-energy-efficiency/energy-regulations/2014/02/06/iec-60898-1-iec-60947-2-tale-two-standards/">Schneider Electric</a> y la <a href="https://adepatrade.com/choosing-lv-circuit-breakers-mcb-mccb-acb/">guía de interruptores de baja tensión de AdepaTrade</a>— las curvas de disparo magnético MCB se dividen en:<br/>
+   - <strong>Tipo B (<code>3–5 × In</code>):</strong> Diseñado para cargas resistivas; suele provocar disparos intempestivos en bancos de SMPS de pantallas LED.<br/>
+   - <strong>Tipo C (<code>5–10 × In</code>):</strong> Opción comercial estándar para circuitos derivados de pantallas LED con corriente de irrupción moderada.<br/>
+   - <strong>Tipo D (<code>10–20 × In</code>):</strong> Se utiliza para subalimentadores de alta irrupción cuando la impedancia del bucle de falla todavía permite una desconexión segura por cortocircuito.</li>
+</ol></section><section><h2>Área máxima de pantalla por circuito monofásico en las series de Asia Vision</h2><p>Usando un <strong>factor de potencia conservador (<code>PF = 0,90</code>)</strong> coherente con fuentes con PFC activo (verificado en las especificaciones de Asia Vision de <code>eficiencia &gt;90 %, PFC, 100–240 VCA</code>) y el <strong>límite de carga continua del 80 %</strong>:</p>
+<ul>
+<li><strong>Circuito 230 V / 16 A (UE/Reino Unido/APAC):</strong> Corriente continua máxima = <code>16 A × 0,80 = 12,8 A</code> → Potencia activa continua máxima = <code>230 V × 12,8 A × 0,90 = 2.650 W</code>.</li>
+<li><strong>Circuito 120 V / 20 A (Norteamérica):</strong> Corriente continua máxima = <code>20 A × 0,80 = 16,0 A</code> → Potencia activa continua máxima = <code>120 V × 16,0 A × 0,90 = 1.728 W</code>.</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Serie de Asia Vision</th>
+<th style="text-align: left;">Potencia máxima nominal (W/m²)</th>
+<th style="text-align: left;">Área máxima por circuito 230 V / 16 A (límite <code>2.650 W</code>)</th>
+<th style="text-align: left;">Área máxima por circuito 120 V / 20 A (límite <code>1.728 W</code>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong><code>CV-PRO+</code> (COB de consumo ultrabajo)</strong></td>
+<td style="text-align: left;"><strong>200</strong></td>
+<td style="text-align: left;"><strong>13,2 m²</strong></td>
+<td style="text-align: left;"><strong>8,6 m²</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>S-Series</code> (Renta interior 4,2 V)</strong></td>
+<td style="text-align: left;">460</td>
+<td style="text-align: left;">5,7 m²</td>
+<td style="text-align: left;">3,7 m²</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>M-PRO / R-PRO / X-Series</code></strong></td>
+<td style="text-align: left;">560</td>
+<td style="text-align: left;">4,7 m²</td>
+<td style="text-align: left;">3,0 m²</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>D-PRO</code> (Exterior cátodo común)</strong></td>
+<td style="text-align: left;">620</td>
+<td style="text-align: left;">4,2 m²</td>
+<td style="text-align: left;">2,7 m²</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>ZH / EH-PRO / EF</code> (COB exterior)</strong></td>
+<td style="text-align: left;">680</td>
+<td style="text-align: left;">3,8 m²</td>
+<td style="text-align: left;">2,5 m²</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>A-Series AH4 / AH5</code> (SMD exterior)</strong></td>
+<td style="text-align: left;">850</td>
+<td style="text-align: left;"><strong>3,1 m²</strong></td>
+<td style="text-align: left;"><strong>2,0 m²</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Regla práctica de conexión en cadena (daisy-chain):</em> No se base únicamente en el límite del interruptor; verifique también la <strong>capacidad nominal del cable puente de CA / conector PowerCON del gabinete</strong> (normalmente 16 A o 20 A por tramo) y mantenga cada cadena física por debajo del 80 % de la capacidad nominal de su conector.</p>
+<figure class="article-img"><picture><source srcset="./images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/d-pro-open-power-compartment-dual-psu-hub-board.webp" type="image/webp"><img src="/blog/images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/d-pro-open-power-compartment-dual-psu-hub-board.jpg" alt="Compartimento de alimentación abierto de un gabinete LED exterior D-PRO blanco de 960x960 mm con dos fuentes de alimentación negras, una placa HUB verde y cableado rojo y amarillo" loading="lazy"></picture><figcaption>Compartimento de alimentación abierto de un gabinete exterior D-PRO de 960 x 960 mm: dos fuentes de alimentación, una placa HUB verde y cableado codificado por colores en el canal central. Cada circuito derivado alimenta un número conocido de estas fuentes, que es la base para construir la tabla de área por circuito (foto de producto de Asia Vision).</figcaption></figure>
+<figure class="article-img"><picture><source srcset="./images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/led-display-electrical-distribution-breaker-sizing-inrush-current-guide-data-chart-1-v1.webp" type="image/webp"><img src="/blog/images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/led-display-electrical-distribution-breaker-sizing-inrush-current-guide-data-chart-1-v1.jpg" alt="Área máxima de pantalla LED por circuito monofásico 230 V/16 A y 120 V/20 A en las series de Asia Vision con la regla de carga continua del 80 %" loading="lazy"></picture><figcaption>Gráfico de datos 1: Área máxima de pantalla (m²) por circuito derivado monofásico de 230 V/16 A y 120 V/20 A bajo la regla de carga continua del 80 % (PF 0,9).</figcaption></figure></section><section><h2>Ejemplo práctico de distribución trifásica: valla LED exterior <code>D-PRO</code> de 24 m²</h2><p><strong>Resumen del proyecto:</strong></p>
+<ul>
+<li><strong>Pantalla LED:</strong> Valla exterior de mantenimiento frontal <code>D-PRO</code> de <code>6,0 m × 4,0 m</code> (<code>24,0 m²</code>, potencia máxima <code>620 W/m²</code>)</li>
+<li><strong>Suministro del sitio:</strong> Trifásico <code>400 V</code> línea a línea (<code>230 V</code> línea a neutro), <code>50 Hz</code>, <code>PF = 0,90</code></li>
+</ul>
+<h3>Verificación eléctrica paso a paso</h3>
+<ol>
+<li><strong>Potencia activa pico total:</strong> <code>24,0 m² × 620 W/m² = 14.880 W</code> (<code>14,88 kW</code>).</li>
+<li><strong>Corriente de línea trifásica equilibrada:</strong> <code>I_line = 14.880 W ÷ (1,732 × 400 V × 0,90) = 14.880 ÷ 623,52 = 23,86 A por fase</code></li>
+<li><strong>Aplicar margen de dimensionamiento continuo del 125 %:</strong> <code>23,86 A × 1,25 = 29,83 A</code> → Especifique un <strong>interruptor principal trifásico Tipo C/D de 32 A (o 40 A)</strong> (superando holgadamente los 29,83 A).</li>
+<li><strong>División en circuitos derivados y equilibrio de fases:</strong> Divida la pantalla LED de 24 m² en <strong>6 circuitos derivados monofásicos equilibrados de 230 V / 16 A Tipo C</strong> (2 circuitos por fase L1, L2 y L3; cada uno alimentando <code>4,0 m²</code> = <code>2.480 W</code> pico = <code>11,98 A</code> con PF 0,90, muy por debajo del límite del 80 % de <code>12,8 A</code>).</li>
+<li><strong>Encendido secuencial (contactor con temporizador PLC):</strong> Configure el cuadro de distribución con un <strong>retardo de contactor PLC de 3 etapas</strong> (intervalos de 2 a 5 segundos entre Etapa 1, Etapa 2 y Etapa 3) para que solo un tercio de las fuentes de alimentación se energice en cada instante, reduciendo el pico de irrupción de arranque en un <strong>67 %</strong>.</li>
+</ol>
+<figure class="article-img"><picture><source srcset="./images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/rigged-led-wall-rear-wiring-distribution-structure.webp" type="image/webp"><img src="/blog/images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/rigged-led-wall-rear-wiring-distribution-structure.jpg" alt="Parte trasera de una gran pantalla LED colgada en un recinto: estructura truss, parte posterior de los gabinetes y tendidos de distribución eléctrica" loading="lazy"></picture><figcaption>Parte trasera de una gran pantalla LED suspendida: estructura truss, parte posterior de los gabinetes y tendidos de distribución eléctrica. Una pantalla exterior de 24 m² como esta se alimenta mediante un interruptor principal trifásico de 32 A (o 40 A) dividido en seis circuitos derivados de 16 A con encendido secuencial en tres etapas (biblioteca de casos de Asia Vision).</figcaption></figure></section><section><h2>Puesta a tierra, protección contra sobretensiones (SPD) y consideraciones de RCD/GFCI</h2><ul>
+<li><strong>Tierra de protección obligatoria (PE):</strong> Cada fila de gabinetes de aluminio debe conectarse a una toma de tierra verificada para eliminar corrientes de fuga al tacto en el chasis y proteger los CI controladores LED sensibles frente a descargas electrostáticas (ESD).</li>
+<li><strong>Protección contra sobretensiones exteriores (SPD Tipo 1+2):</strong> Las fachadas exteriores y vallas de carretera requieren descargadores de sobretensión (SPD) para carril DIN dentro del armario de distribución de CA para absorber transitorios de conmutación de red y sobretensiones inducidas por rayos cercanos.</li>
+<li><strong>Dimensionamiento de diferenciales (RCD / RCCB):</strong> Las fuentes conmutadas generan de forma natural pequeñas corrientes de fuga a tierra de alta frecuencia (<code>0,5–1,5 mA</code> por fuente). Colocar más de 40 fuentes detrás de un único diferencial residencial de 30 mA garantiza prácticamente disparos intempestivos: divida las cargas en varios circuitos derivados y solicite a su electricista local autorizado que verifique la normativa residual IEC/NEC aplicable (incluida la compatibilidad de forma de onda Tipo A o Tipo F/B).</li>
+</ul>
+<figure class="article-img"><picture><source srcset="./images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/eh-pro-cabinet-rear-central-power-box-aviation-connectors.webp" type="image/webp"><img src="/blog/images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/eh-pro-cabinet-rear-central-power-box-aviation-connectors.jpg" alt="Parte trasera de un gabinete LED COB exterior EH-PRO negro sobre fondo blanco mostrando la caja de alimentación central, conectores de aviación y herrajes de bloqueo" loading="lazy"></picture><figcaption>Parte trasera de un gabinete COB exterior EH-PRO: caja de alimentación central y conectores de aviación para energía y señal. Las cajas selladas y los conectores con bloqueo son los puntos de instalación donde realmente se conectan la puesta a tierra y la protección contra sobretensiones (SPD) (foto de producto de Asia Vision).</figcaption></figure>
+<figure class="article-img"><picture><source srcset="./images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/die-cast-cabinet-rear-hub-board-psu-wiring.webp" type="image/webp"><img src="/blog/images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/die-cast-cabinet-rear-hub-board-psu-wiring.jpg" alt="Parte trasera de un gabinete LED de fundición negro con placa HUB central, tarjeta receptora verde, fuente de alimentación, cableado y un módulo LED montado en la esquina inferior derecha" loading="lazy"></picture><figcaption>Parte trasera de un gabinete LED de fundición con la placa HUB, tarjeta receptora, fuente de alimentación y cableado instalados. Dividir la pantalla LED en varios circuitos derivados —cada uno con su propio RCD/GFCI— evita que la fuga de una rama dispare toda la pantalla.</figcaption></figure>
+<figure class="article-img"><picture><source srcset="./images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/led-display-electrical-distribution-breaker-sizing-inrush-current-guide-data-chart-2-v1.webp" type="image/webp"><img src="/blog/images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/led-display-electrical-distribution-breaker-sizing-inrush-current-guide-data-chart-2-v1.jpg" alt="Umbrales de curva de disparo magnético de interruptores MCB IEC 60898-1 (Tipo B, Tipo C, Tipo D) para protección ante corriente de irrupción capacitiva de fuentes SMPS LED" loading="lazy"></picture><figcaption>Gráfico de datos 2: Multiplicadores de disparo magnético instantáneo de MCB IEC 60898-1 (Tipo B 3–5×In, Tipo C 5–10×In, Tipo D 10–20×In) para bancos SMPS de pantallas LED.</figcaption></figure></section><section id="faq"><h2>Preguntas frecuentes (FAQ)</h2><div class="faq-item"><h3 class="faq-q">¿Puedo dimensionar los interruptores según la «potencia promedio» en lugar de la «potencia máxima»?</h3><div class="faq-a"><p>No. Dimensione siempre los circuitos derivados, alimentadores y cables para el <strong>100 % de la potencia máxima nominal</strong> (más el margen continuo del 125 %). Un fallo de software, un patrón de prueba totalmente blanco durante la calibración o un anuncio diurno brillante pueden llevar la pantalla LED a carga blanca completa durante periodos prolongados.</p></div></div>
+<div class="faq-item"><h3 class="faq-q">¿Por qué se recomienda un cuadro de distribución PLC por encima de 10 kW?</h3><div class="faq-a"><p>Un cuadro de distribución eléctrica PLC automatiza la <strong>secuencia escalonada de encendido y apagado</strong>, integra el control remoto mediante la tarjeta multifunción NovaStar o el sistema de gestión del edificio e incluye protección integrada contra sobretensión, subtensión y pérdida de fase.</p></div></div>
+<div class="faq-item"><h3 class="faq-q">¿Asia Vision suministra cuadros de distribución CA precableados?</h3><div class="faq-a"><p>Sí. <a href="https://asiavisionled.com/es/">Asia Vision Technology</a> suministra armarios de distribución PLC trifásicos y monofásicos a medida adaptados al voltaje de su región (<code>120/208 V</code> en Norteamérica o <code>230/400 V</code> en UE/APAC/Oriente Medio), junto con diagramas eléctricos; tenga en cuenta que la aprobación eléctrica final en obra debe realizarla siempre un electricista local autorizado conforme a la normativa vigente.</p></div></div>
+<div class="faq-item"><h3 class="faq-q">¿Cuánta infraestructura eléctrica ahorra <code>CV-PRO+</code> frente a un SMD interior estándar?</h3><div class="faq-a"><p>Con <code>200 W/m²</code> frente a <code>560 W/m²</code> (<code>M-PRO/R-PRO</code>), una pantalla LED <code>CV-PRO+</code> de 12 m² cabe en un <strong>solo circuito de 230 V / 16 A</strong> (<code>2.400 W</code> pico), mientras que una pantalla LED de 12 m² y <code>560 W/m²</code> (<code>6.720 W</code> pico) requiere <strong>tres circuitos dedicados de 16 A</strong> (límite de <code>2.650 W</code> cada uno).</p></div></div></section>
+    <section class="sources"><h2>Fuentes verificadas y referencias técnicas</h2><ul><li><a href="https://library.e.abb.com/public/dfd81f0d5f1f4f09b89a42b4b67d1fc4/61914333_circuit_breaker_ratings3-5.pdf" target="_blank" rel="noopener">Guía de aplicación de interruptores automáticos de ABB</a> — <span>https://library.e.abb.com/public/dfd81f0d5f1f4f09b89a42b4b67d1fc4/61914333_circuit_breaker_ratings3-5.pdf</span></li><li><a href="https://industrialmonitordirect.com/blogs/knowledgebase/nec-panel-sizing-80-vs-125-continuous-load-rule-explained" target="_blank" rel="noopener">Referencias de dimensionamiento NEC 80 % frente a 125 %</a> — <span>https://industrialmonitordirect.com/blogs/knowledgebase/nec-panel-sizing-80-vs-125-continuous-load-rule-explained</span></li><li><a href="https://industrialmonitordirect.com/blogs/knowledgebase/mcb-sizing-and-trip-curve-selection-iec-60898-reference-guide" target="_blank" rel="noopener">Directrices de dimensionamiento IEC 60898-1</a> — <span>https://industrialmonitordirect.com/blogs/knowledgebase/mcb-sizing-and-trip-curve-selection-iec-60898-reference-guide</span></li><li><a href="https://blog.se.com/energy-management-energy-efficiency/energy-regulations/2014/02/06/iec-60898-1-iec-60947-2-tale-two-standards/" target="_blank" rel="noopener">Schneider Electric</a> — <span>https://blog.se.com/energy-management-energy-efficiency/energy-regulations/2014/02/06/iec-60898-1-iec-60947-2-tale-two-standards/</span></li><li><a href="https://adepatrade.com/choosing-lv-circuit-breakers-mcb-mccb-acb/" target="_blank" rel="noopener">Guía de interruptores de baja tensión de AdepaTrade</a> — <span>https://adepatrade.com/choosing-lv-circuit-breakers-mcb-mccb-acb/</span></li><li><a href="https://asiavisionled.com/es/" target="_blank" rel="noopener">Asia Vision Technology</a> — <span>https://asiavisionled.com/</span></li><li><a href="https://asiavisionled.com/es/factory/" target="_blank" rel="noopener">Planta de Shenzhen</a> — <span>https://asiavisionled.com/factory</span></li></ul></section>
+    <section class="related-links"><h2>Guías de ingeniería relacionadas</h2><ul><li><a href="/es/blog/90-degree-corner-led-display-chamfered-cabinet-splicing-guide">Pantallas LED de esquina sin costuras de 90°: ingeniería de gabinetes biselados a 45°, sobrecoste y guía de empalme (2026)</a></li><li><a href="/es/blog/gob-led-display-encapsulation-rental-s-series-vs-ep-vs-x-series-guide">Pantallas LED GOB (Glue-on-Board) para renta y muros comerciales: prima de coste, retorno TCO y guía de series (2026)</a></li><li><a href="/blog/outdoor-led-display-768x768-vs-960x960-vs-1000x1000-cabinet-sizing-guide">Gabinetes LED exteriores compactos: comparativa 768×768 mm (B-Series) frente a 960×960 mm y 1000×1000 mm (2026)</a></li><li><a href="https://asiavisionled.com/es/products-v2">Explorar las series comerciales y de renta de pantallas LED de Asia Vision</a></li></ul></section>
+    <section class="author-bio"><div class="author-bio-title">Equipo de ingeniería y redacción B2B de Asia Vision Technology</div><p>Elaborado por los especialistas en ingeniería de pantallas LED y control de calidad de la fábrica de Asia Vision Technology en Shenzhen. Las especificaciones y precios se verifican según los protocolos de envejecimiento de 72 horas en fábrica y referencias reales de instalaciones comerciales.</p></section>
+    <section class="cta-box"><h2>Solicite un cuadro de cargas eléctricas para su proyecto</h2><p>Envíe las dimensiones de su pantalla LED, el pixel pitch y el voltaje local (<code>120/208 V</code> o <code>230/400 V</code>) a <a href="https://asiavisionled.com/es/">Asia Vision Technology</a>. Nuestros ingenieros en la <a href="https://asiavisionled.com/es/factory/">planta de Shenzhen</a> prepararán un cuadro completo de cargas eléctricas, mapa de circuitos derivados y cotización FOB en un plazo de 24 horas.</p><div class="cta-actions"><a class="cta-btn" href="https://asiavisionled.com/es/contact">Solicitar cotización de ingeniería de fábrica</a><a class="cta-btn-outline" href="https://wa.me/8617276665558" target="_blank" rel="noopener">Mesa de ingeniería en WhatsApp</a></div></section>
+  
+    <section class="related-guides" aria-label="Guías técnicas relacionadas" style="background:var(--card,#fff);border:1px solid var(--border,#e2e8f0);border-radius:var(--radius,12px);padding:20px 24px;margin:28px 0;">
+      <h2 style="font-size:1.15rem;margin:0 0 12px;color:var(--navy,#0A1F44);">Guías técnicas relacionadas</h2>
+      <ul style="margin:0;padding-left:20px;">
+      <li style="margin:6px 0;"><a href="/blog/led-display-power-distribution-3-phase-breaker-inrush-guide">Distribución eléctrica y planificación de cargas trifásicas para pantallas LED: interruptores, factor 80 % NEC y control de irrupción</a></li>
+      <li style="margin:6px 0;"><a href="/blog/led-display-three-phase-power-distribution-breaker-sizing-inrush-guide">Distribución eléctrica trifásica para pantallas LED: dimensionamiento de interruptores NEC 80 % y secuenciación de arranque</a></li>
+      <li style="margin:6px 0;"><a href="/es/blog/dc-4-5v-vs-5v-led-power-supply-pfc-sizing-guide">Fuentes de alimentación CC de 4,5 V frente a 5,0 V para pantallas LED: eficiencia PFC, reducción térmica y dimensionamiento de interruptores (2026)</a></li>
+      </ul>
+    </section>
+</main>
+
+  <footer class="site-footer">
+    <p>© 2026 Asia Vision Technology Co., Ltd. Shenzhen, China. | <a href="/es/products-v2">Productos</a> &middot; <a href="/es/blog/">Blog</a> &middot; <a href="/es/contact">Contacto</a></p>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/8617276665558" target="_blank" rel="noopener" aria-label="Chatear por WhatsApp">
+    Mesa de ingeniería en WhatsApp
+  </a>
+</body>
+</html>

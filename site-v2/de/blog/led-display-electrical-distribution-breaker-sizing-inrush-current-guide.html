@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="de" data-locale-code="de" data-public-prefix="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leitfaden für AC-Stromverteilung, Sicherungsdimensionierung &amp; sequentielles Einschalten von LED-Videowänden (2026) | Asia Vision Technology</title>
+  <meta name="description" content="Praxisleitfaden für die AC-Stromverteilung von LED-Videowänden: Dimensionierung von Leitungsschutzschaltern nach der 80%-/125%-Regel, Auslösecharakteristik Typ C/D bei Einschaltströmen und sequentielles Einschalten per SPS-Verteilerschrank.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/de/blog/led-display-electrical-distribution-breaker-sizing-inrush-current-guide">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+<meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="Asia Vision Technology">
+  <meta property="og:title" content="Leitfaden für AC-Stromverteilung, Sicherungsdimensionierung &amp; sequentielles Einschalten von LED-Videowänden (2026)">
+  <meta property="og:description" content="Praxisleitfaden für die AC-Stromverteilung von LED-Videowänden: Dimensionierung von Leitungsschutzschaltern nach der 80%-/125%-Regel, Auslösecharakteristik Typ C/D bei Einschaltströmen und sequentielles Einschalten per SPS-Verteilerschrank.">
+  <meta property="og:url" content="https://asiavisionled.com/de/blog/led-display-electrical-distribution-breaker-sizing-inrush-current-guide">
+  <meta property="og:image" content="https://asiavisionled.com/blog/images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/led-wall-electrical-distribution-breaker-sizing-hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Leitfaden für AC-Stromverteilung, Sicherungsdimensionierung &amp; sequentielles Einschalten von LED-Videowänden (2026)">
+  <meta name="twitter:description" content="Praxisleitfaden für die AC-Stromverteilung von LED-Videowänden: Dimensionierung von Leitungsschutzschaltern nach der 80%-/125%-Regel, Auslösecharakteristik Typ C/D bei Einschaltströmen und sequentielles Einschalten per SPS-Verteilerschrank.">
+  <meta name="twitter:image" content="https://asiavisionled.com/blog/images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/led-wall-electrical-distribution-breaker-sizing-hero.jpg">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Leitfaden für AC-Stromverteilung, Sicherungsdimensionierung & sequentielles Einschalten von LED-Videowänden (2026)", "description": "Praxisleitfaden für die AC-Stromverteilung von LED-Videowänden: Dimensionierung von Leitungsschutzschaltern nach der 80%-/125%-Regel, Auslösecharakteristik Typ C/D bei Einschaltströmen und sequentielles Einschalten per SPS-Verteilerschrank.", "image": "https://asiavisionled.com/blog/images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/led-wall-electrical-distribution-breaker-sizing-hero.jpg", "author": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com/"}, "publisher": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com/", "logo": {"@type": "ImageObject", "url": "https://asiavisionled.com/favicon.ico"}}, "datePublished": "2026-11-20", "dateModified": "2026-11-20", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://asiavisionled.com/de/blog/led-display-electrical-distribution-breaker-sizing-inrush-current-guide"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Kann ich Leitungsschutzschalter auf Basis der „durchschnittlichen Leistung“ statt der „maximalen Leistung“ dimensionieren?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Dimensionieren Sie Stromkreise, Zuleitungen und Kabel immer für 100 % der maximalen Nennleistung (zuzüglich der 125-%-Dauerlastreserve). Ein Softwarefehler, ein Vollweiß-Testbild während der Kalibrierung oder helle Tageslichtwerbung können die LED-Videowand über längere Zeit unter voller Weißlast betreiben."}}, {"@type": "Question", "name": "Warum wird ab 10 kW ein SPS-Stromverteilerkasten empfohlen?", "acceptedAnswer": {"@type": "Answer", "text": "Ein SPS-Stromverteilerkasten automatisiert das zeitversetzte Ein- und Ausschalten, integriert die Fernsteuerung über die NovaStar-Multifunktionskarte oder die Gebäudeautomation und bietet einen integrierten Überspannungs-, Unterspannungs- und Phasenausfallschutz."}}, {"@type": "Question", "name": "Liefert Asia Vision vorverdrahtete AC-Verteilerkästen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Asia Vision Technology liefert kundenspezifische dreiphasige und einphasige SPS-Verteilerschränke, die auf Ihre regionale Netzspannung (120/208 V Nordamerika oder 230/400 V EU/APAC/Naher Osten) abgestimmt sind, inklusive Schaltplänen – beachten Sie jedoch, dass die abschließende elektrische Abnahme vor Ort stets durch eine zugelassene Elektrofachkraft gemäß den lokalen Vorschriften erfolgen muss."}}, {"@type": "Question", "name": "Wie viel elektrische Infrastruktur spart die CV-PRO+-Serie im Vergleich zu Standard-Indoor-SMD ein?", "acceptedAnswer": {"@type": "Answer", "text": "Bei 200 W/m² gegenüber 560 W/m² (M-PRO/R-PRO) passt eine 12 m² große CV-PRO+-Wand an einen einzigen 230-V-/16-A-Stromkreis (2.400 W Spitze), während eine 12 m² große Wand mit 560 W/m² (6.720 W Spitze) drei separate 16-A-Stromkreise (jeweils 2.650 W Obergrenze) benötigt."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://asiavisionled.com/de/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://asiavisionled.com/de/blog/"}, {"@type": "ListItem", "position": 3, "name": "Leitfaden für AC-Stromverteilung, Sicherungsdimensionierung & sequentielles Einschalten von LED-Videowänden (2026)", "item": "https://asiavisionled.com/de/blog/led-display-electrical-distribution-breaker-sizing-inrush-current-guide"}]}</script>
+  <style>
+:root {
+  --navy: #0A1F44;
+  --navy-light: #132F63;
+  --orange: #FF6B35;
+  --orange-dark: #E55A2B;
+  --bg: #F8FAFC;
+  --card: #FFFFFF;
+  --text: #1E293B;
+  --muted: #64748B;
+  --border: #E2E8F0;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.72;
+  font-size: 16px;
+}
+a { color: var(--orange); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.site-header {
+  background: var(--navy);
+  color: #fff;
+  padding: 16px 24px;
+  border-bottom: 3px solid var(--orange);
+}
+.site-header-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.brand { font-size: 1.25rem; font-weight: 700; color: #fff; letter-spacing: 0.3px; }
+.brand span { color: var(--orange); }
+.nav-links { display: flex; gap: 20px; font-size: 0.95rem; }
+.nav-links a { color: #E2E8F0; font-weight: 500; }
+.nav-links a:hover { color: var(--orange); text-decoration: none; }
+.breadcrumb {
+  max-width: 960px;
+  margin: 20px auto 0;
+  padding: 0 20px;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+.breadcrumb a { color: var(--navy-light); font-weight: 500; }
+.breadcrumb span.sep { margin: 0 8px; color: #94A3B8; }
+.hero {
+  max-width: 960px;
+  margin: 16px auto 24px;
+  padding: 32px 28px;
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+  color: #fff;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(10, 31, 68, 0.14);
+}
+.hero-badge {
+  display: inline-block;
+  background: var(--orange);
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+.hero h1 {
+  font-size: clamp(1.65rem, 3vw, 2.25rem);
+  line-height: 1.25;
+  margin-bottom: 14px;
+  font-weight: 800;
+}
+.hero-meta {
+  font-size: 0.9rem;
+  color: #CBD5E1;
+  margin-bottom: 22px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.hero-media {
+  margin-top: 12px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #071530;
+  border: 1px solid rgba(255,255,255,0.12);
+}
+.hero-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.hero-caption {
+  padding: 10px 14px;
+  font-size: 0.85rem;
+  color: #CBD5E1;
+  background: rgba(7, 21, 48, 0.85);
+}
+.article {
+  max-width: 960px;
+  margin: 0 auto 56px;
+  padding: 36px 32px;
+  background: var(--card);
+  border-radius: 14px;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+  border: 1px solid var(--border);
+}
+.article h2 {
+  color: var(--navy);
+  font-size: 1.48rem;
+  margin: 34px 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #F1F5F9;
+  line-height: 1.3;
+}
+.article h3 {
+  color: var(--navy-light);
+  font-size: 1.15rem;
+  margin: 22px 0 10px;
+}
+.article p { margin-bottom: 14px; }
+.article ul, .article ol { margin: 0 0 16px 24px; }
+.article li { margin-bottom: 8px; }
+.article code {
+  background: #F1F5F9;
+  color: var(--navy);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.9em;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+.data-box {
+  background: #F0F6FF;
+  border-left: 4px solid var(--orange);
+  padding: 18px 22px;
+  border-radius: 0 10px 10px 0;
+  margin: 0 0 26px;
+  color: var(--navy);
+}
+.data-box strong { color: var(--navy); }
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 20px 0 24px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+.table-wrap table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  min-width: 600px;
+}
+.table-wrap th {
+  background: var(--navy);
+  color: #fff;
+  text-align: left;
+  padding: 11px 14px;
+  font-weight: 600;
+}
+.table-wrap td {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+.table-wrap tr:nth-child(even) td { background: #F8FAFC; }
+.article-img {
+  margin: 24px 0;
+  background: #F8FAFC;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.article-img img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.article-img figcaption {
+  padding: 10px 16px;
+  font-size: 0.87rem;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+  background: #fff;
+}
+.faq-item {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin-bottom: 14px;
+  background: #FAFCFF;
+}
+.faq-q {
+  color: var(--navy);
+  font-weight: 700;
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+}
+.faq-a { color: var(--text); margin-bottom: 0; }
+.sources {
+  margin-top: 32px;
+  padding: 20px 22px;
+  background: #F8FAFC;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+.sources h2 { margin-top: 0; font-size: 1.18rem; border-bottom: none; padding-bottom: 4px; }
+.sources ul { margin-bottom: 0; font-size: 0.92rem; }
+.related-links {
+  margin-top: 28px;
+  padding: 20px 22px;
+  background: #F0F6FF;
+  border-radius: 10px;
+  border: 1px solid #DBEAFE;
+}
+.related-links h2 { margin-top: 0; font-size: 1.18rem; border-bottom: none; padding-bottom: 4px; }
+.related-links ul { margin-bottom: 0; }
+.author-bio {
+  margin-top: 28px;
+  padding: 20px 22px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.author-bio-title { font-weight: 700; color: var(--navy); font-size: 1rem; }
+.author-bio p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+.cta-box {
+  margin-top: 32px;
+  padding: 28px 26px;
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+  color: #fff;
+  border-radius: 12px;
+  border-left: 5px solid var(--orange);
+}
+.cta-box h2 { color: #fff; margin: 0 0 10px; border: none; padding: 0; font-size: 1.35rem; }
+.cta-box p { color: #E2E8F0; margin-bottom: 18px; }
+.cta-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.cta-btn {
+  display: inline-block;
+  background: var(--orange);
+  color: #fff !important;
+  font-weight: 700;
+  padding: 11px 22px;
+  border-radius: 8px;
+  text-decoration: none !important;
+}
+.cta-btn:hover { background: var(--orange-dark); }
+.cta-btn-outline {
+  display: inline-block;
+  background: transparent;
+  color: #fff !important;
+  border: 1.5px solid rgba(255,255,255,0.65);
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none !important;
+}
+.cta-btn-outline:hover { border-color: #fff; background: rgba(255,255,255,0.1); }
+.site-footer {
+  background: var(--navy);
+  color: #CBD5E1;
+  text-align: center;
+  padding: 26px 20px;
+  font-size: 0.88rem;
+}
+.site-footer a { color: var(--orange); }
+.wa-float {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 999;
+  background: #25D366;
+  color: #fff !important;
+  font-weight: 700;
+  font-size: 0.92rem;
+  padding: 12px 18px;
+  border-radius: 999px;
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.38);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none !important;
+}
+.wa-float:hover { background: #1EBE5D; }
+@media (max-width: 720px) {
+  .hero { margin: 12px 12px 18px; padding: 22px 18px; }
+  .article { margin: 0 12px 40px; padding: 22px 18px; }
+}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/de/">ASIA <span>VISION</span></a>
+      <nav class="site-nav" aria-label="Hauptnavigation">
+        <a href="/de/products-v2">Produkte</a>
+        <a href="/de/cases/">Projekte</a>
+        <a href="/de/factory/">Werk &amp; Kapazität</a>
+        <a href="/de/blog/">Blog</a>
+        <a class="nav-cta" href="/de/contact">Angebot anfordern</a>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="https://asiavisionled.com/de/">Startseite</a>
+    <span class="sep">/</span>
+    <a href="https://asiavisionled.com/de/blog/">Blog</a>
+    <span class="sep">/</span>
+    <span>Leitfaden für AC-Stromverteilung, Sicherungsdimensionierung &amp; sequentielles Einschalten von LED-Videowänden (2026)</span>
+  </nav>
+
+  <header class="hero">
+    <span class="hero-badge">TGA &amp; Energietechnik</span>
+    <h1>Leitfaden für AC-Stromverteilung, Sicherungsdimensionierung &amp; sequentielles Einschalten von LED-Videowänden (2026)</h1>
+    <div class="hero-meta">
+      <span>Veröffentlicht: 20. November 2026</span>
+      <span>Lesezeit: 6 Min. (1.349 Wörter)</span>
+      <span>Von Asia Vision Engineering Team</span>
+    </div>
+    <figure class="hero-media"><picture><source srcset="./images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/led-wall-electrical-distribution-breaker-sizing-hero.webp" type="image/webp"><img src="/blog/images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/led-wall-electrical-distribution-breaker-sizing-hero.jpg" alt="Rückseite einer großen Konzert-LED-Videowand beim Aufbau: Techniker arbeiten unter Bühnenbeleuchtung an der Signal- und Stromverkabelung hinter den geriggten Cabinets" loading="eager"></picture><figcaption class="hero-caption">Hinter einer Konzert-LED-Videowand beim Aufbau: die Signal- und Stromverkabelung – der Systemteil, der darüber entscheidet, ob die Wand beim Einschalten ihre Sicherungen auslöst. Dieser Leitfaden hilft Ihnen, Leitungsschutzschalter korrekt zu dimensionieren und den Einschaltvorgang zu sequenzieren, damit dies nicht geschieht (Asia Vision Fallarchiv).</figcaption></figure>
+  </header>
+
+  <main class="article">
+    <div class="data-box"><p><strong>Kurzantwort:</strong> Selbst wenn die Betriebsleistung einer LED-Videowand deutlich unter dem Nennstrom eines Leitungsschutzschalters liegt, kann das Umlegen eines einzelnen Hauptschalters die Verteilung aufgrund des <strong>kapazitiven Einschaltstroms von Schaltnetzteilen (SMPS)</strong> sofort auslösen. Eine fachgerechte AC-seitige Stromverteilung folgt drei Regeln: (1) wenden Sie die <strong>NEC-Dauerlastregel 125 % / 80 %</strong> (oder die praxisübliche IEC-Reduzierung um den Faktor 0,8) an, sodass der Dauerstrom 80 % des Sicherungsnennstroms nicht überschreitet; (2) wählen Sie Leitungsschutzschalter nach <strong>IEC 60898-1 Typ C (5–10×In) oder Typ D (10–20×In)</strong> statt haushaltsüblicher Typ-B-Schalter; und (3) installieren Sie bei Wänden über ca. 10 kW Spitzenlast einen <strong>mehrstufigen SPS-Einschaltverteilerschrank</strong>.</p></div><section><h2>Warum LED-Videowände unterdimensionierte Sicherungen auslösen</h2><p>Ein LED-Display ist kein ohmscher Verbraucher wie ein Heizgerät – es besteht aus Dutzenden oder Hunderten von Schaltnetzteilen (SMPS). Zwei elektrische Eigenschaften überraschen allgemeine Elektroinstallateure häufig:</p>
+<ol>
+<li><strong>Erwärmung durch Dauerlast (≥ 3 Stunden):</strong> Kommerzielle LED-Displays laufen typischerweise 8 bis 24 Stunden pro Tag. Gemäß dem Dauerlast-Standard des <strong>National Electrical Code (NEC)</strong>, erläutert im <a href="https://library.e.abb.com/public/dfd81f0d5f1f4f09b89a42b4b67d1fc4/61914333_circuit_breaker_ratings3-5.pdf">ABB-Leitfaden für Leistungsschalter</a> und den <a href="https://industrialmonitordirect.com/blogs/knowledgebase/nec-panel-sizing-80-vs-125-continuous-load-rule-explained">NEC-Referenzen zur 80-%- vs. 125-%-Dimensionierung</a>, muss ein Standard-Schalter mit 80-%-Bemessung für mindestens <strong>≥ 125 % des Dauerstroms</strong> ausgelegt werden (mathematisch identisch mit der Begrenzung der Dauerlast auf <strong>80 % des Sicherungsnennstroms</strong>). Ebenso empfehlen die <a href="https://industrialmonitordirect.com/blogs/knowledgebase/mcb-sizing-and-trip-curve-selection-iec-60898-reference-guide">IEC-60898-1-Dimensionierungsrichtlinien</a> einen praxisüblichen <strong>Derating-Faktor von 0,80</strong> in geschlossenen Verteilerschränken.</li>
+<li><strong>Kapazitiver Kaltstart-Einschaltstrom:</strong> In der Millisekunde des Einschaltens laden sich alle Zwischenkreiskondensatoren der Schaltnetzteile gleichzeitig auf und erzeugen eine kurze Stromspitze, die ein Mehrfaches des stationären Betriebsstroms beträgt. Gemäß <strong>IEC 60898-1</strong> – wie von <a href="https://blog.se.com/energy-management-energy-efficiency/energy-regulations/2014/02/06/iec-60898-1-iec-60947-2-tale-two-standards/">Schneider Electric</a> und dem <a href="https://adepatrade.com/choosing-lv-circuit-breakers-mcb-mccb-acb/">AdepaTrade-Leitfaden für Niederspannungsschalter</a> zusammengefasst – unterscheiden sich die magnetischen Auslösecharakteristiken von Leitungsschutzschaltern wie folgt:<br/>
+   - <strong>Typ B (<code>3–5 × In</code>):</strong> Ausgelegt für ohmsche Lasten; löst bei LED-SMPS-Gruppen häufig ungewollt aus.<br/>
+   - <strong>Typ C (<code>5–10 × In</code>):</strong> Gewerblicher Standard für verzweigte Stromkreise von LED-Videowänden mit moderatem Einschaltstrom.<br/>
+   - <strong>Typ D (<code>10–20 × In</code>):</strong> Wird für Unterverteilungen mit hohem Einschaltstrom eingesetzt, sofern die Schleifenimpedanz eine sichere Kurzschlussabschaltung weiterhin zulässt.</li>
+</ol></section><section><h2>Maximale Bildschirmfläche pro einphasigem Stromkreis bei den Asia-Vision-Serien</h2><p>Unter Zugrundelegung eines konservativen <strong>Leistungsfaktors (<code>PF = 0,90</code>)</strong> – passend zu Netzteilen mit aktiver PFC (bestätigt in den Asia-Vision-Netzteilangaben <code>&gt;90 % Wirkungsgrad, PFC, 100–240 VAC</code>) – und der <strong>80-%-Dauerlastgrenze</strong>:</p>
+<ul>
+<li><strong>Stromkreis 230 V / 16 A (EU/UK/APAC):</strong> Max. Dauerstrom = <code>16 A × 0,80 = 12,8 A</code> → Max. Dauerwirkleistung = <code>230 V × 12,8 A × 0,90 = 2.650 W</code>.</li>
+<li><strong>Stromkreis 120 V / 20 A (Nordamerika):</strong> Max. Dauerstrom = <code>20 A × 0,80 = 16,0 A</code> → Max. Dauerwirkleistung = <code>120 V × 16,0 A × 0,90 = 1.728 W</code>.</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Asia-Vision-Serie</th>
+<th style="text-align: left;">Max. Leistungsaufnahme (W/m²)</th>
+<th style="text-align: left;">Max. Fläche pro 230-V-/16-A-Kreis (<code>2.650 W</code> Grenze)</th>
+<th style="text-align: left;">Max. Fläche pro 120-V-/20-A-Kreis (<code>1.728 W</code> Grenze)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong><code>CV-PRO+</code> (Ultra-Low-Power COB)</strong></td>
+<td style="text-align: left;"><strong>200</strong></td>
+<td style="text-align: left;"><strong>13,2 m²</strong></td>
+<td style="text-align: left;"><strong>8,6 m²</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>S-Series</code> (Indoor Rental 4,2 V)</strong></td>
+<td style="text-align: left;">460</td>
+<td style="text-align: left;">5,7 m²</td>
+<td style="text-align: left;">3,7 m²</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>M-PRO / R-PRO / X-Series</code></strong></td>
+<td style="text-align: left;">560</td>
+<td style="text-align: left;">4,7 m²</td>
+<td style="text-align: left;">3,0 m²</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>D-PRO</code> (Outdoor Common Cathode)</strong></td>
+<td style="text-align: left;">620</td>
+<td style="text-align: left;">4,2 m²</td>
+<td style="text-align: left;">2,7 m²</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>ZH / EH-PRO / EF</code> (Outdoor COB)</strong></td>
+<td style="text-align: left;">680</td>
+<td style="text-align: left;">3,8 m²</td>
+<td style="text-align: left;">2,5 m²</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>A-Series AH4 / AH5</code> (Outdoor SMD)</strong></td>
+<td style="text-align: left;">850</td>
+<td style="text-align: left;"><strong>3,1 m²</strong></td>
+<td style="text-align: left;"><strong>2,0 m²</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Praxisregel für Durchschleifleitungen (Daisy-Chain):</em> Verlassen Sie sich niemals allein auf die Obergrenze des Leitungsschutzschalters – prüfen Sie immer auch die <strong>Nennstromstärke der AC-Verbindungskabel bzw. PowerCON-Stecker am Cabinet</strong> (üblicherweise 16 A oder 20 A pro Strang) und halten Sie jeden physischen Strom-Durchschleifstrang unter 80 % seiner Steckernennbelastbarkeit.</p>
+<figure class="article-img"><picture><source srcset="./images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/d-pro-open-power-compartment-dual-psu-hub-board.webp" type="image/webp"><img src="/blog/images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/d-pro-open-power-compartment-dual-psu-hub-board.jpg" alt="Geöffnetes Netzteilfach eines weißen D-PRO 960x960mm Outdoor-LED-Cabinets mit zwei schwarzen Netzteilen, einer grünen HUB-Platine sowie roter und gelber Verkabelung" loading="lazy"></picture><figcaption>Geöffnetes Netzteilfach eines D-PRO-Outdoor-Cabinets (960 × 960 mm): zwei Netzteile, eine grüne HUB-Platine und farbcodierte Leitungen im Mittelkanal. Jeder Stromkreis versorgt eine definierte Anzahl dieser Netzteile – auf dieser Basis wird die Flächentabelle pro Stromkreis berechnet (Asia Vision Produktfoto).</figcaption></figure>
+<figure class="article-img"><picture><source srcset="./images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/led-display-electrical-distribution-breaker-sizing-inrush-current-guide-data-chart-1-v1.webp" type="image/webp"><img src="/blog/images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/led-display-electrical-distribution-breaker-sizing-inrush-current-guide-data-chart-1-v1.jpg" alt="Maximale LED-Bildschirmfläche pro einphasigem 230V/16A- und 120V/20A-Stromkreis bei den Asia-Vision-Serien gemäß der 80-%-Dauerlastregel" loading="lazy"></picture><figcaption>Datendiagramm 1: Maximale Bildschirmfläche (m²) pro einphasigem 230-V-/16-A- und 120-V-/20-A-Stromkreis gemäß der 80-%-Dauerlastregel (PF 0,9).</figcaption></figure></section><section><h2>Praxisbeispiel Drehstromverteilung: 24 m² Outdoor-D-PRO-Werbetafel</h2><p><strong>Projektvorgaben:</strong></p>
+<ul>
+<li><strong>Bildschirm:</strong> <code>6,0 m × 4,0 m</code> (<code>24,0 m²</code>) Outdoor-Frontservice-<code>D-PRO</code>-Werbetafel (<code>620 W/m²</code> Maximalleistung)</li>
+<li><strong>Netzversorgung vor Ort:</strong> Drehstrom <code>400 V</code> Außenleiterspannung (<code>230 V</code> Außenleiter gegen Neutralleiter), <code>50 Hz</code>, <code>PF = 0,90</code></li>
+</ul>
+<h3>Schrittweise elektrische Nachweisführung</h3>
+<ol>
+<li><strong>Gesamte maximale Wirkleistung:</strong> <code>24,0 m² × 620 W/m² = 14.880 W</code> (<code>14,88 kW</code>).</li>
+<li><strong>Symmetrischer Drehstrom-Leiterstrom:</strong> <code>I_line = 14.880 W ÷ (1,732 × 400 V × 0,90) = 14.880 ÷ 623,52 = 23,86 A pro Phase</code></li>
+<li><strong>Anwendung der 125-%-Dauerlastreserve:</strong> <code>23,86 A × 1,25 = 29,83 A</code> → Planen Sie einen <strong>3-phasigen Hauptschalter mit 32 A (oder 40 A), Typ C/D</strong> ein (liegt sauber über 29,83 A).</li>
+<li><strong>Aufteilung der Stromkreise &amp; Phasenausgleich:</strong> Teilen Sie die 24-m²-Wand in <strong>6 symmetrische einphasige 230-V-/16-A-Stromkreise (Typ C)</strong> auf (2 Stromkreise pro Phase L1, L2, L3; jeder speist <code>4,0 m²</code> = <code>2.480 W</code> Spitze = <code>11,98 A</code> bei PF 0,90 und bleibt damit sicher unter dem 80-%-Grenzwert von <code>12,8 A</code>).</li>
+<li><strong>Sequentielles Einschalten (SPS-Zeitschalt-Schütz):</strong> Konfigurieren Sie den Verteilerschrank mit einer <strong>3-stufigen SPS-Schützverzögerung</strong> (2–5 Sekunden Intervall zwischen Stufe 1, Stufe 2 und Stufe 3), sodass zu jedem Zeitpunkt nur ein Drittel der Netzteile zugeschaltet wird – das senkt die Einschaltstromspitze um <strong>67 %</strong>.</li>
+</ol>
+<figure class="article-img"><picture><source srcset="./images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/rigged-led-wall-rear-wiring-distribution-structure.webp" type="image/webp"><img src="/blog/images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/rigged-led-wall-rear-wiring-distribution-structure.jpg" alt="Rückseite einer großen geriggten LED-Videowand in einer Halle: Traversenkonstruktion, Cabinet-Rückseiten und Stromverteilungsstränge" loading="lazy"></picture><figcaption>Rückseite einer großen geriggten LED-Videowand: Traverse, Cabinet-Rückseiten und die speisenden Stromverteilungsstränge. Eine 24 m² große Outdoor-Wand dieser Art wird über einen 32-A- (oder 40-A-)Drehstrom-Hauptschalter gespeist und in sechs 16-A-Abzweige mit dreistufiger Einschaltverzögerung aufgeteilt (Asia Vision Fallarchiv).</figcaption></figure></section><section><h2>Erdung, Überspannungsschutz (SPD) &amp; RCD/FI-Hinweise</h2><ul>
+<li><strong>Zwingender Schutzleiter (PE):</strong> Jede Aluminium-Cabinet-Reihe muss an eine geprüfte Erdung angeschlossen werden, um Ableitströme am Gehäuse zu vermeiden und empfindliche LED-Treiber-ICs vor ESD zu schützen.</li>
+<li><strong>Überspannungsschutz für den Außenbereich (SPD Typ 1+2):</strong> Außenfassaden und Werbetafeln am Straßenrand benötigen Hutschienen-Überspannungsableiter (SPD) im AC-Verteilerschrank, um Netzschaltvorgänge und nahe Blitz-Überspannungen abzuleiten.</li>
+<li><strong>Dimensionierung von Fehlerstromschutzschaltern (RCD / RCCB):</strong> Schaltnetzteile erzeugen systembedingt geringe hochfrequente Ableitströme (<code>0,5–1,5 mA</code> pro Netzteil). Werden 40 oder mehr Netzteile hinter einem einzigen 30-mA-Standard-FI-Schutzschalter betrieben, sind Fehlauslösungen praktisch vorprogrammiert – verteilen Sie die Last auf mehrere Stromkreise und lassen Sie die lokalen IEC-/NEC-Fehlerstromvorschriften (einschließlich Typ A, Typ F oder Typ B) durch Ihre zugelassene Elektrofachkraft vor Ort prüfen.</li>
+</ul>
+<figure class="article-img"><picture><source srcset="./images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/eh-pro-cabinet-rear-central-power-box-aviation-connectors.webp" type="image/webp"><img src="/blog/images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/eh-pro-cabinet-rear-central-power-box-aviation-connectors.jpg" alt="Rückseite eines schwarzen EH-PRO Outdoor-COB-LED-Cabinets auf weißem Hintergrund mit zentraler Power-Box, Luftfahrtsteckverbindern und Verriegelungselementen" loading="lazy"></picture><figcaption>Rückseite eines EH-PRO Outdoor-COB-Cabinets: zentrale Power-Box und verriegelbare Luftfahrtsteckverbinder für Strom und Signal. Abgedichtete Power-Boxen und Verriegelungsstecker sind genau die Installationspunkte, an denen Erdung und Überspannungsschutz (SPD) wirksam eingebunden werden (Asia Vision Produktfoto).</figcaption></figure>
+<figure class="article-img"><picture><source srcset="./images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/die-cast-cabinet-rear-hub-board-psu-wiring.webp" type="image/webp"><img src="/blog/images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/die-cast-cabinet-rear-hub-board-psu-wiring.jpg" alt="Rückseite eines schwarzen Druckguss-LED-Cabinets mit zentraler HUB-Platine, grüner Receiving-Card, Netzteil, Verkabelung und einem montierten LED-Modul unten rechts" loading="lazy"></picture><figcaption>Rückseite eines Druckguss-LED-Cabinets mit montierter HUB-Platine, Receiving-Card, Netzteil und Verkabelung. Durch die Aufteilung der LED-Videowand auf mehrere Stromkreise – jeweils mit eigenem RCD/FI-Schutzschalter – wird verhindert, dass der Ableitstrom eines einzelnen Strangs die gesamte Wand abschaltet.</figcaption></figure>
+<figure class="article-img"><picture><source srcset="./images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/led-display-electrical-distribution-breaker-sizing-inrush-current-guide-data-chart-2-v1.webp" type="image/webp"><img src="/blog/images/led-display-electrical-distribution-breaker-sizing-inrush-current-guide/led-display-electrical-distribution-breaker-sizing-inrush-current-guide-data-chart-2-v1.jpg" alt="Magnetische Auslösekennlinien von IEC-60898-1-Leitungsschutzschaltern (Typ B, Typ C, Typ D) zum Schutz gegen kapazitive Einschaltströme von LED-Schaltnetzteilen" loading="lazy"></picture><figcaption>Datendiagramm 2: Magnetische Sofortauslöse-Multiplikatoren nach IEC 60898-1 (Typ B 3–5×In, Typ C 5–10×In, Typ D 10–20×In) für LED-SMPS-Gruppen.</figcaption></figure></section><section id="faq"><h2>Häufig gestellte Fragen (FAQ)</h2><div class="faq-item"><h3 class="faq-q">Kann ich Leitungsschutzschalter auf Basis der „durchschnittlichen Leistung“ statt der „maximalen Leistung“ dimensionieren?</h3><div class="faq-a"><p>Nein. Dimensionieren Sie Stromkreise, Zuleitungen und Kabel immer für <strong>100 % der maximalen Nennleistung</strong> (zuzüglich der 125-%-Dauerlastreserve). Ein Softwarefehler, ein Vollweiß-Testbild während der Kalibrierung oder helle Tageslichtwerbung können die LED-Videowand über längere Zeit unter voller Weißlast betreiben.</p></div></div>
+<div class="faq-item"><h3 class="faq-q">Warum wird ab 10 kW ein SPS-Stromverteilerkasten empfohlen?</h3><div class="faq-a"><p>Ein SPS-Stromverteilerkasten automatisiert das <strong>zeitversetzte Ein- und Ausschalten</strong>, integriert die Fernsteuerung über die NovaStar-Multifunktionskarte oder die Gebäudeautomation und bietet einen integrierten Überspannungs-, Unterspannungs- und Phasenausfallschutz.</p></div></div>
+<div class="faq-item"><h3 class="faq-q">Liefert Asia Vision vorverdrahtete AC-Verteilerkästen?</h3><div class="faq-a"><p>Ja. <a href="https://asiavisionled.com/de/">Asia Vision Technology</a> liefert kundenspezifische dreiphasige und einphasige SPS-Verteilerschränke, die auf Ihre regionale Netzspannung (<code>120/208 V</code> Nordamerika oder <code>230/400 V</code> EU/APAC/Naher Osten) abgestimmt sind, inklusive Schaltplänen – beachten Sie jedoch, dass die abschließende elektrische Abnahme vor Ort stets durch eine zugelassene Elektrofachkraft gemäß den lokalen Vorschriften erfolgen muss.</p></div></div>
+<div class="faq-item"><h3 class="faq-q">Wie viel elektrische Infrastruktur spart die <code>CV-PRO+</code>-Serie im Vergleich zu Standard-Indoor-SMD ein?</h3><div class="faq-a"><p>Bei <code>200 W/m²</code> gegenüber <code>560 W/m²</code> (<code>M-PRO/R-PRO</code>) passt eine 12 m² große <code>CV-PRO+</code>-Wand an einen <strong>einzigen 230-V-/16-A-Stromkreis</strong> (<code>2.400 W</code> Spitze), während eine 12 m² große Wand mit <code>560 W/m²</code> (<code>6.720 W</code> Spitze) <strong>drei separate 16-A-Stromkreise</strong> (jeweils <code>2.650 W</code> Obergrenze) benötigt.</p></div></div></section>
+    <section class="sources"><h2>Geprüfte Quellen &amp; technische Referenzen</h2><ul><li><a href="https://library.e.abb.com/public/dfd81f0d5f1f4f09b89a42b4b67d1fc4/61914333_circuit_breaker_ratings3-5.pdf" target="_blank" rel="noopener">ABB-Leitfaden für Leistungsschalter</a> — <span>https://library.e.abb.com/public/dfd81f0d5f1f4f09b89a42b4b67d1fc4/61914333_circuit_breaker_ratings3-5.pdf</span></li><li><a href="https://industrialmonitordirect.com/blogs/knowledgebase/nec-panel-sizing-80-vs-125-continuous-load-rule-explained" target="_blank" rel="noopener">NEC-Referenzen zur 80-%- vs. 125-%-Dimensionierung</a> — <span>https://industrialmonitordirect.com/blogs/knowledgebase/nec-panel-sizing-80-vs-125-continuous-load-rule-explained</span></li><li><a href="https://industrialmonitordirect.com/blogs/knowledgebase/mcb-sizing-and-trip-curve-selection-iec-60898-reference-guide" target="_blank" rel="noopener">IEC-60898-1-Dimensionierungsrichtlinien</a> — <span>https://industrialmonitordirect.com/blogs/knowledgebase/mcb-sizing-and-trip-curve-selection-iec-60898-reference-guide</span></li><li><a href="https://blog.se.com/energy-management-energy-efficiency/energy-regulations/2014/02/06/iec-60898-1-iec-60947-2-tale-two-standards/" target="_blank" rel="noopener">Schneider Electric</a> — <span>https://blog.se.com/energy-management-energy-efficiency/energy-regulations/2014/02/06/iec-60898-1-iec-60947-2-tale-two-standards/</span></li><li><a href="https://adepatrade.com/choosing-lv-circuit-breakers-mcb-mccb-acb/" target="_blank" rel="noopener">AdepaTrade-Leitfaden für Niederspannungsschalter</a> — <span>https://adepatrade.com/choosing-lv-circuit-breakers-mcb-mccb-acb/</span></li><li><a href="https://asiavisionled.com/de/" target="_blank" rel="noopener">Asia Vision Technology</a> — <span>https://asiavisionled.com/</span></li><li><a href="https://asiavisionled.com/de/factory/" target="_blank" rel="noopener">Werk Shenzhen</a> — <span>https://asiavisionled.com/factory</span></li></ul></section>
+    <section class="related-links"><h2>Weiterführende technische Leitfäden</h2><ul><li><a href="/de/blog/90-degree-corner-led-display-chamfered-cabinet-splicing-guide">Nahtlose 90-Grad-Eck-LED-Displays: 45°-Gehrungscabinets, Aufpreis &amp; Montageleitfaden (2026)</a></li><li><a href="/de/blog/gob-led-display-encapsulation-rental-s-series-vs-ep-vs-x-series-guide">GOB-LED-Displays (Glue-on-Board) für Rental &amp; Festinstallation: Aufpreis, TCO-Amortisation &amp; Serienübersicht (2026)</a></li><li><a href="/blog/outdoor-led-display-768x768-vs-960x960-vs-1000x1000-cabinet-sizing-guide">Kompakte Outdoor-LED-Cabinets: 768×768 mm (B-Serie) vs. 960×960 mm &amp; 1000×1000 mm im Vergleich (2026)</a></li><li><a href="https://asiavisionled.com/de/products-v2">Entdecken Sie die kommerziellen &amp; Rental-LED-Display-Serien von Asia Vision</a></li></ul></section>
+    <section class="author-bio"><div class="author-bio-title">Asia Vision Technology Engineering &amp; B2B-Redaktionsteam</div><p>Zusammengestellt von den Spezialisten für LED-Display-Engineering und Werks-QS bei Asia Vision Technology in Shenzhen. Technische Daten und Richtwerte werden anhand von 72-Stunden-Alterungstests im Werk sowie realen Installationsreferenzen verifiziert.</p></section>
+    <section class="cta-box"><h2>Elektrischen Lastplan für Ihr Projekt anfordern</h2><p>Senden Sie uns Ihre Bildschirmabmessungen, den Pixelabstand sowie die Netzspannung vor Ort (<code>120/208 V</code> oder <code>230/400 V</code>) an <a href="https://asiavisionled.com/de/">Asia Vision Technology</a>. Unsere Ingenieure im <a href="https://asiavisionled.com/de/factory/">Werk Shenzhen</a> erstellen innerhalb von 24 Stunden einen vollständigen Leistungsplan, eine Stromkreisübersicht und ein FOB-Angebot.</p><div class="cta-actions"><a class="cta-btn" href="https://asiavisionled.com/de/contact">Werksseitiges Engineering-Angebot anfordern</a><a class="cta-btn-outline" href="https://wa.me/8617276665558" target="_blank" rel="noopener">WhatsApp-Engineering-Beratung</a></div></section>
+  
+    <section class="related-guides" aria-label="Weiterführende technische Leitfäden" style="background:var(--card,#fff);border:1px solid var(--border,#e2e8f0);border-radius:var(--radius,12px);padding:20px 24px;margin:28px 0;">
+      <h2 style="font-size:1.15rem;margin:0 0 12px;color:var(--navy,#0A1F44);">Weiterführende technische Leitfäden</h2>
+      <ul style="margin:0;padding-left:20px;">
+      <li style="margin:6px 0;"><a href="/blog/led-display-power-distribution-3-phase-breaker-inrush-guide">LED-Display-Stromverteilung &amp; 3-Phasen-Lastplanung: Sicherungsdimensionierung, NEC-80-%-Derating &amp; Einschaltstrombegrenzung</a></li>
+      <li style="margin:6px 0;"><a href="/blog/led-display-three-phase-power-distribution-breaker-sizing-inrush-guide">Drehstromverteilung für LED-Videowände: NEC-80-%-Sicherungsdimensionierung &amp; Einschaltsequenzierung</a></li>
+      <li style="margin:6px 0;"><a href="/de/blog/dc-4-5v-vs-5v-led-power-supply-pfc-sizing-guide">DC 4,5 V vs. 5,0 V LED-Display-Netzteile: PFC-Wirkungsgrad, Derating und Sicherungsdimensionierung 2026</a></li>
+      </ul>
+    </section>
+</main>
+
+  <footer class="site-footer">
+    <p>© 2026 Asia Vision Technology Co., Ltd. Shenzhen, China. | <a href="/de/products-v2">Produkte</a> &middot; <a href="/de/blog/">Blog</a> &middot; <a href="/de/contact">Kontakt</a></p>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/8617276665558" target="_blank" rel="noopener" aria-label="Auf WhatsApp chatten">
+    WhatsApp-Engineering-Beratung
+  </a>
+</body>
+</html>

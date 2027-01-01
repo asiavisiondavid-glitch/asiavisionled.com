@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="es" data-locale-code="es" data-public-prefix="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Densidad de píxeles LED (PPI y píxeles/m²) vs. distancia de visualización: fórmulas exactas y guía de dimensionamiento de pantallas 4K | Asia Vision</title>
+  <meta name="description" content="Guía de fórmulas de ingeniería para la densidad de píxeles LED (PPI y píxeles/m²) frente a la distancia de visualización, incluyendo reglas de agudeza visual 1x/2x/3x, AVIXA DISCAS y precios FOB de P1.25 a P2.60.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/es/blog/led-display-pixel-density-ppi-vs-viewing-distance-formula-guide">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Asia Vision Technology">
+  <meta property="og:title" content="Densidad de píxeles LED (PPI y píxeles/m²) vs. distancia de visualización: fórmulas exactas y guía de dimensionamiento de pantallas 4K | Asia Vision">
+  <meta property="og:description" content="Guía de fórmulas de ingeniería para la densidad de píxeles LED (PPI y píxeles/m²) frente a la distancia de visualización, incluyendo reglas de agudeza visual 1x/2x/3x, AVIXA DISCAS y precios FOB de P1.25 a P2.60.">
+  <meta property="og:url" content="https://asiavisionled.com/es/blog/led-display-pixel-density-ppi-vs-viewing-distance-formula-guide">
+  <meta property="og:image" content="https://asiavisionled.com/images/blog/led-display-pixel-density-ppi-vs-viewing-distance-formula-guide/led-display-pixel-density-ppi-vs-viewing-distance-formula-guide-data-chart-1.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Densidad de píxeles LED (PPI y píxeles/m²) vs. distancia de visualización: fórmulas exactas y guía de dimensionamiento de pantallas 4K | Asia Vision">
+  <meta name="twitter:description" content="Guía de fórmulas de ingeniería para la densidad de píxeles LED (PPI y píxeles/m²) frente a la distancia de visualización, incluyendo reglas de agudeza visual 1x/2x/3x, AVIXA DISCAS y precios FOB de P1.25 a P2.60.">
+  <meta name="twitter:image" content="https://asiavisionled.com/images/blog/led-display-pixel-density-ppi-vs-viewing-distance-formula-guide/led-display-pixel-density-ppi-vs-viewing-distance-formula-guide-data-chart-1.webp">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Densidad de píxeles LED (PPI y píxeles/m²) vs. distancia de visualización: fórmulas exactas y guía de dimensionamiento de pantallas 4K", "description": "Guía de fórmulas de ingeniería para la densidad de píxeles LED (PPI y píxeles/m²) frente a la distancia de visualización, incluyendo reglas de agudeza visual 1x/2x/3x, AVIXA DISCAS y precios FOB de P1.25 a P2.60.", "image": ["https://asiavisionled.com/images/blog/led-display-pixel-density-ppi-vs-viewing-distance-formula-guide/led-display-pixel-density-ppi-vs-viewing-distance-formula-guide-data-chart-1.webp"], "author": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com"}, "publisher": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com", "logo": {"@type": "ImageObject", "url": "https://asiavisionled.com/images/logo.png"}}, "datePublished": "2026-11-30", "dateModified": "2026-11-30", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://asiavisionled.com/es/blog/led-display-pixel-density-ppi-vs-viewing-distance-formula-guide"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "1. ¿Cuántos píxeles por metro cuadrado tiene una pantalla LED P1.25?", "acceptedAnswer": {"@type": "Answer", "text": "Exactamente 1,000,000 ÷ 1.25² = 640,000 píxeles/m², equivalente a 20.3 PPI (25.4 ÷ 1.25)."}}, {"@type": "Question", "name": "2. ¿Por qué P2.60 tiene menos de una cuarta parte de los píxeles de P1.25?", "acceptedAnswer": {"@type": "Answer", "text": "Porque la densidad de píxeles varía de forma inversamente proporcional al cuadrado del paso de píxel: (2.60 ÷ 1.25)² = 4.33× menos píxeles (147,929 frente a 640,000 px/m²)."}}, {"@type": "Question", "name": "3. ¿Qué ancho tiene una pantalla LED P1.25 con resolución 4K nativa?", "acceptedAnswer": {"@type": "Answer", "text": "3,840 × 1.25 mm = 4,800 mm (4.80 m de ancho por 2.70 m de alto, 12.96 m²), construida de forma exacta con 8×8 gabinetes Asia Vision de 600×337.5 mm como M1.25-PRO o CV1.25-PRO+."}}, {"@type": "Question", "name": "4. ¿Debo elegir el paso de píxel según la distancia mínima o según la distancia máxima de AVIXA?", "acceptedAnswer": {"@type": "Answer", "text": "Utilice ambos criterios: elija un paso de píxel lo suficientemente fino para que los espectadores de la primera fila se ubiquen más allá de la distancia de 1×–2× del paso, y dimensione la altura total de la pantalla con AVIXA DISCAS para que los espectadores de la última fila puedan leer el texto sin esfuerzo. Explore los catálogos de paso fino de Asia Vision en Asia Vision Technology."}}, {"@type": "Question", "name": "5. ¿Cómo afecta el PPI a la legibilidad del texto en hojas de cálculo de Excel y planos CAD?", "acceptedAnswer": {"@type": "Answer", "text": "Un mayor PPI (por ejemplo, 20.3 PPI en P1.25 frente a 9.8 PPI en P2.60) permite que los tamaños de fuente pequeños y los bordes de tabla de 1 píxel se muestren con nitidez y sin desenfoque por antialiasing, lo que habilita asientos más cercanos para toma de decisiones analítica (ADM) según AVIXA DISCAS."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://asiavisionled.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://asiavisionled.com/es/blog/"}, {"@type": "ListItem", "position": 3, "name": "Densidad de píxeles LED (PPI y píxeles/m²) vs. distancia de visualización: fórmulas exactas y guía de dimensionamiento de pantallas 4K", "item": "https://asiavisionled.com/es/blog/led-display-pixel-density-ppi-vs-viewing-distance-formula-guide"}]}</script>
+  <style>
+
+    :root {
+      --navy: #0A1F44;
+      --navy-light: #143266;
+      --orange: #FF6B35;
+      --orange-dark: #E05520;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --text: #1E293B;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--navy-light); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--orange); }
+    .site-header {
+      background: var(--navy);
+      color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 3px solid var(--orange);
+    }
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.4px;
+      color: #fff;
+      text-decoration: none;
+    }
+    .brand span { color: var(--orange); }
+    .site-nav { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
+    .site-nav a {
+      color: #E2E8F0;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+    .site-nav a:hover { color: var(--orange); }
+    .nav-cta {
+      background: var(--orange);
+      color: #fff !important;
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-weight: 600 !important;
+    }
+    .nav-cta:hover { background: var(--orange-dark); }
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #102B5C 100%);
+      color: #fff;
+      padding: 44px 24px 52px;
+    }
+    .hero-inner {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .breadcrumb {
+      font-size: 0.86rem;
+      color: #CBD5E1;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .breadcrumb a { color: #CBD5E1; text-decoration: none; }
+    .breadcrumb a:hover { color: var(--orange); text-decoration: underline; }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 107, 53, 0.18);
+      color: #FFB090;
+      border: 1px solid rgba(255, 107, 53, 0.45);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(1.75rem, 3.2vw, 2.55rem);
+      line-height: 1.22;
+      font-weight: 800;
+      margin-bottom: 16px;
+      color: #fff;
+    }
+    .hero-meta {
+      font-size: 0.92rem;
+      color: #CBD5E1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 26px;
+    }
+    .hero-media {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.16);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+      background: #06142E;
+    }
+    .hero-media picture, .hero-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+    .article {
+      max-width: 920px;
+      margin: 36px auto 64px;
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 40px 44px;
+      box-shadow: 0 4px 24px rgba(10, 31, 68, 0.06);
+      border: 1px solid var(--border);
+    }
+    .article h2 {
+      color: var(--navy);
+      font-size: 1.55rem;
+      line-height: 1.3;
+      margin: 36px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #EEF2F7;
+    }
+    .article h3 {
+      color: var(--navy-light);
+      font-size: 1.2rem;
+      line-height: 1.35;
+      margin: 26px 0 10px;
+    }
+    .article p { margin-bottom: 16px; }
+    .article ul, .article ol {
+      margin: 0 0 18px 24px;
+    }
+    .article li { margin-bottom: 8px; }
+    .data-box {
+      background: #F1F5F9;
+      border-left: 4px solid var(--orange);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 18px 22px;
+      margin: 24px 0;
+    }
+    .data-box-title {
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+      font-size: 0.98rem;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 24px 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      min-width: 560px;
+    }
+    thead th {
+      background: var(--navy);
+      color: #fff;
+      text-align: left;
+      padding: 12px 14px;
+      font-weight: 600;
+    }
+    tbody td {
+      padding: 11px 14px;
+      border-top: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tbody tr:nth-child(even) { background: #F8FAFC; }
+    .article-img {
+      margin: 28px 0;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .article-img picture, .article-img img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .article-img figcaption {
+      padding: 12px 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: #fff;
+    }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+      background: #FAFBFD;
+    }
+    .faq-q {
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .faq-a {
+      color: var(--text);
+      margin-bottom: 0 !important;
+    }
+    .sources {
+      margin-top: 36px;
+      padding: 22px 24px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+    .sources h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .sources ul { margin-bottom: 0; font-size: 0.92rem; }
+    .related-links {
+      margin-top: 28px;
+      padding: 22px 24px;
+      background: #F1F5F9;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+    .related-links h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .related-links ul { margin-bottom: 0; }
+    .author-bio {
+      margin-top: 32px;
+      padding: 22px 24px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: var(--radius);
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+    }
+    .author-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 800;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .author-bio h3 { margin: 0 0 4px; font-size: 1.04rem; color: var(--navy); }
+    .author-bio p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    .cta-box {
+      margin-top: 32px;
+      background: linear-gradient(135deg, var(--navy) 0%, #17376E 100%);
+      color: #fff;
+      padding: 28px 30px;
+      border-radius: var(--radius);
+    }
+    .cta-box h2 {
+      color: #fff;
+      margin-top: 0;
+      border-bottom: none;
+      padding-bottom: 0;
+      font-size: 1.4rem;
+    }
+    .cta-box p { color: #E2E8F0; }
+    .cta-box a { color: #FFB090; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .cta-btn {
+      display: inline-block;
+      background: var(--orange);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.96rem;
+    }
+    .cta-btn:hover { background: var(--orange-dark); }
+    .cta-btn-sec {
+      display: inline-block;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.35);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.96rem;
+    }
+    .cta-btn-sec:hover { background: rgba(255,255,255,0.22); }
+    .site-footer {
+      background: var(--navy);
+      color: #94A3B8;
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 0.88rem;
+    }
+    .site-footer a { color: #E2E8F0; }
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 999;
+      background: #25D366;
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wa-float:hover { background: #1EBE5D; transform: translateY(-1px); }
+    @media (max-width: 720px) {
+      .article { padding: 24px 18px; margin: 20px 12px 48px; }
+      .hero { padding: 30px 18px 36px; }
+      .author-bio { flex-direction: column; }
+    }
+
+  
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/es/">ASIA <span>VISION</span></a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="/es/products-v2">Productos</a>
+        <a href="/es/cases/">Proyectos</a>
+        <a href="/es/factory/">Fábrica y capacidad</a>
+        <a href="/es/blog/">Blog</a>
+        <a class="nav-cta" href="/es/contact">Solicitar cotización</a>
+      </nav>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="hero-inner">
+      <nav class="breadcrumb" aria-label="Ruta de navegación">
+        <a href="https://asiavisionled.com/es/">Inicio</a>
+        <span>/</span>
+        <a href="https://asiavisionled.com/es/blog/">Blog</a>
+        <span>/</span>
+        <span>Fundamentos de ingeniería LED</span>
+      </nav>
+      <div class="hero-badge">Fundamentos de ingeniería LED</div>
+      <h1>Densidad de píxeles LED (PPI y píxeles/m²) vs. distancia de visualización: fórmulas exactas y guía de dimensionamiento de pantallas 4K</h1>
+      <div class="hero-meta">
+        <span>Por el equipo de ingeniería de Asia Vision</span>
+        <span>Actualizado: 2026-11-30</span>
+        <span>2,438 palabras</span>
+      </div>
+      <div class="hero-media">
+        <img src="/images/blog/led-display-pixel-density-ppi-vs-viewing-distance-formula-guide/led-display-pixel-density-ppi-vs-viewing-distance-formula-guide-data-chart-1.webp" alt="Densidad de píxeles LED (píxeles/m² y PPI) en pasos de píxel de P0.93 a P2.60" width="1200" height="675" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+  <main class="article">
+    <div class="data-box">
+      <div class="data-box-title">Resumen de ingeniería y alcance</div>
+      <p style="margin-bottom:0;">Guía de fórmulas de ingeniería para la densidad de píxeles LED (PPI y píxeles/m²) frente a la distancia de visualización, incluyendo reglas de agudeza visual 1x/2x/3x, AVIXA DISCAS y precios FOB de P1.25 a P2.60.</p>
+    </div>
+<blockquote>
+<p><em>Nota sobre el alcance de ingeniería: todas las cifras de TCO, consumo eléctrico facturado y ROI incluidas en esta guía son modelos ilustrativos de planificación basados en los supuestos indicados (no constituyen garantías medidas en obra ni presupuestos vinculantes).</em></p>
+</blockquote>
+<h2 id="led-pixel-density-pixels-m-vs-viewing-distance-formula-guide-exact-1-000-000-pit">Guía de fórmulas de densidad de píxeles LED (píxeles/m²) vs. distancia de visualización: cálculo exacto 1,000,000 / Pitch² de P0.93 a P4.81</h2>
+<p>Especificar el paso de píxel incorrecto es la forma más rápida de disparar un presupuesto audiovisual: ya sea pagando el doble por una resolución que los espectadores no pueden distinguir desde la última fila o percibiendo una pixelación molesta desde las primeras butacas. Debido a que la densidad de píxeles escala con el inverso del cuadrado del paso de píxel, reducir el paso a la mitad de P2.50 a P1.25 cuadruplica la cantidad de píxeles por metro cuadrado (de 160,000 a 640,000 px/m²). Esta guía desglosa las fórmulas geométricas exactas, sus equivalentes en PPI, las reglas de visualización por agudeza visual y las dimensiones físicas nativas para 1080p y 4K.</p>
+<h2 id="1-the-exact-pixel-density-ppi-formulas">1. Fórmulas exactas de densidad de píxeles y PPI</h2>
+<p>El paso de píxel (P, medido en milímetros) es la distancia de centro a centro entre píxeles RGB LED adyacentes. Como 1 metro = 1,000 mm y 1 pulgada = 25.4 mm, dos fórmulas exactas rigen cualquier pantalla LED de visión directa:</p>
+<ul>
+<li>Densidad de píxeles (píxeles/m²) = 1,000,000 ÷ P²</li>
+<li>Píxeles por pulgada (PPI) = 25.4 ÷ P</li>
+</ul>
+<p>La curva logarítmica y la tabla exacta siguiente cubren los ocho pasos comerciales más frecuentes, desde COB de paso fino P0.93 hasta paneles de escenario y atrios P4.81:</p>
+<p>Etiqueta_de_paso
+| Etiqueta | Paso (mm) | Píxeles/m² | PPI |
+|:--- |:--- |:--- |:--- |
+| P0.93 | 0.93 | 1156203 | 27.3 |
+| P1.25 | 1.25 | 640000 | 20.3 |
+| P1.56 | 1.56 | 410914 | 16.3 |
+| P1.86 | 1.86 | 289051 | 13.7 |
+| P2.50 | 2.5 | 160000 | 10.2 |
+| P2.60 | 2.6 | 147929 | 9.8 |
+| P3.91 | 3.91 | 65410 | 6.5 |
+| P4.81 | 4.81 | 43222 | 5.3 |</p>
+<p>Observe la pronunciada caída exponencial: pasar de P0.93 (1,156,203 px/m², 27.3 PPI) a P1.25 (640,000 px/m², 20.3 PPI) reduce el recuento de píxeles en un 45% y ofrece importantes ahorros en las líneas M1.25-PRO ($1,380/m²) y CV1.25-PRO+ ($1,710/m²) de Asia Vision. Subir a P2.60 (147,929 px/m², 9.8 PPI) —como EP2.6 ($850/m²) o Z2.6 COB ($1,500/m²)— reduce la cantidad de píxeles en otro 77% para recintos de distancia media.</p>
+<h2 id="2-visual-acuity-1-2-3-viewing-distance-rules-avixa-discas">2. Reglas de distancia de visualización por agudeza visual 1× / 2× / 3× y AVIXA DISCAS</h2>
+<p>Para una agudeza visual humana estándar 20/20 (resolución de 1 minuto de arco), los ingenieros audiovisuales aplican tres multiplicadores prácticos directamente al valor del paso en milímetros (P mm → metros):</p>
+<ul>
+<li>1× Distancia mínima de visualización (1 m por cada 1 mm de paso): punto más cercano antes de que los píxeles LED individuales resulten distinguibles en gráficos detallados (por ejemplo, 1.25 m para P1.25; 2.60 m para P2.60).</li>
+<li>2× Distancia óptima de visualización (2 m por cada 1 mm de paso): punto ideal en el que los píxeles adyacentes se fusionan de manera uniforme en una imagen continua (por ejemplo, 2.50 m para P1.25; 5.20 m para P2.60).</li>
+<li>3× Visualización general cómoda (3 m por cada 1 mm de paso): ideal para grandes auditorios y vestíbulos comerciales donde predominan amplias líneas de visión, validada mediante las relaciones de visualización y reglas de altura de elemento de AVIXA DISCAS.</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Paso</th>
+<th style="text-align: left;">Paso (mm)</th>
+<th style="text-align: left;">Mín. 1x (m)</th>
+<th style="text-align: left;">Óptima 2x (m)</th>
+<th style="text-align: left;">Cómoda 3x (m)</th>
+<th style="text-align: left;">Ancho nativo 1080p (m)</th>
+<th style="text-align: left;">Ancho nativo 4K (m)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">P0.93</td>
+<td style="text-align: left;">0.93</td>
+<td style="text-align: left;">0.93</td>
+<td style="text-align: left;">1.86</td>
+<td style="text-align: left;">2.79</td>
+<td style="text-align: left;">1.79</td>
+<td style="text-align: left;">3.57</td>
+</tr>
+<tr>
+<td style="text-align: left;">P1.25</td>
+<td style="text-align: left;">1.25</td>
+<td style="text-align: left;">1.25</td>
+<td style="text-align: left;">2.5</td>
+<td style="text-align: left;">3.75</td>
+<td style="text-align: left;">2.4</td>
+<td style="text-align: left;">4.8</td>
+</tr>
+<tr>
+<td style="text-align: left;">P1.56</td>
+<td style="text-align: left;">1.56</td>
+<td style="text-align: left;">1.56</td>
+<td style="text-align: left;">3.12</td>
+<td style="text-align: left;">4.68</td>
+<td style="text-align: left;">3.0</td>
+<td style="text-align: left;">5.99</td>
+</tr>
+<tr>
+<td style="text-align: left;">P1.86</td>
+<td style="text-align: left;">1.86</td>
+<td style="text-align: left;">1.86</td>
+<td style="text-align: left;">3.72</td>
+<td style="text-align: left;">5.58</td>
+<td style="text-align: left;">3.57</td>
+<td style="text-align: left;">7.14</td>
+</tr>
+<tr>
+<td style="text-align: left;">P2.60</td>
+<td style="text-align: left;">2.6</td>
+<td style="text-align: left;">2.6</td>
+<td style="text-align: left;">5.2</td>
+<td style="text-align: left;">7.8</td>
+<td style="text-align: left;">4.99</td>
+<td style="text-align: left;">9.98</td>
+</tr>
+<tr>
+<td style="text-align: left;">P3.91</td>
+<td style="text-align: left;">3.91</td>
+<td style="text-align: left;">3.91</td>
+<td style="text-align: left;">7.82</td>
+<td style="text-align: left;">11.73</td>
+<td style="text-align: left;">7.51</td>
+<td style="text-align: left;">15.01</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="article-img"><img alt="Pantalla LED de paso fino que demuestra alta densidad de píxeles y texto nítido a corta distancia" loading="lazy" src="/images/blog/led-display-pixel-density-ppi-vs-viewing-distance-formula-guide/led-display-pixel-density-ppi-vs-viewing-distance-formula-guide-hero.webp"/><figcaption>Pantalla LED de paso fino que demuestra alta densidad de píxeles y texto nítido a corta distancia</figcaption></figure>
+<figure class="article-img"><img alt="Primer plano de la matriz de píxeles de un módulo LED COB P1.25 dentro de un gabinete 16:9 de 600x337.5 mm" loading="lazy" src="/images/blog/led-display-pixel-density-ppi-vs-viewing-distance-formula-guide/led-display-pixel-density-ppi-vs-viewing-distance-formula-guide-real-photo-1.webp"/><figcaption>Primer plano de la matriz de píxeles de un módulo LED COB P1.25 dentro de un gabinete 16:9 de 600x337.5 mm</figcaption></figure>
+<h2 id="3-native-1080p-vs-4k-physical-wall-dimensions">3. Dimensiones físicas de una pantalla nativa 1080p vs. 4K</h2>
+<p>Para calcular el ancho físico exacto necesario para obtener resolución nativa HD o 4K píxel a píxel sin reescalado:</p>
+<ul>
+<li>Ancho nativo 1080p (m) = 1,920 × Paso (mm) ÷ 1,000</li>
+<li>Ancho nativo 4K UHD (m) = 3,840 × Paso (mm) ÷ 1,000</li>
+</ul>
+<p>En P1.25, una pantalla nativa de 1920×1080 mide 2.40 m × 1.35 m (4×4 gabinetes de 600×337.5 mm, 3.24 m²), mientras que una pantalla nativa 4K de 3840×2160 mide 4.80 m × 2.70 m (8×8 gabinetes, 12.96 m²). En P2.60, lograr 1080p nativo requiere un ancho de 4.99 m (10 gabinetes de 500 mm), por lo que P2.60 es ideal para grandes atrios y escenarios, mientras que P1.25 domina salas de juntas y centros de operaciones de emergencia (EOC).</p>
+<p>Todas las pantallas LED de Asia Vision se fabrican en su planta de Shenzhen con certificación ISO 9001:2015 (envejecimiento de 72 horas, tasa de píxeles fuera de control &lt;0.0002 y despacho en 18 días).</p>
+<figure class="article-img"><img alt="Umbrales de distancia de visualización (regla 1x, 2x, 3x) frente al precio FOB Shenzhen por m²" loading="lazy" src="/images/blog/led-display-pixel-density-ppi-vs-viewing-distance-formula-guide/led-display-pixel-density-ppi-vs-viewing-distance-formula-guide-data-chart-2.webp"/><figcaption>Umbrales de distancia de visualización (regla 1x, 2x, 3x) frente al precio FOB Shenzhen por m²</figcaption></figure>
+<h2 id="4-balancing-pixel-density-against-novastar-port-load-budget">4. Equilibrio entre densidad de píxeles, carga de puertos NovaStar y presupuesto</h2>
+<p>Una mayor densidad de píxeles mejora la nitidez del texto a corta distancia, pero incrementa de forma cuadrática tanto el número de puertos del controlador <strong>NovaStar</strong> como el coste FOB por gabinete. Pasar de <code>P2.60</code> (147,929 px/m²) a <code>P1.25</code> (640,000 px/m²) multiplica la densidad de píxeles por <strong>4.33×</strong>, lo que significa que cada metro cuadrado de <code>P1.25</code> consume casi un puerto Gigabit Ethernet completo en un procesador NovaStar (límite de 650,000 px/puerto a 8 bits y 60 Hz).</p>
+<p>Por ello, los estimadores audiovisuales fijan el paso de píxel según el <strong>asiento real más cercano</strong>, y no según una etiqueta comercial arbitraria de «4K». Si la primera fila se ubica a 2.5–3.0 metros en una sala de conferencias de 4.80 m × 2.70 m (12.96 m²), pasar de <code>M1.25-PRO</code> (<strong>$1,380/m²</strong>) a <code>M1.56-PRO</code> (<strong>$1,080/m²</strong>) o <code>CV1.56-PRO+</code> (<strong>$1,510/m²</strong>) ofrece una resolución de 3,072×1,728 sin pixelación visible, ahorrando <strong>$4,173</strong> en hardware M-PRO y reduciendo el número de puertos del controlador en un 36%.</p>
+<h2 id="5-verifying-sub-pixel-uniformity-cleanroom-binning-before-purchase">5. Verificación de uniformidad de subpíxeles y clasificación en sala limpia antes de la compra</h2>
+<p>Un alto PPI solo se ve limpio cuando los diodos adyacentes comparten una clasificación (binning) estricta de longitud de onda y luminancia. Cada pedido de paso fino de <a href="https://asiavisionled.com/es/factory/">Asia Vision</a> se ensambla en una <strong>sala limpia Class 10,000</strong> (ISO 9001:2015), completa <strong>72 horas de prueba de envejecimiento continua</strong> (límite de defectos de píxel &lt;0.0002) y se envía con <strong>despacho de fábrica en 18 días</strong> junto con un <strong>3%–5% de módulos de repuesto pagados</strong> ($27–$59/módulo) del mismo lote de binning.</p>
+<h2 id="6-common-viewing-distance-calculation-errors-in-commercial-rfqs">6. Errores comunes al calcular la distancia de visualización en licitaciones comerciales</h2>
+<p>Los compradores audiovisuales suelen cometer dos errores costosos al traducir la distancia de visualización en paso de píxel:
+1. <strong>Confundir la distancia mínima de fusión con la distancia máxima de legibilidad</strong>: la regla clásica <code>1×–2×</code> (por ejemplo, de 1.25 m a 2.5 m para <code>P1.25</code>) indica cuándo dejan de distinguirse los píxeles RGB individuales, pero <strong>no</strong> determina si un texto de Excel de 10 puntos es legible desde el fondo de una sala de 15 metros. Combine siempre el cálculo del paso de píxel con las reglas de altura de imagen de <strong>AVIXA DISCAS</strong> (<code>4×</code>–<code>6×</code> la altura de la pantalla para el espectador más lejano).
+2. <strong>Ignorar la relación de aspecto del gabinete</strong>: elegir un paso denso <code>P1.25</code> en un gabinete que no sea 16:9 sigue provocando desenfoque por escalado fraccional en portátiles 1080p/4K. Utilizar gabinetes 16:9 de <strong>600×337.5 mm</strong> (<a href="https://asiavisionled.com/es/products/m-pro">M-PRO</a> o <a href="https://asiavisionled.com/es/products/cob-cv-pro">COB-CV-PRO</a>) mantiene cada píxel mapeado 1:1.</p>
+<h2 id="7-quick-reference-pitch-pricing-tiers-for-av-estimators">7. Guía rápida de niveles de paso de píxel y precios para estimadores audiovisuales</h2>
+<p>Ajuste la profundidad de la sala directamente a los precios verificados FOB Shenzhen de Asia Vision:
+- <strong>1.2–2.5 m Visualización ultracercana</strong>: <code>M1.25-PRO</code> (<code>$1,380/m²</code>), <code>CV1.25-PRO</code> (<code>$1,640/m²</code>) o <code>CV1.25-PRO+</code> (<code>$1,710/m²</code>, 200 W/m²).
+- <strong>2.0–4.0 m Salas de juntas y aulas</strong>: <code>M1.56-PRO</code> (<code>$1,080/m²</code>), <code>CV1.56-PRO+</code> (<code>$1,510/m²</code>) o <code>M1.87-PRO</code> (<code>$880/m²</code>).
+- <strong>3.0–6.0 m Auditorios y escenarios de alquiler</strong>: <code>EP2.6</code> (<code>$850/m²</code>) o <code>Z2.6 COB</code> (<code>$1,500/m²</code>).</p>
+<p>Todas las series funcionan con control <strong>NovaStar</strong>, superan <strong>72 horas de prueba de envejecimiento</strong> en nuestra <strong>sala limpia Class 10,000</strong> y se envían con <strong>despacho de fábrica en 18 días</strong> y un <strong>3%–5% de módulos de repuesto pagados</strong>.</p>
+<h2 id="8-step-by-step-viewing-distance-ppi-verification-workflow">8. Flujo de trabajo paso a paso para verificar distancia de visualización y PPI</h2>
+<p>Siga este proceso de ingeniería de cuatro pasos antes de cerrar el paso de píxel en cualquier proyecto comercial interior:
+1. <strong>Medir los asientos más cercanos y los más lejanos</strong>: registre la distancia mínima desde la primera fila (para evitar que se note la rejilla de píxeles) y la distancia máxima desde la última fila (para dimensionar la altura de la imagen según las reglas 4×–6× de <strong>AVIXA DISCAS</strong>).
+2. <strong>Calcular los píxeles/m² y PPI requeridos</strong>: aplique <code>Píxeles/m² = (1,000 / Pitch_mm)²</code> y <code>PPI = 25.4 / Pitch_mm</code> para comparar <code>P1.25</code> (640,000 px/m², 20.3 PPI) frente a <code>P1.56</code> (409,600 px/m², 16.3 PPI) y <code>P1.875</code> (284,444 px/m², 13.5 PPI).
+3. <strong>Mapear a gabinetes nativos 16:9</strong>: disponga gabinetes de <strong>600×337.5 mm</strong> (<a href="https://asiavisionled.com/es/products/m-pro">M-PRO</a> o <a href="https://asiavisionled.com/es/products/cob-cv-pro">COB-CV-PRO</a>) en matrices de <code>4×4</code>, <code>6×6</code> o <code>8×8</code> para que las fuentes 1080p/4K se mapeen 1:1 sin desenfoque por reescalado.
+4. <strong>Verificar puertos NovaStar y control de calidad de fábrica</strong>: confirme ≤650,000 píxeles por puerto 1G Ethernet a 8 bits y 60 Hz, binning en <strong>sala limpia Class 10,000</strong>, <strong>72 horas de prueba de envejecimiento</strong>, <strong>despacho de fábrica en 18 días</strong> y <strong>3%–5% de módulos de repuesto pagados</strong> ($27–$59/módulo).</p>
+<h2 id="9-commissioning-pixel-mapping-spreadsheet-legibility-verification">9. Puesta en marcha del mapeo de píxeles y verificación de legibilidad en hojas de cálculo</h2>
+<p>Una vez instalada su pantalla LED de paso fino, verifique la legibilidad real con contenido operativo auténtico —tablas financieras de Excel de 10 puntos, planos CAD de 1 píxel y señales de vídeo multiventana— tanto desde el asiento delantero más próximo como desde la última fila. Confirme que los procesadores <strong>NovaStar</strong> bloqueen un mapeo de píxeles nativo 1:1 sin escalado fraccional del sistema operativo o del navegador (configure la escala de Windows/macOS al 100% en pantallas nativas 16:9). Documentar los cálculos de densidad de píxeles, el bloqueo EDID y los códigos de lote del <strong>3%–5% de módulos de repuesto pagados</strong> en la carpeta de entrega audiovisual garantiza una legibilidad duradera.</p>
+<h2 id="10-summary-pixel-density-viewing-distance-reference-rules">10. Resumen de reglas de referencia de densidad de píxeles y distancia de visualización</h2>
+<p>Tenga presentes tres reglas prácticas durante la elaboración inicial del presupuesto audiovisual: (1) calcule <code>Píxeles/m² = (1,000 / Pitch_mm)²</code> y <code>PPI = 25.4 / Pitch_mm</code> para comparar la nitidez de forma objetiva; (2) verifique la distancia de fusión de la primera fila (<code>1×–2×</code> el paso en metros) junto con la altura de imagen para la última fila según <strong>AVIXA DISCAS</strong> (<code>4×–6×</code> la altura); y (3) ajuste los gabinetes 16:9 de <strong>600×337.5 mm</strong> (<code>M1.25-PRO</code> <code>$1,380/m²</code>, <code>M1.56-PRO</code> <code>$1,080/m²</code>, <code>CV1.56-PRO+</code> <code>$1,510/m²</code>, <code>CV1.25-PRO+</code> <code>$1,710/m²</code>) a los límites de puerto <strong>NovaStar</strong> (≤650,000 px/puerto a 8 bits y 60 Hz) y al <strong>despacho de fábrica en 18 días</strong>.</p>
+<p>Archivar los cálculos de distancia de visualización de la sala, los objetivos de resolución nativa del gabinete y los diagramas de mapeo de puertos NovaStar junto con su 3%–5% de módulos de repuesto pagados garantiza que futuras ampliaciones audiovisuales mantengan idéntica nitidez visual y uniformidad de píxeles.</p>
+<p>Validar los cálculos de densidad de píxeles con patrones de prueba reales de hojas de cálculo de 10 puntos y planos CAD durante el FAT 30%/70% asegura que cada espectador —desde la primera fila ejecutiva hasta el fondo de la sala de conferencias— lea los detalles con total comodidad.</p>
+<h2 id="frequently-asked-questions-faq">Preguntas frecuentes (FAQ)</h2><div class="faq-item"><div class="faq-q">1. ¿Cuántos píxeles por metro cuadrado tiene una pantalla LED P1.25?</div><p class="faq-a">Exactamente 1,000,000 ÷ 1.25² = 640,000 píxeles/m², equivalente a 20.3 PPI (25.4 ÷ 1.25).</p></div><div class="faq-item"><div class="faq-q">2. ¿Por qué P2.60 tiene menos de una cuarta parte de los píxeles de P1.25?</div><p class="faq-a">Porque la densidad de píxeles varía de forma inversamente proporcional al cuadrado del paso de píxel: (2.60 ÷ 1.25)² = 4.33× menos píxeles (147,929 frente a 640,000 px/m²).</p></div><div class="faq-item"><div class="faq-q">3. ¿Qué ancho tiene una pantalla LED P1.25 con resolución 4K nativa?</div><p class="faq-a">3,840 × 1.25 mm = 4,800 mm (4.80 m de ancho por 2.70 m de alto, 12.96 m²), construida de forma exacta con 8×8 gabinetes Asia Vision de 600×337.5 mm como M1.25-PRO o CV1.25-PRO+.</p></div><div class="faq-item"><div class="faq-q">4. ¿Debo elegir el paso de píxel según la distancia mínima o según la distancia máxima de AVIXA?</div><p class="faq-a">Utilice ambos criterios: elija un paso de píxel lo suficientemente fino para que los espectadores de la primera fila se ubiquen más allá de la distancia de 1×–2× del paso, y dimensione la altura total de la pantalla con AVIXA DISCAS para que los espectadores de la última fila puedan leer el texto sin esfuerzo. Explore los catálogos de paso fino de Asia Vision en Asia Vision Technology.</p></div><div class="faq-item"><div class="faq-q">5. ¿Cómo afecta el PPI a la legibilidad del texto en hojas de cálculo de Excel y planos CAD?</div><p class="faq-a">Un mayor PPI (por ejemplo, 20.3 PPI en P1.25 frente a 9.8 PPI en P2.60) permite que los tamaños de fuente pequeños y los bordes de tabla de 1 píxel se muestren con nitidez y sin desenfoque por antialiasing, lo que habilita asientos más cercanos para toma de decisiones analítica (ADM) según AVIXA DISCAS.</p></div>
+
+
+
+
+
+
+
+
+
+
+
+<h2 id="related-articles">Artículos relacionados</h2>
+<ul>
+<li><a href="https://asiavisionled.com/es/blog/led-display-pixel-pitch-resolution-4k-8k-wall-size-calculator-guide">Guía de dimensionamiento de pantallas LED 4K y 8K</a> — Convierte el paso de píxel en matrices exactas de gabinetes 16:9 de 600×337.5 mm.</li>
+<li><a href="https://asiavisionled.com/es/blog/led-display-fine-pitch-buying-guide">Guía de compra de pantallas LED de paso fino</a> — Cubre la adquisición de paso fino en interiores más allá de la densidad, incluyendo contraste y facilidad de mantenimiento.</li>
+</ul>
+<h2 id="sources-and-further-reading">Fuentes y lecturas adicionales</h2>
+<ul>
+<li><a href="https://www.linsnled.com/led-screen-viewing-angle.html">LinsnLED — Guía de ángulo y distancia de visualización en pantallas LED</a></li>
+<li><a href="https://digitalsignage.com/digital_signage/docs/guides/screen-size-viewing-distance/">DigitalSignage.com — Directrices de tamaño de pantalla y distancia de visualización</a></li>
+<li><a href="https://asiavisionled.com/es/products/m-pro">Asia Vision Technology — Serie M-PRO</a> | <a href="https://asiavisionled.com/es/products/cob-cv-pro">Serie COB-CV-PRO</a> | <a href="https://asiavisionled.com/es/products/e-pro">Serie E-PRO</a> | <a href="https://asiavisionled.com/es/factory/">Control de calidad en fábrica de Shenzhen</a></li>
+</ul>
+<h2 id="about-the-author">Sobre el autor</h2>
+<p>El <strong>equipo de ingeniería de Asia Vision</strong> está formado por especialistas en óptica, estructuras y producción de <a href="https://asiavisionled.com/es/">Asia Vision Technology</a>, fabricante comercial de pantallas LED con sede en Shenzhen fundado en 2021. Desde unas instalaciones de 5,000 m² equipadas con sala limpia Class 10,000, gestión de calidad ISO 9001:2015 y bastidores de envejecimiento continuo de 72 horas, nuestro equipo da soporte a integradores audiovisuales, consultores y responsables de compras B2B en proyectos de paso fino COB, SMD/GOB y alquiler en todo el mundo.</p>
+<h2 id="request-a-project-quotation-engineering-bom">Solicitar cotización de proyecto y lista de materiales (BOM)</h2>
+<p>¿Listo para cerrar la especificación de su pantalla LED con planos verificados de gabinetes, mapeo de puertos de controladores NovaStar y <strong>despacho de fábrica en 18 días</strong> (ex-works Shenzhen)? Revise las especificaciones de <a href="https://asiavisionled.com/es/products/m-pro">M-PRO</a>, <a href="https://asiavisionled.com/es/products/cob-cv-pro">COB-CV-PRO</a> y <a href="https://asiavisionled.com/es/products/e-pro">E-PRO</a>, así como nuestros <a href="https://asiavisionled.com/es/factory/">estándares de fabricación y control de calidad en sala limpia Class 10,000 en Shenzhen</a>, o envíe las dimensiones de la pantalla, el paso de píxel objetivo y las condiciones del sitio a través de nuestro <a href="https://asiavisionled.com/es/contact">formulario en línea de consulta de proyectos</a> o escriba a <strong>info@asiavisionled.com</strong> para recibir una lista de materiales (BOM) y cotización FOB/CIF específica.</p>
+    
+    <section class="related-guides" aria-label="Guías técnicas relacionadas" style="background:var(--card,#fff);border:1px solid var(--border,#e2e8f0);border-radius:var(--radius,12px);padding:20px 24px;margin:28px 0;">
+      <h2 style="font-size:1.15rem;margin:0 0 12px;color:var(--navy,#0A1F44);">Guías técnicas relacionadas</h2>
+      <ul style="margin:0;padding-left:20px;">
+      <li style="margin:6px 0;"><a href="/blog/outdoor-led-pixel-pitch-p3-91-to-p10-viewing-distance-cost-guide">Selección de paso de píxel LED exterior (P3.91 a P10): cálculo de agudeza visual 20/20, densidad de píxeles y optimización del coste por m²</a></li>
+      <li style="margin:6px 0;"><a href="/blog/led-display-viewing-distance-guide">Guía de distancia de visualización de pantallas LED: paso de píxel y tamaño de sala</a></li>
+      </ul>
+    </section>
+    <div class="cta-box">
+      <h2>Solicite una especificación de fábrica y cotización</h2>
+      <p>Envíe el tamaño de su pantalla, paso de píxel, distancia de visualización y entorno de instalación a Asia Vision Technology. La producción estándar en la fábrica de 5,000 m² en Shenzhen incluye 72 horas de prueba de envejecimiento y despacho de fábrica en 18 días.</p>
+      <div class="cta-actions">
+        <a class="cta-btn" href="https://asiavisionled.com/es/contact">Solicitar cotización técnica</a>
+        <a class="cta-btn-sec" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer">Chatear por WhatsApp</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>© 2026 Asia Vision Technology Co., Ltd. Shenzhen, China. | <a href="/es/products-v2">Productos</a> &middot; <a href="/es/blog/">Blog</a> &middot; <a href="/es/contact">Contacto</a></p>
+  </footer>
+  <a class="wa-float" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer" aria-label="Chatear con Asia Vision por WhatsApp">
+    Soporte técnico por WhatsApp
+  </a>
+</body>
+</html>

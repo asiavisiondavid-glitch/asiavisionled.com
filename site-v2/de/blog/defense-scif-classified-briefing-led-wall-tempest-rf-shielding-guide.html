@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="de" data-locale-code="de" data-public-prefix="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LED-Wände für Defense-SCIFs &amp; eingestufte Briefing-Räume: TEMPEST-HF-Abschirmgehäuse, funkfreie Controller &amp; reine Glasfaser-Signalwege | Asia Vision</title>
+  <meta name="description" content="Ein Engineering- und Beschaffungsleitfaden für Verteidigungsintegratoren beim Einsatz kommerzieller dvLED-Wände in SCIFs: funkfreie Stücklisten (BOM), reine Glasfaser-Signalwege, HF-abgeschirmte Gehäuse und TEMPEST-/ICD-705-Akkreditierungsgrenzen.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/de/blog/defense-scif-classified-briefing-led-wall-tempest-rf-shielding-guide">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+<meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="Asia Vision Technology">
+  <meta property="og:title" content="LED-Wände für Defense-SCIFs &amp; eingestufte Briefing-Räume: TEMPEST-HF-Abschirmgehäuse, funkfreie Controller &amp; reine Glasfaser-Signalwege | Asia Vision">
+  <meta property="og:description" content="Ein Engineering- und Beschaffungsleitfaden für Verteidigungsintegratoren beim Einsatz kommerzieller dvLED-Wände in SCIFs: funkfreie Stücklisten (BOM), reine Glasfaser-Signalwege, HF-abgeschirmte Gehäuse und TEMPEST-/ICD-705-Akkreditierungsgrenzen.">
+  <meta property="og:url" content="https://asiavisionled.com/de/blog/defense-scif-classified-briefing-led-wall-tempest-rf-shielding-guide">
+  <meta property="og:image" content="https://asiavisionled.com/images/blog/defense-scif-classified-briefing-led-wall-tempest-rf-shielding-guide/B28-06_hero.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LED-Wände für Defense-SCIFs &amp; eingestufte Briefing-Räume: TEMPEST-HF-Abschirmgehäuse, funkfreie Controller &amp; reine Glasfaser-Signalwege | Asia Vision">
+  <meta name="twitter:description" content="Ein Engineering- und Beschaffungsleitfaden für Verteidigungsintegratoren beim Einsatz kommerzieller dvLED-Wände in SCIFs: funkfreie Stücklisten (BOM), reine Glasfaser-Signalwege, HF-abgeschirmte Gehäuse und TEMPEST-/ICD-705-Akkreditierungsgrenzen.">
+  <meta name="twitter:image" content="https://asiavisionled.com/images/blog/defense-scif-classified-briefing-led-wall-tempest-rf-shielding-guide/B28-06_hero.webp">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "LED-Wände für Defense-SCIFs & eingestufte Briefing-Räume: TEMPEST-HF-Abschirmgehäuse, funkfreie Controller & reine Glasfaser-Signalwege", "description": "Ein Engineering- und Beschaffungsleitfaden für Verteidigungsintegratoren beim Einsatz kommerzieller dvLED-Wände in SCIFs: funkfreie Stücklisten (BOM), reine Glasfaser-Signalwege, HF-abgeschirmte Gehäuse und TEMPEST-/ICD-705-Akkreditierungsgrenzen.", "image": ["https://asiavisionled.com/images/blog/defense-scif-classified-briefing-led-wall-tempest-rf-shielding-guide/B28-06_hero.webp"], "author": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com"}, "publisher": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com", "logo": {"@type": "ImageObject", "url": "https://asiavisionled.com/images/logo.png"}}, "datePublished": "2026-11-28", "dateModified": "2026-11-28", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://asiavisionled.com/de/blog/defense-scif-classified-briefing-led-wall-tempest-rf-shielding-guide"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "F1: Verfügt Asia Vision über eine TEMPEST- oder ICD-705-Zertifizierung für seine LED-Wände?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Asia Vision fertigt kommerzielle LED-Display-Systeme und verfügt über keine TEMPEST-, ICD-705- oder militärische Verschlusssachen-Zertifizierung. Sämtliche TEMPEST-Abschirmmaßnahmen und Akkreditierungen müssen durch einen sicherheitsüberprüften Verteidigungsintegrator durchgeführt und von der zuständigen Sicherheitsbehörde (Cognizant Security Authority) genehmigt werden."}}, {"@type": "Question", "name": "F2: Welche Größen sind verfügbar, wenn wir ein All-in-One-COB-Display für einen Briefing-Raum evaluieren?", "acceptedAnswer": {"@type": "Answer", "text": "Die COB-All-in-One-Lösung von Asia Vision umfasst drei offizielle Standardgrößen: 81, 108 und 135 Zoll. Für individuelle Raummaße lassen sich modulare 16:9-Cabinets der Serien RH-PRO COB oder M-PRO flexibel auf jede Wandgröße skalieren."}}, {"@type": "Question", "name": "F3: Kann Asia Vision Displays ohne WLAN-, Bluetooth- oder Android-Module liefern?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Standardmäßige synchrone Konfigurationen mit NovaStar-Sende- und Empfangskarten arbeiten vollständig ohne Funkschnittstellen. Bitte halten Sie die exakten Anforderungen an eine funkfreie Stückliste (BOM) schriftlich auf der Proforma-Rechnung fest."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://asiavisionled.com/de/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://asiavisionled.com/de/blog/"}, {"@type": "ListItem", "position": 3, "name": "LED-Wände für Defense-SCIFs & eingestufte Briefing-Räume: TEMPEST-HF-Abschirmgehäuse, funkfreie Controller & reine Glasfaser-Signalwege", "item": "https://asiavisionled.com/de/blog/defense-scif-classified-briefing-led-wall-tempest-rf-shielding-guide"}]}</script>
+  <style>
+
+    :root {
+      --navy: #0A1F44;
+      --navy-light: #143266;
+      --orange: #FF6B35;
+      --orange-dark: #E05520;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --text: #1E293B;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--navy-light); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--orange); }
+    .site-header {
+      background: var(--navy);
+      color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 3px solid var(--orange);
+    }
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.4px;
+      color: #fff;
+      text-decoration: none;
+    }
+    .brand span { color: var(--orange); }
+    .site-nav { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
+    .site-nav a {
+      color: #E2E8F0;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+    .site-nav a:hover { color: var(--orange); }
+    .nav-cta {
+      background: var(--orange);
+      color: #fff !important;
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-weight: 600 !important;
+    }
+    .nav-cta:hover { background: var(--orange-dark); }
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #102B5C 100%);
+      color: #fff;
+      padding: 44px 24px 52px;
+    }
+    .hero-inner {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .breadcrumb {
+      font-size: 0.86rem;
+      color: #CBD5E1;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .breadcrumb a { color: #CBD5E1; text-decoration: none; }
+    .breadcrumb a:hover { color: var(--orange); text-decoration: underline; }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 107, 53, 0.18);
+      color: #FFB090;
+      border: 1px solid rgba(255, 107, 53, 0.45);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(1.75rem, 3.2vw, 2.55rem);
+      line-height: 1.22;
+      font-weight: 800;
+      margin-bottom: 16px;
+      color: #fff;
+    }
+    .hero-meta {
+      font-size: 0.92rem;
+      color: #CBD5E1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 26px;
+    }
+    .hero-media {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.16);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+      background: #06142E;
+    }
+    .hero-media picture, .hero-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+    .article {
+      max-width: 920px;
+      margin: 36px auto 64px;
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 40px 44px;
+      box-shadow: 0 4px 24px rgba(10, 31, 68, 0.06);
+      border: 1px solid var(--border);
+    }
+    .article h2 {
+      color: var(--navy);
+      font-size: 1.55rem;
+      line-height: 1.3;
+      margin: 36px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #EEF2F7;
+    }
+    .article h3 {
+      color: var(--navy-light);
+      font-size: 1.2rem;
+      line-height: 1.35;
+      margin: 26px 0 10px;
+    }
+    .article p { margin-bottom: 16px; }
+    .article ul, .article ol {
+      margin: 0 0 18px 24px;
+    }
+    .article li { margin-bottom: 8px; }
+    .data-box {
+      background: #F1F5F9;
+      border-left: 4px solid var(--orange);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 18px 22px;
+      margin: 24px 0;
+    }
+    .data-box-title {
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+      font-size: 0.98rem;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 24px 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      min-width: 560px;
+    }
+    thead th {
+      background: var(--navy);
+      color: #fff;
+      text-align: left;
+      padding: 12px 14px;
+      font-weight: 600;
+    }
+    tbody td {
+      padding: 11px 14px;
+      border-top: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tbody tr:nth-child(even) { background: #F8FAFC; }
+    .article-img {
+      margin: 28px 0;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .article-img picture, .article-img img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .article-img figcaption {
+      padding: 12px 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: #fff;
+    }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+      background: #FAFBFD;
+    }
+    .faq-q {
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .faq-a {
+      color: var(--text);
+      margin-bottom: 0 !important;
+    }
+    .sources {
+      margin-top: 36px;
+      padding: 22px 24px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+    .sources h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .sources ul { margin-bottom: 0; font-size: 0.92rem; }
+    .related-links {
+      margin-top: 28px;
+      padding: 22px 24px;
+      background: #F1F5F9;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+    .related-links h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .related-links ul { margin-bottom: 0; }
+    .author-bio {
+      margin-top: 32px;
+      padding: 22px 24px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: var(--radius);
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+    }
+    .author-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 800;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .author-bio h3 { margin: 0 0 4px; font-size: 1.04rem; color: var(--navy); }
+    .author-bio p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    .cta-box {
+      margin-top: 32px;
+      background: linear-gradient(135deg, var(--navy) 0%, #17376E 100%);
+      color: #fff;
+      padding: 28px 30px;
+      border-radius: var(--radius);
+    }
+    .cta-box h2 {
+      color: #fff;
+      margin-top: 0;
+      border-bottom: none;
+      padding-bottom: 0;
+      font-size: 1.4rem;
+    }
+    .cta-box p { color: #E2E8F0; }
+    .cta-box a { color: #FFB090; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .cta-btn {
+      display: inline-block;
+      background: var(--orange);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.96rem;
+    }
+    .cta-btn:hover { background: var(--orange-dark); }
+    .cta-btn-sec {
+      display: inline-block;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.35);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.96rem;
+    }
+    .cta-btn-sec:hover { background: rgba(255,255,255,0.22); }
+    .site-footer {
+      background: var(--navy);
+      color: #94A3B8;
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 0.88rem;
+    }
+    .site-footer a { color: #E2E8F0; }
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 999;
+      background: #25D366;
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wa-float:hover { background: #1EBE5D; transform: translateY(-1px); }
+    @media (max-width: 720px) {
+      .article { padding: 24px 18px; margin: 20px 12px 48px; }
+      .hero { padding: 30px 18px 36px; }
+      .author-bio { flex-direction: column; }
+    }
+
+  
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/de/">ASIA <span>VISION</span></a>
+      <nav class="site-nav" aria-label="Hauptnavigation">
+        <a href="/de/products-v2">Produkte</a>
+        <a href="/de/cases/">Projekte</a>
+        <a href="/de/factory/">Werk & Kapazität</a>
+        <a href="/de/blog/">Blog</a>
+        <a class="nav-cta" href="/de/contact">Angebot anfordern</a>
+      </nav>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="hero-inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://asiavisionled.com/de/">Startseite</a>
+        <span>/</span>
+        <a href="https://asiavisionled.com/de/blog/">Blog</a>
+        <span>/</span>
+        <span>Behörden- &amp; Verteidigungsintegration</span>
+      </nav>
+      <div class="hero-badge">Behörden- &amp; Verteidigungsintegration</div>
+      <h1>LED-Wände für Defense-SCIFs &amp; eingestufte Briefing-Räume: TEMPEST-HF-Abschirmgehäuse, funkfreie Controller &amp; reine Glasfaser-Signalwege</h1>
+      <div class="hero-meta">
+        <span>Von Asia Vision Engineering Team</span>
+        <span>Aktualisiert: 2026-11-28</span>
+        <span>2.079 Wörter</span>
+      </div>
+      <div class="hero-media">
+        <img src="/images/blog/defense-scif-classified-briefing-led-wall-tempest-rf-shielding-guide/B28-06_hero.webp" alt="LED-Wände für Defense-SCIFs und eingestufte Briefing-Räume" width="1200" height="675" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+  <main class="article">
+    <div class="data-box">
+      <div class="data-box-title">Technischer Überblick &amp; Geltungsbereich</div>
+      <p style="margin-bottom:0;">Ein Engineering- und Beschaffungsleitfaden für Verteidigungsintegratoren beim Einsatz kommerzieller dvLED-Wände in SCIFs: funkfreie Stücklisten (BOM), reine Glasfaser-Signalwege, HF-abgeschirmte Gehäuse und TEMPEST-/ICD-705-Akkreditierungsgrenzen.</p>
+    </div>
+<p><strong>Autor:</strong> Asia Vision Engineering Team | <strong>Veröffentlicht:</strong> 2026-11-28 | <strong>Kategorie:</strong> Behörden- &amp; Verteidigungsintegration</p>
+<p>Die Installation einer nahtlosen Direct-View-LED-Wand (dvLED) in einer Sensitive Compartmented Information Facility (SCIF) oder einem eingestuften Briefing-Raum bringt elektromagnetische Sicherheitsanforderungen mit sich, die weit über klassische kommunale Projekte in unserem <a href="https://asiavisionled.com/blog/led-government-civic-guide">Leitfaden für Behörden- und Kommunal-LED-Displays</a> hinausgehen.</p>
+<p><strong>Zwingende Verteidigungs- und Akkreditierungsgrenze:</strong> <strong>Die Standardprodukte von Asia Vision Technology sind kommerzielle LED-Display-Systeme und verfügen über KEINE TEMPEST-, ICD-705- oder militärischen Verschlusssachen-Zertifizierungen.</strong> Sämtliche HF-abgeschirmten Cabinet-Modifikationen, EMI-Netzfilter sowie Akustik- und Abstrahlprüfungen müssen durch einen <strong>sicherheitsüberprüften Verteidigungsintegrator</strong> erfolgen und durch die Cognizant Security Authority (CSA) akkreditiert werden. Die werksseitige Unterstützung von Asia Vision beschränkt sich strikt auf die Hardware-Konfiguration auf Stücklistenebene (BOM) – etwa den Ausschluss von <strong>Funkmodulen</strong> und die Auslegung auf <strong>NovaStar</strong>-Glasfaserübertragung –, wie sie in einer formellen Proforma-Rechnung dokumentiert wird.</p>
+<hr/>
+<h2 id="1-the-three-hardware-vectors-cleared-integrators-must-control">1. Die drei Hardware-Vektoren, die sicherheitsüberprüfte Integratoren kontrollieren müssen</h2>
+<p>Kommerzielle LED-Wände emittieren unbeabsichtigt HF-Energie über hochfrequente PWM-Treiber-ICs, Schaltnetzteile und ungeschirmte Kupferdatenkabel. In einem SCIF adressieren Integratoren drei zentrale Risikovektoren:</p>
+<ol>
+<li><strong>Funkfreie Hardware-Stückliste (kein WLAN, Bluetooth oder Mobilfunk):</strong> Viele kommerzielle All-in-One-Displays oder asynchrone Mediaplayer enthalten integrierte Android-SoCs, WLAN-Antennen oder Bluetooth-Beacons. Für eingestufte Bereiche müssen Integratoren <strong>rein synchrone LED-Hardware</strong> spezifizieren (wie <a href="https://asiavisionled.com/de/products/rh-pro-cob">RH-PRO COB</a>, <a href="https://asiavisionled.com/de/products/cob-cv-pro">COB CV-PRO</a>, <a href="https://asiavisionled.com/de/products/m-pro">M-PRO</a> oder ein <a href="https://asiavisionled.com/de/products/all-in-one">COB All-in-One</a>-System in <strong>81, 108 oder 135 Zoll</strong>, das ausdrücklich ohne Funk-/Android-Module bestellt wird – beachten Sie, dass 81&quot;, 108&quot; und 135&quot; die einzigen veröffentlichten All-in-One-Größen von Asia Vision sind).</li>
+<li><strong>Reine Glasfaser-Signalwege zwischen Sicherheits-Rack und Wand:</strong> Kupferne Cat6-Kabel, die Hochgeschwindigkeits-Gigabit-Ethernet-LED-Daten führen, wirken als abstrahlende Antennen. Die Übertragung des Videosignals über <strong>nichtleitende Singlemode-Glasfaser</strong> von einem TEMPEST-zertifizierten Technik-Rack zu Glasfaser-zu-LED-Konvertern eliminiert lange Kupfer-HF-Strahler.</li>
+<li><strong>HF-abgeschirmte Gehäuse &amp; EMI-Netzfilter:</strong> Hochdämpfende (60–100 dB) HF-dichtungsbestückte Rückrahmen, leitfähige Netzfilter-Vorsatzscheiben (sofern von der CSA gefordert) und mehrstufige EMI-Netzfilter verhindern leitungsgebundene und abgestrahlte kompromittierende Abstrahlungen.</li>
+</ol>
+<figure class="article-img"><img alt="Risikoreduktion von Signalweg-Leckagen im SCIF durch Hardware-Kontrollen" loading="lazy" src="/images/blog/defense-scif-classified-briefing-led-wall-tempest-rf-shielding-guide/B28-06_chart2.webp"/><figcaption>Risikoreduktion von Signalweg-Leckagen im SCIF durch Hardware-Kontrollen</figcaption></figure>
+<figure class="article-img"><img alt="Frontansicht eines LED-Cabinets auf schützendem Montageschaum" loading="lazy" src="/images/blog/defense-scif-classified-briefing-led-wall-tempest-rf-shielding-guide/B28-06_real1.webp"/><figcaption>Frontansicht eines LED-Cabinets auf schützendem Montageschaum</figcaption></figure>
+<hr/>
+<h2 id="2-illustrative-cost-stack-commercial-base-vs-tempest-modified-assembly">2. Beispielhafte Kostenstruktur: Kommerzielle Basis vs. TEMPEST-modifizierte Baugruppe</h2>
+<p>Da externe HF-Abschirmungen, EMI-Filter und akkreditierte Laborprüfungen das Budget eines SCIF-Displays dominieren, sollten Verteidigungsauftragnehmer die Kosten des kommerziellen LED-Kerns klar vom Modifikationspaket trennen.</p>
+<p><em>Hinweis: Alle nachfolgenden USD-Werte sind beispielhafte Budgetmodelle für eine ca. 6 m² große (ca. 135-Zoll-) Briefing-Wand in der Verteidigungsintegration und stellen kein verbindliches Angebot von Asia Vision dar.</em></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Integrationsstufe</th>
+<th style="text-align: center;">Kumuliertes Installationsbudget (USD)</th>
+<th style="text-align: left;">Leistungsumfang &amp; Zuständigkeit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Kommerzielle Basis (135&quot; COB / M-PRO)</strong></td>
+<td style="text-align: center;">$14,500</td>
+<td style="text-align: left;">Standardmäßige kommerzielle LED-Cabinets + NovaStar-Controller</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>+ Funkfreie &amp; reine Glasfaser-BOM</strong></td>
+<td style="text-align: center;">$17,800</td>
+<td style="text-align: left;">Rein synchrone BOM, ohne Funk/Android, Singlemode-Glasfaser</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>+ HF-Schirmrahmen &amp; EMI-Netzfilter</strong></td>
+<td style="text-align: center;">$32,500</td>
+<td style="text-align: left;">HF-abgedichtetes Drittanbietergehäuse, Hohlleiterlüftung &amp; EMI-Filter</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>+ Externe TEMPEST-/ICD-705-Prüfung</strong></td>
+<td style="text-align: center;"><strong>$56,500</strong></td>
+<td style="text-align: left;">Akkreditierte Laborprüfung &amp; CSA-Standortdokumentation</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="article-img"><img alt='Eingestufte SCIF-Briefing-Wand (135" / ~6 m²): Kostenstruktur der Compliance-Modifikationen' loading="lazy" src="/images/blog/defense-scif-classified-briefing-led-wall-tempest-rf-shielding-guide/B28-06_chart1.webp"/><figcaption>Eingestufte SCIF-Briefing-Wand (135&quot; / ~6 m²): Kostenstruktur der Compliance-Modifikationen</figcaption></figure>
+<hr/>
+<h2 id="3-supply-chain-spares-lead-time-rules-for-cleared-integrators">3. Lieferketten-, Ersatzteil- und Lieferzeitregeln für sicherheitsüberprüfte Integratoren</h2>
+<ul>
+<li><strong>Standardisierung des Steuerungssystems:</strong> Das Standard-Steuerungssystem von Asia Vision ist <strong>NovaStar</strong> (Colorlight oder Brompton auf Projektspezifikation verfügbar). Bestätigen Sie die genauen Glasfaserkonverter- und Empfangskartenmodelle auf der BOM, damit der sicherheitsüberprüfte Integrator jede Leiterplatte vor dem Einbringen in das SCIF prüfen kann.</li>
+<li><strong>Optionale 3%–5% chargengleiche Ersatzteile:</strong> Da das spätere Einbringen ungeprüfter Ersatzelektronik in ein SCIF eine erneute Sicherheitsüberprüfung erfordert, sollten Sie stets <strong>3%–5% optionale kostenpflichtige chargengleiche Ersatzmodule, Netzteile und Empfangskarten</strong> im Voraus beschaffen, damit sie geprüft und innerhalb der Einrichtung gelagert werden können.</li>
+<li><strong>Grenze der Werksversandzeit:</strong> Standardmäßige kommerzielle Hardware wird mit einer <strong>Werksversandzeit von 18 Tagen</strong> ab Shenzhen geliefert (<a href="https://asiavisionled.com/de/factory/">Werksübersicht</a>, COB-Reinraum der Class 10,000, 72-Stunden-Alterungstest), zuzüglich internationalem Transport, Zollabfertigung sowie externer TEMPEST-Abschirmung oder Prüfung.</li>
+</ul>
+<figure class="article-img"><img alt="Frontinspektion eines Fine-Pitch-LED-Moduls auf einer Reinraum-Werkbank" loading="lazy" src="/images/blog/defense-scif-classified-briefing-led-wall-tempest-rf-shielding-guide/B28-06_real2.webp"/><figcaption>Frontinspektion eines Fine-Pitch-LED-Moduls auf einer Reinraum-Werkbank</figcaption></figure>
+<hr/>
+<h2 id="4-frequently-asked-questions-faq">4. Häufig gestellte Fragen (FAQ)</h2><div class="faq-item"><div class="faq-q">F1: Verfügt Asia Vision über eine TEMPEST- oder ICD-705-Zertifizierung für seine LED-Wände?</div><p class="faq-a">Nein. Asia Vision fertigt kommerzielle LED-Display-Systeme und verfügt über keine TEMPEST-, ICD-705- oder militärische Verschlusssachen-Zertifizierung. Sämtliche TEMPEST-Abschirmmaßnahmen und Akkreditierungen müssen durch einen sicherheitsüberprüften Verteidigungsintegrator durchgeführt und von der zuständigen Sicherheitsbehörde (Cognizant Security Authority) genehmigt werden.</p></div><div class="faq-item"><div class="faq-q">F2: Welche Größen sind verfügbar, wenn wir ein All-in-One-COB-Display für einen Briefing-Raum evaluieren?</div><p class="faq-a">Die <a href="https://asiavisionled.com/de/products/all-in-one">COB All-in-One-Lösung</a> von Asia Vision umfasst drei offizielle Standardgrößen: <strong>81, 108 und 135 Zoll</strong>. Für individuelle Raummaße lassen sich modulare 16:9-Cabinets der Serien <a href="https://asiavisionled.com/de/products/rh-pro-cob">RH-PRO COB</a> oder <a href="https://asiavisionled.com/de/products/m-pro">M-PRO</a> flexibel auf jede Wandgröße skalieren.</p></div><div class="faq-item"><div class="faq-q">F3: Kann Asia Vision Displays ohne WLAN-, Bluetooth- oder Android-Module liefern?</div><p class="faq-a">Ja. Standardmäßige synchrone Konfigurationen mit <strong>NovaStar</strong>-Sende- und Empfangskarten arbeiten vollständig ohne Funkschnittstellen. Bitte halten Sie die exakten Anforderungen an eine funkfreie Stückliste (BOM) schriftlich auf der Proforma-Rechnung fest.</p></div>
+
+
+
+
+
+
+
+<h2 id="scif-hardware-sanitization-zero-wireless-bom-fiber-isolation-protocol">SCIF-Hardware-Bereinigung, funkfreie BOM &amp; Glasfaser-Isolationsprotokoll</h2>
+<p>Verteidigungsauftragnehmer und Sicherheitsbeauftragte, die eine <strong>TEMPEST-abgeschirmte SCIF-LED-Videowand</strong> planen, müssen die Fertigung kommerzieller LED-Displays strikt von der akkreditierten ICD-705-/TEMPEST-Zertifizierung trennen. Asia Vision Technology fertigt kommerzielle LED-Display-Systeme und besitzt <strong>keine</strong> TEMPEST-, ICD-705- oder militärische Verschlusssachen-Zertifizierung. Unser Werksteam unterstützt sicherheitsüberprüfte Integratoren jedoch mit bereinigten, deterministischen Hardware-Aufbauten:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Modifikationsebene</th>
+<th style="text-align: left;">Zuständigkeit: Werk vs. Integrator</th>
+<th style="text-align: left;">Technisches Verifizierungsdetail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Funkfreie synchrone BOM</strong></td>
+<td style="text-align: left;">Asia Vision (Werks-BOM)</td>
+<td style="text-align: left;">Ausschluss aller WLAN-, Bluetooth- und Android-/Cloud-CMS-Module; Auslieferung rein synchroner <strong>NovaStar</strong>-Empfangskarten und glasfaserfähiger Prozessoren</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Singlemode-Glasfaser-Signalweg</strong></td>
+<td style="text-align: left;">Integrator + <strong>NovaStar</strong>-Glasfasertopologie</td>
+<td style="text-align: left;">Signalführung von außerhalb des SCIF oder aus eingestuften Zonen über nichtleitende dielektrische Glasfaserverbindungen</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>HF-Schirmrahmen &amp; Hohlleiter</strong></td>
+<td style="text-align: left;">Sicherheitsüberprüfter Verteidigungsintegrator</td>
+<td style="text-align: left;">Kundenspezifische Kupfer-/Beryllium-Kontaktfederdichtungen, Waben-Hohlleiterlüftung und akkreditierte EMI-Netzfilter</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Akkreditierte TEMPEST-/ICD-705-Prüfung</strong></td>
+<td style="text-align: left;">Zertifizierte Prüfstelle (CTTA)</td>
+<td style="text-align: left;">Durchführung am vollständig installierten Gesamtsystem; die beispielhaften Budgets von <code>$32,500–$56,500</code> sind indikative Projektschätzungen</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Warum standardisierte 81&quot;-, 108&quot;- und 135&quot;-All-in-One-Geräte vs. modulare Wände in Briefing-Räumen wichtig sind</h3>
+<p>Für kompaktere taktische Briefing-Räume vereinfachen die standardisierten <a href="https://asiavisionled.com/de/products/all-in-one">All-in-One</a>-Pakete von Asia Vision (ausschließlich <strong>81, 108 und 135 Zoll</strong>) den mechanischen Rahmenbau, während größere Lage- und Führungsräume modulare <a href="https://asiavisionled.com/de/products/rh-pro-cob">RH-PRO COB</a>- oder <a href="https://asiavisionled.com/de/products/m-pro">M-PRO</a>-Cabinets nutzen. Unabhängig von der Bauform erfordert jeder SCIF-Einsatz eine Wareneingangsprüfung, die Verifizierung HF-dichter Gehäuse und die formelle CTTA-Abnahme durch den sicherheitsüberprüften Integrator.</p>
+<h3>PI- und Reinraum-Fertigungsbedingungen für Verteidigungsintegratoren</h3>
+<p>Alle kommerziellen Cabinets werden in Shenzhen unter <strong>Class 10,000-Reinraumbedingungen</strong> für COB-Prozesse mit <strong>72-Stunden-Burn-in-Alterung</strong> gefertigt und innerhalb einer <strong>Werksversandzeit von 18 Tagen</strong> ausgeliefert (zuzüglich Fertigung externer HF-Schirmgehäuse, TEMPEST-Prüfung und Fracht). Nehmen Sie <strong>3%–5% chargengleiche Ersatzteile</strong> als optionale kostenpflichtige Position auf, damit sicherheitsüberprüfte Techniker vor Ort nicht auf Nachlieferungen warten müssen.</p>
+<h3>F4: Sind die Kosten von $14,500 bis $56,500 in der SCIF-Vergleichstabelle offizielle Preise von Asia Vision?</h3>
+<p>Nein. Es handelt sich um <strong>beispielhafte Engineering-Budgetrichtwerte</strong>, die zeigen, wie externe HF-Abschirmung und TEMPEST-Akkreditierung die Gesamtkosten über die kommerzielle Hardware hinaus erhöhen. Fordern Sie eine formelle Hardware-PI unter <a href="https://asiavisionled.com/de/contact">https://asiavisionled.com/contact</a> an.</p>
+<h3>F5: Kann Asia Vision Funkmodule vor dem Versand ab Shenzhen aus dem Controller entfernen?</h3>
+<p>Ja. Spezifizieren Sie eine funkfreie, rein synchrone <strong>NovaStar</strong>-BOM auf Ihrer Proforma-Rechnung, damit keinerlei WLAN-, Bluetooth- oder Cloud-CMS-Hardware mitgeliefert wird.</p>
+<h2 id="request-a-zero-wireless-commercial-led-core-bom">Funkfreie kommerzielle LED-Kern-BOM anfordern</h2>
+<p>Unterstützen Sie ein eingestuftes Briefing-Raum- oder Verteidigungsintegrationsprogramm? Kontaktieren Sie Asia Vision über <a href="https://asiavisionled.com/de/products-v2">asiavisionled.com/products-v2</a> mit Ihren Zielabmessungen, der <strong>NovaStar</strong>-Glasfasertopologie und Ihren Anforderungen an eine funkfreie BOM.</p>
+<h2 id="site-survey-submittal-package-checklist-for-scif-led-video-wall-tempest-shieldin">Checkliste für Standortbegehung &amp; Einreichungsunterlagen bei TEMPEST-abgeschirmten SCIF-LED-Videowänden</h2>
+<p>Vor der Auslösung einer verbindlichen Bestellung für eine <strong>TEMPEST-abgeschirmte SCIF-LED-Videowand</strong> sollten Engineering- und Einkaufsteams ein einheitliches Vergabe- und Einreichungspaket für <code>eingestufte Briefing-Raum-LED-Displays ohne Funk, Glasfaser-LED-Wände und HF-abgeschirmte LED-Cabinets</code> zusammenstellen:</p>
+<ol>
+<li><strong>Architektur- und Tragwerkszeichnungen:</strong> Bestätigen Sie exakte Wand-/Rahmenansichten, Cabinet-Breite und -Höhe in Millimetern, die gesamte Hänge- oder Bodenlast sowie die Wartungsfreiräume (frontseitige magnetische Modulentnahme vs. rückseitiger Türschwenkbereich). Stellen Sie sicher, dass alle Statik-, Dübelauszugs- und Erdbeben-/Windlastnachweise von einem lokal zugelassenen Prüfingenieur unterzeichnet werden.</li>
+<li><strong>Elektro- und Signalverteilungsplan:</strong> Legen Sie drei- oder einphasige Sicherungsabgänge, Dauerlast-Derating, Überspannungsschutz und die <strong>NovaStar</strong>-Prozessor-zu-Cabinet-Signalführung (geschirmtes Cat6A vs. Singlemode-Glasfaser) vor dem Einziehen der Leerrohre fest. Klären Sie, ob Funk-/Cloud-CMS-Module für IT- oder Sicherheitsrichtlinien aus der Werksstückliste (BOM) entfernt werden müssen.</li>
+<li><strong>Umgebungs- und Temperaturbetriebsbereich:</strong> Dokumentieren Sie maximale Umgebungstemperatur, relative Luftfeuchtigkeit, Staub- oder Chemikalienbelastung sowie Tag-/Nacht-Helligkeitsziele (<code>cd/m²</code>). Wo Projektbedingungen über übliche Innenraum- oder IP65-Außenwerte hinausgehen, sollten Schutzlackierung, Schutzverglasung oder sekundäre Drittanbietergehäuse ausdrücklich in der Proforma-Rechnung (PI) festgehalten werden.</li>
+</ol>
+<h2 id="factory-inspection-receiving-handover-protocol">Werksinspektion, Wareneingang &amp; Übergabeprotokoll</h2>
+<p>Jeder kommerzielle LED-Display-Auftrag von Asia Vision durchläuft vor der <strong>Werksversandzeit von 18 Tagen</strong> ab Shenzhen (ohne See-/Luftfracht, Zollabfertigung und Standortintegration) einen standardisierten Qualitätsprozess:</p>
+<ul>
+<li><strong>Reinraummontage &amp; 72-Stunden-Burn-in-Alterung:</strong> Fine-Pitch-COB-Module werden in unserem <strong>Class 10,000-Reinraum</strong> gefertigt; jedes montierte Cabinet absolviert vor dem Verpacken einen <strong>72-stündigen Dauer-Burn-in-Test</strong> mit Helligkeits- und Farbhomogenitätsprüfung.</li>
+<li><strong>Versandverpackung &amp; Ersatzteilprüfung:</strong> Prüfen Sie, ob optionale kostenpflichtige <strong>3%–5% chargengleiche Ersatzmodule, Netzteile und NovaStar-Empfangskarten</strong> aus derselben Produktionscharge beigepackt werden, damit künftige Austauschmodule in Wellenlänge und Helligkeitsbin übereinstimmen.</li>
+<li><strong>Wareneingang &amp; Vorinstallationscheck vor Ort:</strong> Kontrollieren Sie Flightcases oder Holzkisten auf Transportschäden, gleichen Sie Chargennummern mit der Packliste ab und testen Sie eine Musterspalte mit Ihrer <strong>NovaStar</strong>-Sendekarte vor dem Einheben in die Unterkonstruktion.</li>
+<li><strong>Inbetriebnahme &amp; Übergabe an den Betreiber:</strong> Archivieren Sie finale <strong>NovaStar</strong>-NovaLCT-<code>.rcfgx</code>-Cabinet-Konfigurationsdateien, Nahtkalibrierungskarten, Stromkreispläne und Wartungsintervalle im Projekt-Betriebshandbuch.</li>
+</ul>
+<h2 id="common-procurement-pitfalls-to-avoid-in-scif-led-video-wall-tempest-shielding-pr">Typische Beschaffungsfehler bei TEMPEST-abgeschirmten SCIF-LED-Videowänden vermeiden</h2>
+<p>Bei behördlichen und sicherheitskritischen AV-Ausschreibungen für <code>eingestufte Briefing-Raum-LED-Displays ohne Funk, Glasfaser-LED-Wände und HF-abgeschirmte LED-Cabinets</code> führen vier wiederkehrende Spezifikationsfehler am häufigsten zu Nachträgen und Verzögerungen:</p>
+<ul>
+<li><strong>Vermischung kommerzieller Hardware-Werte mit standortspezifischen Zulassungen:</strong> Standardproduktseiten decken keine externen Bau-, Brandschutz-, Ex-Schutz- oder Militärzertifizierungen ab, sofern diese nicht ausdrücklich beauftragt und geprüft wurden. Trennen Sie die Werks-Hardware-Spezifikation konsequent von Drittanbietergehäusen und behördlichen Abnahmen.</li>
+<li><strong>Auslegung von Strom und Kühlung auf typische statt auf Spitzenlast:</strong> Wer Leistungsschalter, Transformatoren oder Klimaanlagen anhand von <code>30%–40%</code> Durchschnittsbetrieb statt Vollweiß-Spitzenlast berechnet, riskiert Auslösungen bei Kalibriertests. Prüfen Sie immer die maximale Cabinet-Leistungsaufnahme im offiziellen Datenblatt und in der PI.</li>
+<li><strong>Verzicht auf chargengleiche Ersatzteile im Erstbudget:</strong> Spätere Nachbestellungen zwei Jahre nach der Übergabe führen häufig zu sichtbaren Farb-Bin- oder PCB-Revisionsabweichungen. Die Aufnahme von <strong>3%–5% chargengleichen Ersatzteilen</strong> als optionale Position reduziert dieses Lebenszyklusrisiko erheblich.</li>
+<li><strong>Verwendung unverifizierter Kurzangebote in Ausschreibungsunterlagen:</strong> Stützen Sie alle technischen Einreichungen auf die offiziellen Spezifikationen unter <a href="https://asiavisionled.com/de/products-v2">https://asiavisionled.com/products-v2</a> und bestätigen Sie finale EXW-Preise per formeller Proforma-Rechnung über <a href="https://asiavisionled.com/de/contact">https://asiavisionled.com/contact</a>.</li>
+</ul>
+<hr/>
+<h3>SCIF-Beschaffungs- &amp; Angebotsprüfungsgrenze</h3>
+<p>Verteidigungsintegratoren müssen die Beschaffung kommerzieller LED-Cabinets strikt von akkreditierten TEMPEST-/ICD-705-HF-Abschirmprüfungen trennen. Alle oben genannten Abschirm- und Akkreditierungsbudgets sind projektbezogene Richtwerte. Bestätigen Sie funkfreie <strong>NovaStar</strong>-Controller-BOMs, <strong>Class 10,000-Reinraum</strong>-COB-Fertigung, <strong>72-Stunden-Burn-in-Alterung</strong>, <strong>18-tägige Werksversandzeit</strong> sowie <strong>3%–5% optionale kostenpflichtige Ersatzteile</strong> direkt auf der formellen Proforma-Rechnung.</p>
+<hr/>
+<h2 id="about-the-author">Über den Autor</h2>
+<p><strong>Asia Vision Engineering Team</strong> — Technische Engineering- und B2B-Beschaffungsredaktion bei Shenzhen Asia Vision Technology Co., Ltd. (gegründet 2021, <a href="https://asiavisionled.com/de/">https://asiavisionled.com</a>). Mit einem 5.000 m² großen, nach ISO 9001:2015 zertifizierten Werk in Shenzhen, einem <strong>Class 10,000-Reinraum</strong> für COB-Flip-Chip-Montage sowie 72-Stunden-Burn-in-Alterung unterstützt unser Team AV-Integratoren, TGA-Fachplaner und B2B-Käufer weltweit mit Hardware-Spezifikationen bei <strong>18-tägiger Werksversandzeit</strong> und standardmäßiger <strong>NovaStar</strong>-Steuerungsarchitektur.</p>
+    
+    <section class="related-guides" aria-label="Weiterführende technische Leitfäden" style="background:var(--card,#fff);border:1px solid var(--border,#e2e8f0);border-radius:var(--radius,12px);padding:20px 24px;margin:28px 0;">
+      <h2 style="font-size:1.15rem;margin:0 0 12px;color:var(--navy,#0A1F44);">Weiterführende technische Leitfäden</h2>
+      <ul style="margin:0;padding-left:20px;">
+      <li style="margin:6px 0;"><a href="/de/blog/led-display-redundancy-dual-power-backup-signal-loop-mission-critical-guide">Ausfallsichere LED-Redundanz: Doppelte Netzteile, duale Ethernet-Ringsignale &amp; Zero-Downtime-Leitfaden</a></li>
+      <li style="margin:6px 0;"><a href="/de/blog/led-video-processor-signal-chain-hdmi-dp-12g-sdi-fiber-guide">Signalkette für LED-Videoprozessoren: HDMI 2.0, DP 1.2, 12G-SDI, Cat6 &amp; Glasfaser</a></li>
+      <li style="margin:6px 0;"><a href="/de/blog/law-firm-executive-briefing-center-ebc-client-experience-led-wall-guide">Executive Briefing Centers (EBC) &amp; Kanzlei-War-Rooms: P1.25-Mikrotextschärfe, leiser Betrieb &amp; natives 4K-Scaling</a></li>
+      <li style="margin:6px 0;"><a href="/blog/government-council-chamber-command-briefing-room-led-video-wall-guide">LED-Videowände für Ratssäle &amp; behördliche Briefing-Räume: 4K-Lesbarkeit &amp; Redundanz-Leitfaden</a></li>
+      </ul>
+    </section>
+    <div class="cta-box">
+      <h2>Werksspezifikation und Angebot anfordern</h2>
+      <p>Senden Sie uns Ihre Wandgröße, den Pixel Pitch, den Betrachtungsabstand und die Installationsumgebung. Die Standardproduktion im 5.000 m² großen Werk von Asia Vision Technology in Shenzhen umfasst einen 72-Stunden-Burn-in-Test und eine Werksversandzeit von 18 Tagen.</p>
+      <div class="cta-actions">
+        <a class="cta-btn" href="https://asiavisionled.com/de/contact">Technisches Angebot anfordern</a>
+        <a class="cta-btn-sec" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer">Per WhatsApp chatten</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>© 2026 Asia Vision Technology Co., Ltd. Shenzhen, China. | <a href="/de/products-v2">Produkte</a> &middot; <a href="/de/blog/">Blog</a> &middot; <a href="/de/contact">Kontakt</a></p>
+  </footer>
+  <a class="wa-float" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer" aria-label="Mit Asia Vision per WhatsApp chatten">
+    WhatsApp Engineering Support
+  </a>
+</body>
+</html>

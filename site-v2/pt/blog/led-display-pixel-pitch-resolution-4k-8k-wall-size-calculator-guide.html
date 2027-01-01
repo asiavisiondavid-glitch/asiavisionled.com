@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-locale-code="pt-BR" data-public-prefix="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guia de Dimensionamento de Painéis de LED 4K e 8K: Matrizes Exatas 16:9 de Gabinetes 600×337,5 mm e Faixas de Orçamento FOB | Asia Vision</title>
+  <meta name="description" content="Guia de cálculo de engenharia para dimensionamento de painéis de LED 4K e 8K com gabinetes 16:9 de 600×337,5 mm (P0.9–P2.5), matemática de resolução, distância de visualização e preços FOB Shenzhen.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/pt/blog/led-display-pixel-pitch-resolution-4k-8k-wall-size-calculator-guide">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Asia Vision Technology">
+  <meta property="og:title" content="Guia de Dimensionamento de Painéis de LED 4K e 8K: Matrizes Exatas 16:9 de Gabinetes 600×337,5 mm e Faixas de Orçamento FOB | Asia Vision">
+  <meta property="og:description" content="Guia de cálculo de engenharia para dimensionamento de painéis de LED 4K e 8K com gabinetes 16:9 de 600×337,5 mm (P0.9–P2.5), matemática de resolução, distância de visualização e preços FOB Shenzhen.">
+  <meta property="og:url" content="https://asiavisionled.com/pt/blog/led-display-pixel-pitch-resolution-4k-8k-wall-size-calculator-guide">
+  <meta property="og:image" content="https://asiavisionled.com/images/blog/led-display-pixel-pitch-resolution-4k-8k-wall-size-calculator-guide/led-display-pixel-pitch-resolution-4k-8k-wall-size-calculator-guide-hero.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Guia de Dimensionamento de Painéis de LED 4K e 8K: Matrizes Exatas 16:9 de Gabinetes 600×337,5 mm e Faixas de Orçamento FOB | Asia Vision">
+  <meta name="twitter:description" content="Guia de cálculo de engenharia para dimensionamento de painéis de LED 4K e 8K com gabinetes 16:9 de 600×337,5 mm (P0.9–P2.5), matemática de resolução, distância de visualização e preços FOB Shenzhen.">
+  <meta name="twitter:image" content="https://asiavisionled.com/images/blog/led-display-pixel-pitch-resolution-4k-8k-wall-size-calculator-guide/led-display-pixel-pitch-resolution-4k-8k-wall-size-calculator-guide-hero.webp">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Guia de Dimensionamento de Painéis de LED 4K e 8K: Matrizes Exatas 16:9 de Gabinetes 600×337,5 mm e Faixas de Orçamento FOB", "description": "Guia de cálculo de engenharia para dimensionamento de painéis de LED 4K e 8K com gabinetes 16:9 de 600×337,5 mm (P0.9–P2.5), matemática de resolução, distância de visualização e preços FOB Shenzhen.", "image": ["https://asiavisionled.com/images/blog/led-display-pixel-pitch-resolution-4k-8k-wall-size-calculator-guide/led-display-pixel-pitch-resolution-4k-8k-wall-size-calculator-guide-hero.webp"], "author": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com"}, "publisher": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com", "logo": {"@type": "ImageObject", "url": "https://asiavisionled.com/images/logo.png"}}, "datePublished": "2026-11-30", "dateModified": "2026-11-30", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://asiavisionled.com/pt/blog/led-display-pixel-pitch-resolution-4k-8k-wall-size-calculator-guide"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "1. Quantos gabinetes de 600×337,5 mm são necessários para um painel de LED P1.25 4K nativo?", "acceptedAnswer": {"@type": "Answer", "text": "Exatamente 64 gabinetes dispostos em uma matriz 8×8, medindo 4,80 m de largura × 2,70 m de altura (12,96 m², diagonal de 216,8 polegadas)."}}, {"@type": "Question", "name": "2. Qual é a menor área física para um painel de LED 4K nativo?", "acceptedAnswer": {"@type": "Answer", "text": "Utilizando P0.9375 em gabinetes de 600×337,5 mm, uma matriz 6×6 (36 gabinetes) atinge resolução nativa de 3840×2160 em apenas 3,60 m × 2,025 m (7,29 m², diagonal de 162,6 polegadas)."}}, {"@type": "Question", "name": "3. Como um painel P2.60 se compara para grandes auditórios?", "acceptedAnswer": {"@type": "Answer", "text": "Para distâncias de visualização acima de 3 metros onde densidade 4K completa não é exigida, a linha P2.60 de 7.680 Hz da Asia Vision — E2.60 ($710/m²), S2.60 ($820/m²), EP2.6 ($850/m²) e Z2.6 COB ($1,500/m²) — reduz drasticamente o custo por metro quadrado."}}, {"@type": "Question", "name": "4. O orçamento FOB inclui módulos sobressalentes?", "acceptedAnswer": {"@type": "Answer", "text": "As cotações de hardware FOB cobrem a matriz ativa de gabinetes; integradores normalmente adicionam de 3% a 5% de módulos sobressalentes ($27–$59/módulo nas linhas 16:9) provenientes do mesmo lote de LED da fábrica."}}, {"@type": "Question", "name": "5. Consigo obter resolução 1080p nativa (1920x1080) com gabinetes de 600x337,5 mm?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Uma matriz 4×4 de gabinetes P1.25 (2,40 m × 1,35 m = 3,24 m², diagonal de ~108 polegadas) entrega exatamente 1.920×1.080 Full HD, enquanto uma matriz 8×8 de gabinetes P1.25 (4,80 m × 2,70 m = 12,96 m²) entrega exatamente 3.840×2.160 4K UHD."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://asiavisionled.com/pt/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://asiavisionled.com/pt/blog/"}, {"@type": "ListItem", "position": 3, "name": "Guia de Dimensionamento de Painéis de LED 4K e 8K: Matrizes Exatas 16:9 de Gabinetes 600×337,5 mm e Faixas de Orçamento FOB", "item": "https://asiavisionled.com/pt/blog/led-display-pixel-pitch-resolution-4k-8k-wall-size-calculator-guide"}]}</script>
+  <style>
+
+    :root {
+      --navy: #0A1F44;
+      --navy-light: #143266;
+      --orange: #FF6B35;
+      --orange-dark: #E05520;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --text: #1E293B;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--navy-light); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--orange); }
+    .site-header {
+      background: var(--navy);
+      color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 3px solid var(--orange);
+    }
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.4px;
+      color: #fff;
+      text-decoration: none;
+    }
+    .brand span { color: var(--orange); }
+    .site-nav { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
+    .site-nav a {
+      color: #E2E8F0;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+    .site-nav a:hover { color: var(--orange); }
+    .nav-cta {
+      background: var(--orange);
+      color: #fff !important;
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-weight: 600 !important;
+    }
+    .nav-cta:hover { background: var(--orange-dark); }
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #102B5C 100%);
+      color: #fff;
+      padding: 44px 24px 52px;
+    }
+    .hero-inner {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .breadcrumb {
+      font-size: 0.86rem;
+      color: #CBD5E1;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .breadcrumb a { color: #CBD5E1; text-decoration: none; }
+    .breadcrumb a:hover { color: var(--orange); text-decoration: underline; }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 107, 53, 0.18);
+      color: #FFB090;
+      border: 1px solid rgba(255, 107, 53, 0.45);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(1.75rem, 3.2vw, 2.55rem);
+      line-height: 1.22;
+      font-weight: 800;
+      margin-bottom: 16px;
+      color: #fff;
+    }
+    .hero-meta {
+      font-size: 0.92rem;
+      color: #CBD5E1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 26px;
+    }
+    .hero-media {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.16);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+      background: #06142E;
+    }
+    .hero-media picture, .hero-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+    .article {
+      max-width: 920px;
+      margin: 36px auto 64px;
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 40px 44px;
+      box-shadow: 0 4px 24px rgba(10, 31, 68, 0.06);
+      border: 1px solid var(--border);
+    }
+    .article h2 {
+      color: var(--navy);
+      font-size: 1.55rem;
+      line-height: 1.3;
+      margin: 36px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #EEF2F7;
+    }
+    .article h3 {
+      color: var(--navy-light);
+      font-size: 1.2rem;
+      line-height: 1.35;
+      margin: 26px 0 10px;
+    }
+    .article p { margin-bottom: 16px; }
+    .article ul, .article ol {
+      margin: 0 0 18px 24px;
+    }
+    .article li { margin-bottom: 8px; }
+    .data-box {
+      background: #F1F5F9;
+      border-left: 4px solid var(--orange);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 18px 22px;
+      margin: 24px 0;
+    }
+    .data-box-title {
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+      font-size: 0.98rem;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 24px 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      min-width: 560px;
+    }
+    thead th {
+      background: var(--navy);
+      color: #fff;
+      text-align: left;
+      padding: 12px 14px;
+      font-weight: 600;
+    }
+    tbody td {
+      padding: 11px 14px;
+      border-top: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tbody tr:nth-child(even) { background: #F8FAFC; }
+    .article-img {
+      margin: 28px 0;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .article-img picture, .article-img img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .article-img figcaption {
+      padding: 12px 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: #fff;
+    }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+      background: #FAFBFD;
+    }
+    .faq-q {
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .faq-a {
+      color: var(--text);
+      margin-bottom: 0 !important;
+    }
+    .sources {
+      margin-top: 36px;
+      padding: 22px 24px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+    .sources h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .sources ul { margin-bottom: 0; font-size: 0.92rem; }
+    .related-links {
+      margin-top: 28px;
+      padding: 22px 24px;
+      background: #F1F5F9;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+    .related-links h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .related-links ul { margin-bottom: 0; }
+    .author-bio {
+      margin-top: 32px;
+      padding: 22px 24px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: var(--radius);
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+    }
+    .author-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 800;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .author-bio h3 { margin: 0 0 4px; font-size: 1.04rem; color: var(--navy); }
+    .author-bio p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    .cta-box {
+      margin-top: 32px;
+      background: linear-gradient(135deg, var(--navy) 0%, #17376E 100%);
+      color: #fff;
+      padding: 28px 30px;
+      border-radius: var(--radius);
+    }
+    .cta-box h2 {
+      color: #fff;
+      margin-top: 0;
+      border-bottom: none;
+      padding-bottom: 0;
+      font-size: 1.4rem;
+    }
+    .cta-box p { color: #E2E8F0; }
+    .cta-box a { color: #FFB090; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .cta-btn {
+      display: inline-block;
+      background: var(--orange);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.96rem;
+    }
+    .cta-btn:hover { background: var(--orange-dark); }
+    .cta-btn-sec {
+      display: inline-block;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.35);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.96rem;
+    }
+    .cta-btn-sec:hover { background: rgba(255,255,255,0.22); }
+    .site-footer {
+      background: var(--navy);
+      color: #94A3B8;
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 0.88rem;
+    }
+    .site-footer a { color: #E2E8F0; }
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 999;
+      background: #25D366;
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wa-float:hover { background: #1EBE5D; transform: translateY(-1px); }
+    @media (max-width: 720px) {
+      .article { padding: 24px 18px; margin: 20px 12px 48px; }
+      .hero { padding: 30px 18px 36px; }
+      .author-bio { flex-direction: column; }
+    }
+
+  
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/pt/">ASIA <span>VISION</span></a>
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a href="/pt/products-v2">Produtos</a>
+        <a href="/pt/cases/">Projetos</a>
+        <a href="/pt/factory/">Fábrica e capacidade</a>
+        <a href="/pt/blog/">Blog</a>
+        <a class="nav-cta" href="/pt/contact">Solicitar orçamento</a>
+      </nav>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="hero-inner">
+      <nav class="breadcrumb" aria-label="Trilha de navegação">
+        <a href="https://asiavisionled.com/pt/">Início</a>
+        <span>/</span>
+        <a href="https://asiavisionled.com/pt/blog/">Blog</a>
+        <span>/</span>
+        <span>Dimensionamento de Sistemas e Calculadoras de Compra</span>
+      </nav>
+      <div class="hero-badge">Dimensionamento de Sistemas e Calculadoras de Compra</div>
+      <h1>Guia de Dimensionamento de Painéis de LED 4K e 8K: Matrizes Exatas 16:9 de Gabinetes 600×337,5 mm e Faixas de Orçamento FOB</h1>
+      <div class="hero-meta">
+        <span>Por Equipe de Engenharia da Asia Vision</span>
+        <span>Atualizado: 30/11/2026</span>
+        <span>2.305 palavras</span>
+      </div>
+      <div class="hero-media">
+        <img src="/images/blog/led-display-pixel-pitch-resolution-4k-8k-wall-size-calculator-guide/led-display-pixel-pitch-resolution-4k-8k-wall-size-calculator-guide-hero.webp" alt="Painel de LED fine-pitch 4K 16:9 nativo montado com gabinetes de precisão de 600x337,5 mm" width="1200" height="675" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+  <main class="article">
+    <div class="data-box">
+      <div class="data-box-title">Resumo Técnico e Escopo</div>
+      <p style="margin-bottom:0;">Guia de cálculo de engenharia para dimensionamento de painéis de LED 4K e 8K com gabinetes 16:9 de 600×337,5 mm (P0.9–P2.5), matemática de resolução, distância de visualização e preços FOB Shenzhen.</p>
+    </div>
+<h2 id="why-600-337-5-mm-16-9-cabinets-simplify-native-4k-8k-wall-math">Por Que Gabinetes 16:9 de 600×337,5 mm Simplificam o Cálculo de Painéis 4K e 8K Nativos</h2>
+<p>Quando arquitetos projetam um painel de LED 4K UHD (3840×2160) ou 8K UHD (7680×4320) nativo usando gabinetes quadrados antigos de 500×500 mm, a proporção resultante raramente fecha em 16:9 exato — obrigando os processadores de vídeo a cortar ou aplicar barras laterais ao conteúdo. Padronizar em gabinetes fundidos de 600×337,5 mm (0,2025 m²/gabinete) com proporção 16:9 nativa — como a série <a href="https://asiavisionled.com/pt/products/m-pro">M-PRO (800 cd/m²)</a> e as linhas COB fine-pitch da Asia Vision — garante escalonamento 16:9 pixel a pixel sem nenhuma distorção.</p>
+<figure class="article-img"><img alt="Largura física e área de painel de LED 4K nativo (3840x2160) por pixel pitch (600x337,5 mm)" loading="lazy" src="/images/blog/led-display-pixel-pitch-resolution-4k-8k-wall-size-calculator-guide/led-display-pixel-pitch-resolution-4k-8k-wall-size-calculator-guide-data-chart-1.webp"/><figcaption>Largura física e área de painel de LED 4K nativo (3840x2160) por pixel pitch (600x337,5 mm)</figcaption></figure>
+<h2 id="1-exact-native-4k-3840-2160-matrix-table-600-337-5-mm-cabinets">1. Tabela Exata de Matrizes 4K Nativas (3840×2160) com Gabinetes de 600×337,5 mm</h2>
+<p>Como cada gabinete possui proporção física exatamente 16:9 (600 / 337,5 = 1,7778), qualquer grade N × N forma uma tela 16:9 perfeita:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Pixel Pitch</th>
+<th>Pixels / Gabinete</th>
+<th>Matriz 4K (L×A)</th>
+<th>Total de Gabinetes</th>
+<th>Dimensão do Painel (L × A)</th>
+<th>Área Total</th>
+<th>Diagonal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P0.9375</td>
+<td>640 × 360</td>
+<td>6 × 6</td>
+<td>36</td>
+<td>3,60 m × 2,025 m</td>
+<td>7,29 m²</td>
+<td>162,6"</td>
+</tr>
+<tr>
+<td>P1.25</td>
+<td>480 × 270</td>
+<td>8 × 8</td>
+<td>64</td>
+<td>4,80 m × 2,700 m</td>
+<td>12,96 m²</td>
+<td>216,8"</td>
+</tr>
+<tr>
+<td>P1.5625</td>
+<td>384 × 216</td>
+<td>10 × 10</td>
+<td>100</td>
+<td>6,00 m × 3,375 m</td>
+<td>20,25 m²</td>
+<td>271,0"</td>
+</tr>
+<tr>
+<td>P1.875</td>
+<td>320 × 180</td>
+<td>12 × 12</td>
+<td>144</td>
+<td>7,20 m × 4,050 m</td>
+<td>29,16 m²</td>
+<td>325,2"</td>
+</tr>
+<tr>
+<td>P2.5</td>
+<td>240 × 135</td>
+<td>16 × 16</td>
+<td>256</td>
+<td>9,60 m × 5,400 m</td>
+<td>51,84 m²</td>
+<td>433,6"</td>
+</tr>
+<tr>
+<td>---</td>
+<td>---</td>
+<td>---</td>
+<td>---</td>
+<td>---</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>R1.25</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>SMD Padrão</p>
+<p>| 750 W/m² | Cotação sob consulta | Cotação sob consulta | |X1.25 |</p>
+<p>SMD Padrão</p>
+<p>| 560 W/m² | $1,300/m² | $16,848 |
+|<a href="https://asiavisionled.com/pt/products/m-pro">M1.25-PRO</a> | 600×337,5 mm 16:9, ≥8.000:1 | 560 W/m² | $1,380/m² | $17,885 | |X1.25-COB |</p>
+<p>COB Encapsulado</p>
+<p>| 450 W/m² | $1,540/m² | $19,958 |
+|CV1.25-PRO | COB, A8s-N / K8 | 450 W/m² | $1,640/m² | $21,254 |
+|CV1.25-PRO+ | COB Cátodo Comum, A8s-PRO | 200 W/m² | $1,710/m² | $22,162 |</p>
+<figure class="article-img"><img alt="Faixas de orçamento FOB Shenzhen para painel de LED P1.25 4K nativo 8x8 entre as séries Asia Vision" loading="lazy" src="/images/blog/led-display-pixel-pitch-resolution-4k-8k-wall-size-calculator-guide/led-display-pixel-pitch-resolution-4k-8k-wall-size-calculator-guide-data-chart-2_v2.webp"/><figcaption>Faixas de orçamento FOB Shenzhen para painel de LED P1.25 4K nativo 8x8 entre as séries Asia Vision</figcaption></figure>
+<h2 id="3-matching-viewing-distance-ceiling-height-lead-time">3. Alinhando Distância de Visualização, Pé-Direito e Prazo de Entrega</h2>
+<p>Valide sempre a altura física do painel em relação ao pé-direito acabado, somando de 300 a 500 mm para folga de montagem e espaço inferior de mobiliário. Para ótima <a href="https://www.linsnled.com/led-screen-viewing-angle.html">clareza de visualização</a>, multiplique o pixel pitch (mm) por 1,0× a 1,5× para obter a distância mínima em metros (ex.: 1,25–1,9 m para P1.25). Todo lote 4K/8K produzido na <a href="https://asiavisionled.com/pt/factory/">fábrica de Shenzhen da Asia Vision</a> completa burn-in de 72 horas (taxa de defeito &lt;200 ppm) e é despachado em 18 dias sob condições FAT 30%/70%, com kits de módulos sobressalentes disponíveis por $27–$59/módulo.</p>
+<figure class="article-img"><img alt="Painel de LED 4K de grande formato em operação em sala de diretoria e auditório" loading="lazy" src="/images/blog/led-display-pixel-pitch-resolution-4k-8k-wall-size-calculator-guide/led-display-pixel-pitch-resolution-4k-8k-wall-size-calculator-guide-real-photo-2.webp"/><figcaption>Painel de LED 4K de grande formato em operação em sala de diretoria e auditório</figcaption></figure>
+<h2 id="5-matching-4k-8k-cabinet-count-to-novastar-controller-port-capacity">5. Compatibilizando a Quantidade de Gabinetes 4K/8K com a Capacidade de Portas do Controlador NovaStar</h2>
+<p>Dimensionar a matriz física de 600×337,5 mm é o primeiro passo; verificar a distribuição de sinal <strong>NovaStar</strong> é o segundo. Uma única saída Ethernet RJ45 de 1 Gbps em um controlador NovaStar padrão gerencia até <strong>650.000 pixels</strong> em 8 bits 60 Hz (ou ~325.000 pixels em 10 bits/HDR ou modos de alta taxa de quadros).</p>
+<ul>
+<li><strong>4K Nativo (3.840 × 2.160 = 8.294.400 pixels)</strong>: Exige <strong>13 portas Ethernet ativas</strong> em 8 bits 60 Hz (mais 13 portas redundantes de backup caso utilize loops hot-backup) — portanto, um processador NovaStar 4K de 16 ou 20 portas gerencia uma tela <code>P1.25</code> 8×8 de forma limpa em um único equipamento.</li>
+<li><strong>8K Nativo (7.680 × 4.320 = 33.177.600 pixels)</strong>: Exige <strong>52+ portas Ethernet ativas</strong> (ou links conversores de fibra óptica 10G), normalmente acionados por processadores modulares multi-placas 4K/8K NovaStar.</li>
+</ul>
+<h2 id="6-choosing-between-p1-25-p1-56-p1-87-in-600-337-5-mm-16-9-cabinets">6. Escolhendo Entre P1.25, P1.56 e P1.87 em Gabinetes 16:9 de 600×337,5 mm</h2>
+<p>Nem toda sala 16:9 precisa de 3.840×2.160 pixels nativos. Quando uma sala de conferências ou auditório tem um vão fixo de 4,80 m × 2,70 m (8×8 gabinetes = 12,96 m²), migrar de <code>M1.25-PRO</code> (<strong>$1,380/m²</strong> = $17,885 FOB) para <code>M1.56-PRO</code> (<strong>$1,080/m²</strong> = $13,997 FOB) gera uma economia de <strong>$4,173</strong> mantendo resolução de 3.072×1.728 (muito acima do 1080p Full HD). Da mesma forma, o <code>CV1.56-PRO+</code> (<strong>$1,510/m²</strong> = $19,570 FOB) leva a eficiência COB de cátodo comum de 200 W/m² para a mesma área de 12,96 m². Todos os pedidos 16:9 da <a href="https://asiavisionled.com/pt/factory/">Asia Vision</a> são fabricados em nossa sala limpa Class 10,000, passam por burn-in de 72 horas e são despachados em <strong>18 dias de fábrica</strong>.</p>
+<h2 id="7-scaling-aspect-ratio-matching-avoiding-fractional-pixel-distortion">7. Escalonamento, Casamento de Proporção e Prevenção de Distorção Fracionária de Pixels</h2>
+<p>Comprar um painel de LED 4K resolve apenas metade da equação de legibilidade se a proporção física obrigar o player de mídia a esticar ou colocar tarjas no conteúdo 16:9. Quando integradores montam uma tela usando gabinetes quadrados 1:1 (500×500 mm) ou 4:3 (640×480 mm) em uma sala 16:9, acabam sacrificando a geometria nativa ou criando faixas pretas na parte superior e inferior. Pior ainda: o escalonamento não inteiro borra rótulos CAD de 9 pontos, bordas de planilhas financeiras e linhas finas de interface.</p>
+<p>Os gabinetes fundidos de <strong>600×337,5 mm</strong> da Asia Vision — disponíveis nas séries <a href="https://asiavisionled.com/pt/products/m-pro">M-PRO</a> (<code>M1.25-PRO</code> $1,380/m², <code>M1.56-PRO</code> $1,080/m², <code>M1.87-PRO</code> $880/m²), <a href="https://asiavisionled.com/pt/products/cob-cv-pro">COB-CV-PRO</a> (<code>CV1.25-PRO</code> $1,640/m², <code>CV1.25-PRO+</code> $1,710/m², <code>CV1.56-PRO+</code> $1,510/m²) e <a href="https://asiavisionled.com/pt/products/rh-pro-cob">RH-PRO COB</a> — travam qualquer grade simétrica N×N (4×4, 5×5, 6×6, 8×8, 10×10) na proporção exata de <strong>1,778:1 (16:9)</strong>. Isso garante mapeamento de pixels 1:1 a partir de qualquer fonte HDMI/DisplayPort 1080p ou 4K padrão via controladores <strong>NovaStar</strong>, sem artefatos de escala.</p>
+<h2 id="8-translating-matrix-dimensions-into-structural-electrical-freight-specs">8. Convertendo Dimensões da Matriz em Especificações Estruturais, Elétricas e de Frete</h2>
+<p>Assim que o tamanho da matriz 4K ou 8K for definido, converta a área da superfície diretamente em parâmetros de engenharia predial antes de emitir o pedido de compra:
+- <strong>Carga Elétrica</strong>: Multiplique a área do painel (m²) pela potência máxima do modelo (ex.: 12,96 m² × 200 W/m² = <strong>2,59 kW</strong> de pico no <code>CV1.25-PRO+</code> vs. 12,96 m² × 560 W/m² = <strong>7,26 kW</strong> de pico no <code>M1.25-PRO</code>).
+- <strong>Prazo e Sobressalentes</strong>: Padronize com <strong>despacho de fábrica em 18 dias</strong> (ex-works Shenzhen, sala limpa Class 10,000, burn-in de 72 horas) e adicione <strong>3%–5% de módulos sobressalentes pagos</strong> a custo de fábrica ($27–$59/módulo) para manter a uniformidade de pixels ao longo dos anos.</p>
+<h2 id="9-multi-source-windowing-viewing-distance-ergonomics-tender-sign-off">9. Janelas Multi-Fonte, Ergonomia de Visualização e Aprovação de Licitação</h2>
+<p>Quando compradores especificam um painel de LED 4K nativo (3.840×2.160) ou 8K (7.680×4.320) usando gabinetes 16:9 de 600×337,5 mm, a verificação final de engenharia consiste em alinhar a <strong>densidade de pixels à legibilidade real do conteúdo</strong>. Um painel 4K formado por uma matriz <code>P1.25</code> 8×8 (4,80 m × 2,70 m = 12,96 m²) entrega 8,29 milhões de pixels — área suficiente para exibir quatro painéis Full HD 1080p simultâneos em quad-view 2×2 sem reduzir a escala de um único pixel.</p>
+<p>Antes de aprovar o pedido de compra, valide quatro detalhes práticos com seu integrador e com a <a href="https://asiavisionled.com/pt/factory/">Equipe de Engenharia da Asia Vision</a>:
+- <strong>Folga Estrutural da Parede</strong>: Confirme se as dimensões da grade de gabinetes 600×337,5 mm correspondem ao nicho embutido com folga perimetral de serviço de 10–15 mm.
+- <strong>Folga de Portas do Controlador</strong>: Dimensione o processador <strong>NovaStar</strong> com pelo menos 15%–20% de capacidade sobressalente de portas Ethernet (considerando o teto de 650.000 pixels por porta em 8 bits 60 Hz) para que futuras atualizações de firmware ou 10 bits nunca esgotem as portas.
+- <strong>Dimensionamento de Disjuntores</strong>: Combine os disjuntores com a potência máxima exata do modelo (<code>200 W/m²</code> para <code>CV1.25-PRO+</code> / <code>CV1.56-PRO+</code>, <code>450 W/m²</code> para <code>CV1.25-PRO</code> ou <code>560 W/m²</code> para <code>M-PRO</code>).
+- <strong>Reserva de Lote Sobressalente</strong>: Peça <strong>3%–5% de módulos sobressalentes pagos</strong> a custo no mesmo lote de produção para uniformidade perfeita a longo prazo.</p>
+<h2 id="10-rapid-4k-8k-matrix-sizing-formula-for-av-estimators">10. Fórmula Rápida de Dimensionamento de Matrizes 4K e 8K para Orçamentistas de AV</h2>
+<p>Ao avaliar uma nova sala de conferências, centro de comando ou auditório em campo sem uma planilha à mão, orçamentistas de AV podem calcular montagens exatas de gabinetes 16:9 de 600×337,5 mm em três etapas:
+1. <strong>Determine a Resolução Alvo e o Pixel Pitch</strong>: Divida a contagem horizontal de pixels desejada (3.840 para 4K; 7.680 para 8K) pelos pixels horizontais do gabinete (<code>480 px</code> para <code>P1.25</code>; <code>384 px</code> para <code>P1.5625</code>; <code>320 px</code> para <code>P1.875</code>; <code>240 px</code> para <code>P2.5</code>). Para <code>P1.25</code>, <code>3.840 / 480 = 8</code> colunas por <code>8</code> linhas (64 gabinetes = 4,80 m × 2,70 m = 12,96 m²).
+2. <strong>Verifique a Distância de Visualização da Sala</strong>: Multiplique o pixel pitch (mm) por <code>1,0</code> a <code>2,5</code> metros a fim de validar que o assento da primeira fileira está além do limite de fusão dos pixels, e multiplique a altura do painel por <code>6×</code> segundo a AVIXA DISCAS BDM para o assento mais distante.
+3. <strong>Multiplique a Área pela Faixa FOB Verificada</strong>: Aplique os <a href="https://asiavisionled.com/pt/products/m-pro">preços FOB Shenzhen da Asia Vision</a> — de <code>M1.56-PRO</code> (<code>$1,080/m²</code>) e <code>M1.25-PRO</code> (<code>$1,380/m²</code>) até <code>CV1.56-PRO+</code> (<code>$1,510/m²</code>) e <code>CV1.25-PRO+</code> (<code>$1,710/m²</code>) — mais controle <strong>NovaStar</strong>, <strong>3%–5% de sobressalentes pagos</strong> e <strong>despacho de fábrica em 18 dias</strong>.</p>
+<p>Antes de fechar o pedido de compra, solicite sempre um desenho CAD de elevação com precisão de pixel mostrando a numeração de linhas e colunas dos gabinetes, os loops de balanceamento de portas Ethernet <strong>NovaStar</strong> e as coordenadas de ancoragem do suporte de parede. Compartilhar esse desenho de página única com arquiteto, eletricista e equipe de TI elimina surpresas caras em obra e garante que seu painel 4K ou 8K nativo ligue perfeitamente no primeiro dia.</p>
+<h2 id="frequently-asked-questions-faq">Perguntas Frequentes (FAQ)</h2><div class="faq-item"><div class="faq-q">1. Quantos gabinetes de 600×337,5 mm são necessários para um painel de LED P1.25 4K nativo?</div><p class="faq-a">Exatamente 64 gabinetes dispostos em uma matriz 8×8, medindo 4,80 m de largura × 2,70 m de altura (12,96 m², diagonal de 216,8 polegadas).</p></div><div class="faq-item"><div class="faq-q">2. Qual é a menor área física para um painel de LED 4K nativo?</div><p class="faq-a">Utilizando P0.9375 em gabinetes de 600×337,5 mm, uma matriz 6×6 (36 gabinetes) atinge resolução nativa de 3840×2160 em apenas 3,60 m × 2,025 m (7,29 m², diagonal de 162,6 polegadas).</p></div><div class="faq-item"><div class="faq-q">3. Como um painel P2.60 se compara para grandes auditórios?</div><p class="faq-a">Para distâncias de visualização acima de 3 metros onde densidade 4K completa não é exigida, a linha P2.60 de 7.680 Hz da Asia Vision — E2.60 ($710/m²), S2.60 ($820/m²), <a href="https://asiavisionled.com/pt/products/e-pro">EP2.6</a> ($850/m²) e <a href="https://asiavisionled.com/pt/products/cob-z">Z2.6 COB</a> ($1,500/m²) — reduz drasticamente o custo por metro quadrado.</p></div><div class="faq-item"><div class="faq-q">4. O orçamento FOB inclui módulos sobressalentes?</div><p class="faq-a">As cotações de hardware FOB cobrem a matriz ativa de gabinetes; integradores normalmente adicionam de 3% a 5% de módulos sobressalentes ($27–$59/módulo nas linhas 16:9) provenientes do mesmo lote de LED da fábrica.</p></div><div class="faq-item"><div class="faq-q">5. Consigo obter resolução 1080p nativa (1920x1080) com gabinetes de 600x337,5 mm?</div><p class="faq-a">Sim. Uma matriz 4×4 de gabinetes P1.25 (2,40 m × 1,35 m = 3,24 m², diagonal de ~108 polegadas) entrega exatamente 1.920×1.080 Full HD, enquanto uma matriz 8×8 de gabinetes P1.25 (4,80 m × 2,70 m = 12,96 m²) entrega exatamente 3.840×2.160 4K UHD.</p></div>
+
+
+
+
+
+
+
+
+
+
+
+<h2 id="related-articles">Artigos Relacionados</h2>
+<ul>
+<li><a href="https://asiavisionled.com/pt/blog/led-display-fine-pitch-buying-guide">Guia de Compra de Painel de LED Fine-Pitch</a> — Explica a seleção interna fine-pitch além da matemática de matrizes, incluindo contraste e conforto visual.</li>
+<li><a href="https://asiavisionled.com/pt/blog/led-display-cabinet-size-guide-2026">Guia de Tamanhos de Gabinete para Painel de LED 2026</a> — Compara dimensões mecânicas de 600×337,5 mm, 640×480 mm e 500×500 mm.</li>
+</ul>
+<h2 id="sources-and-further-reading">Fontes e Leitura Adicional</h2>
+<ul>
+<li><a href="https://www.linsnled.com/led-screen-viewing-angle.html">LinsnLED — Cálculos de Distância de Visualização e Resolução de Telas LED</a></li>
+<li><a href="https://asiavisionled.com/pt/products/m-pro">Asia Vision Technology — Série M-PRO</a></li>
+</ul>
+<p>| <a href="https://asiavisionled.com/pt/products/cob-cv-pro">Série COB-CV-PRO</a> | <a href="https://asiavisionled.com/pt/products/x-series">Série X</a> | <a href="https://asiavisionled.com/pt/products/m-pro">Todos os Produtos</a> | <a href="https://asiavisionled.com/pt/factory/">QA da Fábrica de Shenzhen</a></p>
+<h2 id="about-the-author">Sobre o Autor</h2>
+<p>A <strong>Equipe de Engenharia da Asia Vision</strong> reúne especialistas em óptica, estrutura e engenharia de produção da <a href="https://asiavisionled.com/pt/">Asia Vision Technology</a>, fabricante de painéis comerciais de LED sediada em Shenzhen e fundada em 2021. Operando em uma fábrica de 5.000 m² equipada com sala limpa Class 10,000, gestão de qualidade ISO 9001:2015 e bancadas de burn-in contínuo de 72 horas, nossa equipe apoia integradores de AV, consultores e compradores B2B em projetos COB fine-pitch, SMD/GOB e LED para locação em todo o mundo.</p>
+<h2 id="request-a-project-quotation-engineering-bom">Solicite um Orçamento de Projeto e BOM de Engenharia</h2>
+<p>Pronto para finalizar a especificação do seu painel de LED com desenhos técnicos verificados, mapeamento de portas do controlador NovaStar e cronograma de <strong>despacho de fábrica em 18 dias</strong> (ex-works Shenzhen)? Confira as especificações das séries <a href="https://asiavisionled.com/pt/products/m-pro">M-PRO</a>, <a href="https://asiavisionled.com/pt/products/cob-cv-pro">COB-CV-PRO</a> e <a href="https://asiavisionled.com/pt/products/x-series">Série X</a> e nossos <a href="https://asiavisionled.com/pt/factory/">padrões de fabricação em Shenzhen e QA em sala limpa Class 10,000</a>, ou envie as dimensões do painel, pixel pitch desejado e condições do local pelo nosso <a href="https://asiavisionled.com/pt/contact">formulário online de consulta de projeto</a> ou pelo e-mail <strong>info@asiavisionled.com</strong> para receber uma Lista de Materiais (BOM) e cotação FOB/CIF personalizada.</p>
+    
+    <section class="related-guides" aria-label="Guias Técnicos Relacionados" style="background:var(--card,#fff);border:1px solid var(--border,#e2e8f0);border-radius:var(--radius,12px);padding:20px 24px;margin:28px 0;">
+      <h2 style="font-size:1.15rem;margin:0 0 12px;color:var(--navy,#0A1F44);">Guias Técnicos Relacionados</h2>
+      <ul style="margin:0;padding-left:20px;">
+      <li style="margin:6px 0;"><a href="/pt/blog/led-display-pixel-density-ppi-vs-viewing-distance-formula-guide">Densidade de Pixels LED (PPI e Pixels/m²) vs. Distância de Visualização: Fórmulas Exatas e Guia de Dimensionamento 4K</a></li>
+      </ul>
+    </section>
+    <div class="cta-box">
+      <h2>Solicite uma Especificação de Fábrica e Orçamento</h2>
+      <p>Envie o tamanho do painel, pixel pitch, distância de visualização e ambiente de instalação para a Asia Vision Technology. A produção padrão na fábrica de 5.000 m² em Shenzhen inclui burn-in de 72 horas e despacho em 18 dias.</p>
+      <div class="cta-actions">
+        <a class="cta-btn" href="https://asiavisionled.com/pt/contact">Solicitar Orçamento de Engenharia</a>
+        <a class="cta-btn-sec" href="https://wa.me/8617276665558?text=Ol%C3%A1%20Asia%20Vision%21%20Gostaria%20de%20uma%20cota%C3%A7%C3%A3o%20para%20painel%20de%20LED%204K%20ou%208K%20em%20gabinetes%20600x337%2C5%20mm." target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>© 2026 Asia Vision Technology Co., Ltd. Shenzhen, China. | <a href="/pt/products-v2">Produtos</a> &middot; <a href="/pt/blog/">Blog</a> &middot; <a href="/pt/contact">Contato</a></p>
+  </footer>
+  <a class="wa-float" href="https://wa.me/8617276665558?text=Ol%C3%A1%20Asia%20Vision%21%20Preciso%20de%20suporte%20de%20engenharia%20para%20dimensionamento%204K%20ou%208K." target="_blank" rel="noopener noreferrer" aria-label="Falar com a Asia Vision no WhatsApp">
+    Suporte de Engenharia no WhatsApp
+  </a>
+</body>
+</html>
