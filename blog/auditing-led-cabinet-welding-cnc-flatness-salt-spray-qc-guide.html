@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auditing LED Cabinet Structural Welding, Die-Cast CNC Flatness Tolerances &amp; Salt-Spray Powder-Coat QC on the Factory Floor | Asia Vision</title>
+  <meta name="description" content="How mechanical QA engineers audit LED cabinet CNC mating-face flatness, aluminum alloy Mill Test Reports (6063-T5 vs. T4), weld-seam integrity, and outdoor powder-coat salt-spray logs.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/blog/auditing-led-cabinet-welding-cnc-flatness-salt-spray-qc-guide">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Asia Vision Technology">
+  <meta property="og:title" content="Auditing LED Cabinet Structural Welding, Die-Cast CNC Flatness Tolerances &amp; Salt-Spray Powder-Coat QC on the Factory Floor | Asia Vision">
+  <meta property="og:description" content="How mechanical QA engineers audit LED cabinet CNC mating-face flatness, aluminum alloy Mill Test Reports (6063-T5 vs. T4), weld-seam integrity, and outdoor powder-coat salt-spray logs.">
+  <meta property="og:url" content="https://asiavisionled.com/blog/auditing-led-cabinet-welding-cnc-flatness-salt-spray-qc-guide">
+  <meta property="og:image" content="https://asiavisionled.com/images/blog/batch27/11_auditing-led-cabinet-welding-cnc-flatness-salt-spray-qc-guide_hero_v1.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Auditing LED Cabinet Structural Welding, Die-Cast CNC Flatness Tolerances &amp; Salt-Spray Powder-Coat QC on the Factory Floor | Asia Vision">
+  <meta name="twitter:description" content="How mechanical QA engineers audit LED cabinet CNC mating-face flatness, aluminum alloy Mill Test Reports (6063-T5 vs. T4), weld-seam integrity, and outdoor powder-coat salt-spray logs.">
+  <meta name="twitter:image" content="https://asiavisionled.com/images/blog/batch27/11_auditing-led-cabinet-welding-cnc-flatness-salt-spray-qc-guide_hero_v1.webp">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Auditing LED Cabinet Structural Welding, Die-Cast CNC Flatness Tolerances & Salt-Spray Powder-Coat QC on the Factory Floor",
+  "description": "How mechanical QA engineers audit LED cabinet CNC mating-face flatness, aluminum alloy Mill Test Reports (6063-T5 vs. T4), weld-seam integrity, and outdoor powder-coat salt-spray logs.",
+  "image": [
+    "https://asiavisionled.com/images/blog/batch27/11_auditing-led-cabinet-welding-cnc-flatness-salt-spray-qc-guide_hero_v1.webp"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Asia Vision Technology",
+    "url": "https://asiavisionled.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Asia Vision Technology",
+    "url": "https://asiavisionled.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://asiavisionled.com/images/logo.png"
+    }
+  },
+  "datePublished": "2026-11-30",
+  "dateModified": "2026-11-30",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://asiavisionled.com/blog/auditing-led-cabinet-welding-cnc-flatness-salt-spray-qc-guide"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why can't installers fix poor cabinet flatness with shims on site?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "While shimming can correct minor steel sub-frame unevenness, it cannot fix a warped cabinet face or out-of-square CNC mating edge without stressing the PCB modules and creating uneven gaps."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are 500-hour or 1,000-hour salt-spray reports automatically included with every outdoor LED order?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Standard export orders include factory OQC inspection, while project-specific salt-spray test duration requirements, MTRs, and third-party lab certifications must be confirmed and itemized in the written Proforma Invoice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Asia Vision offer die-cast aluminum outdoor cabinets for front-service builds?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Our D-PRO Series (P5–P10, 480×320 mm die-cast aluminum module) and COB EH-PRO Series (500×500×90 mm die-cast aluminum, IP65) are engineered for outdoor fixed deployments on our 18-day factory dispatch schedule."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the fastest way to catch 6063-T4 substitution during an audit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Verify the mill batch/heat number stenciled on the raw aluminum extrusion bundle against the signed Mill Test Report (MTR) and check Rockwell/Webster hardness readings on the shop floor."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://asiavisionled.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://asiavisionled.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Auditing LED Cabinet Structural Welding, Die-Cast CNC Flatness Tolerances & Salt-Spray Powder-Coat QC on the Factory Floor",
+      "item": "https://asiavisionled.com/blog/auditing-led-cabinet-welding-cnc-flatness-salt-spray-qc-guide"
+    }
+  ]
+}
+  </script>
+  <style>
+
+    :root {
+      --navy: #0A1F44;
+      --navy-light: #143266;
+      --orange: #FF6B35;
+      --orange-dark: #E05520;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --text: #1E293B;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--navy-light); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--orange); }
+    .site-header {
+      background: var(--navy);
+      color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 3px solid var(--orange);
+    }
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.4px;
+      color: #fff;
+      text-decoration: none;
+    }
+    .brand span { color: var(--orange); }
+    .site-nav { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
+    .site-nav a {
+      color: #E2E8F0;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+    .site-nav a:hover { color: var(--orange); }
+    .nav-cta {
+      background: var(--orange);
+      color: #fff !important;
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-weight: 600 !important;
+    }
+    .nav-cta:hover { background: var(--orange-dark); }
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #102B5C 100%);
+      color: #fff;
+      padding: 44px 24px 52px;
+    }
+    .hero-inner {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .breadcrumb {
+      font-size: 0.86rem;
+      color: #CBD5E1;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .breadcrumb a { color: #CBD5E1; text-decoration: none; }
+    .breadcrumb a:hover { color: var(--orange); text-decoration: underline; }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 107, 53, 0.18);
+      color: #FFB090;
+      border: 1px solid rgba(255, 107, 53, 0.45);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(1.75rem, 3.2vw, 2.55rem);
+      line-height: 1.22;
+      font-weight: 800;
+      margin-bottom: 16px;
+      color: #fff;
+    }
+    .hero-meta {
+      font-size: 0.92rem;
+      color: #CBD5E1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 26px;
+    }
+    .hero-media {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.16);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+      background: #06142E;
+    }
+    .hero-media picture, .hero-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+    .article {
+      max-width: 920px;
+      margin: 36px auto 64px;
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 40px 44px;
+      box-shadow: 0 4px 24px rgba(10, 31, 68, 0.06);
+      border: 1px solid var(--border);
+    }
+    .article h2 {
+      color: var(--navy);
+      font-size: 1.55rem;
+      line-height: 1.3;
+      margin: 36px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #EEF2F7;
+    }
+    .article h3 {
+      color: var(--navy-light);
+      font-size: 1.2rem;
+      line-height: 1.35;
+      margin: 26px 0 10px;
+    }
+    .article p { margin-bottom: 16px; }
+    .article ul, .article ol {
+      margin: 0 0 18px 24px;
+    }
+    .article li { margin-bottom: 8px; }
+    .data-box {
+      background: #F1F5F9;
+      border-left: 4px solid var(--orange);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 18px 22px;
+      margin: 24px 0;
+    }
+    .data-box-title {
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+      font-size: 0.98rem;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 24px 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      min-width: 560px;
+    }
+    thead th {
+      background: var(--navy);
+      color: #fff;
+      text-align: left;
+      padding: 12px 14px;
+      font-weight: 600;
+    }
+    tbody td {
+      padding: 11px 14px;
+      border-top: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tbody tr:nth-child(even) { background: #F8FAFC; }
+    .article-img {
+      margin: 28px 0;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .article-img picture, .article-img img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .article-img figcaption {
+      padding: 12px 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: #fff;
+    }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+      background: #FAFBFD;
+    }
+    .faq-q {
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .faq-a {
+      color: var(--text);
+      margin-bottom: 0 !important;
+    }
+    .sources {
+      margin-top: 36px;
+      padding: 22px 24px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+    .sources h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .sources ul { margin-bottom: 0; font-size: 0.92rem; }
+    .related-links {
+      margin-top: 28px;
+      padding: 22px 24px;
+      background: #F1F5F9;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+    .related-links h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .related-links ul { margin-bottom: 0; }
+    .author-bio {
+      margin-top: 32px;
+      padding: 22px 24px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: var(--radius);
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+    }
+    .author-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 800;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .author-bio h3 { margin: 0 0 4px; font-size: 1.04rem; color: var(--navy); }
+    .author-bio p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    .cta-box {
+      margin-top: 32px;
+      background: linear-gradient(135deg, var(--navy) 0%, #17376E 100%);
+      color: #fff;
+      padding: 28px 30px;
+      border-radius: var(--radius);
+    }
+    .cta-box h2 {
+      color: #fff;
+      margin-top: 0;
+      border-bottom: none;
+      padding-bottom: 0;
+      font-size: 1.4rem;
+    }
+    .cta-box p { color: #E2E8F0; }
+    .cta-box a { color: #FFB090; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .cta-btn {
+      display: inline-block;
+      background: var(--orange);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.96rem;
+    }
+    .cta-btn:hover { background: var(--orange-dark); }
+    .cta-btn-sec {
+      display: inline-block;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.35);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.96rem;
+    }
+    .cta-btn-sec:hover { background: rgba(255,255,255,0.22); }
+    .site-footer {
+      background: var(--navy);
+      color: #94A3B8;
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 0.88rem;
+    }
+    .site-footer a { color: #E2E8F0; }
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 999;
+      background: #25D366;
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wa-float:hover { background: #1EBE5D; transform: translateY(-1px); }
+    @media (max-width: 720px) {
+      .article { padding: 24px 18px; margin: 20px 12px 48px; }
+      .hero { padding: 30px 18px 36px; }
+      .author-bio { flex-direction: column; }
+    }
+
+  
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="https://asiavisionled.com/">ASIA <span>VISION</span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="https://asiavisionled.com/products-v2">Products</a>
+        <a href="https://asiavisionled.com/solutions">Solutions</a>
+        <a href="https://asiavisionled.com/cases">Cases</a>
+        <a href="https://asiavisionled.com/blog/">Blog</a>
+        <a class="nav-cta" href="https://asiavisionled.com/contact">Get Quote</a>
+      </nav>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="hero-inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://asiavisionled.com/">Home</a>
+        <span>/</span>
+        <a href="https://asiavisionled.com/blog/">Blog</a>
+        <span>/</span>
+        <span>Supplier Audit</span>
+      </nav>
+      <div class="hero-badge">Supplier Audit</div>
+      <h1>Auditing LED Cabinet Structural Welding, Die-Cast CNC Flatness Tolerances &amp; Salt-Spray Powder-Coat QC on the Factory Floor</h1>
+      <div class="hero-meta">
+        <span>By David</span>
+        <span>Updated: 2026-11-30</span>
+        <span>2,062 words</span>
+      </div>
+      <div class="hero-media">
+        <img src="https://asiavisionled.com/images/blog/batch27/11_auditing-led-cabinet-welding-cnc-flatness-salt-spray-qc-guide_hero_v1.webp" alt="Rear structural truss and LED cabinet frame assembly during factory and site QA" width="1200" height="675" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+  <main class="article">
+    <div class="data-box">
+      <div class="data-box-title">Engineering Brief &amp; Scope</div>
+      <p style="margin-bottom:0;">How mechanical QA engineers audit LED cabinet CNC mating-face flatness, aluminum alloy Mill Test Reports (6063-T5 vs. T4), weld-seam integrity, and outdoor powder-coat salt-spray logs.</p>
+    </div>
+<p>2026-11-30 | By David | Supplier Audit</p>
+<p><strong>Quick Answer:</strong> Two LED displays using the exact same LED diodes and driver ICs can look completely different after installation—one shows a seamless image, while the other exhibits dark cabinet-seam lines, warped corners, or rusted weld joints within 18 months. During a mechanical factory audit, buyers should verify four physical QA gates: <strong>(1) feeler-gauge and granite-table CNC mating-face flatness checks across die-cast cabinets, (2) original aluminum Mill Test Reports (MTRs) confirming 6063-T5 or 6061-T6 temper rather than under-aged T4, (3) continuous weld-seam and galvanized/powder-coat adhesion checks on steel frames, and (4) neutral salt-spray and cross-hatch adhesion test logs for coastal outdoor enclosures.</strong></p>
+<p>While our <a href="https://asiavisionled.com/blog/led-display-die-cast-aluminum-vs-extrusion-vs-steel-cabinet-guide">Die-Cast vs. Extruded Aluminum vs. Sheet Steel Guide</a> and <a href="https://asiavisionled.com/blog/led-display-cabinet-manufacturing-process">LED Display Cabinet Manufacturing Process Guide</a> compare material architectures, this guide provides the exact shop-floor inspection actions QA engineers use before approving mass production.</p>
+<p><em>Commercial &amp; Testing Boundary:</em> Specific neutral salt-spray test hours (such as 500 h or 1,000 h), custom CNC flatness tolerances, and certified Mill Test Reports (MTRs) are not uniform automatic inclusions across every standard SKU—they must be requested and confirmed per project specification and written Proforma Invoice (PI). Standard production operates on an <strong>18-day factory dispatch</strong> schedule (Shenzhen ex-works).</p>
+<h2 id="1-auditing-die-cast-cnc-flatness-tolerances">1. Auditing Die-Cast CNC Flatness Tolerances</h2>
+<p>On fine-pitch indoor displays (such as <a href="https://asiavisionled.com/products/m-pro">M-PRO Series</a> 16:9 die-cast cabinets) or precision rental fleets (<a href="https://asiavisionled.com/products/e-pro">E-PRO Series</a>), a 0.3 mm step between adjacent cabinets creates a visible bright or dark line across solid-color content.</p>
+<figure class="article-img"><img alt="Outdoor steel-structure LED display frame and cabinet mounting alignment" loading="lazy" src="https://asiavisionled.com/images/blog/batch27/11_auditing-led-cabinet-welding-cnc-flatness-salt-spray-qc-guide_photo1_v1.webp"/><figcaption>Outdoor steel-structure LED display frame and cabinet mounting alignment</figcaption></figure>
+<figure class="article-img"><img alt="Illustrative Audit Rubric: Target Cabinet Mating-Face Flatness by Pixel Pitch" loading="lazy" src="https://asiavisionled.com/images/blog/batch27/11_auditing-led-cabinet-welding-cnc-flatness-salt-spray-qc-guide_chart1_v1.webp"/><figcaption>Illustrative Audit Rubric: Target Cabinet Mating-Face Flatness by Pixel Pitch</figcaption></figure>
+<h3>Shop-Floor Flatness &amp; Datum Checks</h3>
+<ul>
+<li><strong>Granite Surface Plate + Feeler Gauge:</strong> Place 3–5 randomly pulled finished cabinets face-down and edge-to-edge on a calibrated granite inspection table. Probe the mating edges with 0.05 mm to 0.25 mm feeler gauges.</li>
+<li><strong>CNC Post-Machining Verification:</strong> Raw die castings shrink unevenly as molten aluminum cools. Inspect the four mating perimeter faces and locating-pin bosses for bright, freshly milled CNC toolpaths—never accept un-machined raw cast edges on ≤P2.6 builds.</li>
+<li><strong>Quick-Lock &amp; Locating-Pin Repeatability:</strong> Assemble a 2×2 cabinet test array on the factory floor without shims; verify that locking latches pull frames flush without binding.</li>
+</ul>
+<h2 id="2-aluminum-alloy-mtr-verification-6063-t5-vs-6061-t6-vs-t4">2. Aluminum Alloy MTR Verification: 6063-T5 vs. 6061-T6 vs. T4</h2>
+<p>For extruded aluminum profile frames (used in open-mesh outdoor grille displays) and structural rigging beams, alloy temper determines both passive heat dissipation and structural yield strength. A common cost-cutting substitution is supplying under-aged <strong>6063-T4</strong> in place of <strong>6063-T5</strong> or <strong>6061-T6</strong>.</p>
+<figure class="article-img"><img alt="Engineering Reference: Aluminum Alloy Verification (MTR 6063-T5 vs. 6061-T6 vs. T4)" loading="lazy" src="https://asiavisionled.com/images/blog/batch27/11_auditing-led-cabinet-welding-cnc-flatness-salt-spray-qc-guide_chart2_v1.webp"/><figcaption>Engineering Reference: Aluminum Alloy Verification (MTR 6063-T5 vs. 6061-T6 vs. T4)</figcaption></figure>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Alloy &amp; Temper</th>
+<th style="text-align: left;">Primary Mechanical / Thermal Role</th>
+<th style="text-align: left;">Key Verification Risk</th>
+<th style="text-align: left;">Auditor Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>6063-T5</strong></td>
+<td style="text-align: left;">Extruded heat-sink rails &amp; grille frames (~201 W/m·K)</td>
+<td style="text-align: left;">Substitution with softer T4 reduces strength</td>
+<td style="text-align: left;">Match heat-number on extrusion bundle to mill MTR</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>6061-T6</strong></td>
+<td style="text-align: left;">Load-bearing rigging bars &amp; brackets (~310 MPa tensile)</td>
+<td style="text-align: left;">Incorrect heat-treat weakens wind-load margin</td>
+<td style="text-align: left;">Verify tensile &amp; yield test values on signed MTR</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>ADC12 / Die-Cast</strong></td>
+<td style="text-align: left;">Precision modular housings (<a href="https://asiavisionled.com/products/m-pro">M-PRO</a>, <a href="https://asiavisionled.com/products/e-pro">E-PRO</a>, <a href="https://asiavisionled.com/products/d-pro">D-PRO</a>)</td>
+<td style="text-align: left;">High porosity causes brittle fracture at locks</td>
+<td style="text-align: left;">Inspect X-Ray or cross-section samples on new molds</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="3-structural-welding-surface-preparation-qc-on-steel-enclosures">3. Structural Welding &amp; Surface-Preparation QC on Steel Enclosures</h2>
+<p>When large custom outdoor billboards use folded sheet steel, corrosion almost always starts at <strong>weld seams, laser-cut edges, and rear door hinges</strong> where zinc or powder coating is thin.</p>
+<figure class="article-img"><img alt="Curved LED cabinet rear structure showing mechanical alignment and mounting ribs" loading="lazy" src="https://asiavisionled.com/images/blog/batch27/11_auditing-led-cabinet-welding-cnc-flatness-salt-spray-qc-guide_photo2_v1.webp"/><figcaption>Curved LED cabinet rear structure showing mechanical alignment and mounting ribs</figcaption></figure>
+<h3>Weld &amp; Pre-Treatment Audit Steps</h3>
+<ol>
+<li><strong>Continuous vs. Stitch Welding:</strong> Verify that exterior weather-facing seams are continuously welded and ground smooth—intermittent stitch welds trap moisture and rust from the inside out.</li>
+<li><strong>Pre-Treatment Bath Check:</strong> Before powder coating, steel cabinets must pass degreasing, rust removal, and phosphating/zinc-rich priming. Spot-check bare-metal staging areas for flash rust before the powder booth.</li>
+<li><strong>Dry Film Thickness (DFT) Gauge:</strong> Use a calibrated magnetic/eddy-current DFT meter across flat faces, weld corners, and door flanges to confirm uniform outdoor coating build rather than thin edge coverage.</li>
+</ol>
+<h2 id="4-salt-spray-cross-hatch-adhesion-test-logs">4. Salt-Spray &amp; Cross-Hatch Adhesion Test Logs</h2>
+<p>For coastal or high-pollution outdoor deployments, visual gloss is meaningless without adhesion and corrosion-resistance records:</p>
+<ul>
+<li><strong>ASTM D3359 Cross-Hatch Adhesion Test:</strong> Ask the QC lab to demonstrate a tape-pull cross-hatch test on a coated production coupon (looking for clean square edges with zero flaking).</li>
+<li><strong>Neutral Salt-Spray (ASTM B117 / ISO 9227) Records:</strong> Review existing salt-spray chamber logs or third-party lab reports for the exact powder-coat vendor and pre-treatment process. If a specific salt-spray hour rating (e.g., 500 h or 1,000 h) is required by your tender, write it explicitly into the PO/PI so the factory runs or supplies project-matched verification.</li>
+</ul>
+<h2 id="5-mechanical-coating-audit-checklist">5. Mechanical &amp; Coating Audit Checklist</h2>
+<ol>
+<li><strong>Feeler-Gauge Seam Check:</strong> Test 4-cabinet assembly on a granite table for ≤0.10–0.25 mm step matching your pixel pitch.</li>
+<li><strong>MTR Heat-Number Trace:</strong> Match aluminum extrusion lot tags to supplier Mill Test Reports (6063-T5 / 6061-T6).</li>
+<li><strong>Weld &amp; Seal Continuity:</strong> Inspect outdoor cabinet seams, drainage paths, and gasket compression (e.g., <a href="https://asiavisionled.com/products/d-pro">D-PRO Series</a> front-service die-cast modules).</li>
+<li><strong>DFT &amp; Adhesion Verification:</strong> Check coating thickness readings at corners/welds and review cross-hatch/salt-spray logs per PI.</li>
+<li><strong>Control &amp; Spares Alignment:</strong> Confirm <strong>NovaStar</strong> (or specified Colorlight/Brompton) hardware and optional paid 3%–5% same-batch spare cabinets/modules.</li>
+</ol>
+<h2 id="mechanical-qa-acceptance-criteria-from-die-cast-mating-faces-to-outdoor-corrosio">Mechanical QA Acceptance Criteria: From Die-Cast Mating Faces to Outdoor Corrosion</h2>
+<p>When mechanical quality engineers audit an LED display factory on behalf of a commercial integrator or outdoor media owner, electrical specs tell only half the story. In fine-pitch indoor walls such as <a href="https://asiavisionled.com/products/m-pro">M-PRO</a> (600×337.5 mm 16:9 die-cast aluminum) or <a href="https://asiavisionled.com/products/rh-pro-cob">RH-PRO COB</a>, a <code>0.3 mm</code> bow across a CNC-machined cabinet mating face creates visible bright/dark seam lines between adjacent tiles. Meanwhile, on coastal outdoor billboards using <a href="https://asiavisionled.com/products/d-pro">D-PRO</a> or <a href="https://asiavisionled.com/products/cob-ef">COB EF</a>, pinholes in rear weld seams or thin powder-coat coverage trigger blistering rust within 18 months of salt-fog exposure.</p>
+<p>To separate rigorous OEM mechanical manufacturing from low-cost sheet-metal workshops during a factory audit at <a href="https://asiavisionled.com/factory">Asia Vision Technology</a> or any candidate supplier, verify four measurable checkpoints:</p>
+<ol>
+<li><strong>CMM / Granite Surface-Plate Flatness Verification:</strong> Confirm that die-cast aluminum cabinet frames undergo post-casting CNC milling on all four mating edges and module-mounting bosses, holding cabinet-to-cabinet flatness within tight sub-millimeter tolerances.</li>
+<li><strong>Alloy Mill Test Reports (MTRs) &amp; Weld Penetration:</strong> For structural steel or extruded aluminum outdoor frames, inspect incoming MTRs verifying alloy grade (such as 6063-T5 vs. softer un-aged extrusions) alongside continuous MIG/TIG weld-bead inspection with zero undercut or porosity.</li>
+<li><strong>Neutral Salt-Spray &amp; Coating Adhesion Testing:</strong> For coastal or humid outdoor installations, verify powder-coat thickness (typically 60–80 µm), cross-hatch adhesion test logs, and documented salt-spray chamber test records rather than relying on verbal "rustproof" claims.</li>
+<li><strong>Fast-Lock &amp; Alignment Pin Repeatability:</strong> Test cabinet-to-cabinet side locks and locating pins across 10+ assembly cycles on rental builds like <a href="https://asiavisionled.com/products/cob-z">COB Z</a> or <a href="https://asiavisionled.com/products/s-series">S Series</a> to ensure zero galling or alignment drift.</li>
+</ol>
+<h2 id="common-mechanical-defects-caught-during-pre-shipment-fat">Common Mechanical Defects Caught During Pre-Shipment FAT</h2>
+<p>During live-video or third-party mechanical inspections in Shenzhen, QA engineers most frequently flag three preventable cabinet issues before crating: (1) burr ridges or anodizing overspray on CNC mating edges that prevent flush zero-gap locking, (2) inconsistent torque on rear power-box latches, and (3) missing silicone gasket compression around outdoor module cable pass-throughs on <a href="https://asiavisionled.com/products/d-pro">D-PRO</a> builds. Catching these on the factory floor takes minutes to correct—whereas discovering them 12 meters up a billboard truss costs days of crane downtime and expensive union labor delays. Verifying every mechanical tolerance before crating protects both installation speed and multi-year outdoor structural durability.</p>
+<h2 id="mechanical-inspection-scorecard-for-factory-audits">Mechanical Inspection Scorecard for Factory Audits</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Inspection Item</th>
+<th style="text-align: left;">Test Method / Tool</th>
+<th style="text-align: left;">Target Pass Standard</th>
+<th style="text-align: left;">Red Flag Requiring Rejection</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>CNC Mating-Face Flatness</strong></td>
+<td style="text-align: left;">Granite surface plate &amp; feeler gauge</td>
+<td style="text-align: left;">Tight sub-millimeter mating tolerance across edges</td>
+<td style="text-align: left;">Visible rocking or bowed die-cast frame corners</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Alloy &amp; Plate Thickness</strong></td>
+<td style="text-align: left;">Incoming Mill Test Report &amp; micrometer</td>
+<td style="text-align: left;">Verified 6063-T5 / die-cast spec matching PI</td>
+<td style="text-align: left;">Unverified scrap alloy or thinner sheet steel</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Outdoor Weld Seams</strong></td>
+<td style="text-align: left;">Visual &amp; dye-penetrant check</td>
+<td style="text-align: left;">Continuous uniform bead, zero pinholes/undercut</td>
+<td style="text-align: left;">Intermittent tack welds on load-bearing hangers</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Powder Coat &amp; Salt Spray</strong></td>
+<td style="text-align: left;">Dry-film thickness gauge &amp; lab log</td>
+<td style="text-align: left;">60–80 µm coat + salt-spray adhesion pass</td>
+<td style="text-align: left;">Flaking edges or &lt;40 µm thin spray</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="pre-po-mechanical-specification-18-day-factory-dispatch-alignment">Pre-PO Mechanical Specification &amp; 18-Day Factory Dispatch Alignment</h2>
+<p>Locking mechanical tolerances in your written Proforma Invoice prevents last-minute substitution of thinner stamped steel for die-cast aluminum:</p>
+<ul>
+<li><strong>Specify Exact Cabinet Material &amp; Weight:</strong> Record die-cast aluminum vs. outdoor steel/aluminum cabinet material, outer dimensions, and maximum per-cabinet mass directly on the signed PI.</li>
+<li><strong>Integrate Mechanical OQC Into 72-Hour Burn-In:</strong> Prior to our confirmed <strong>18-day factory dispatch</strong> from Shenzhen (excluding ocean/air transit), require OQC photos of assembled multi-cabinet seams, <strong>NovaStar</strong> receiving-card fitment (Asia Vision's confirmed default control platform; Colorlight or Brompton supported per project spec), and <code>3%–5%</code> optional paid spare-part kits.</li>
+</ul>
+<hr/>
+<h2 id="frequently-asked-questions-faq">Frequently Asked Questions (FAQ)</h2><div class="faq-item"><div class="faq-q">Why can't installers fix poor cabinet flatness with shims on site?</div><p class="faq-a">While shimming can correct minor steel sub-frame unevenness, it cannot fix a warped cabinet face or out-of-square CNC mating edge without stressing the PCB modules and creating uneven gaps.</p></div><div class="faq-item"><div class="faq-q">Are 500-hour or 1,000-hour salt-spray reports automatically included with every outdoor LED order?</div><p class="faq-a">No. Standard export orders include factory OQC inspection, while project-specific salt-spray test duration requirements, MTRs, and third-party lab certifications must be confirmed and itemized in the written Proforma Invoice.</p></div><div class="faq-item"><div class="faq-q">Does Asia Vision offer die-cast aluminum outdoor cabinets for front-service builds?</div><p class="faq-a">Yes. Our D-PRO Series (P5–P10, 480×320 mm die-cast aluminum module) and COB EH-PRO Series (500×500×90 mm die-cast aluminum, IP65) are engineered for outdoor fixed deployments on our 18-day factory dispatch schedule.</p></div><div class="faq-item"><div class="faq-q">What is the fastest way to catch 6063-T4 substitution during an audit?</div><p class="faq-a">Verify the mill batch/heat number stenciled on the raw aluminum extrusion bundle against the signed Mill Test Report (MTR) and check Rockwell/Webster hardness readings on the shop floor.</p></div>
+
+
+
+
+<h2 id="verified-references-engineering-links">Verified References &amp; Engineering Links</h2>
+<ul>
+<li><a href="https://asiavisionled.com/blog/led-display-die-cast-aluminum-vs-extrusion-vs-steel-cabinet-guide">Die-Cast Aluminum vs. Extruded Aluminum vs. Sheet Steel LED Cabinets Guide</a></li>
+<li><a href="https://asiavisionled.com/blog/led-display-cabinet-manufacturing-process">LED Display Cabinet Manufacturing Process Guide</a></li>
+<li><a href="https://asiavisionled.com/products/d-pro">D-PRO Series</a> | <a href="https://asiavisionled.com/products/e-pro">E-PRO Series</a> | <a href="https://asiavisionled.com/products/m-pro">M-PRO Series</a> | <a href="https://asiavisionled.com/products/cob-eh-pro">COB EH-PRO Series</a></li>
+</ul>
+<hr/>
+<p><strong>Auditing cabinet flatness, weld integrity, or outdoor salt-spray specs?</strong> Share your environment and pitch requirements with the <a href="https://asiavisionled.com/products-v2">Asia Vision Engineering Team</a> for <a href="https://asiavisionled.com/products/d-pro">D-PRO</a>, <a href="https://asiavisionled.com/products/m-pro">M-PRO</a>, or <a href="https://asiavisionled.com/products/cob-eh-pro">COB EH-PRO</a> mechanical drawings and formal PI pricing.</p>
+<h3>5. How does cabinet flatness affect fine-pitch LED walls during on-site installation?</h3>
+<p>Poor CNC mating-face flatness forces installers to spend extra hours shimming individual cabinets on site; even then, warped frames leave permanent dark or bright seam lines across <a href="https://asiavisionled.com/products/m-pro">M-PRO</a> and <a href="https://asiavisionled.com/products/rh-pro-cob">RH-PRO COB</a> arrays. Requesting CMM flatness records, salt-spray test logs, and fast-lock cycle checks during pre-shipment FAT gives buyers verifiable mechanical quality assurance prior to <strong>18-day factory dispatch</strong>.</p>
+<hr/>
+<h2 id="sources-and-further-reading">Sources and Further Reading</h2>
+<ul>
+<li><a href="https://asiavisionled.com/factory">Asia Vision — Shenzhen Factory &amp; Mechanical OQC</a></li>
+<li><a href="https://asiavisionled.com/products/m-pro">Asia Vision — M-PRO 16:9 Die-Cast Aluminum Series</a></li>
+<li><a href="https://asiavisionled.com/products/d-pro">Asia Vision — D-PRO Outdoor Front-Service Series</a></li>
+<li><a href="https://asiavisionled.com/products/cob-z">Asia Vision — COB Z Flip-Chip COB Rental Series</a></li>
+</ul>
+<h2 id="related-articles">Related Articles</h2>
+<ul>
+<li><a href="https://asiavisionled.com/blog/factory-audit-guide">LED Display Factory Audit Guide</a></li>
+<li><a href="https://asiavisionled.com/blog/led-display-ip-rating-guide-2026">LED Display IP65 Waterproof Rating Guide</a></li>
+<li><a href="https://asiavisionled.com/blog/led-display-factory-acceptance-test-72h-burn-in-packing-guide">LED Display Factory Acceptance Test (FAT) Guide</a></li>
+</ul>
+<h2 id="about-the-author">About the Author</h2>
+<p><strong>David</strong> is an export compliance and commercial procurement specialist at <a href="https://asiavisionled.com/factory">Asia Vision Technology</a>, a Shenzhen-based LED display manufacturer established in 2021. He reviews factory quotations, Proforma Invoice (PI) terms, technical submittals, and export logistics documentation for B2B buyers and AV system integrators worldwide.</p>
+<h2 id="request-a-project-quotation">Request a Project Quotation</h2>
+<p>Ready to lock technical specifications, factory lead times, and commercial terms for your next LED video wall project? Contact the <a href="https://asiavisionled.com/contact">Asia Vision Engineering &amp; Export Team</a> with your target pixel pitch, screen dimensions, mounting environment, and destination port to receive an itemized factory quotation within 24 hours.</p>
+    <div class="cta-box">
+      <h2>Request a Factory Specification and Quote</h2>
+      <p>Send your wall size, pixel pitch, viewing distance, and installation environment to Asia Vision Technology. Standard production at the 5,000 m² Shenzhen factory includes a 72-hour burn-in and 18-day factory dispatch.</p>
+      <div class="cta-actions">
+        <a class="cta-btn" href="https://asiavisionled.com/contact">Request Engineering Quote</a>
+        <a class="cta-btn-sec" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 Asia Vision Technology Co., Ltd. Shenzhen, China. | <a href="https://asiavisionled.com/products-v2">Products</a> &middot; <a href="https://asiavisionled.com/blog/">Blog</a> &middot; <a href="https://asiavisionled.com/contact">Contact</a></p>
+  </footer>
+  <a class="wa-float" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer" aria-label="Chat with Asia Vision on WhatsApp">
+    WhatsApp Engineering Support
+  </a>
+</body>
+</html>

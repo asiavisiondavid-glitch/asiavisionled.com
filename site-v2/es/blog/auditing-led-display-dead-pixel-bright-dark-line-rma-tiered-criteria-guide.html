@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="es" data-locale-code="es" data-public-prefix="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auditoría de criterios RMA escalonados en pantallas LED: píxeles muertos, líneas brillantes/oscuras y deriva de color</title>
+  <meta name="description" content="Respuesta rápida: una tasa agregada de píxeles fuera de control &lt;0.0002 (200 ppm) por sí sola deja una laguna crítica: en un muro P1.25 de 20 m², 200 ppm equivalen a 2,560">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/es/blog/auditing-led-display-dead-pixel-bright-dark-line-rma-tiered-criteria-guide">
+  <!-- noindex: false | hreflang: en,zh,es,pt-BR,de,x-default | review_status: ready | not_for_indexing: false | human_review_required: false | target_lang: es -->
+  <!-- hreflang: /js/locale-flags.js adds en, zh, x-default, es, pt-BR and de because features.draftLocaleHreflang is true. x-default stays on English. -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Asia Vision Technology">
+  <meta property="og:title" content="Auditoría de criterios RMA escalonados en pantallas LED: píxeles muertos, líneas brillantes/oscuras y deriva de color">
+  <meta property="og:description" content="Respuesta rápida: una tasa agregada de píxeles fuera de control &lt;0.0002 (200 ppm) por sí sola deja una laguna crítica: en un muro P1.25 de 20 m², 200 ppm equivalen a 2,560">
+  <meta property="og:url" content="https://asiavisionled.com/es/blog/auditing-led-display-dead-pixel-bright-dark-line-rma-tiered-criteria-guide">
+  <meta property="og:image" content="https://asiavisionled.com/images/blog/B30-10_auditing-led-display-dead-pixel-bright-dark-line-rma-tiered-criteria-guide_hero_v1.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Auditoría de criterios RMA escalonados en pantallas LED: píxeles muertos, líneas brillantes/oscuras y deriva de color">
+  <meta name="twitter:description" content="Respuesta rápida: una tasa agregada de píxeles fuera de control &lt;0.0002 (200 ppm) por sí sola deja una laguna crítica: en un muro P1.25 de 20 m², 200 ppm equivalen a 2,560">
+  <meta name="twitter:image" content="https://asiavisionled.com/images/blog/B30-10_auditing-led-display-dead-pixel-bright-dark-line-rma-tiered-criteria-guide_hero_v1.webp">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script src="/js/locale-flags.js" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Auditoría de criterios RMA escalonados en pantallas LED: píxeles muertos, líneas brillantes/oscuras y deriva de color",
+  "description": "Respuesta rápida: una tasa agregada de píxeles fuera de control <0.0002 (200 ppm) por sí sola deja una laguna crítica: en un muro P1.25 de 20 m², 200 ppm equivalen a 2,560",
+  "image": [
+    "https://asiavisionled.com/images/blog/B30-10_auditing-led-display-dead-pixel-bright-dark-line-rma-tiered-criteria-guide_hero_v1.webp"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Asia Vision Technology",
+    "url": "https://asiavisionled.com/es/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Asia Vision Technology",
+    "url": "https://asiavisionled.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://asiavisionled.com/images/logo.png"
+    }
+  },
+  "datePublished": "2026-11-30",
+  "dateModified": "2026-11-30",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://asiavisionled.com/es/blog/auditing-led-display-dead-pixel-bright-dark-line-rma-tiered-criteria-guide"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "1. ¿Por qué las líneas completas de fila o columna exigen RMA inmediato sin esperar al límite ppm?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Un LED aislado es un fallo de diodo; una línea completa indica fallo de CI controlador, MOSFET de escaneo o PCB que puede agravarse con el calor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "2. ¿Están incluidos automáticamente los 3%–5% de módulos de repuesto para cubrir los niveles 2–4?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Los 3%–5% de repuestos del mismo lote son partidas opcionales de pago añadidas a la orden de compra inicial."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://asiavisionled.com/es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://asiavisionled.com/es/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Auditoría de criterios RMA escalonados en pantallas LED: píxeles muertos, líneas brillantes/oscuras y deriva de color",
+      "item": "https://asiavisionled.com/es/blog/auditing-led-display-dead-pixel-bright-dark-line-rma-tiered-criteria-guide"
+    }
+  ]
+}
+  </script>
+  <style>
+
+    :root {
+      --navy: #0A1F44;
+      --navy-light: #143266;
+      --orange: #FF6B35;
+      --orange-dark: #E05520;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --text: #1E293B;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--navy-light); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--orange); }
+    .site-header {
+      background: var(--navy);
+      color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 3px solid var(--orange);
+    }
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.4px;
+      color: #fff;
+      text-decoration: none;
+    }
+    .brand span { color: var(--orange); }
+    .site-nav { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
+    .site-nav a {
+      color: #E2E8F0;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+    .site-nav a:hover { color: var(--orange); }
+    .nav-cta {
+      background: var(--orange);
+      color: #fff !important;
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-weight: 600 !important;
+    }
+    .nav-cta:hover { background: var(--orange-dark); }
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #102B5C 100%);
+      color: #fff;
+      padding: 44px 24px 52px;
+    }
+    .hero-inner {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .breadcrumb {
+      font-size: 0.86rem;
+      color: #CBD5E1;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .breadcrumb a { color: #CBD5E1; text-decoration: none; }
+    .breadcrumb a:hover { color: var(--orange); text-decoration: underline; }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 107, 53, 0.18);
+      color: #FFB090;
+      border: 1px solid rgba(255, 107, 53, 0.45);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(1.75rem, 3.2vw, 2.55rem);
+      line-height: 1.22;
+      font-weight: 800;
+      margin-bottom: 16px;
+      color: #fff;
+    }
+    .hero-meta {
+      font-size: 0.92rem;
+      color: #CBD5E1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 26px;
+    }
+    .hero-media {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.16);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+      background: #06142E;
+    }
+    .hero-media picture, .hero-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+    .article {
+      max-width: 920px;
+      margin: 36px auto 64px;
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 40px 44px;
+      box-shadow: 0 4px 24px rgba(10, 31, 68, 0.06);
+      border: 1px solid var(--border);
+    }
+    .article h2 {
+      color: var(--navy);
+      font-size: 1.55rem;
+      line-height: 1.3;
+      margin: 36px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #EEF2F7;
+    }
+    .article h3 {
+      color: var(--navy-light);
+      font-size: 1.2rem;
+      line-height: 1.35;
+      margin: 26px 0 10px;
+    }
+    .article p { margin-bottom: 16px; }
+    .article ul, .article ol {
+      margin: 0 0 18px 24px;
+    }
+    .article li { margin-bottom: 8px; }
+    .data-box {
+      background: #F1F5F9;
+      border-left: 4px solid var(--orange);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 18px 22px;
+      margin: 24px 0;
+    }
+    .data-box-title {
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+      font-size: 0.98rem;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 24px 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      min-width: 560px;
+    }
+    thead th {
+      background: var(--navy);
+      color: #fff;
+      text-align: left;
+      padding: 12px 14px;
+      font-weight: 600;
+    }
+    tbody td {
+      padding: 11px 14px;
+      border-top: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tbody tr:nth-child(even) { background: #F8FAFC; }
+    .article-img {
+      margin: 28px 0;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .article-img picture, .article-img img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .article-img figcaption {
+      padding: 12px 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: #fff;
+    }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+      background: #FAFBFD;
+    }
+    .faq-q {
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .faq-a {
+      color: var(--text);
+      margin-bottom: 0 !important;
+    }
+    .sources {
+      margin-top: 36px;
+      padding: 22px 24px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+    .sources h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .sources ul { margin-bottom: 0; font-size: 0.92rem; }
+    .related-links {
+      margin-top: 28px;
+      padding: 22px 24px;
+      background: #F1F5F9;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+    .related-links h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .related-links ul { margin-bottom: 0; }
+    .author-bio {
+      margin-top: 32px;
+      padding: 22px 24px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: var(--radius);
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+    }
+    .author-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 800;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .author-bio h3 { margin: 0 0 4px; font-size: 1.04rem; color: var(--navy); }
+    .author-bio p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    .cta-box {
+      margin-top: 32px;
+      background: linear-gradient(135deg, var(--navy) 0%, #17376E 100%);
+      color: #fff;
+      padding: 28px 30px;
+      border-radius: var(--radius);
+    }
+    .cta-box h2 {
+      color: #fff;
+      margin-top: 0;
+      border-bottom: none;
+      padding-bottom: 0;
+      font-size: 1.4rem;
+    }
+    .cta-box p { color: #E2E8F0; }
+    .cta-box a { color: #FFB090; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .cta-btn {
+      display: inline-block;
+      background: var(--orange);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.96rem;
+    }
+    .cta-btn:hover { background: var(--orange-dark); }
+    .cta-btn-sec {
+      display: inline-block;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.35);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.96rem;
+    }
+    .cta-btn-sec:hover { background: rgba(255,255,255,0.22); }
+    .site-footer {
+      background: var(--navy);
+      color: #94A3B8;
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 0.88rem;
+    }
+    .site-footer a { color: #E2E8F0; }
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 999;
+      background: #25D366;
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wa-float:hover { background: #1EBE5D; transform: translateY(-1px); }
+    @media (max-width: 720px) {
+      .article { padding: 24px 18px; margin: 20px 12px 48px; }
+      .hero { padding: 30px 18px 36px; }
+      .author-bio { flex-direction: column; }
+    }
+
+  
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/es/">ASIA <span>VISION</span></a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="/es/products-v2">Productos</a>
+        <a href="/es/cases/">Proyectos</a>
+        <a href="/es/factory/">Fábrica y capacidad</a>
+        <a href="/es/blog/">Blog</a>
+        <a class="nav-cta" href="/es/contact">Solicitar cotización</a>
+      </nav>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="hero-inner">
+      <nav class="breadcrumb" aria-label="Ruta de navegación">
+        <a href="/es/">Inicio</a>
+        <span>/</span>
+        <a href="/es/blog/">Blog</a>
+        <span>/</span>
+        <span>Auditoría de proveedores y aseguramiento de calidad</span>
+      </nav>
+      <div class="hero-badge">Auditoría de proveedores y aseguramiento de calidad</div>
+      <h1>Auditoría de criterios RMA escalonados en pantallas LED: píxeles muertos, líneas brillantes/oscuras y deriva de color</h1>
+      <div class="hero-meta">
+        <span>Por el equipo de ingeniería de Asia Vision</span>
+        <span>Actualizado: 2026-11-30</span>
+        <span>527 palabras</span>
+      </div>
+      <div class="hero-media">
+        <img src="/images/blog/B30-10_auditing-led-display-dead-pixel-bright-dark-line-rma-tiered-criteria-guide_hero_v1.webp" alt="Auditoría de criterios RMA escalonados en pantallas LED: píxeles muertos, líneas brillantes/oscuras y deriva de color" width="1200" height="675" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+  <main class="article">
+    <div class="data-box">
+      <div class="data-box-title">Resumen técnico y alcance</div>
+      <p style="margin-bottom:0;">Respuesta rápida: una tasa agregada de píxeles fuera de control &lt;0.0002 (200 ppm) por sí sola deja una laguna crítica: en un muro P1.25 de 20 m², 200 ppm equivalen a 2,560</p>
+    </div>
+<p><em>Por el equipo de ingeniería y exportación de Asia Vision | Actualizado: 29 de noviembre de 2026 | Categoría: Auditoría de proveedores y aseguramiento de calidad</em></p>
+<p><strong>Respuesta rápida:</strong> una tasa agregada de píxeles fuera de control <strong><code>&lt;0.0002</code> (200 ppm)</strong> por sí sola deja una laguna crítica: en un muro P1.25 de 20 m², 200 ppm equivalen a <strong>2,560 píxeles</strong>, lo que permitiría rechazar un RMA por un grupo visible de 20 píxeles muertos o 3 columnas de CI fallidas. Antes de firmar la PI, audite una <strong>matriz RMA escalonada en 5 niveles</strong> que separe puntos brillantes, clústeres adyacentes, líneas completas y deriva de color (<code>ΔE &gt; 3.0</code>).</p>
+<blockquote>
+<p><em>Aviso:</em> referencia de control de calidad en compras B2B, no asesoría legal; los umbrales RMA vinculantes se rigen únicamente por la PI o acuerdo de garantía firmado.</p>
+</blockquote>
+<h2 id="1-matriz-de-aceptacion-rma-en-5-niveles-no-copiar-iso-9241-3">1. Matriz de aceptación RMA en 5 niveles (no copiar ISO 9241-307 de LCD)</h2>
+<p>Evite copiar estándares de monitores LCD sellados (ISO 9241-307) en contratos dvLED modulares y verifique estos cinco niveles antes de contratar:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Nivel de defecto</th>
+<th>Condición observable</th>
+<th>Impacto visual</th>
+<th>Remedio contractual recomendado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Nivel 1: Punto oscuro aislado</strong></td>
+<td>1 LED muerto no adyacente dentro de <code>&lt;0.0002</code></td>
+<td>Casi invisible a distancia normal</td>
+<td>Registrar en mantenimiento; sin RMA urgente si cumple PI</td>
+</tr>
+<tr>
+<td><strong>Nivel 2: Punto brillante fijo</strong></td>
+<td>Subpíxel R/G/B encendido fijo a alta luminancia</td>
+<td>Muy molesto en fondos oscuros</td>
+<td>Cambio con repuesto pagado en sitio; RMA por lote</td>
+</tr>
+<tr>
+<td><strong>Nivel 3: Clúster adyacente</strong></td>
+<td>2 o más píxeles contiguos muertos o brillantes</td>
+<td>Crea un «agujero» visible en texto fino</td>
+<td><strong>Cero tolerancia en FAT</strong>; cambio inmediato de módulo</td>
+</tr>
+<tr>
+<td><strong>Nivel 4: Línea fila/columna</strong></td>
+<td>Línea de escaneo o columna CI fija o parpadeante</td>
+<td>Fallo de CI controlador, pista PCB o placa HUB</td>
+<td>Reemplazo RMA inmediato + análisis de causa raíz</td>
+</tr>
+<tr>
+<td><strong>Nivel 5: Deriva de color (<code>ΔE &gt; 3.0</code>)</strong></td>
+<td>Rectángulo de distinto tono en blanco/gris uniforme</td>
+<td>Diferencia de bin o ganancia de CI</td>
+<td>Calibración <strong>NovaStar</strong> NovaLCT primero; cambio si persiste</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="article-img"><img alt="Statistical pixel ceiling under flat 200 ppm tolerance across 10 m2 to 50 m2 LED walls" loading="lazy" src="/images/blog/B30-10_auditing-led-display-dead-pixel-bright-dark-line-rma-tiered-criteria-guide_chart_01_v1.webp"/><figcaption>Statistical pixel ceiling under flat 200 ppm tolerance across 10 m2 to 50 m2 LED walls</figcaption></figure>
+<h2 id="2-cierre-de-lagunas-repuestos-pagados-del-mismo-lote-y-qa-de">2. Cierre de lagunas: repuestos pagados del mismo lote y QA de 72 h</h2>
+<p>Combine el RMA con <strong>3%–5% de módulos de repuesto opcionales de pago del mismo lote</strong> en sitio para restaurar el servicio en 60 segundos (y enviar los averiados a Shenzhen en lotes; toda fabricación nueva sigue <strong>18 días de despacho de fábrica</strong>). En nuestra <a href="/es/factory/">planta de Shenzhen</a> (sala limpia Clase 10,000), cada pantalla pasa <strong>72 horas de burn-in</strong> antes del embalaje.</p>
+<figure class="article-img"><img alt="Close-up QA inspection of fine-pitch LED module surface during factory acceptance testing" loading="lazy" src="/images/blog/B30-10_auditing-led-display-dead-pixel-bright-dark-line-rma-tiered-criteria-guide_real_01_v1.webp"/><figcaption>Close-up QA inspection of fine-pitch LED module surface during factory acceptance testing</figcaption></figure>
+<figure class="article-img"><img alt="Five-tier LED display RMA acceptance severity and escalation matrix" loading="lazy" src="/images/blog/B30-10_auditing-led-display-dead-pixel-bright-dark-line-rma-tiered-criteria-guide_chart_02_v1.webp"/><figcaption>Five-tier LED display RMA acceptance severity and escalation matrix</figcaption></figure>
+<figure class="article-img"><img alt="Technician running uniform RGB and white test patterns on an LED display wall to verify pixel health" loading="lazy" src="/images/blog/B30-10_auditing-led-display-dead-pixel-bright-dark-line-rma-tiered-criteria-guide_real_02_v1.webp"/><figcaption>Technician running uniform RGB and white test patterns on an LED display wall to verify pixel health</figcaption></figure>
+<h2 id="preguntas-frecuentes">Preguntas frecuentes</h2>
+<div class="faq-item"><div class="faq-q">1. ¿Por qué las líneas completas de fila o columna exigen RMA inmediato sin esperar al límite ppm?</div><p class="faq-a">Un LED aislado es un fallo de diodo; una línea completa indica fallo de CI controlador, MOSFET de escaneo o PCB que puede agravarse con el calor.</p></div>
+<div class="faq-item"><div class="faq-q">2. ¿Están incluidos automáticamente los 3%–5% de módulos de repuesto para cubrir los niveles 2–4?</div><p class="faq-a">No. Los <strong>3%–5% de repuestos del mismo lote</strong> son partidas opcionales de pago añadidas a la orden de compra inicial.</p></div>
+    <div class="cta-box">
+      <h2>Solicite especificación de fábrica y cotización</h2>
+      <p>Envíenos dimensiones del muro, paso de píxel, distancia de visualización y entorno de instalación. La producción estándar en nuestra planta de 5,000 m² en Shenzhen incluye prueba de envejecimiento de 72 horas y despacho de fábrica en 18 días tras la confirmación del pedido.</p>
+      <div class="cta-actions">
+        <a class="cta-btn" href="/es/contact">Solicitar cotización técnica</a>
+        <a class="cta-btn-sec" href="https://wa.me/8617276665558?text=Hola%20Asia%20Vision%2C%20necesito%20asesoramiento%20t%C3%A9cnico%20sobre%20pantallas%20LED." target="_blank" rel="noopener noreferrer">Chatear por WhatsApp</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>© 2026 Asia Vision Technology Co., Ltd. Shenzhen, China. | <a href="/es/products-v2">Productos</a> &middot; <a href="/es/blog/">Blog</a> &middot; <a href="/es/contact">Contacto</a></p>
+  </footer>
+  <a class="wa-float" href="https://wa.me/8617276665558?text=Hola%20Asia%20Vision%2C%20necesito%20asesoramiento%20t%C3%A9cnico%20sobre%20pantallas%20LED." target="_blank" rel="noopener noreferrer" aria-label="Chatear por WhatsApp">
+    Soporte técnico por WhatsApp
+  </a>
+</body>
+</html>

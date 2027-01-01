@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-locale-code="pt-BR" data-public-prefix="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painéis de LED de 1.920 Hz vs. 3.840 Hz vs. 7.680 Hz: Níveis de Taxa de Atualização, BOM de CI Driver e Guia de Preços (2026) | Asia Vision LED</title>
+  <meta name="description" content="Taxas de atualização mais altas não custam automaticamente mais por metro quadrado — muitas vezes, a taxa de atualização reflete qual CI driver e taxa de varredura cada série combina com seu pixel pitch.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/pt/blog/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Painéis de LED de 1.920 Hz vs. 3.840 Hz vs. 7.680 Hz: Níveis de Taxa de Atualização, BOM de CI Driver e Guia de Preços (2026)">
+  <meta property="og:description" content="Taxas de atualização mais altas não custam automaticamente mais por metro quadrado — muitas vezes, a taxa de atualização reflete qual CI driver e taxa de varredura cada série combina com seu pixel pitch.">
+  <meta property="og:url" content="https://asiavisionled.com/pt/blog/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide">
+  <meta property="og:image" content="https://asiavisionled.com/blog/images/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide-hero.jpg">
+  <meta property="og:site_name" content="Asia Vision Technology">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Painéis de LED de 1.920 Hz vs. 3.840 Hz vs. 7.680 Hz: Níveis de Taxa de Atualização, BOM de CI Driver e Guia de Preços (2026)">
+  <meta name="twitter:description" content="Taxas de atualização mais altas não custam automaticamente mais por metro quadrado — muitas vezes, a taxa de atualização reflete qual CI driver e taxa de varredura cada série combina com seu pixel pitch.">
+  <meta name="twitter:image" content="https://asiavisionled.com/blog/images/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide-hero.jpg">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Painéis de LED de 1.920 Hz vs. 3.840 Hz vs. 7.680 Hz: Níveis de Taxa de Atualização, BOM de CI Driver e Guia de Preços (2026)", "description": "Taxas de atualização mais altas não custam automaticamente mais por metro quadrado — muitas vezes, a taxa de atualização reflete qual CI driver e taxa de varredura cada série combina com seu pixel pitch.", "image": "https://asiavisionled.com/blog/images/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide-hero.jpg", "author": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com/"}, "publisher": {"@type": "Organization", "name": "Asia Vision Technology", "url": "https://asiavisionled.com/", "logo": {"@type": "ImageObject", "url": "https://asiavisionled.com/favicon.ico"}}, "datePublished": "2026-11-20", "dateModified": "2026-11-20", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://asiavisionled.com/pt/blog/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Os modelos DH4-PRO ou DH5-PRO podem ser atualizados de 1.920 Hz para 3.840 Hz ou 7.680 Hz?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Como a Asia Vision Technology fabrica seus próprios módulos em Shenzhen, upgrades de CI driver (por exemplo, especificando CIs de alta taxa de atualização da classe ICN1065 / C8365) podem ser cotados em pedidos OEM/ODM personalizados — basta indicar o requisito ≥3.840 Hz ou ≥7.680 Hz antes da assinatura da PI."}}, {"@type": "Question", "name": "A taxa de 7.680 Hz aumenta o consumo de energia?", "acceptedAnswer": {"@type": "Answer", "text": "Apenas marginalmente no nível de chaveamento do CI driver; o consumo total da tela é predominantemente determinado pela tensão direta do LED (cátodo comum de 3,2 V/4,2 V vs. 5 V), pela taxa de varredura e pelo brilho máximo em nits — não apenas pela taxa de atualização."}}, {"@type": "Question", "name": "Quais séries da Asia Vision Technology os compradores de broadcast ou XR devem priorizar?", "acceptedAnswer": {"@type": "Answer", "text": "Priorize as séries COB Z (≥7.680 Hz, 1/16S), ZH / ZH-PRO (7.680 Hz) ou E / S / EP (7.680 Hz), sempre combinadas com controladores NovaStar compatíveis com genlock."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://asiavisionled.com/pt/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://asiavisionled.com/pt/blog/"}, {"@type": "ListItem", "position": 3, "name": "Painéis de LED de 1.920 Hz vs. 3.840 Hz vs. 7.680 Hz: Níveis de Taxa de Atualização, BOM de CI Driver e Guia de Preços (2026)", "item": "https://asiavisionled.com/pt/blog/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide"}]}</script>
+  <style>
+    :root {
+      --navy: #0A1F44;
+      --navy-light: #153166;
+      --orange: #FF6B35;
+      --orange-dark: #E55622;
+      --text: #1E293B;
+      --muted: #526074;
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --border: #E2E8F0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.72;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--navy-light); text-decoration: none; border-bottom: 1px solid rgba(21,49,102,0.28); transition: color 0.15s, border-color 0.15s; }
+    a:hover { color: var(--orange); border-bottom-color: var(--orange); }
+    .site-header {
+      background: var(--navy);
+      color: #fff;
+      padding: 14px 20px;
+      border-bottom: 3px solid var(--orange);
+    }
+    .site-header-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand { font-size: 18px; font-weight: 700; color: #fff; border: none; letter-spacing: 0.3px; }
+    .brand span { color: var(--orange); }
+    .nav-links { display: flex; gap: 18px; font-size: 14px; }
+    .nav-links a { color: #E2E8F0; border: none; }
+    .nav-links a:hover { color: var(--orange); }
+    .hero {
+      background: linear-gradient(135deg, #0A1F44 0%, #143266 100%);
+      color: #fff;
+      padding: 40px 20px 36px;
+    }
+    .hero-inner { max-width: 920px; margin: 0 auto; }
+    .breadcrumb {
+      font-size: 13px;
+      color: #CBD5E1;
+      margin-bottom: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .breadcrumb a { color: #E2E8F0; border: none; }
+    .breadcrumb a:hover { color: var(--orange); }
+    .category-badge {
+      display: inline-block;
+      background: rgba(255,107,53,0.18);
+      color: #FFB08E;
+      border: 1px solid rgba(255,107,53,0.45);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(26px, 3.6vw, 38px);
+      line-height: 1.24;
+      font-weight: 800;
+      margin-bottom: 14px;
+      color: #FFFFFF;
+    }
+    .hero-meta {
+      font-size: 14px;
+      color: #CBD5E1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .article {
+      max-width: 920px;
+      margin: -18px auto 56px;
+      background: var(--surface);
+      border-radius: 12px;
+      box-shadow: 0 8px 28px rgba(10,31,68,0.08);
+      padding: 36px 40px 44px;
+    }
+    @media (max-width: 680px) {
+      .article { padding: 24px 18px 32px; margin-top: 0; border-radius: 0; }
+    }
+    .article h2 {
+      font-size: 23px;
+      color: var(--navy);
+      margin: 34px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #EDF2F7;
+      line-height: 1.32;
+    }
+    .article h3 {
+      font-size: 18px;
+      color: var(--navy-light);
+      margin: 22px 0 10px;
+      line-height: 1.38;
+    }
+    .article p { margin-bottom: 16px; }
+    .article ul, .article ol { margin: 0 0 18px 22px; }
+    .article li { margin-bottom: 8px; }
+    .article code {
+      background: #F1F5F9;
+      color: #0F172A;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.92em;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .data-box {
+      background: #F0F5FF;
+      border-left: 4px solid var(--orange);
+      border-radius: 0 8px 8px 0;
+      padding: 18px 22px;
+      margin: 22px 0 26px;
+      color: #0F172A;
+    }
+    .data-box strong:first-child { color: var(--navy); }
+    .article-img {
+      margin: 26px 0;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .article-img img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .article-img figcaption {
+      font-size: 13.5px;
+      color: var(--muted);
+      padding: 10px 14px;
+      background: #F8FAFC;
+      border-top: 1px solid var(--border);
+      line-height: 1.5;
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 22px 0 26px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    .table-wrap table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14.5px;
+      min-width: 560px;
+    }
+    .table-wrap th {
+      background: var(--navy);
+      color: #FFFFFF;
+      text-align: left;
+      padding: 11px 13px;
+      font-weight: 600;
+    }
+    .table-wrap td {
+      padding: 10px 13px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    .table-wrap tr:nth-child(even) td { background: #F8FAFC; }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 14px;
+      overflow: hidden;
+    }
+    .faq-q {
+      background: #F1F5F9;
+      color: var(--navy);
+      font-weight: 700;
+      padding: 13px 18px;
+      font-size: 16px;
+    }
+    .faq-a {
+      padding: 14px 18px;
+      background: #FFFFFF;
+      color: var(--text);
+    }
+    .faq-a p:last-child { margin-bottom: 0; }
+    .sources {
+      margin-top: 30px;
+      padding: 18px 22px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 14px;
+    }
+    .sources h3 { margin-top: 0; font-size: 16px; color: var(--navy); }
+    .sources ul { margin: 8px 0 0 18px; }
+    .related-links {
+      margin-top: 28px;
+      padding: 20px 22px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    .related-links h3 { margin-top: 0; font-size: 17px; color: var(--navy); margin-bottom: 10px; }
+    .related-links ul { margin: 0 0 0 18px; }
+    .related-links li { margin-bottom: 6px; }
+    .author-bio {
+      margin-top: 28px;
+      padding: 20px 22px;
+      background: #F0F4FA;
+      border-left: 4px solid var(--navy);
+      border-radius: 0 8px 8px 0;
+      font-size: 14.5px;
+    }
+    .author-bio strong { color: var(--navy); font-size: 15.5px; display: block; margin-bottom: 4px; }
+    .cta-box {
+      margin-top: 32px;
+      background: linear-gradient(135deg, #0A1F44 0%, #173A73 100%);
+      color: #FFFFFF;
+      padding: 28px 30px;
+      border-radius: 10px;
+      border-top: 4px solid var(--orange);
+    }
+    .cta-box h2 {
+      color: #FFFFFF;
+      border: none;
+      margin: 0 0 10px;
+      padding: 0;
+      font-size: 22px;
+    }
+    .cta-box p { color: #E2E8F0; margin-bottom: 18px; }
+    .cta-box a.cta-link { color: #FFB08E; border-bottom-color: rgba(255,176,142,0.5); }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .cta-btn {
+      display: inline-block;
+      background: var(--orange);
+      color: #FFFFFF;
+      font-weight: 700;
+      padding: 11px 22px;
+      border-radius: 6px;
+      border: none;
+      font-size: 15px;
+    }
+    .cta-btn:hover { background: var(--orange-dark); color: #FFFFFF; }
+    .cta-btn-outline {
+      display: inline-block;
+      background: transparent;
+      color: #FFFFFF;
+      font-weight: 600;
+      padding: 10px 20px;
+      border-radius: 6px;
+      border: 1.5px solid rgba(255,255,255,0.65);
+      font-size: 15px;
+    }
+    .cta-btn-outline:hover { border-color: var(--orange); color: var(--orange); }
+    .site-footer {
+      background: var(--navy);
+      color: #CBD5E1;
+      text-align: center;
+      padding: 24px 20px;
+      font-size: 13.5px;
+    }
+    .site-footer a { color: #FFFFFF; border: none; }
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 999;
+      background: #25D366;
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.22);
+      border: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wa-float:hover { background: #1EBE5D; color: #FFFFFF; transform: translateY(-1px); }
+</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/pt/">ASIA <span>VISION</span></a>
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a href="/pt/products-v2">Produtos</a>
+        <a href="/pt/cases/">Projetos</a>
+        <a href="/pt/factory/">Fábrica e capacidade</a>
+        <a href="/pt/blog/">Blog</a>
+        <a class="nav-cta" href="/pt/contact">Solicitar orçamento</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <nav class="breadcrumb" aria-label="Navegação estrutural">
+        <a href="https://asiavisionled.com/pt/">Início</a>
+        <span>/</span>
+        <a href="https://asiavisionled.com/pt/blog/">Blog</a>
+        <span>/</span>
+        <span>Engenharia de Painéis e Especificações</span>
+      </nav>
+      <div class="category-badge">Engenharia de Painéis e Especificações</div>
+      <h1>Painéis de LED de 1.920 Hz vs. 3.840 Hz vs. 7.680 Hz: Níveis de Taxa de Atualização, BOM de CI Driver e Guia de Preços (2026)</h1>
+      <div class="hero-meta">
+        <span>Por Equipe de Engenharia Asia Vision</span>
+        <span>Atualizado em: 20 de novembro de 2026</span>
+        <span>6 min de leitura (1109 palavras)</span>
+      </div>
+    </div>
+  </section>
+
+  <main class="article">
+    <figure class="article-img"><picture><source srcset="./images/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide-hero.webp" type="image/webp"><img src="/blog/images/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide-hero.jpg" alt="Estúdio de televisão com painel de LED de alta taxa de atualização filmado com nitidez por câmeras de estúdio" width="1600" height="900" loading="lazy"></picture><figcaption>Os níveis comerciais de taxa de atualização em painel de LED (1.920 Hz, 3.840 Hz e ≥7.680 Hz) dependem da combinação entre CI driver e taxa de varredura (foto de projeto Asia Vision)</figcaption></figure>
+<div class="data-box"><p style="margin:0;"><strong>Resposta rápida:</strong> Taxas de atualização mais altas <strong>não</strong> custam automaticamente mais por metro quadrado — muitas vezes, a taxa de atualização reflete <strong>qual CI driver e taxa de varredura</strong> cada série combina com seu pixel pitch. Nas linhas de produtos 2026 da Asia Vision Technology, <strong><code>3.840 Hz</code> é o padrão para telas fixas internas de passo fino</strong> (<code>M-PRO</code>, <code>CV-PRO</code>, <code>CV-PRO+</code>, <code>X1.25–1.56</code> em 1/40S–1/64S), enquanto <strong><code>≥7.680 Hz</code> é o padrão em painéis de locação/turnê e modelos externos de passo maior</strong> (<code>E</code>, <code>S</code>, <code>EP</code>, <code>COB Z</code>, <code>ZH</code>, <code>A-Series</code>). Já <strong><code>1.920 Hz</code> ainda aparece em montagens com drivers legados</strong> (<code>DH4-PRO</code> / <code>DH5-PRO</code> com <code>ICN2049</code>) — um detalhe crítico para verificar antes de assinar uma ordem de compra.</p></div>
+<h2>Por que a taxa de atualização se divide em três níveis comerciais</h2>
+<p>O olho humano não consegue perceber diretamente cintilação acima de cerca de 100–200 Hz, então um painel rodoviário de <code>1.920 Hz</code> parece completamente estável para motoristas que passam por ele. A taxa de atualização só se torna uma especificação decisiva quando <strong>obturadores de câmeras digitais</strong> ou <strong>dimerização em baixo brilho</strong> interagem com o ciclo de modulação por largura de pulso (PWM) do LED:</p>
+<ul><li><strong>1.920 Hz (nível de entrada / driver legado):</strong> Adequado para visualização externa a longa distância sem exigências de transmissão ou gravação por smartphone, mas sujeito a linhas horizontais escuras de varredura em obturadores modernos de 1/250 s a 1/1000 s.</li><li><strong>3.840 Hz (padrão comercial fixo):</strong> Conforme indicado na <a href="https://asiavisionled.com/pt/">página inicial oficial da Asia Vision Technology</a>, as séries internas fixas de passo fino operam em <code>3.840 Hz</code>, ideais para salas de reunião, salas de controle e saguões de varejo — eliminando cintilação em videochamadas padrão e fotos casuais com celular, enquanto suportam altas taxas de varredura de <code>1/40S–1/64S</code> em painéis P0.93–P1.87.</li><li><strong>≥7.680 Hz (padrão broadcast, XR e turnê):</strong> Obrigatório para palcos de eventos ao vivo, estúdios de transmissão, produção virtual XR e ativações de marca ao nível da rua em que câmeras de cinema ou smartphones com obturador rápido filmam diretamente a tela.</li></ul>
+<figure class="article-img"><picture><source srcset="./images/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide/led-display-refresh-rate-concert-stage-7680hz.webp" type="image/webp"><img src="/blog/images/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide/led-display-refresh-rate-concert-stage-7680hz.jpg" alt="Palco de show em arena com grandes telas de LED de locação de 7.680 Hz sob filmagem multicâmera" width="1200" height="675" loading="lazy"></picture><figcaption>Painéis de LED para turnê e eventos ao vivo exigem taxas de atualização ≥7.680 Hz (varredura 1/13S–1/32S) para eliminar linhas de varredura sob obturadores rápidos de broadcast e smartphones (foto de projeto Asia Vision)</figcaption></figure>
+<figure class="article-img"><picture><source srcset="./images/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide/led-display-refresh-rate-factory-72h-aging-qc.webp" type="image/webp"><img src="/blog/images/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide/led-display-refresh-rate-factory-72h-aging-qc.jpg" alt="Gabinetes de painel de LED em teste de envelhecimento de 72 horas e inspeção de uniformidade na fábrica da Asia Vision Technology em Shenzhen" width="1200" height="675" loading="lazy"></picture><figcaption>Envelhecimento pré-embarque de 72 horas e verificação com obturador de câmera em 30% de brilho na fábrica da Asia Vision Technology em Shenzhen (foto da fábrica Asia Vision)</figcaption></figure>
+<h2>Mapeamento verificado de taxa de atualização nas linhas da Asia Vision Technology</h2>
+<div class="table-wrap"><table><thead><tr><th>Nível de atualização</th><th>Séries e modelos Asia Vision</th><th>CI driver listado</th><th>Taxa de varredura</th><th>Faixa de preço de fábrica (USD/m²)</th><th>Aplicação principal</th></tr></thead><tbody><tr><td><strong>1.920 Hz</strong></td><td><code>DH4-PRO</code>, <code>DH5-PRO</code> (P4 / P5 externo manutenção frontal)</td><td><code>ICN2049</code></td><td>1/10S, 1/8S</td><td>$780–$830</td><td>Outdoors rodoviários / longa distância (atualizar CI se houver filmagem)</td></tr><tr><td><strong>3.840 Hz</strong></td><td><code>DEH3.91 / 4.81 / 6.25</code> (externo manutenção frontal)</td><td><code>ICN1065L</code></td><td>1/16S, 1/13S, 1/5S</td><td>$490–$530</td><td>Fachadas comerciais externas econômicas</td></tr><tr><td><strong>3.840 Hz</strong></td><td><code>M-PRO</code>, <code>R-PRO</code>, <code>X1.25 / X1.56</code> (SMD interno)</td><td><code>ICN1065S / C8365</code></td><td>1/40S–1/64S</td><td>$890–$1.430</td><td>Salas de reunião corporativas, recepções e varejo</td></tr><tr><td><strong>3.840 Hz</strong></td><td><code>CV</code>, <code>CV-PRO</code>, <code>CV-PRO+</code>, <code>ET1.56</code>, <code>EH1.98-PRO</code></td><td><code>ICN1065S / C8365 / 2159</code></td><td>1/21S–1/60S</td><td>$1.320–$2.730</td><td>Salas de controle e diretorias de passo fino</td></tr><tr><td><strong>≥7.680 Hz</strong></td><td><code>E</code>, <code>S</code>, <code>EP</code>, <code>EPH</code> (locação interna e externa)</td><td><code>ICN1065S</code></td><td>1/13S–1/32S</td><td>$500–$1.220</td><td>Shows ao vivo, palcos de turnê e locação AV corporativa</td></tr><tr><td><strong>≥7.680 Hz</strong></td><td><code>COB Z</code>, <code>ZH</code>, <code>ZH-PRO</code>, <code>EF</code>, <code>EH1.56/1.95-PRO</code></td><td><code>C8369 / ICN1069 / ICN1065S</code></td><td>1/8S–1/20S</td><td>$1.500–$5.140</td><td>Turnês broadcast, estúdios XR e COB externo de curta distância</td></tr><tr><td><strong>≥7.680 Hz</strong></td><td><code>A-Series</code> (<code>AH4–AH10</code>), <code>B-Series</code> (<code>BH3/BH6</code>), <code>DH6.67–10-PRO</code></td><td><code>ICN1065L / C8365</code></td><td>1/2S–1/16S</td><td>$390–$710</td><td>Outdoors DOOH de alta especificação e mobiliário urbano</td></tr></tbody></table></div>
+<figure class="article-img"><picture><source srcset="./images/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide-data-chart-1.webp" type="image/webp"><img src="/blog/images/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide-data-chart-1.jpg" alt="Gráfico comparativo relacionando níveis de taxa de atualização de 1.920 Hz, 3.840 Hz e 7.680 Hz com velocidades de obturador de câmera e preços das séries Asia Vision" width="1200" height="675" loading="lazy"></picture><figcaption>Gráfico de dados 1: Níveis comerciais de taxa de atualização em painel de LED (1.920 Hz vs. 3.840 Hz vs. 7.680 Hz) mapeados para compatibilidade com obturador de câmera e faixas de preço de fábrica de 2026.</figcaption></figure>
+<h2>Por que telas de passo fino <code>P0.93–P1.56</code> rodam em <code>3.840 Hz</code> enquanto a locação <code>P2.6–P3.91</code> roda em <code>7.680 Hz</code></h2>
+<p>Compradores frequentemente perguntam por que um gabinete COB <code>CV0.93-PRO</code> de <code>$2.620/m²</code> especifica <code>3.840 Hz</code>, enquanto um gabinete de locação <code>E3.91</code> de <code>$500/m²</code> especifica <code>7.680 Hz</code>. A restrição está na <strong>física de temporização das linhas de varredura</strong>:</p>
+<ul><li>Um módulo <code>P0.93</code> concentra <code>1.137.777 pixels/m²</code> e opera em <strong>varredura <code>1/60S</code></strong> (60 grupos sequenciais de linhas por quadro). Alcançar 7.680 Hz em 60 linhas multiplexadas exige uma fatia de clock PWM extremamente curta, o que pode comprimir a estabilidade em baixos níveis de cinza, a menos que se usem varreduras menores ou CIs especializados de alta densidade.</li><li>Em contraste, um painel de locação <code>P3.91</code> (<code>65.536 pixels/m²</code>) opera em <strong>varredura <code>1/16S</code></strong>, dando ao driver PWM <code>ICN1065S</code> quase quatro vezes mais tempo por linha para atingir <code>7.680 Hz</code> com estabilidade por <code>$500–$580/m²</code>.</li></ul>
+<figure class="article-img"><picture><source srcset="./images/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide-data-chart-2.webp" type="image/webp"><img src="/blog/images/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide/led-display-refresh-rate-1920hz-vs-3840hz-vs-7680hz-bom-cost-guide-data-chart-2.jpg" alt="Gráfico de engenharia de BOM de CI driver e taxa de varredura comparando telas COB de passo fino em 3.840 Hz versus painéis de LED SMD de locação em 7.680 Hz" width="1200" height="675" loading="lazy"></picture><figcaption>Gráfico de dados 2: Compromissos de taxa de atualização, taxa de varredura e BOM de CI driver entre instalações COB de passo fino e painéis de locação para turnês em 7.680 Hz.</figcaption></figure>
+<h2>Três armadilhas de compra para evitar em relação à taxa de atualização</h2>
+<ol><li><strong>Não presuma que todos os modelos de uma mesma série têm a mesma taxa de atualização:</strong> Dentro da linha <code>D-PRO</code>, os modelos <code>DH6.67-PRO</code> até <code>DH10-PRO</code> operam em <code>7.680 Hz</code> (<code>ICN1065L</code>), enquanto <code>DH4-PRO</code> e <code>DH5-PRO</code> listam <code>1.920 Hz</code> (<code>ICN2049</code>). Da mesma forma, dentro de <code>EH-PRO</code>, <code>EH1.56-PRO</code> e <code>EH1.95-PRO</code> operam em <code>7.680 Hz</code> (<code>C8369</code>), enquanto <code>EH1.98-PRO</code> lista <code>3.840 Hz</code> (CI <code>2159</code>).</li><li><strong>Verifique a taxa de atualização no nível real de brilho desejado:</strong> Alguns drivers de entrada atingem 3.840 Hz apenas em 100% de brilho e reduzem a frequência PWM efetiva quando dimerizados para 20% em salas de reunião internas. Solicite um vídeo de teste com obturador de câmera em <strong>30% de brilho</strong> durante o controle de qualidade pré-embarque na <a href="https://asiavisionled.com/pt/factory/">fábrica da Asia Vision Technology em Shenzhen</a>.</li><li><strong>Combine a taxa de atualização com o risco real de câmera, não com apelo de marketing:</strong> Para uma tela <a href="https://asiavisionled.com/pt/products/m-pro">M-PRO</a> em sala de diretoria usada para apresentações em PowerPoint e chamadas no Teams, <code>3.840 Hz</code> é totalmente livre de cintilação; direcione o orçamento extra para um pixel pitch mais fino ou proteção de superfície GOB/COB em vez de superdimensionar <code>7.680 Hz</code> onde não há câmeras de cinema.</li></ol>
+<h2>Perguntas Frequentes (FAQ)</h2>
+<div class="faq-item"><div class="faq-q">Os modelos DH4-PRO ou DH5-PRO podem ser atualizados de 1.920 Hz para 3.840 Hz ou 7.680 Hz?</div><div class="faq-a"><p>Sim. Como a Asia Vision Technology fabrica seus próprios módulos em Shenzhen, upgrades de CI driver (por exemplo, especificando CIs de alta taxa de atualização da classe <code>ICN1065</code> / <code>C8365</code>) podem ser cotados em pedidos OEM/ODM personalizados — basta indicar o requisito <code>≥3.840 Hz</code> ou <code>≥7.680 Hz</code> antes da assinatura da PI.</p></div></div>
+<div class="faq-item"><div class="faq-q">A taxa de 7.680 Hz aumenta o consumo de energia?</div><div class="faq-a"><p>Apenas marginalmente no nível de chaveamento do CI driver; o consumo total da tela é predominantemente determinado pela tensão direta do LED (cátodo comum de <code>3,2 V/4,2 V</code> vs. <code>5 V</code>), pela taxa de varredura e pelo brilho máximo em nits — não apenas pela taxa de atualização.</p></div></div>
+<div class="faq-item"><div class="faq-q">Quais séries da Asia Vision Technology os compradores de broadcast ou XR devem priorizar?</div><div class="faq-a"><p>Priorize as séries <code>COB Z</code> (<code>≥7.680 Hz</code>, <code>1/16S</code>, <a href="https://asiavisionled.com/pt/products/cob-z">Série COB Z</a>), <code>ZH / ZH-PRO</code> (<code>7.680 Hz</code>) ou <code>E / S / EP</code> (<code>7.680 Hz</code>), sempre combinadas com controladores NovaStar compatíveis com genlock.</p></div></div>
+<div class="sources"><h3>Fontes e referências técnicas</h3><ul><li><a href="https://asiavisionled.com/pt/" target="_blank" rel="noopener noreferrer">Página inicial oficial da Asia Vision Technology</a></li><li><a href="https://asiavisionled.com/pt/factory/" target="_blank" rel="noopener noreferrer">Fábrica da Asia Vision Technology em Shenzhen</a></li><li><a href="https://asiavisionled.com/pt/products/m-pro" target="_blank" rel="noopener noreferrer">M-PRO</a></li><li><a href="https://asiavisionled.com/pt/products/cob-z" target="_blank" rel="noopener noreferrer">Série COB Z</a></li></ul></div>
+<div class="related-links"><h3>Guias relacionados de engenharia e compras</h3><ul><li><a href="/pt/blog/led-display-die-cast-aluminum-vs-extrusion-vs-steel-cabinet-guide">Gabinetes de LED em alumínio fundido vs. alumínio extrudado vs. aço: guia estrutural e térmico (2026)</a></li><li><a href="/pt/blog/led-display-curved-concave-convex-splicing-radius-arc-lock-guide">Painéis de LED curvos: cálculo de raio côncavo vs. convexo, travas de arco ±5° e controle de folgas (2026)</a></li><li><a href="/pt/blog/led-display-l70-lifetime-lumen-degradation-lm80-tm21-guide">O que “vida útil de 100.000 horas” realmente significa: manutenção de lúmens L70, LM-80/TM-21 e redução térmica (2026)</a></li></ul></div>
+<div class="author-bio"><strong>Equipe de Engenharia e Compras B2B da Asia Vision Technology</strong>Publicado pela <a href="https://asiavisionled.com/pt/">Asia Vision Technology</a> (Shenzhen, China) — fabricante direta de sistemas comerciais de painel de LED SMD, COB, locação, transparente e externo, com controle de qualidade e envelhecimento de 72 horas antes do embarque. Fundada em 2021, com certificação ISO 9001:2015, 8 linhas IC + 7 linhas SMT, sala limpa Class 10,000 e despacho padrão em 18 dias a partir da fábrica em Shenzhen.</div>
+<p class="price-note" style="font-size:0.85rem;color:#475569;margin-top:12px;"><em>Nota sobre os valores de referência:</em> Todos os preços em USD/m², configurações de embalagem e dados ópticos/de energia neste guia e em seus gráficos são referências indicativas FOB direto da fábrica em Shenzhen, baseadas em configurações de amostra de 2026, e não constituem oferta comercial vinculante; as especificações finais, condições de embalagem e preços são confirmados por projeto em uma Fatura Proforma (PI) por escrito.</p>
+
+    <section class="related-guides" aria-label="Guias técnicos relacionados" style="background:var(--card,#fff);border:1px solid var(--border,#e2e8f0);border-radius:var(--radius,12px);padding:20px 24px;margin:28px 0;">
+      <h2 style="font-size:1.15rem;margin:0 0 12px;color:var(--navy,#0A1F44);">Guias técnicos relacionados</h2>
+      <ul style="margin:0;padding-left:20px;">
+      <li style="margin:6px 0;"><a href="/pt/blog/led-display-refresh-rate-1920hz-3840hz-7680hz-camera-scanline-guide">Taxa de atualização em LED explicada: 1.920 Hz vs. 3.840 Hz vs. 7.680 Hz para câmeras ao vivo e taxas de varredura</a></li>
+      <li style="margin:6px 0;"><a href="/blog/led-display-scan-mode-1-16-vs-1-32-vs-1-64-brightness-refresh-guide">Modos de varredura em painel de LED (1/16 vs. 1/32 vs. 1/64): como o ciclo de trabalho controla brilho, 7.680 Hz e contagem de CIs drivers em 2026</a></li>
+      <li style="margin:6px 0;"><a href="/pt/blog/led-display-camera-flicker-guide">Por que telas de LED piscam na câmera? Soluções de taxa de atualização, obturador e varredura</a></li>
+      </ul>
+    </section>
+    <div class="cta-box"><h2>Trave sua especificação de taxa de atualização e CI driver antes de pedir</h2><p>Envie seus requisitos de câmera/broadcast e pixel pitch desejado para a <a class="cta-link" href="https://asiavisionled.com/pt/">Asia Vision Technology</a>. Nossos engenheiros (contato direto com David · Co-Founder, +86-172-7666-5558) confirmarão por escrito o modelo exato do CI driver, a taxa de varredura e a taxa de atualização na sua cotação em até 24 horas.</p><div class="cta-actions"><a class="cta-btn" href="https://wa.me/8617276665558?text=Ol%C3%A1%20Asia%20Vision%2C%20gostaria%20de%20uma%20cota%C3%A7%C3%A3o%20para%20painel%20de%20LED%20com%20taxa%20de%20atualiza%C3%A7%C3%A3o%20de%203.840%20Hz%20ou%207.680%20Hz." target="_blank" rel="noopener noreferrer">Conversar no WhatsApp (+86-172-7666-5558)</a><a class="cta-btn-outline" href="https://asiavisionled.com/pt/contact">Solicitar orçamento de fábrica em 24 horas</a></div></div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Asia Vision Technology Co., Ltd. Shenzhen, China. | <a href="/pt/products-v2">Produtos</a> &middot; <a href="/pt/blog/">Blog</a> &middot; <a href="/pt/contact">Contato</a></p>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/8617276665558?text=Ol%C3%A1%20Asia%20Vision%2C%20preciso%20de%20um%20or%C3%A7amento%20para%20painel%20de%20LED." target="_blank" rel="noopener noreferrer" aria-label="Conversar com a Asia Vision Technology no WhatsApp">
+    <span>&#128172; Orçamento WhatsApp</span>
+  </a>
+</body>
+</html>

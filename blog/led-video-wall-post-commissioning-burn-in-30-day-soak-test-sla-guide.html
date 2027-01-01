@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Post-Commissioning 30-Day Soak Test &amp; Early-Life Failure SLA: Separating Transit Damage from Factory Defects | Asia Vision</title>
+  <meta name="description" content="Delivery and commissioning SLA guide for commercial LED video walls. Learn how to structure a 14-to-30-day post-commissioning soak test, separate transit/site damage from factory infant mortality, and tie retention release to clear acceptance criteria.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/blog/led-video-wall-post-commissioning-burn-in-30-day-soak-test-sla-guide">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Asia Vision Technology">
+  <meta property="og:title" content="Post-Commissioning 30-Day Soak Test &amp; Early-Life Failure SLA: Separating Transit Damage from Factory Defects | Asia Vision">
+  <meta property="og:description" content="Delivery and commissioning SLA guide for commercial LED video walls. Learn how to structure a 14-to-30-day post-commissioning soak test, separate transit/site damage from factory infant mortality, and tie retention release to clear acceptance criteria.">
+  <meta property="og:url" content="https://asiavisionled.com/blog/led-video-wall-post-commissioning-burn-in-30-day-soak-test-sla-guide">
+  <meta property="og:image" content="https://asiavisionled.com/images/blog/batch26/14_led-video-wall-post-commissioning-burn-in-30-day-soak-test-sla-guide_hero_v1.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Post-Commissioning 30-Day Soak Test &amp; Early-Life Failure SLA: Separating Transit Damage from Factory Defects | Asia Vision">
+  <meta name="twitter:description" content="Delivery and commissioning SLA guide for commercial LED video walls. Learn how to structure a 14-to-30-day post-commissioning soak test, separate transit/site damage from factory infant mortality, and tie retention release to clear acceptance criteria.">
+  <meta name="twitter:image" content="https://asiavisionled.com/images/blog/batch26/14_led-video-wall-post-commissioning-burn-in-30-day-soak-test-sla-guide_hero_v1.webp">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Post-Commissioning 30-Day Soak Test & Early-Life Failure SLA: Separating Transit Damage from Factory Defects",
+  "description": "Delivery and commissioning SLA guide for commercial LED video walls. Learn how to structure a 14-to-30-day post-commissioning soak test, separate transit/site damage from factory infant mortality, and tie retention release to clear acceptance criteria.",
+  "image": [
+    "https://asiavisionled.com/images/blog/batch26/14_led-video-wall-post-commissioning-burn-in-30-day-soak-test-sla-guide_hero_v1.webp"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Asia Vision Technology",
+    "url": "https://asiavisionled.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Asia Vision Technology",
+    "url": "https://asiavisionled.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://asiavisionled.com/images/logo.png"
+    }
+  },
+  "datePublished": "2026-11-30",
+  "dateModified": "2026-11-30",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://asiavisionled.com/blog/led-video-wall-post-commissioning-burn-in-30-day-soak-test-sla-guide"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does Asia Vision's 72-hour factory burn-in replace an on-site soak test?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The 72-hour burn-in aging at our Shenzhen plant screens out early factory defects before crating, while a post-commissioning site soak test validates local AC power, site HVAC airflow, and post-transit mechanical integrity after installation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who pays for emergency air freight if a part fails during the first 30 days?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Asia Vision's public pages publish a 3-year standard factory warranty but do not establish a universal free expedited air-freight swap rule. Freight cost allocation, warranty RMA procedures, and response windows must be written into your signed Proforma Invoice or contract."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can integrators avoid waiting on air freight during a 30-day soak test?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Order 3%–5% optional paid same-batch spare modules (plus spare PSUs and receiving cards) with the initial 18-day factory dispatch shipment so technicians can swap any fault immediately on site."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "4. What control platform diagnostics help verify a 30-day soak test?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Using NovaStar (Asia Vision's confirmed default control system brand; Colorlight or Brompton supported per project spec), integrators can log receiving-card temperatures, bit-error rates, and power-loop failover events throughout the 30-day soak period."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "5. How does Asia Vision's 18-day factory dispatch fit into a 30-day soak-test project schedule?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Build your master Gantt chart sequentially: 18-day factory dispatch from Shenzhen (covering production and 72-hour factory burn-in), followed by ocean/air transit, customs clearance, physical installation, and then the 14-to-30-day on-site soak test."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://asiavisionled.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://asiavisionled.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Post-Commissioning 30-Day Soak Test & Early-Life Failure SLA: Separating Transit Damage from Factory Defects",
+      "item": "https://asiavisionled.com/blog/led-video-wall-post-commissioning-burn-in-30-day-soak-test-sla-guide"
+    }
+  ]
+}
+  </script>
+  <style>
+
+    :root {
+      --navy: #0A1F44;
+      --navy-light: #143266;
+      --orange: #FF6B35;
+      --orange-dark: #E05520;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --text: #1E293B;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--navy-light); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--orange); }
+    .site-header {
+      background: var(--navy);
+      color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 3px solid var(--orange);
+    }
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.4px;
+      color: #fff;
+      text-decoration: none;
+    }
+    .brand span { color: var(--orange); }
+    .site-nav { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
+    .site-nav a {
+      color: #E2E8F0;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+    .site-nav a:hover { color: var(--orange); }
+    .nav-cta {
+      background: var(--orange);
+      color: #fff !important;
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-weight: 600 !important;
+    }
+    .nav-cta:hover { background: var(--orange-dark); }
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #102B5C 100%);
+      color: #fff;
+      padding: 44px 24px 52px;
+    }
+    .hero-inner {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .breadcrumb {
+      font-size: 0.86rem;
+      color: #CBD5E1;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .breadcrumb a { color: #CBD5E1; text-decoration: none; }
+    .breadcrumb a:hover { color: var(--orange); text-decoration: underline; }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 107, 53, 0.18);
+      color: #FFB090;
+      border: 1px solid rgba(255, 107, 53, 0.45);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(1.75rem, 3.2vw, 2.55rem);
+      line-height: 1.22;
+      font-weight: 800;
+      margin-bottom: 16px;
+      color: #fff;
+    }
+    .hero-meta {
+      font-size: 0.92rem;
+      color: #CBD5E1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 26px;
+    }
+    .hero-media {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.16);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+      background: #06142E;
+    }
+    .hero-media picture, .hero-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+    .article {
+      max-width: 920px;
+      margin: 36px auto 64px;
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 40px 44px;
+      box-shadow: 0 4px 24px rgba(10, 31, 68, 0.06);
+      border: 1px solid var(--border);
+    }
+    .article h2 {
+      color: var(--navy);
+      font-size: 1.55rem;
+      line-height: 1.3;
+      margin: 36px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #EEF2F7;
+    }
+    .article h3 {
+      color: var(--navy-light);
+      font-size: 1.2rem;
+      line-height: 1.35;
+      margin: 26px 0 10px;
+    }
+    .article p { margin-bottom: 16px; }
+    .article ul, .article ol {
+      margin: 0 0 18px 24px;
+    }
+    .article li { margin-bottom: 8px; }
+    .data-box {
+      background: #F1F5F9;
+      border-left: 4px solid var(--orange);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 18px 22px;
+      margin: 24px 0;
+    }
+    .data-box-title {
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+      font-size: 0.98rem;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 24px 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      min-width: 560px;
+    }
+    thead th {
+      background: var(--navy);
+      color: #fff;
+      text-align: left;
+      padding: 12px 14px;
+      font-weight: 600;
+    }
+    tbody td {
+      padding: 11px 14px;
+      border-top: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tbody tr:nth-child(even) { background: #F8FAFC; }
+    .article-img {
+      margin: 28px 0;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .article-img picture, .article-img img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .article-img figcaption {
+      padding: 12px 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: #fff;
+    }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+      background: #FAFBFD;
+    }
+    .faq-q {
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .faq-a {
+      color: var(--text);
+      margin-bottom: 0 !important;
+    }
+    .sources {
+      margin-top: 36px;
+      padding: 22px 24px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+    .sources h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .sources ul { margin-bottom: 0; font-size: 0.92rem; }
+    .related-links {
+      margin-top: 28px;
+      padding: 22px 24px;
+      background: #F1F5F9;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+    .related-links h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .related-links ul { margin-bottom: 0; }
+    .author-bio {
+      margin-top: 32px;
+      padding: 22px 24px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: var(--radius);
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+    }
+    .author-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 800;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .author-bio h3 { margin: 0 0 4px; font-size: 1.04rem; color: var(--navy); }
+    .author-bio p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    .cta-box {
+      margin-top: 32px;
+      background: linear-gradient(135deg, var(--navy) 0%, #17376E 100%);
+      color: #fff;
+      padding: 28px 30px;
+      border-radius: var(--radius);
+    }
+    .cta-box h2 {
+      color: #fff;
+      margin-top: 0;
+      border-bottom: none;
+      padding-bottom: 0;
+      font-size: 1.4rem;
+    }
+    .cta-box p { color: #E2E8F0; }
+    .cta-box a { color: #FFB090; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .cta-btn {
+      display: inline-block;
+      background: var(--orange);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.96rem;
+    }
+    .cta-btn:hover { background: var(--orange-dark); }
+    .cta-btn-sec {
+      display: inline-block;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.35);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.96rem;
+    }
+    .cta-btn-sec:hover { background: rgba(255,255,255,0.22); }
+    .site-footer {
+      background: var(--navy);
+      color: #94A3B8;
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 0.88rem;
+    }
+    .site-footer a { color: #E2E8F0; }
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 999;
+      background: #25D366;
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wa-float:hover { background: #1EBE5D; transform: translateY(-1px); }
+    @media (max-width: 720px) {
+      .article { padding: 24px 18px; margin: 20px 12px 48px; }
+      .hero { padding: 30px 18px 36px; }
+      .author-bio { flex-direction: column; }
+    }
+
+  
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="https://asiavisionled.com/">ASIA <span>VISION</span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="https://asiavisionled.com/products-v2">Products</a>
+        <a href="https://asiavisionled.com/solutions">Solutions</a>
+        <a href="https://asiavisionled.com/cases">Cases</a>
+        <a href="https://asiavisionled.com/blog/">Blog</a>
+        <a class="nav-cta" href="https://asiavisionled.com/contact">Get Quote</a>
+      </nav>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="hero-inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://asiavisionled.com/">Home</a>
+        <span>/</span>
+        <a href="https://asiavisionled.com/blog/">Blog</a>
+        <span>/</span>
+        <span>Delivery &amp; After-Sales</span>
+      </nav>
+      <div class="hero-badge">Delivery &amp; After-Sales</div>
+      <h1>Post-Commissioning 30-Day Soak Test &amp; Early-Life Failure SLA: Separating Transit Damage from Factory Defects</h1>
+      <div class="hero-meta">
+        <span>By David</span>
+        <span>Updated: 2026-11-30</span>
+        <span>2,045 words</span>
+      </div>
+      <div class="hero-media">
+        <img src="https://asiavisionled.com/images/blog/batch26/14_led-video-wall-post-commissioning-burn-in-30-day-soak-test-sla-guide_hero_v1.webp" alt="Commissioned indoor LED video wall in a commercial conference room" width="1200" height="675" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+  <main class="article">
+    <div class="data-box">
+      <div class="data-box-title">Engineering Brief &amp; Scope</div>
+      <p style="margin-bottom:0;">Delivery and commissioning SLA guide for commercial LED video walls. Learn how to structure a 14-to-30-day post-commissioning soak test, separate transit/site damage from factory infant mortality, and tie retention release to clear acceptance criteria.</p>
+    </div>
+<p>2026-11-30 | By David | Delivery &amp; After-Sales</p>
+<p><strong>Quick Answer:</strong> Passing a Day-1 power-on check does not prove an LED video wall is ready for unconditional retention release. Between physical installation and final handover, a structured <strong>14-to-30-day operational soak test</strong> exposes thermal-equilibrium drift, early-life power-supply faults, and site electrical issues before the client's grand opening. To avoid disputes, buyers and AV integrators should separate <strong>(1) Asia Vision's confirmed 72-hour Shenzhen factory burn-in aging</strong> from <strong>(2) contractual site soak-test criteria, fault-attribution evidence, and paid/negotiated air-freight spare dispatch SLAs</strong> in the signed handover annex.</p>
+<h2 id="factory-72-hour-burn-in-vs-post-commissioning-site-soak">Factory 72-Hour Burn-In vs. Post-Commissioning Site Soak</h2>
+<p>In reliability engineering, electronic assemblies follow a classic "bathtub curve" where early manufacturing defects ("infant mortality") surface during initial thermal and electrical cycling. At Asia Vision Technology's <a href="https://asiavisionled.com/factory">Shenzhen manufacturing facility</a>, every display completes <strong>72-hour continuous burn-in aging</strong> and Chroma/LightSpace calibration before export crating (<a href="https://asiavisionled.com/blog/led-display-factory-acceptance-test-72h-burn-in-packing-guide">72-hour burn-in and FAT guide</a>), within our <strong>18-day factory dispatch</strong> window (ex-works Shenzhen, excluding international sea/air transit and customs clearance).</p>
+<p>However, once cabinets travel thousands of kilometers by sea or air and undergo on-site rigging, a <strong>14-to-30-day post-commissioning soak test</strong> validates the <em>installed system</em> under real room HVAC, local AC power quality, and continuous content duty. (Note: this operational soak test is distinct from static-content image-retention prevention covered in our <a href="https://asiavisionled.com/blog/led-display-burn-in-prevention-guide">Burn-In Prevention Guide</a>, as well as Day-1 <a href="https://asiavisionled.com/blog/led-display-commissioning-acceptance-guide">Commissioning Acceptance</a>, <a href="https://asiavisionled.com/blog/led-display-project-handover-guide">Project Handover</a>, and ongoing <a href="https://asiavisionled.com/blog/led-display-service-level-agreement-guide">Service Level Agreements</a>.)</p>
+<p><em>Commercial SLA Boundary:</em> Asia Vision's public pages confirm <strong>72-hour factory burn-in aging</strong> and a <strong>3-year standard factory warranty</strong> (project specifics confirmed per PI). Asia Vision does <strong>not</strong> publish a universal "free 14/30-day on-site air-freight swap" policy across all orders; any post-commissioning soak-test retention holdback or expedited air-freight cost allocation must be explicitly agreed in the signed export contract.</p>
+<figure class="article-img"><img alt="Illustrative bathtub curve comparing 72-hour factory FAT vs 14-to-30-day site soak" loading="lazy" src="https://asiavisionled.com/images/blog/batch26/14_led-video-wall-post-commissioning-burn-in-30-day-soak-test-sla-guide_chart1_v1.webp"/><figcaption>Illustrative bathtub curve comparing 72-hour factory FAT vs 14-to-30-day site soak</figcaption></figure>
+<h2 id="separating-factory-infant-mortality-from-transit-or-site-damage">Separating Factory Infant Mortality From Transit or Site Damage</h2>
+<p>When a module or power supply fails during the first two weeks after installation, objective physical and electrical evidence prevents finger-pointing between the factory, freight forwarder, and rigging contractor:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Observed Symptom</th>
+<th style="text-align: left;">Likely Factory Infant Mortality</th>
+<th style="text-align: left;">Likely Transit / Site Installation Cause</th>
+<th style="text-align: left;">Required Evidence for Attribution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Single Dead Pixel / Stuck Sub-Pixel</strong></td>
+<td style="text-align: left;">Cold solder joint or marginal die bond surfacing after thermal cycling</td>
+<td style="text-align: left;">Edge impact during manual module extraction or unpadded crating</td>
+<td style="text-align: left;">Close-up macro photo of LED face (check for crushed epoxy/bent pins)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Module / Cabinet Blackout After 4–12 Hrs</strong></td>
+<td style="text-align: left;">Weak capacitor in switching PSU or thermal drift on driver IC</td>
+<td style="text-align: left;">Loose site AC terminal, pinched ribbon cable, or voltage sag &gt;±10%</td>
+<td style="text-align: left;">Multimeter DC output reading + AC phase voltage log</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Localized Corner or Edge Chipping</strong></td>
+<td style="text-align: left;">Rare if passed OQC video</td>
+<td style="text-align: left;">Forklift drop, over-torqued fast-lock, or dropped module during install</td>
+<td style="text-align: left;">Crate shock-watch / tilt-watch tag + Day-0 unboxing photos</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Intermittent Scan-Line Flicker</strong></td>
+<td style="text-align: left;">Marginal HUB75E header or receiving-card trace</td>
+<td style="text-align: left;">Unshielded Cat6 run &gt;100 m or bent pin on field-assembled jumper</td>
+<td style="text-align: left;">Swap known-good jumper/receiving card; log port error count</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="article-img"><img alt="Indoor LED video wall running dynamic color and contrast playback" loading="lazy" src="https://asiavisionled.com/images/blog/batch26/14_led-video-wall-post-commissioning-burn-in-30-day-soak-test-sla-guide_photo1_v1.webp"/><figcaption>Indoor LED video wall running dynamic color and contrast playback</figcaption></figure>
+<h2 id="structuring-the-14-to-30-day-handover-retention-annex">Structuring the 14-to-30-Day Handover &amp; Retention Annex</h2>
+<p>Rather than leaving retention release vague ("upon client satisfaction"), define measurable engineering gates:
+1. <strong>Day-0 Unboxing &amp; Mechanical Inspection:</strong> Photograph crate seals, shock indicators, and cabinet corners upon site arrival <em>before</em> mounting—establishing a clean baseline separating ocean/air transit damage from installation work.
+2. <strong>Pre-Soak Commissioning Baseline:</strong> Run 100% White, R/G/B, and 15% Gray uniformity checks, log ambient room temperature (and HVAC load per our <a href="https://asiavisionled.com/blog/led-display-hvac-heat-load-btu-cooling-calculation-guide">HVAC heat load guide</a>), and verify <code>.rcfgx</code> backup files.
+3. <strong>14-to-30-Day Continuous Duty Cycle:</strong> Operate the wall under representative brightness and content schedules (for example, 12–24 hr/day depending on venue duty, as outlined in our <a href="https://asiavisionled.com/blog/cob-control-room-24-7-duty">24/7 control room COB guide</a>).
+4. <strong>Immediate Field Recovery via Same-Batch Spares:</strong> Because international air freight and customs take days, keeping <strong>3%–5% optional paid same-batch spare modules</strong>, spare PSUs, and spare receiving cards on site enables 15-minute module swaps during the soak test—while defective parts are documented for warranty replacement.</p>
+<p><em>Illustrative Model:</em> The timeline below models an illustrative 30-day post-commissioning soak schedule and emergency air-freight spare dispatch window. Exact retention percentages, soak duration, and freight-cost responsibility are governed by the signed project contract.</p>
+<figure class="article-img"><img alt="Illustrative post-commissioning soak milestones and spare SLA timeline" loading="lazy" src="https://asiavisionled.com/images/blog/batch26/14_led-video-wall-post-commissioning-burn-in-30-day-soak-test-sla-guide_chart2_v1.webp"/><figcaption>Illustrative post-commissioning soak milestones and spare SLA timeline</figcaption></figure>
+<figure class="article-img"><img alt="Wide indoor LED video wall displaying wildlife footage during soak verification" loading="lazy" src="https://asiavisionled.com/images/blog/batch26/14_led-video-wall-post-commissioning-burn-in-30-day-soak-test-sla-guide_photo2_v1.webp"/><figcaption>Wide indoor LED video wall displaying wildlife footage during soak verification</figcaption></figure>
+<h2 id="designing-a-measurable-30-day-site-soak-test-protocol">Designing a Measurable 30-Day Site Soak Test Protocol</h2>
+<p>A <strong>post-commissioning 30-day site soak test</strong>—distinct from static-image burn-in prevention—is a live operational reliability trial verifying that power distribution, HVAC plenum cooling, <strong>NovaStar</strong> control redundancy (Asia Vision's confirmed default control platform; Colorlight or Brompton supported per project spec), and LED modules run stably under real site conditions before final retention is released.</p>
+<p>To prevent endless disputes over whether a pixel fault or power trip qualifies as a factory defect or a site-induced failure, procurement teams should define four objective soak-test rules in the commissioning annex:</p>
+<ol>
+<li><strong>Baseline Day-1 Acceptance Snapshot:</strong> Record high-resolution uniformity photos, thermal camera readings across power-supply bays, and <strong>NovaStar</strong> receiving-card error logs immediately after mechanical installation and calibration. This baseline proves the wall arrived intact after ocean/air transit.</li>
+<li><strong>Defined Daily Duty Cycle &amp; Content Rotation:</strong> Run dynamic video and test-pattern playlists matching intended commercial operating hours (e.g., 12–16 hours/day for retail lobbies, or 24/7 for NOCs) rather than leaving static high-luminance white graphics frozen for weeks.</li>
+<li><strong>Clear Defect Classification &amp; MTTR:</strong> Separate <em>minor single-pixel faults</em> (resolved via rapid swap from the buyer's <code>3%–5%</code> optional paid on-site spare kit) from <em>systemic power/signal dropouts</em> (requiring root-cause electrical or processor remediation).</li>
+<li><strong>Objective Retention-Release Gate:</strong> Specify that 5%–10% final contract retention releases automatically upon completing 30 consecutive days with zero unresolved systemic faults—protecting both owner uptime and integrator cash flow.</li>
+</ol>
+<h2 id="daily-soak-test-monitoring-log-escalation-matrix">Daily Soak-Test Monitoring Log &amp; Escalation Matrix</h2>
+<p>During a 14-to-30-day post-commissioning soak test, facility engineers and AV integrators should maintain a simple daily health log rather than waiting until Day 30 to inspect the screen:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Soak Test Day</th>
+<th style="text-align: left;">Automated / Visual Check</th>
+<th style="text-align: left;">Pass Threshold</th>
+<th style="text-align: left;">Escalation Action if Failed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Day 1 (Baseline)</strong></td>
+<td style="text-align: left;">Full RGBW + 15% gray uniformity photo; thermal scan of PSU bays</td>
+<td style="text-align: left;">Zero dead modules; uniform white balance; cabinet temps within spec</td>
+<td style="text-align: left;">Log serial number; swap from <code>3%–5%</code> optional paid spares if transit-damaged</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Days 2–14</strong></td>
+<td style="text-align: left;">Daily <strong>NovaStar</strong> receiving-card status, bit-error rate &amp; power-loop check</td>
+<td style="text-align: left;">Zero unplanned blackouts, sync drops, or breaker trips</td>
+<td style="text-align: left;">Audit site 3-phase voltage stability, Cat6A terminations, and plenum airflow</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Days 15–30</strong></td>
+<td style="text-align: left;">Repeat low-grayscale uniformity &amp; thermal scan under full ambient load</td>
+<td style="text-align: left;">Zero systemic thermal throttling or recurring module/PSU faults</td>
+<td style="text-align: left;">Document root cause (site MEP vs. factory warranty) before retention release</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Day 30 (Sign-Off)</strong></td>
+<td style="text-align: left;">Export final unencrypted <code>.rcfgx</code> backup + signed acceptance certificate</td>
+<td style="text-align: left;">100% active display availability across agreed soak criteria</td>
+<td style="text-align: left;">Release final project retention; transition to 3-year factory warranty O&amp;M</td>
+</tr>
+</tbody>
+</table></div>
+<p>By documenting Day-1 baseline health and logging <strong>NovaStar</strong> telemetry daily, both the integrator and the building owner have objective evidence to separate site power/HVAC issues from genuine hardware defects.</p>
+<h2 id="separating-factory-72-hour-burn-in-from-site-transit-electrical-risks">Separating Factory 72-Hour Burn-In From Site Transit &amp; Electrical Risks</h2>
+<p>Every display built at <a href="https://asiavisionled.com/factory">Asia Vision Technology</a> completes <strong>72-hour factory burn-in aging</strong> prior to our <strong>18-day factory dispatch</strong> from Shenzhen and carries a 3-year factory hardware warranty. However, three post-dispatch risks sit outside factory defect coverage:</p>
+<ul>
+<li><strong>Transit Shock &amp; Moisture Intrusion:</strong> Cracked corner LEDs or crushed cabinet frames discovered at uncrating must be documented against ShockWatch/TiltWatch indicators for marine cargo insurance claims.</li>
+<li><strong>Site Voltage Surges &amp; Unbalanced 3-Phase Feeders:</strong> Power-supply failures caused by missing surge arrestors or loose neutral connections during building electrical tie-in are site-electrical issues.</li>
+<li><strong>Blocked Plenum Airflow:</strong> Overheating inside recessed drywall cavities (such as unvented <a href="https://asiavisionled.com/products/m-pro">M-PRO</a> or <a href="https://asiavisionled.com/products/rh-pro-cob">RH-PRO COB</a> niches) stems from missing MEP exhaust CFM rather than module defects.</li>
+</ul>
+<h2 id="practical-field-tips-for-smooth-day-30-handover">Practical Field Tips for Smooth Day-30 Handover</h2>
+<p>To avoid last-minute friction at Day 30, site superintendents should keep <code>3%–5%</code> optional paid spare modules staged on-site in dry storage, verify that building maintenance staff know how to read <strong>NovaStar</strong> cabinet status indicators, and archive a signed copy of the Day-1 thermal and uniformity baseline inside the building O&amp;M manual. When a facility team has clear escalation contacts, verified spare modules on the shelf, and clean <strong>NovaStar</strong> diagnostic baselines, any isolated early-life component swap takes under 30 minutes instead of stalling final project closeout. Separating transit damage from factory defects at Day 1 also protects the buyer's 3-year factory warranty and keeps retention release predictable for the AV integrator. By combining a structured 14-to-30-day soak log with verified Day-1 thermal and uniformity baselines, both project owners and contractors avoid post-handover disputes and ensure long-term display stability across continuous commercial operation. Clear acceptance thresholds also prevent unnecessary warranty friction, ensuring that legitimate component issues are resolved rapidly via on-site spares while site-electrical or HVAC anomalies are corrected by the responsible building trade. Requiring clear soak-test log sign-offs at Day 7, Day 15, and Day 30 also keeps electrical contractors, HVAC balancers, and AV commissioning engineers aligned on exact handover responsibilities from the very first day of commercial screen operation.</p>
+<hr/>
+<h2 id="frequently-asked-questions-faq">Frequently Asked Questions (FAQ)</h2><div class="faq-item"><div class="faq-q">Does Asia Vision's 72-hour factory burn-in replace an on-site soak test?</div><p class="faq-a">No. The <strong>72-hour burn-in aging</strong> at our Shenzhen plant screens out early factory defects before crating, while a post-commissioning site soak test validates local AC power, site HVAC airflow, and post-transit mechanical integrity after installation.</p></div><div class="faq-item"><div class="faq-q">Who pays for emergency air freight if a part fails during the first 30 days?</div><p class="faq-a">Asia Vision's public pages publish a <strong>3-year standard factory warranty</strong> but do not establish a universal free expedited air-freight swap rule. Freight cost allocation, warranty RMA procedures, and response windows must be written into your signed Proforma Invoice or contract.</p></div><div class="faq-item"><div class="faq-q">How can integrators avoid waiting on air freight during a 30-day soak test?</div><p class="faq-a">Order <strong>3%–5% optional paid same-batch spare modules</strong> (plus spare PSUs and receiving cards) with the initial <strong>18-day factory dispatch</strong> shipment so technicians can swap any fault immediately on site.</p></div><div class="faq-item"><div class="faq-q">4. What control platform diagnostics help verify a 30-day soak test?</div><p class="faq-a">Using <strong>NovaStar</strong> (Asia Vision's confirmed default control system brand; Colorlight or Brompton supported per project spec), integrators can log receiving-card temperatures, bit-error rates, and power-loop failover events throughout the 30-day soak period.</p></div><div class="faq-item"><div class="faq-q">5. How does Asia Vision's 18-day factory dispatch fit into a 30-day soak-test project schedule?</div><p class="faq-a">Build your master Gantt chart sequentially: <strong>18-day factory dispatch</strong> from Shenzhen (covering production and 72-hour factory burn-in), followed by ocean/air transit, customs clearance, physical installation, and then the 14-to-30-day on-site soak test.</p></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<h2 id="sources-and-further-reading">Sources and Further Reading</h2>
+<ul>
+<li><a href="https://asiavisionled.com/factory">Asia Vision — Shenzhen Factory &amp; 72-Hour Burn-In QA</a></li>
+<li><a href="https://asiavisionled.com/products/m-pro">Asia Vision — M-PRO 16:9 Indoor Small-Pitch Series</a></li>
+<li><a href="https://asiavisionled.com/products/rh-pro-cob">Asia Vision — RH-PRO COB Flagship Fine-Pitch Series</a></li>
+<li><a href="https://asiavisionled.com/blog/led-display-burn-in-prevention-guide">Asia Vision — LED Display Burn-In Prevention Guide</a></li>
+</ul>
+<h2 id="related-articles">Related Articles</h2>
+<ul>
+<li><a href="https://asiavisionled.com/blog/led-display-burn-in-prevention-guide">LED Display Burn-In Prevention Guide</a></li>
+<li><a href="https://asiavisionled.com/blog/service-level-agreement">LED Display Service Level Agreement (SLA) Guide</a></li>
+<li><a href="https://asiavisionled.com/blog/project-handover">LED Display Project Handover Guide</a></li>
+<li><a href="https://asiavisionled.com/blog/commissioning-acceptance">LED Display Commissioning &amp; Acceptance Guide</a></li>
+</ul>
+<h2 id="about-the-author">About the Author</h2>
+<p><strong>David</strong> is an export compliance and commercial procurement specialist at <a href="https://asiavisionled.com/factory">Asia Vision Technology</a>, a Shenzhen-based LED display manufacturer established in 2021. He reviews factory quotations, Proforma Invoice (PI) terms, technical submittals, and export logistics documentation for B2B buyers and AV system integrators worldwide.</p>
+<h2 id="request-a-project-quotation">Request a Project Quotation</h2>
+<p>Ready to lock technical specifications, factory lead times, and commercial terms for your next LED video wall project? Contact the <a href="https://asiavisionled.com/contact">Asia Vision Engineering &amp; Export Team</a> with your target pixel pitch, screen dimensions, mounting environment, and destination port to receive an itemized factory quotation within 24 hours.</p>
+    <div class="cta-box">
+      <h2>Request a Factory Specification and Quote</h2>
+      <p>Send your wall size, pixel pitch, viewing distance, and installation environment to Asia Vision Technology. Standard production at the 5,000 m² Shenzhen factory includes a 72-hour burn-in and 18-day factory dispatch.</p>
+      <div class="cta-actions">
+        <a class="cta-btn" href="https://asiavisionled.com/contact">Request Engineering Quote</a>
+        <a class="cta-btn-sec" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 Asia Vision Technology Co., Ltd. Shenzhen, China. | <a href="https://asiavisionled.com/products-v2">Products</a> &middot; <a href="https://asiavisionled.com/blog/">Blog</a> &middot; <a href="https://asiavisionled.com/contact">Contact</a></p>
+  </footer>
+  <a class="wa-float" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer" aria-label="Chat with Asia Vision on WhatsApp">
+    WhatsApp Engineering Support
+  </a>
+</body>
+</html>

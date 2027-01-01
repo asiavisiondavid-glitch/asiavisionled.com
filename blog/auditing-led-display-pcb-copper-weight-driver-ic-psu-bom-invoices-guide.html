@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auditing an LED Display Supplier&#x27;s Sub-Tier BOM: PCB Thickness, Copper Weight, Driver IC &amp; Power Supply Verification | Asia Vision</title>
+  <meta name="description" content="SQE supplier audit guide for LED display procurement. Learn how to verify PCB thickness and copper weight (1 oz vs 2 oz), driver IC reel lot codes, and power supply factory invoices before signing a PO.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/blog/auditing-led-display-pcb-copper-weight-driver-ic-psu-bom-invoices-guide">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Asia Vision Technology">
+  <meta property="og:title" content="Auditing an LED Display Supplier&#x27;s Sub-Tier BOM: PCB Thickness, Copper Weight, Driver IC &amp; Power Supply Verification | Asia Vision">
+  <meta property="og:description" content="SQE supplier audit guide for LED display procurement. Learn how to verify PCB thickness and copper weight (1 oz vs 2 oz), driver IC reel lot codes, and power supply factory invoices before signing a PO.">
+  <meta property="og:url" content="https://asiavisionled.com/blog/auditing-led-display-pcb-copper-weight-driver-ic-psu-bom-invoices-guide">
+  <meta property="og:image" content="https://asiavisionled.com/images/blog/batch26/10_auditing-led-display-pcb-copper-weight-driver-ic-psu-bom-invoices-guide_hero_v1.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Auditing an LED Display Supplier&#x27;s Sub-Tier BOM: PCB Thickness, Copper Weight, Driver IC &amp; Power Supply Verification | Asia Vision">
+  <meta name="twitter:description" content="SQE supplier audit guide for LED display procurement. Learn how to verify PCB thickness and copper weight (1 oz vs 2 oz), driver IC reel lot codes, and power supply factory invoices before signing a PO.">
+  <meta name="twitter:image" content="https://asiavisionled.com/images/blog/batch26/10_auditing-led-display-pcb-copper-weight-driver-ic-psu-bom-invoices-guide_hero_v1.webp">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Auditing an LED Display Supplier's Sub-Tier BOM: PCB Thickness, Copper Weight, Driver IC & Power Supply Verification",
+  "description": "SQE supplier audit guide for LED display procurement. Learn how to verify PCB thickness and copper weight (1 oz vs 2 oz), driver IC reel lot codes, and power supply factory invoices before signing a PO.",
+  "image": [
+    "https://asiavisionled.com/images/blog/batch26/10_auditing-led-display-pcb-copper-weight-driver-ic-psu-bom-invoices-guide_hero_v1.webp"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Asia Vision Technology",
+    "url": "https://asiavisionled.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Asia Vision Technology",
+    "url": "https://asiavisionled.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://asiavisionled.com/images/logo.png"
+    }
+  },
+  "datePublished": "2026-11-30",
+  "dateModified": "2026-11-30",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://asiavisionled.com/blog/auditing-led-display-pcb-copper-weight-driver-ic-psu-bom-invoices-guide"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does Asia Vision guarantee 2 oz PCB copper weight on every LED series?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Asia Vision's public series pages do not publish a uniform 2 oz copper weight across all products. Specific PCB thickness and copper foil weight are confirmed per project specification and written into the Proforma Invoice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What cleanroom and SMT capabilities does Asia Vision operate in Shenzhen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Asia Vision's 5,000 m² ISO 9001:2015 Shenzhen plant operates a Class 10,000 cleanroom for flip-chip COB assembly alongside automated SPI/AOI inspection and 72-hour burn-in aging (buyers auditing line capacity may request current SMT/IC line schedules directly during pre-PO qualification)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can buyers verify driver IC and PSU authenticity remotely without flying to Shenzhen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Buyers can request live video IQC/SMT line walkthroughs, photographed IC reel lot labels, redacted Tier-1 PSU purchase records, and 72-hour burn-in OQC logs prior to releasing the final balance payment."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "4. Does Asia Vision use NovaStar receiving cards as standard across audited BOMs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. NovaStar is Asia Vision's confirmed default control system brand (with Colorlight or Brompton supported upon customer request), and exact receiving card models are itemized on the written Proforma Invoice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "5. What is Asia Vision's confirmed factory lead time once BOM specifications are locked?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Asia Vision's confirmed production lead time is 18-day factory dispatch from Shenzhen after order confirmation and deposit receipt, covering manufacturing and 72-hour burn-in aging (excluding ocean/air transit)."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://asiavisionled.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://asiavisionled.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Auditing an LED Display Supplier's Sub-Tier BOM: PCB Thickness, Copper Weight, Driver IC & Power Supply Verification",
+      "item": "https://asiavisionled.com/blog/auditing-led-display-pcb-copper-weight-driver-ic-psu-bom-invoices-guide"
+    }
+  ]
+}
+  </script>
+  <style>
+
+    :root {
+      --navy: #0A1F44;
+      --navy-light: #143266;
+      --orange: #FF6B35;
+      --orange-dark: #E05520;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --text: #1E293B;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--navy-light); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--orange); }
+    .site-header {
+      background: var(--navy);
+      color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 3px solid var(--orange);
+    }
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.4px;
+      color: #fff;
+      text-decoration: none;
+    }
+    .brand span { color: var(--orange); }
+    .site-nav { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
+    .site-nav a {
+      color: #E2E8F0;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+    .site-nav a:hover { color: var(--orange); }
+    .nav-cta {
+      background: var(--orange);
+      color: #fff !important;
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-weight: 600 !important;
+    }
+    .nav-cta:hover { background: var(--orange-dark); }
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #102B5C 100%);
+      color: #fff;
+      padding: 44px 24px 52px;
+    }
+    .hero-inner {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .breadcrumb {
+      font-size: 0.86rem;
+      color: #CBD5E1;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .breadcrumb a { color: #CBD5E1; text-decoration: none; }
+    .breadcrumb a:hover { color: var(--orange); text-decoration: underline; }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 107, 53, 0.18);
+      color: #FFB090;
+      border: 1px solid rgba(255, 107, 53, 0.45);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(1.75rem, 3.2vw, 2.55rem);
+      line-height: 1.22;
+      font-weight: 800;
+      margin-bottom: 16px;
+      color: #fff;
+    }
+    .hero-meta {
+      font-size: 0.92rem;
+      color: #CBD5E1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 26px;
+    }
+    .hero-media {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.16);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+      background: #06142E;
+    }
+    .hero-media picture, .hero-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+    .article {
+      max-width: 920px;
+      margin: 36px auto 64px;
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 40px 44px;
+      box-shadow: 0 4px 24px rgba(10, 31, 68, 0.06);
+      border: 1px solid var(--border);
+    }
+    .article h2 {
+      color: var(--navy);
+      font-size: 1.55rem;
+      line-height: 1.3;
+      margin: 36px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #EEF2F7;
+    }
+    .article h3 {
+      color: var(--navy-light);
+      font-size: 1.2rem;
+      line-height: 1.35;
+      margin: 26px 0 10px;
+    }
+    .article p { margin-bottom: 16px; }
+    .article ul, .article ol {
+      margin: 0 0 18px 24px;
+    }
+    .article li { margin-bottom: 8px; }
+    .data-box {
+      background: #F1F5F9;
+      border-left: 4px solid var(--orange);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 18px 22px;
+      margin: 24px 0;
+    }
+    .data-box-title {
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+      font-size: 0.98rem;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 24px 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      min-width: 560px;
+    }
+    thead th {
+      background: var(--navy);
+      color: #fff;
+      text-align: left;
+      padding: 12px 14px;
+      font-weight: 600;
+    }
+    tbody td {
+      padding: 11px 14px;
+      border-top: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tbody tr:nth-child(even) { background: #F8FAFC; }
+    .article-img {
+      margin: 28px 0;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .article-img picture, .article-img img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .article-img figcaption {
+      padding: 12px 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: #fff;
+    }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+      background: #FAFBFD;
+    }
+    .faq-q {
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .faq-a {
+      color: var(--text);
+      margin-bottom: 0 !important;
+    }
+    .sources {
+      margin-top: 36px;
+      padding: 22px 24px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+    .sources h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .sources ul { margin-bottom: 0; font-size: 0.92rem; }
+    .related-links {
+      margin-top: 28px;
+      padding: 22px 24px;
+      background: #F1F5F9;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+    .related-links h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .related-links ul { margin-bottom: 0; }
+    .author-bio {
+      margin-top: 32px;
+      padding: 22px 24px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: var(--radius);
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+    }
+    .author-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 800;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .author-bio h3 { margin: 0 0 4px; font-size: 1.04rem; color: var(--navy); }
+    .author-bio p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    .cta-box {
+      margin-top: 32px;
+      background: linear-gradient(135deg, var(--navy) 0%, #17376E 100%);
+      color: #fff;
+      padding: 28px 30px;
+      border-radius: var(--radius);
+    }
+    .cta-box h2 {
+      color: #fff;
+      margin-top: 0;
+      border-bottom: none;
+      padding-bottom: 0;
+      font-size: 1.4rem;
+    }
+    .cta-box p { color: #E2E8F0; }
+    .cta-box a { color: #FFB090; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .cta-btn {
+      display: inline-block;
+      background: var(--orange);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.96rem;
+    }
+    .cta-btn:hover { background: var(--orange-dark); }
+    .cta-btn-sec {
+      display: inline-block;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.35);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.96rem;
+    }
+    .cta-btn-sec:hover { background: rgba(255,255,255,0.22); }
+    .site-footer {
+      background: var(--navy);
+      color: #94A3B8;
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 0.88rem;
+    }
+    .site-footer a { color: #E2E8F0; }
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 999;
+      background: #25D366;
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wa-float:hover { background: #1EBE5D; transform: translateY(-1px); }
+    @media (max-width: 720px) {
+      .article { padding: 24px 18px; margin: 20px 12px 48px; }
+      .hero { padding: 30px 18px 36px; }
+      .author-bio { flex-direction: column; }
+    }
+
+  
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="https://asiavisionled.com/">ASIA <span>VISION</span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="https://asiavisionled.com/products-v2">Products</a>
+        <a href="https://asiavisionled.com/solutions">Solutions</a>
+        <a href="https://asiavisionled.com/cases">Cases</a>
+        <a href="https://asiavisionled.com/blog/">Blog</a>
+        <a class="nav-cta" href="https://asiavisionled.com/contact">Get Quote</a>
+      </nav>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="hero-inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://asiavisionled.com/">Home</a>
+        <span>/</span>
+        <a href="https://asiavisionled.com/blog/">Blog</a>
+        <span>/</span>
+        <span>Supplier Audit</span>
+      </nav>
+      <div class="hero-badge">Supplier Audit</div>
+      <h1>Auditing an LED Display Supplier&#x27;s Sub-Tier BOM: PCB Thickness, Copper Weight, Driver IC &amp; Power Supply Verification</h1>
+      <div class="hero-meta">
+        <span>By David</span>
+        <span>Updated: 2026-11-30</span>
+        <span>1,947 words</span>
+      </div>
+      <div class="hero-media">
+        <img src="https://asiavisionled.com/images/blog/batch26/10_auditing-led-display-pcb-copper-weight-driver-ic-psu-bom-invoices-guide_hero_v1.webp" alt="Rear view of a die-cast LED display cabinet showing power box and connectors" width="1200" height="675" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+  <main class="article">
+    <div class="data-box">
+      <div class="data-box-title">Engineering Brief &amp; Scope</div>
+      <p style="margin-bottom:0;">SQE supplier audit guide for LED display procurement. Learn how to verify PCB thickness and copper weight (1 oz vs 2 oz), driver IC reel lot codes, and power supply factory invoices before signing a PO.</p>
+    </div>
+<p>2026-11-30 | By David | Supplier Audit</p>
+<p><strong>Quick Answer:</strong> A marketing Bill of Materials (BOM) that simply lists "1.6 mm PCB, PWM Driver IC, and 5V PSU" gives procurement teams zero enforceable protection against sub-tier component substitution. During a supplier qualification audit, hardware SQE engineers should verify <strong>four physical and documentary trails</strong>: (1) PCB cross-section thickness and copper foil weight (1 oz ≈ 35 µm vs. 2 oz ≈ 70 µm), (2) original driver IC reel labels and lot codes in Incoming Quality Control (IQC) logs, (3) OEM power supply purchase invoices and serial-number batch records, and (4) 72-hour burn-in aging logs tied to the same production lot.</p>
+<h2 id="why-marketing-boms-fail-in-supplier-qualification">Why Marketing BOMs Fail in Supplier Qualification</h2>
+<p>Two LED display quotes with identical pixel pitch and brightness can hide major cost-cutting inside the module's printed circuit board and power distribution chain. As we detailed in our <a href="https://asiavisionled.com/blog/kinglight-vs-nationstar-led-encapsulation-wire-bonding-buying-guide">Kinglight vs. NationStar LED lamp BOM audit guide</a>, <a href="https://asiavisionled.com/blog/led-display-component-traceability-guide">Component Traceability Guide</a>, <a href="https://asiavisionled.com/blog/led-display-sub-supplier-management-guide">Sub-Supplier Management Guide</a>, and <a href="https://asiavisionled.com/blog/led-display-counterfeit-component-guide">Counterfeit Component Guide</a>, an SMD footprint code alone tells you nothing about internal wire-bonding, serial traceability, or counterfeit parts. The exact same blind spot applies behind the LEDs:
+- <strong>Undersized Copper Foil:</strong> Dropping from 2 oz (≈70 µm) to 1 oz (≈35 µm) or 0.5 oz (≈17.5 µm) copper on high-current power traces increases voltage drop and localized PCB heating.
+- <strong>Unverified Driver IC Lots:</strong> Substituting lower-tier or remarked driver ICs degrades low-brightness grayscale uniformity and introduces ghosting or scan-line flicker on camera.
+- <strong>Grey-Market Power Supplies:</strong> Refurbished or unbranded switching power supplies (PSUs) disguised with generic labels are a leading cause of premature field failure.</p>
+<p><em>Company Specification Boundary:</em> Asia Vision Technology's public product pages (such as <a href="https://asiavisionled.com/products/m-pro">M-PRO</a> and <a href="https://asiavisionled.com/products/d-pro">D-PRO</a>) do <strong>not</strong> publish a single universal PCB board thickness or copper foil weight across all 12 series; exact PCB stack-up, copper weight, driver IC model, and PSU brand are specified and confirmed per project in the written Proforma Invoice.</p>
+<figure class="article-img"><img alt="Front face of an LED display panel showing dense module array" loading="lazy" src="https://asiavisionled.com/images/blog/batch26/10_auditing-led-display-pcb-copper-weight-driver-ic-psu-bom-invoices-guide_photo1_v1.webp"/><figcaption>Front face of an LED display panel showing dense module array</figcaption></figure>
+<h2 id="1-auditing-pcb-thickness-copper-weight-1-oz-vs-2-oz">1. Auditing PCB Thickness &amp; Copper Weight (1 oz vs. 2 oz)</h2>
+<p>In PCB engineering, <strong>copper weight</strong> (ounces per square foot, oz/ft²) directly determines foil thickness, current-carrying capacity, and thermal spreading (<a href="https://www.atlaspcb.com/blog/pcb-copper-weight-thickness/">AtlasPCB Copper Weight Guide</a>; <a href="https://www.bestpcbs.com/blog/tag/pcb-copper-thickness/">EBest Circuit PCB Copper Thickness Reference</a>):
+- <strong>1 oz copper ≈ 35 µm (1.4 mil):</strong> Standard baseline for general digital signal layers; higher thermal resistance (~90 °C/W reference) than heavy copper.
+- <strong>2 oz copper ≈ 70 µm (2.8 mil):</strong> Roughly doubles current capacity for the same trace width and halves trace voltage drop and thermal resistance (~45 °C/W reference), typically adding ~15%–25% to bare-PCB cost in industry benchmarks.</p>
+<p><strong>How SQE Auditors Verify It On-Site:</strong>
+- <strong>Request PCB Vendor Micro-Section Reports (Cross-Section Coupons):</strong> Do not rely on verbal claims of "2 oz copper." Ask the LED manufacturer for the bare-PCB fabricator's cross-section measurement coupon showing base copper + plated through-hole copper thickness in microns (µm).
+- <strong>Check Finished Board Thickness with Micrometers:</strong> Measure bare or unpotted module PCBs at multiple points (standard boards are commonly 1.6 mm, while heavy-copper multi-layer builds may reach 1.8–2.0 mm depending on stack-up).
+- <strong>Inspect Under Angled Light:</strong> When comparing bare unmasked copper test pads or cut edges, 1 oz and 2 oz foil profiles exhibit measurable step differences under optical inspection.</p>
+<figure class="article-img"><img alt="PCB copper weight vs current capacity and thermal resistance chart" loading="lazy" src="https://asiavisionled.com/images/blog/batch26/10_auditing-led-display-pcb-copper-weight-driver-ic-psu-bom-invoices-guide_chart1_v1.webp"/><figcaption>PCB copper weight vs current capacity and thermal resistance chart</figcaption></figure>
+<h2 id="2-verifying-driver-ic-reels-iqc-traceability">2. Verifying Driver IC Reels &amp; IQC Traceability</h2>
+<p>High-speed SMT lines populate thousands of driver ICs per day. At Asia Vision's <a href="https://asiavisionled.com/factory">5,000 m² Shenzhen manufacturing facility</a>, production includes a <strong>Class 10,000 cleanroom</strong> for flip-chip COB assembly, backed by Automated Solder Paste Inspection (SPI) and Automated Optical Inspection (AOI) (exact active SMT and IC line allocations for a given order are confirmed during factory audit and PI sign-off).</p>
+<p>When auditing any LED factory's driver IC chain:
+1. <strong>Match Reel Labels to BOM Part Numbers:</strong> Inspect sealed anti-static IC reels in the IQC warehouse. Verify the exact manufacturer part number (e.g., PWM constant-current driver series), date code, and lot number.
+2. <strong>Check SMT Feeder Logs:</strong> Confirm that the part numbers loaded on the pick-and-place feeders match the signed customer BOM—preventing "line-side substitution" during peak production.
+3. <strong>Verify Same-Batch Consistency:</strong> Confirm that active production modules and any optional paid same-batch spare modules (3%–5% recommended) draw from the same IC lot to avoid subtle gamma or refresh discrepancies.</p>
+<h2 id="3-cross-checking-psu-brand-invoices-serial-batches">3. Cross-Checking PSU Brand Invoices &amp; Serial Batches</h2>
+<p>Power supply verification requires <strong>commercial invoice triangulation</strong>, not just reading a sticker on a metal cage:
+- <strong>Audit Authorized Distributor Invoices:</strong> Ask the supplier to show redacted purchase invoices (or distributor authorization letters) from the named PSU manufacturer (such as Mean Well or equivalent project-specified Tier-1 brands) dated within the current quarter, matching the wattage and voltage (e.g., 4.2V / 4.5V / 5V) on your quotation.
+- <strong>Spot-Check Serial Stickers &amp; Barcode Format:</strong> Compare physical PSU chassis barcodes on the assembly line against the incoming IQC inspection log.
+- <strong>Thermal &amp; Derating Alignment:</strong> Verify that the PSU's rated output current covers the module's peak white-screen draw with appropriate thermal margin—especially on high-brightness outdoor series like <a href="https://asiavisionled.com/products/d-pro">D-PRO</a> (up to 10,000 cd/㎡).</p>
+<figure class="article-img"><img alt="Rear of a large indoor LED video wall structure during assembly" loading="lazy" src="https://asiavisionled.com/images/blog/batch26/10_auditing-led-display-pcb-copper-weight-driver-ic-psu-bom-invoices-guide_photo2_v1.webp"/><figcaption>Rear of a large indoor LED video wall structure during assembly</figcaption></figure>
+<h2 id="illustrative-sqe-sub-tier-audit-confidence-matrix">Illustrative SQE Sub-Tier Audit Confidence Matrix</h2>
+<p><em>Illustrative Model:</em> The chart below illustrates a qualitative SQE risk-weighting framework comparing unverified marketing spec sheets against physical + documentary cross-audits. Scores reflect relative procurement confidence rather than statistical defect rates.</p>
+<figure class="article-img"><img alt="Illustrative sub-tier BOM audit confidence score chart" loading="lazy" src="https://asiavisionled.com/images/blog/batch26/10_auditing-led-display-pcb-copper-weight-driver-ic-psu-bom-invoices-guide_chart2_v1.webp"/><figcaption>Illustrative sub-tier BOM audit confidence score chart</figcaption></figure>
+<h2 id="5-point-sqe-audit-checklist-before-issuing-a-po">5-Point SQE Audit Checklist Before Issuing a PO</h2>
+<ol>
+<li><strong>Lock Sub-Tier Specs in the PI:</strong> Require exact LED lamp brand/package, driver IC part number, PSU brand/model, and agreed PCB thickness/copper weight to be written into the signed Proforma Invoice.</li>
+<li><strong>Request Bare-PCB Micro-Section Evidence:</strong> Verify µm copper thickness rather than accepting unverified "heavy copper" marketing claims.</li>
+<li><strong>Inspect IQC Warehouse &amp; SMT Line Records:</strong> Cross-check IC reel lot codes and PSU distributor invoices during your Shenzhen factory audit or live video FAT.</li>
+<li><strong>Verify 72-Hour Burn-In &amp; OQC Sign-Off:</strong> Confirm every batch completes 72-hour continuous aging before crating (see our <a href="https://asiavisionled.com/blog/led-display-factory-acceptance-test-72h-burn-in-packing-guide">72-hour burn-in and FAT guide</a>).</li>
+<li><strong>Confirm Dispatch &amp; Spares Scope:</strong> Standard factory orders carry an <strong>18-day factory dispatch</strong> (ex-works Shenzhen, excluding ocean/air transit and customs clearance); confirm optional paid 3%–5% same-batch spare modules in the initial PO.</li>
+</ol>
+<h2 id="inspecting-solder-joint-quality-moisture-sensitivity-msl-cleanroom-controls">Inspecting Solder Joint Quality, Moisture Sensitivity (MSL) &amp; Cleanroom Controls</h2>
+<p>Even when a supplier presents authentic <strong>driver IC reels</strong> and <strong>power supply invoices</strong>, manufacturing execution on the factory floor determines whether modules survive five years of thermal cycling. During an on-site or live-video Supplier Quality Engineering (SQE) audit, verify three process controls alongside sub-tier BOM paperwork:</p>
+<ol>
+<li><strong>Class 10,000 Cleanroom for COB Bonding:</strong> Flip-chip Chip-on-Board (COB) assemblies—such as <a href="https://asiavisionled.com/products/rh-pro-cob">RH-PRO COB</a>, <a href="https://asiavisionled.com/products/cob-cv-pro">COB CV-PRO</a>, and <a href="https://asiavisionled.com/products/cob-z">COB Z</a>—require strict particulate control during die bonding and optical encapsulation. At <a href="https://asiavisionled.com/factory">Asia Vision's Shenzhen Factory</a>, COB assembly is performed inside a <strong>Class 10,000 cleanroom</strong> with Automated Optical Inspection (AOI) and anti-static controls.</li>
+<li><strong>MSL Baking &amp; Nitrogen Dry Storage:</strong> SMD LED packages (such as those used on <a href="https://asiavisionled.com/products/m-pro">M-PRO</a> or <a href="https://asiavisionled.com/products/d-pro">D-PRO</a>) are moisture-sensitive devices. Verify that opened LED reels are stored in low-humidity dry cabinets and baked per IPC/JEDEC MSL protocols before reflow soldering to prevent "popcorning" micro-cracks.</li>
+<li><strong>72-Hour Burn-In &amp; Traceable Serial Logs:</strong> Every finished cabinet should undergo 72-hour continuous burn-in aging, color/brightness calibration, and OQC sign-off prior to <strong>18-day factory dispatch</strong>.</li>
+</ol>
+<h2 id="interpreting-lab-reports-factory-oqc-documentation">Interpreting Lab Reports &amp; Factory OQC Documentation</h2>
+<p>When requesting pre-shipment verification from Shenzhen, distinguish between generic marketing brochures and batch-specific quality records:</p>
+<ul>
+<li><strong>Component Reel Photos &amp; Lot Traceability:</strong> Ask for time-stamped photos of the actual driver IC reels and LED lamp bins assigned to your production order, cross-referenced to your PI number.</li>
+<li><strong>72-Hour Burn-In Thermal &amp; Dead-Pixel Logs:</strong> Every finished cabinet should complete 72-hour continuous aging at full load, with zero-defect pixel verification and white-balance calibration logs recorded prior to crating.</li>
+<li><strong>ISO 9001:2015 Process Alignment:</strong> Verify that incoming quality control (IQC), in-process QC (IPQC), and outgoing QC (OQC) sign-offs follow documented ISO 9001:2015 procedures at <a href="https://asiavisionled.com/factory">Asia Vision's Shenzhen Factory</a>, ensuring every production lot remains auditable.</li>
+</ul>
+<h2 id="locking-bom-specifications-in-the-proforma-invoice">Locking BOM Specifications in the Proforma Invoice</h2>
+<p>To turn an SQE audit into an enforceable commercial safeguard, require four line items in your written Proforma Invoice before wiring a deposit:</p>
+<ul>
+<li><strong>Exact Driver IC &amp; Control Platform:</strong> Name the exact driver IC family and specify <strong>NovaStar</strong> (Asia Vision's confirmed default control system brand; Colorlight or Brompton supported per project spec) receiving card model.</li>
+<li><strong>PCB Copper Weight &amp; Thickness:</strong> Confirm 1.6 mm / 2.0 mm PCB thickness and 1 oz vs. 2 oz copper weight per project requirement in writing.</li>
+<li><strong>PSU Brand &amp; Redundancy:</strong> Name the power supply manufacturer and whether single or dual-redundant PSUs are included.</li>
+<li><strong>Optional Paid Same-Batch Spares:</strong> Lock <code>3%–5%</code> optional paid spare modules, PSUs, and receiving cards from the exact same LED bin and PCB batch.</li>
+</ul>
+<hr/>
+<h2 id="frequently-asked-questions-faq">Frequently Asked Questions (FAQ)</h2><div class="faq-item"><div class="faq-q">Does Asia Vision guarantee 2 oz PCB copper weight on every LED series?</div><p class="faq-a">No. Asia Vision's public series pages do not publish a uniform 2 oz copper weight across all products. Specific PCB thickness and copper foil weight are confirmed per project specification and written into the Proforma Invoice.</p></div><div class="faq-item"><div class="faq-q">What cleanroom and SMT capabilities does Asia Vision operate in Shenzhen?</div><p class="faq-a">Asia Vision's 5,000 m² ISO 9001:2015 Shenzhen plant operates a <strong>Class 10,000 cleanroom</strong> for flip-chip COB assembly alongside automated SPI/AOI inspection and 72-hour burn-in aging (buyers auditing line capacity may request current SMT/IC line schedules directly during pre-PO qualification).</p></div><div class="faq-item"><div class="faq-q">Can buyers verify driver IC and PSU authenticity remotely without flying to Shenzhen?</div><p class="faq-a">Yes. Buyers can request live video IQC/SMT line walkthroughs, photographed IC reel lot labels, redacted Tier-1 PSU purchase records, and 72-hour burn-in OQC logs prior to releasing the final balance payment.</p></div><div class="faq-item"><div class="faq-q">4. Does Asia Vision use NovaStar receiving cards as standard across audited BOMs?</div><p class="faq-a">Yes. <strong>NovaStar</strong> is Asia Vision's confirmed default control system brand (with Colorlight or Brompton supported upon customer request), and exact receiving card models are itemized on the written Proforma Invoice.</p></div><div class="faq-item"><div class="faq-q">5. What is Asia Vision's confirmed factory lead time once BOM specifications are locked?</div><p class="faq-a">Asia Vision's confirmed production lead time is <strong>18-day factory dispatch</strong> from Shenzhen after order confirmation and deposit receipt, covering manufacturing and 72-hour burn-in aging (excluding ocean/air transit).</p></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<h2 id="sources-and-further-reading">Sources and Further Reading</h2>
+<ul>
+<li><a href="https://asiavisionled.com/factory">Asia Vision — Shenzhen Factory (5,000 m² &amp; Class 10,000 Cleanroom)</a></li>
+<li><a href="https://asiavisionled.com/products/m-pro">Asia Vision — M-PRO Indoor Small-Pitch Series</a></li>
+<li><a href="https://asiavisionled.com/products/rh-pro-cob">Asia Vision — RH-PRO COB Flagship Series</a></li>
+<li><a href="https://asiavisionled.com/products/d-pro">Asia Vision — D-PRO Outdoor Front-Service Series</a></li>
+</ul>
+<h2 id="related-articles">Related Articles</h2>
+<ul>
+<li><a href="https://asiavisionled.com/blog/component-traceability">LED Display Component Traceability Guide</a></li>
+<li><a href="https://asiavisionled.com/blog/sub-supplier-management">LED Display Sub-Supplier Management Guide</a></li>
+<li><a href="https://asiavisionled.com/blog/counterfeit-component">Detecting Counterfeit LED Components Guide</a></li>
+</ul>
+<h2 id="about-the-author">About the Author</h2>
+<p><strong>David</strong> is an export compliance and commercial procurement specialist at <a href="https://asiavisionled.com/factory">Asia Vision Technology</a>, a Shenzhen-based LED display manufacturer established in 2021. He reviews factory quotations, Proforma Invoice (PI) terms, technical submittals, and export logistics documentation for B2B buyers and AV system integrators worldwide.</p>
+<h2 id="request-a-project-quotation">Request a Project Quotation</h2>
+<p>Ready to lock technical specifications, factory lead times, and commercial terms for your next LED video wall project? Contact the <a href="https://asiavisionled.com/contact">Asia Vision Engineering &amp; Export Team</a> with your target pixel pitch, screen dimensions, mounting environment, and destination port to receive an itemized factory quotation within 24 hours.</p>
+    <div class="cta-box">
+      <h2>Request a Factory Specification and Quote</h2>
+      <p>Send your wall size, pixel pitch, viewing distance, and installation environment to Asia Vision Technology. Standard production at the 5,000 m² Shenzhen factory includes a 72-hour burn-in and 18-day factory dispatch.</p>
+      <div class="cta-actions">
+        <a class="cta-btn" href="https://asiavisionled.com/contact">Request Engineering Quote</a>
+        <a class="cta-btn-sec" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 Asia Vision Technology Co., Ltd. Shenzhen, China. | <a href="https://asiavisionled.com/products-v2">Products</a> &middot; <a href="https://asiavisionled.com/blog/">Blog</a> &middot; <a href="https://asiavisionled.com/contact">Contact</a></p>
+  </footer>
+  <a class="wa-float" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer" aria-label="Chat with Asia Vision on WhatsApp">
+    WhatsApp Engineering Support
+  </a>
+</body>
+</html>

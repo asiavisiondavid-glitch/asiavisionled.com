@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Active-Matrix (AM) vs. Passive-Matrix (PM) Micro-LED | Asia Vision</title>
+  <meta name="description" content="Engineering and CapEx comparison of Active-Matrix (AM) TFT backplanes vs. high-refresh Passive-Matrix (PM) constant-current drivers for sub-P1.0 walls.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asiavisionled.com/blog/active-matrix-am-vs-passive-matrix-pm-micro-led-driver-guide">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Asia Vision Technology">
+  <meta property="og:title" content="Active-Matrix (AM) vs. Passive-Matrix (PM) Micro-LED | Asia Vision">
+  <meta property="og:description" content="Engineering and CapEx comparison of Active-Matrix (AM) TFT backplanes vs. high-refresh Passive-Matrix (PM) constant-current drivers for sub-P1.0 walls.">
+  <meta property="og:url" content="https://asiavisionled.com/blog/active-matrix-am-vs-passive-matrix-pm-micro-led-driver-guide">
+  <meta property="og:image" content="https://asiavisionled.com/images/blog/active-matrix-am-vs-passive-matrix-pm-micro-led-driver-guide/b25_05_hero_v2.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Active-Matrix (AM) vs. Passive-Matrix (PM) Micro-LED | Asia Vision">
+  <meta name="twitter:description" content="Engineering and CapEx comparison of Active-Matrix (AM) TFT backplanes vs. high-refresh Passive-Matrix (PM) constant-current drivers for sub-P1.0 walls.">
+  <meta name="twitter:image" content="https://asiavisionled.com/images/blog/active-matrix-am-vs-passive-matrix-pm-micro-led-driver-guide/b25_05_hero_v2.jpg">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N12LZG5H61"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N12LZG5H61');
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Active-Matrix (AM) vs. Passive-Matrix (PM) Micro-LED",
+  "description": "Engineering and CapEx comparison of Active-Matrix (AM) TFT backplanes vs. high-refresh Passive-Matrix (PM) constant-current drivers for sub-P1.0 walls.",
+  "image": [
+    "https://asiavisionled.com/images/blog/active-matrix-am-vs-passive-matrix-pm-micro-led-driver-guide/b25_05_hero_v2.jpg"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Asia Vision Technology",
+    "url": "https://asiavisionled.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Asia Vision Technology",
+    "url": "https://asiavisionled.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://asiavisionled.com/images/logo.png"
+    }
+  },
+  "datePublished": "2026-11-30",
+  "dateModified": "2026-11-30",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://asiavisionled.com/blog/active-matrix-am-vs-passive-matrix-pm-micro-led-driver-guide"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "When is Active-Matrix (AM) micro-LED genuinely worth the CapEx premium over Passive-Matrix (PM) COB?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AM TFT backplanes are primarily justified in specialized virtual-production stages, ultra-high-speed scientific/broadcast cameras (>1,000 fps), or medical visualization suites where zero time-multiplexed scanning is mandatory regardless of cost. For corporate boardrooms, command centers, and luxury retail, PM flip-chip COB ( COB CV-PRO or RH-PRO COB ) delivers comparable visual contrast at far lower CapEx and faster 18-day factory dispatch ."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Passive-Matrix flip-chip COB suffer from visible scan lines on video conferencing cameras?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Modern PM flip-chip COB cabinets running 3,840 Hz to 7,680 Hz refresh rates with 14-bit+ PWM driver ICs eliminate scan-line artifacts on standard 30/60 fps UC and broadcast cameras when properly genlocked and calibrated."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why are repairability and spare-module costs higher on AM TFT glass tiles?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AM micro-LED transfers dies onto fragile LTPS/glass backplanes where individual pixel rework is rarely practical on-site, forcing whole-tile swaps at high unit cost. Modular PM COB uses robust FR-4/BT PCBs that can be swapped in minutes using affordable same-batch spares."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which control system does Asia Vision use for sub-P1.0 COB walls?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "NovaStar is Asia Vision's confirmed default control system brand across our fine-pitch COB lineup, with Colorlight or Brompton supported when specified in the project tender and Proforma Invoice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can Asia Vision supply P0.78 and P0.93 COB walls in standard 16:9 cabinet ratios?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. RH-PRO COB supports P0.78, P0.93, P1.25, and P1.56, and COB CV-PRO supports P0.9375, P1.25, P1.5625, and P1.875 in native 16:9 cabinets for seamless 4K/8K scaling."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "1. Does Passive-Matrix (PM) COB flicker on broadcast cameras at P0.78 or P0.93?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "When paired with ≥7,680 Hz refresh rate driver ICs and proper genlock/shutter synchronization, modern PM COB walls pass standard broadcast camera tests cleanly. Always test with your production camera's exact shutter angle during Factory Acceptance Testing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "2. When is Active-Matrix (AM) actually worth the CapEx premium?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Primarily in specialized near-eye simulation, ultra-high-speed scientific imaging ( > 1,000 fps cameras), or sub-P0.5 micro-displays where even 1/16 scan multiplexing introduces unacceptable temporal artifacts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "3. Does Asia Vision manufacture Active-Matrix glass-backplane LED walls?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Asia Vision's published RH-PRO COB and COB CV-PRO product lines use high-refresh PM constant-current COB architectures; custom AM backplane inquiries require dedicated engineering review and quotation."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://asiavisionled.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://asiavisionled.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Active-Matrix (AM) vs. Passive-Matrix (PM) Micro-LED",
+      "item": "https://asiavisionled.com/blog/active-matrix-am-vs-passive-matrix-pm-micro-led-driver-guide"
+    }
+  ]
+}
+  </script>
+  <style>
+
+    :root {
+      --navy: #0A1F44;
+      --navy-light: #143266;
+      --orange: #FF6B35;
+      --orange-dark: #E05520;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --text: #1E293B;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--navy-light); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--orange); }
+    .site-header {
+      background: var(--navy);
+      color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 3px solid var(--orange);
+    }
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.4px;
+      color: #fff;
+      text-decoration: none;
+    }
+    .brand span { color: var(--orange); }
+    .site-nav { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
+    .site-nav a {
+      color: #E2E8F0;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+    .site-nav a:hover { color: var(--orange); }
+    .nav-cta {
+      background: var(--orange);
+      color: #fff !important;
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-weight: 600 !important;
+    }
+    .nav-cta:hover { background: var(--orange-dark); }
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #102B5C 100%);
+      color: #fff;
+      padding: 44px 24px 52px;
+    }
+    .hero-inner {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .breadcrumb {
+      font-size: 0.86rem;
+      color: #CBD5E1;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .breadcrumb a { color: #CBD5E1; text-decoration: none; }
+    .breadcrumb a:hover { color: var(--orange); text-decoration: underline; }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 107, 53, 0.18);
+      color: #FFB090;
+      border: 1px solid rgba(255, 107, 53, 0.45);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(1.75rem, 3.2vw, 2.55rem);
+      line-height: 1.22;
+      font-weight: 800;
+      margin-bottom: 16px;
+      color: #fff;
+    }
+    .hero-meta {
+      font-size: 0.92rem;
+      color: #CBD5E1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 26px;
+    }
+    .hero-media {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.16);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+      background: #06142E;
+    }
+    .hero-media picture, .hero-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+    .article {
+      max-width: 920px;
+      margin: 36px auto 64px;
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 40px 44px;
+      box-shadow: 0 4px 24px rgba(10, 31, 68, 0.06);
+      border: 1px solid var(--border);
+    }
+    .article h2 {
+      color: var(--navy);
+      font-size: 1.55rem;
+      line-height: 1.3;
+      margin: 36px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #EEF2F7;
+    }
+    .article h3 {
+      color: var(--navy-light);
+      font-size: 1.2rem;
+      line-height: 1.35;
+      margin: 26px 0 10px;
+    }
+    .article p { margin-bottom: 16px; }
+    .article ul, .article ol {
+      margin: 0 0 18px 24px;
+    }
+    .article li { margin-bottom: 8px; }
+    .data-box {
+      background: #F1F5F9;
+      border-left: 4px solid var(--orange);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 18px 22px;
+      margin: 24px 0;
+    }
+    .data-box-title {
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+      font-size: 0.98rem;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 24px 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      min-width: 560px;
+    }
+    thead th {
+      background: var(--navy);
+      color: #fff;
+      text-align: left;
+      padding: 12px 14px;
+      font-weight: 600;
+    }
+    tbody td {
+      padding: 11px 14px;
+      border-top: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tbody tr:nth-child(even) { background: #F8FAFC; }
+    .article-img {
+      margin: 28px 0;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .article-img picture, .article-img img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .article-img figcaption {
+      padding: 12px 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: #fff;
+    }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+      background: #FAFBFD;
+    }
+    .faq-q {
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .faq-a {
+      color: var(--text);
+      margin-bottom: 0 !important;
+    }
+    .sources {
+      margin-top: 36px;
+      padding: 22px 24px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+    .sources h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .sources ul { margin-bottom: 0; font-size: 0.92rem; }
+    .related-links {
+      margin-top: 28px;
+      padding: 22px 24px;
+      background: #F1F5F9;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+    .related-links h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .related-links ul { margin-bottom: 0; }
+    .author-bio {
+      margin-top: 32px;
+      padding: 22px 24px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: var(--radius);
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+    }
+    .author-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 800;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .author-bio h3 { margin: 0 0 4px; font-size: 1.04rem; color: var(--navy); }
+    .author-bio p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    .cta-box {
+      margin-top: 32px;
+      background: linear-gradient(135deg, var(--navy) 0%, #17376E 100%);
+      color: #fff;
+      padding: 28px 30px;
+      border-radius: var(--radius);
+    }
+    .cta-box h2 {
+      color: #fff;
+      margin-top: 0;
+      border-bottom: none;
+      padding-bottom: 0;
+      font-size: 1.4rem;
+    }
+    .cta-box p { color: #E2E8F0; }
+    .cta-box a { color: #FFB090; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .cta-btn {
+      display: inline-block;
+      background: var(--orange);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.96rem;
+    }
+    .cta-btn:hover { background: var(--orange-dark); }
+    .cta-btn-sec {
+      display: inline-block;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.35);
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.96rem;
+    }
+    .cta-btn-sec:hover { background: rgba(255,255,255,0.22); }
+    .site-footer {
+      background: var(--navy);
+      color: #94A3B8;
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 0.88rem;
+    }
+    .site-footer a { color: #E2E8F0; }
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 999;
+      background: #25D366;
+      color: #fff !important;
+      text-decoration: none !important;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wa-float:hover { background: #1EBE5D; transform: translateY(-1px); }
+    @media (max-width: 720px) {
+      .article { padding: 24px 18px; margin: 20px 12px 48px; }
+      .hero { padding: 30px 18px 36px; }
+      .author-bio { flex-direction: column; }
+    }
+
+  
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="https://asiavisionled.com/">ASIA <span>VISION</span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="https://asiavisionled.com/products-v2">Products</a>
+        <a href="https://asiavisionled.com/solutions">Solutions</a>
+        <a href="https://asiavisionled.com/cases">Cases</a>
+        <a href="https://asiavisionled.com/blog/">Blog</a>
+        <a class="nav-cta" href="https://asiavisionled.com/contact">Get Quote</a>
+      </nav>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="hero-inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://asiavisionled.com/">Home</a>
+        <span>/</span>
+        <a href="https://asiavisionled.com/blog/">Blog</a>
+        <span>/</span>
+        <span>Micro-LED &amp; Driver Engineering</span>
+      </nav>
+      <div class="hero-badge">Micro-LED &amp; Driver Engineering</div>
+      <h1>Active-Matrix (AM) vs. Passive-Matrix (PM) Micro-LED</h1>
+      <div class="hero-meta">
+        <span>By Asia Vision Engineering Team</span>
+        <span>Updated: 2026-11-30</span>
+        <span>2,116 words</span>
+      </div>
+      <div class="hero-media">
+        <img src="https://asiavisionled.com/images/blog/active-matrix-am-vs-passive-matrix-pm-micro-led-driver-guide/b25_05_hero_v2.jpg" alt="Fine-pitch indoor COB LED video wall showing deep-black uniformity and high contrast" width="1200" height="675" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+  <main class="article">
+    <div class="data-box">
+      <div class="data-box-title">Engineering Brief &amp; Scope</div>
+      <p style="margin-bottom:0;">Engineering and CapEx comparison of Active-Matrix (AM) TFT backplanes vs. high-refresh Passive-Matrix (PM) constant-current drivers for sub-P1.0 walls.</p>
+    </div>
+<p><em>By Asia Vision Engineering Team | Updated: November 30, 2026 | Category: Micro-LED &amp; Driver Engineering</em></p>
+<p><strong>Quick Answer:</strong> When evaluating sub-P1.0 (<code>P0.78–P0.93</code>) indoor video walls, procurement teams must decide between <strong>Active-Matrix (AM)</strong> TFT backplanes—where each sub-pixel holds a continuous DC drive state across 100% of the frame—and <strong>high-refresh Passive-Matrix (PM)</strong> constant-current driver ICs operating at <code>≥7,680 Hz</code> with multiplexed row scanning. While AM eliminates scan-line multiplexing and lowers peak pulse current, custom AM glass/LTPS backplanes currently carry a <strong>2.0×–2.5× CapEx premium</strong> and complex single-tile serviceability constraints; for most 24/7 command centers and broadcast studios, mature flip-chip COB paired with high-refresh PM driver ICs (such as <a href="https://asiavisionled.com/products/rh-pro-cob">Asia Vision's RH-PRO COB</a>) delivers camera-safe performance at substantially lower total project cost.</p>
+<blockquote>
+<p><strong>Scope Distinction:</strong> For die-level packaging comparisons between flip-chip and wire-bonded COB LEDs, see our <a href="https://asiavisionled.com/blog/flip-chip-vs-face-up-cob-led-display">Flip-Chip vs. Face-Up COB LED Display Guide</a>. This article compares <strong>pixel-driving backplane architectures (AM vs. PM)</strong> rather than LED chip-bonding methods.</p>
+</blockquote>
+<h2 id="1-how-active-matrix-am-and-passive-matrix-pm-drive-sub-p1-0-pixels">1. How Active-Matrix (AM) and Passive-Matrix (PM) Drive Sub-P1.0 Pixels</h2>
+<p>In a <strong>Passive-Matrix (PM)</strong> LED module, constant-current driver ICs share column lines and multiplex across rows (<code>1/16</code>, <code>1/32</code>, or <code>1/60</code> scan). Each LED illuminates only during its assigned time slice (<code>1.67%–6.25%</code> duty cycle), requiring higher instantaneous pulse current to achieve target screen luminance.</p>
+<p>In an <strong>Active-Matrix (AM)</strong> backplane—typically built on LTPS TFT glass or specialized micro-IC PCB substrates—each RGB sub-pixel integrates local storage capacitors and thin-film transistors (<code>2T1C</code> or <code>4T1C</code> circuits). Once addressed, the pixel emits continuously (<code>~100%</code> duty cycle) at lower DC current until the next frame refresh.</p>
+<figure class="article-img"><img alt="AM Static Hold vs PM Multiplexed Scan Duty Cycle Engineering Model" loading="lazy" src="https://asiavisionled.com/images/blog/active-matrix-am-vs-passive-matrix-pm-micro-led-driver-guide/b25_05_chart1_duty_cycle_v2.jpg"/><figcaption>AM Static Hold vs PM Multiplexed Scan Duty Cycle Engineering Model</figcaption></figure>
+<p><em>Engineering note: Duty cycle and peak pulse current multipliers above represent a theoretical circuit model (<code>1 / scan ratio</code>) for comparing static AM hold against multiplexed PM row scanning.</em></p>
+<h2 id="2-scan-flicker-camera-shutter-compatibility-thermal-uniformity">2. Scan Flicker, Camera Shutter Compatibility &amp; Thermal Uniformity</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Architectural Factor</th>
+<th style="text-align: left;">Active-Matrix (AM) TFT Backplane</th>
+<th style="text-align: left;">High-Refresh Passive-Matrix (PM) Driver IC</th>
+<th style="text-align: left;">Buyer Verification Gate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Pixel Duty Cycle</strong></td>
+<td style="text-align: left;">~100% static DC hold</td>
+<td style="text-align: left;">1.67%–6.25% multiplexed scan</td>
+<td style="text-align: left;">High-refresh PM (<code>≥7,680 Hz</code>) masks scan flicker on most broadcast cameras</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Peak Pulse Current</strong></td>
+<td style="text-align: left;">1× DC baseline</td>
+<td style="text-align: left;">16×–60× pulsed peak</td>
+<td style="text-align: left;">Verify PWM + PAM hybrid dimming in low-grayscale scenes</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Thermal Distribution</strong></td>
+<td style="text-align: left;">Lower peak current spikes across substrate</td>
+<td style="text-align: left;">Concentrated in driver IC packages</td>
+<td style="text-align: left;">Flip-chip COB + common-cathode rails mitigate PM IC heat</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Module Field Repair</strong></td>
+<td style="text-align: left;">Specialized glass/TFT tile replacement</td>
+<td style="text-align: left;">Standard modular PCB swap</td>
+<td style="text-align: left;">Confirm spare tile availability and lead time in writing</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Published Product Availability</strong></td>
+<td style="text-align: left;">Custom-engineered / niche projects</td>
+<td style="text-align: left;">Standard mass-produced <code>P0.78–P1.56</code></td>
+<td style="text-align: left;">Asia Vision's public <code>RH-PRO COB</code> &amp; <code>COB CV-PRO</code> use high-refresh PM COB</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="article-img"><img alt="Rear modular LED cabinet backplane showing power and driver PCB architecture" loading="lazy" src="https://asiavisionled.com/images/blog/active-matrix-am-vs-passive-matrix-pm-micro-led-driver-guide/b25_05_photo1_v2.jpg"/><figcaption>Rear modular LED cabinet backplane showing power and driver PCB architecture</figcaption></figure>
+<h2 id="3-capex-premium-serviceability-reality-for-b2b-buyers">3. CapEx Premium &amp; Serviceability Reality for B2B Buyers</h2>
+<p>Because PM constant-current driver ICs (paired with high-refresh <code>≥7,680 Hz</code> PWM and ghosting suppression) are mass-produced on multi-layer FR-4/BT PCBs, buyers gain standardized cabinet geometry (<code>600×337.5 mm</code> 16:9), straightforward front-magnetic module replacement, and predictable spare-module pricing.</p>
+<figure class="article-img"><img alt="Relative CapEx Index of AM vs PM by Pixel Pitch" loading="lazy" src="https://asiavisionled.com/images/blog/active-matrix-am-vs-passive-matrix-pm-micro-led-driver-guide/b25_05_chart2_capex_index_v2.jpg"/><figcaption>Relative CapEx Index of AM vs PM by Pixel Pitch</figcaption></figure>
+<p><em>Transparency note: The CapEx index above (<code>P1.25 PM = 100</code>) is an <strong>Illustrative Model</strong> reflecting industry-reported pricing premiums for custom TFT/AM backplanes versus mass-produced PM COB modules; Asia Vision does <strong>not</strong> publish a standardized off-the-shelf AM glass-backplane SKU on our website and evaluates AM requirements strictly via custom engineering quotation.</em></p>
+<figure class="article-img"><img alt="Fine-pitch indoor LED display operating under commercial ambient lighting" loading="lazy" src="https://asiavisionled.com/images/blog/active-matrix-am-vs-passive-matrix-pm-micro-led-driver-guide/b25_05_photo2_v2.jpg"/><figcaption>Fine-pitch indoor LED display operating under commercial ambient lighting</figcaption></figure>
+<h2 id="4-production-control-system-commercial-boundaries">4. Production, Control System &amp; Commercial Boundaries</h2>
+<ul>
+<li><strong>Asia Vision Sub-P1.0 COB Architecture:</strong> Our published <a href="https://asiavisionled.com/products/rh-pro-cob">RH-PRO COB Series</a> (<code>P0.78 / P0.93 / P1.25 / P1.56</code>, <code>≥7,680 Hz</code>, <code>800–1,200 cd/m²</code>) and <a href="https://asiavisionled.com/products/cob-cv-pro">COB CV-PRO Series</a> are produced in our <code>Class 10,000</code> cleanroom at <a href="https://asiavisionled.com/factory">Asia Vision's Shenzhen facility</a> using high-refresh PM constant-current driver architectures.</li>
+<li><strong>Confirmed Control Ecosystem:</strong> Asia Vision's default control system brand is <strong>NovaStar</strong>, with <strong>Colorlight</strong> and <strong>Brompton</strong> supported upon customer project request and written PI confirmation.</li>
+<li><strong>Dispatch &amp; Spares:</strong> Standard hardware clears <strong><code>18-day factory dispatch</code></strong> (ex-works Shenzhen, excluding international transit/customs); optional paid same-batch spare modules (3%–5%) are quoted separately.</li>
+</ul>
+<h2 id="sub-p1-0-micro-led-procurement-engineering-comparison-matrix">Sub-P1.0 Micro-LED Procurement &amp; Engineering Comparison Matrix</h2>
+<p>Before committing capital to an Active-Matrix (AM) TFT glass-backplane micro-LED wall versus a high-refresh Passive-Matrix (PM) flip-chip COB display—such as <a href="https://asiavisionled.com/products/cob-cv-pro">Asia Vision COB CV-PRO</a> (<code>P0.9375–P1.875</code>) or flagship <a href="https://asiavisionled.com/products/rh-pro-cob">RH-PRO COB</a> (<code>P0.78–P1.56</code>)—AV buyers and consultants should evaluate these six commercial and engineering realities:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Evaluation Dimension</th>
+<th style="text-align: left;">Active-Matrix (AM) TFT Backplane</th>
+<th style="text-align: left;">High-Refresh Passive-Matrix (PM) Flip-Chip COB</th>
+<th style="text-align: left;">Procurement Decision Impact</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Pixel Driving Duty Cycle</strong></td>
+<td style="text-align: left;">100% continuous DC current per pixel</td>
+<td style="text-align: left;">Time-multiplexed scanning (e.g., 1/30 to 1/60 scan)</td>
+<td style="text-align: left;">AM eliminates scan-line flicker on high-speed cameras; PM with 3,840–7,680 Hz PWM meets standard broadcast needs</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Thermal Distribution</strong></td>
+<td style="text-align: left;">Lower peak current density across TFT array</td>
+<td style="text-align: left;">Higher peak pulse current; mitigated via common-anode/cathode PCB</td>
+<td style="text-align: left;">Both require careful room HVAC sizing; PM COB uses proven aluminum die-cast heat dissipation</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Tile Seam &amp; Edge Precision</strong></td>
+<td style="text-align: left;">Glass/LTPS substrates face tight edge-bevel tolerances</td>
+<td style="text-align: left;">Mature CNC die-cast aluminum <code>600×337.5 mm</code> cabinets</td>
+<td style="text-align: left;">PM flip-chip COB delivers higher field serviceability and lower edge-chipping risk during install</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Repairability &amp; Spares Cost</strong></td>
+<td style="text-align: left;">High-cost glass tile replacement; limited field rework</td>
+<td style="text-align: left;">Standard modular <code>150×337.5 mm</code> or <code>300×168.75 mm</code> PCB swaps</td>
+<td style="text-align: left;">PM COB allows affordable 3%–5% optional paid spare modules from the same production lot</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Control Ecosystem Maturity</strong></td>
+<td style="text-align: left;">Often requires proprietary vendor timing controllers</td>
+<td style="text-align: left;">Native support on <strong>NovaStar</strong> (Asia Vision default), Colorlight &amp; Brompton</td>
+<td style="text-align: left;">PM COB integrates directly into standard AV matrix and processor workflows</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Factory Lead Time &amp; CapEx</strong></td>
+<td style="text-align: left;">Custom fab lead times; 2×–4× CapEx premium</td>
+<td style="text-align: left;">Proven <strong>Class 10,000</strong> cleanroom mass production; <strong>18-day factory dispatch</strong></td>
+<td style="text-align: left;">PM COB delivers superior ROI for 90%+ of corporate, command, and studio deployments</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="five-pre-award-checks-for-sub-p1-0-cob-micro-led-tenders">Five Pre-Award Checks for Sub-P1.0 COB &amp; Micro-LED Tenders</h2>
+<ol>
+<li><strong>Audit Camera Shutter &amp; Scan Behavior in Person or Live FAT:</strong> Never rely solely on "flicker-free" marketing claims. Test both AM and PM samples at 1/60s, 1/125s, and 1/500s camera shutter speeds at 10% and 50% brightness.</li>
+<li><strong>Verify Cleanroom &amp; Encapsulation Traceability:</strong> Sub-P1.0 flip-chip COB dies require <strong>Class 10,000</strong> dust-free cleanroom encapsulation and automated optical inspection (AOI) as practiced at <a href="https://asiavisionled.com/factory">Asia Vision's Shenzhen facility</a>, followed by 72-hour aging.</li>
+<li><strong>Lock Spare Module Availability &amp; Binning Policy:</strong> Because sub-P1.0 modules carry extreme pixel density (over 1.1 million dots/m² at P0.93), always order 3%–5% optional paid same-batch spares at initial PO.</li>
+<li><strong>Confirm Control-System Bit Depth &amp; Redundancy:</strong> For control rooms and studios specifying <a href="https://asiavisionled.com/products/rh-pro-cob">RH-PRO COB</a>, pair triple redundancy (dual PSU, dual receiving card, dual signal) with <strong>NovaStar</strong> (Asia Vision's default control platform) 10-bit/12-bit processing.</li>
+<li><strong>Evaluate Total 5-Year TCO vs. P0.93–P1.25:</strong> Ask whether P0.93 PM flip-chip COB already resolves your nearest viewing distance (<code>1.0–1.5 m</code>) at a fraction of AM TFT glass-backplane CapEx.</li>
+</ol>
+<h2 id="engineering-due-diligence-questions-for-sub-p1-0-rfps">Engineering Due-Diligence Questions for Sub-P1.0 RFPs</h2>
+<p>When issuing a formal tender for sub-P1.0 fine-pitch LED walls, include these four technical verification questions in your vendor questionnaire to separate production-ready <strong>Class 10,000</strong> cleanroom COB systems from experimental prototypes:</p>
+<ol>
+<li><strong>What is the measured brightness and grayscale linearity at 5%, 10%, and 20% output?</strong> Request spectroradiometer data showing no gamma crushing or low-brightness color shift under 300-nit indoor calibration.</li>
+<li><strong>What is the exact mean time to swap a single module on-site?</strong> Verify front-service magnetic extraction time and confirm whether spare modules from the same wafer bin are available as an optional 3%–5% paid line item at initial PO.</li>
+<li><strong>Does the control path rely on proprietary timing silicon or standard <strong>NovaStar</strong> / Colorlight / Brompton ecosystems?</strong> Confirming standard ecosystem support protects your facility from single-vendor software lock-in over a 7-to-10-year lifecycle.</li>
+<li><strong>What is the confirmed factory lead time and burn-in protocol?</strong> Verify 72-hour continuous aging logs and standard <strong>18-day factory dispatch</strong> from Shenzhen for catalog <a href="https://asiavisionled.com/products/cob-cv-pro">COB CV-PRO</a> and <a href="https://asiavisionled.com/products/rh-pro-cob">RH-PRO COB</a> builds.</li>
+</ol>
+<h3>Evaluating Driver Architecture in Commercial Procurement RFPs</h3>
+<p>For most corporate boardrooms, broadcast studios, and control rooms deploying P0.9 to P1.56 COB displays today, high-refresh passive-matrix (PM) common-cathode architectures paired with flip-chip COB packaging already deliver 3,840–7,680 Hz camera-safe refresh rates and sub-millimeter pitch stability without the custom wafer NRE of TFT active-matrix (AM) backplanes. Buyers should benchmark actual 10-bit/12-bit low-grayscale linearity, thermal rise at 600–800 cd/m², and spare-module availability rather than treating "AM" or "PM" marketing labels as a standalone quality proxy.</p>
+<h2 id="frequently-asked-questions">Frequently Asked Questions</h2><div class="faq-item"><div class="faq-q">When is Active-Matrix (AM) micro-LED genuinely worth the CapEx premium over Passive-Matrix (PM) COB?</div><p class="faq-a">AM TFT backplanes are primarily justified in specialized virtual-production stages, ultra-high-speed scientific/broadcast cameras (&gt;1,000 fps), or medical visualization suites where zero time-multiplexed scanning is mandatory regardless of cost. For corporate boardrooms, command centers, and luxury retail, PM flip-chip COB (<a href="https://asiavisionled.com/products/cob-cv-pro">COB CV-PRO</a> or <a href="https://asiavisionled.com/products/rh-pro-cob">RH-PRO COB</a>) delivers comparable visual contrast at far lower CapEx and faster <strong>18-day factory dispatch</strong>.</p></div><div class="faq-item"><div class="faq-q">Does Passive-Matrix flip-chip COB suffer from visible scan lines on video conferencing cameras?</div><p class="faq-a">Modern PM flip-chip COB cabinets running 3,840 Hz to 7,680 Hz refresh rates with 14-bit+ PWM driver ICs eliminate scan-line artifacts on standard 30/60 fps UC and broadcast cameras when properly genlocked and calibrated.</p></div><div class="faq-item"><div class="faq-q">Why are repairability and spare-module costs higher on AM TFT glass tiles?</div><p class="faq-a">AM micro-LED transfers dies onto fragile LTPS/glass backplanes where individual pixel rework is rarely practical on-site, forcing whole-tile swaps at high unit cost. Modular PM COB uses robust FR-4/BT PCBs that can be swapped in minutes using affordable same-batch spares.</p></div><div class="faq-item"><div class="faq-q">Which control system does Asia Vision use for sub-P1.0 COB walls?</div><p class="faq-a"><strong>NovaStar</strong> is Asia Vision's confirmed default control system brand across our fine-pitch COB lineup, with Colorlight or Brompton supported when specified in the project tender and Proforma Invoice.</p></div><div class="faq-item"><div class="faq-q">Can Asia Vision supply P0.78 and P0.93 COB walls in standard 16:9 cabinet ratios?</div><p class="faq-a">Yes. <a href="https://asiavisionled.com/products/rh-pro-cob">RH-PRO COB</a> supports P0.78, P0.93, P1.25, and P1.56, and <a href="https://asiavisionled.com/products/cob-cv-pro">COB CV-PRO</a> supports P0.9375, P1.25, P1.5625, and P1.875 in native 16:9 cabinets for seamless 4K/8K scaling.</p></div>
+
+
+
+
+
+
+
+
+
+
+<h2 id="frequently-asked-questions-faq">Frequently Asked Questions (FAQ)</h2><div class="faq-item"><div class="faq-q">1. Does Passive-Matrix (PM) COB flicker on broadcast cameras at P0.78 or P0.93?</div><p class="faq-a">When paired with <code>≥7,680 Hz</code> refresh rate driver ICs and proper genlock/shutter synchronization, modern PM COB walls pass standard broadcast camera tests cleanly. Always test with your production camera's exact shutter angle during Factory Acceptance Testing.</p></div><div class="faq-item"><div class="faq-q">2. When is Active-Matrix (AM) actually worth the CapEx premium?</div><p class="faq-a">Primarily in specialized near-eye simulation, ultra-high-speed scientific imaging (<code>&gt; 1,000 fps</code> cameras), or sub-P0.5 micro-displays where even <code>1/16</code> scan multiplexing introduces unacceptable temporal artifacts.</p></div><div class="faq-item"><div class="faq-q">3. Does Asia Vision manufacture Active-Matrix glass-backplane LED walls?</div><p class="faq-a">Asia Vision's published <a href="https://asiavisionled.com/products/rh-pro-cob">RH-PRO COB</a> and <a href="https://asiavisionled.com/products/cob-cv-pro">COB CV-PRO</a> product lines use high-refresh PM constant-current COB architectures; custom AM backplane inquiries require dedicated engineering review and quotation.</p></div>
+
+
+
+
+
+
+<h2 id="related-articles">Related Articles</h2>
+<ul>
+<li><a href="https://asiavisionled.com/blog/indoor-cob-vs-mip-led-display-cv-pro-plus-vs-x-cob-2026-guide">Indoor COB vs. MiP LED Displays: CV-PRO+ (To Be Confirmed) &amp; X-COB Guide</a></li>
+<li><a href="https://asiavisionled.com/products/cob-cv-pro">COB CV-PRO Fine-Pitch Series</a></li>
+<li><a href="https://asiavisionled.com/products/rh-pro-cob">RH-PRO COB Flagship Series</a></li>
+</ul>
+<h2 id="sources-and-further-reading">Sources and Further Reading</h2>
+<ul>
+<li><a href="https://asiavisionled.com/products/cob-cv-pro">Asia Vision COB CV-PRO Series</a></li>
+<li><a href="https://asiavisionled.com/products/rh-pro-cob">Asia Vision RH-PRO COB Series</a></li>
+<li><a href="https://asiavisionled.com/factory">Asia Vision Shenzhen Manufacturing Facility</a></li>
+</ul>
+<h2 id="about-the-author">About the Author</h2>
+<p><strong>Asia Vision Engineering Team</strong> — Technical and procurement engineering specialists at Shenzhen Asia Vision Technology Co., Ltd. (established 2021), a direct-view LED display manufacturer in Shenzhen operating a 5,000 m² ISO 9001:2015 facility with a Class 10,000 cleanroom for COB production.</p>
+<h2 id="next-steps-request-a-project-quote-or-engineering-review">Next Steps: Request a Project Quote or Engineering Review</h2>
+<p>Planning a commercial LED display deployment or finalizing your RFQ specifications? Explore our <a href="https://asiavisionled.com/products-v2">12 LED Display Series</a> or <a href="https://asiavisionled.com/contact">contact our Shenzhen engineering team</a> to request cabinet CAD drawings, NovaStar (default) or Colorlight/Brompton control-system configurations, and an itemized Proforma Invoice with our standard <strong>18-day factory dispatch</strong>.</p>
+    <div class="cta-box">
+      <h2>Request a Factory Specification and Quote</h2>
+      <p>Send your wall size, pixel pitch, viewing distance, and installation environment to Asia Vision Technology. Standard production at the 5,000 m² Shenzhen factory includes a 72-hour burn-in and 18-day factory dispatch.</p>
+      <div class="cta-actions">
+        <a class="cta-btn" href="https://asiavisionled.com/contact">Request Engineering Quote</a>
+        <a class="cta-btn-sec" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 Asia Vision Technology Co., Ltd. Shenzhen, China. | <a href="https://asiavisionled.com/products-v2">Products</a> &middot; <a href="https://asiavisionled.com/blog/">Blog</a> &middot; <a href="https://asiavisionled.com/contact">Contact</a></p>
+  </footer>
+  <a class="wa-float" href="https://wa.me/8617276665558" target="_blank" rel="noopener noreferrer" aria-label="Chat with Asia Vision on WhatsApp">
+    WhatsApp Engineering Support
+  </a>
+</body>
+</html>
