@@ -13,6 +13,8 @@
 /contact.html /contact 301
 /products-v2.html /products-v2 301
 /products.html /products-v2 301
+/products /products-v2 301
+/solutions /products-v2 301
 
 # --- 产品页（12 个，显式规则避免通配符歧义）---
 /products/cob-cv-pro.html /products/cob-cv-pro 301
